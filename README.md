@@ -114,8 +114,9 @@ er tijdens het spelen een JavaScript-fout optreedt. Laatst: **18 van 18 spellen 
 
 De bedoeling is honderd spellen; er staan er nu achttien. Nieuwe spellen komen in tranches bij, elk
 met dezelfde twee bestanden en dezelfde controle. De volledige werkvoorraad van honderd spellen staat
-in **[docs/spellen-lijst.md](docs/spellen-lijst.md)**, ingedeeld naar soort met per spel wat het is en
-waarop het meetelt. Wat er nu staat: Slangen, 2048, Mijnenveger,
+in **[docs/spellen-lijst.md](docs/spellen-lijst.md)** en **[docs/spellen-lijst-350.md](docs/spellen-lijst-350.md)**
+(samen 450 spellen, ook als [spreadsheet](docs/spellen-450.csv)), ingedeeld naar soort met per spel wat
+het is en waarop het meetelt. Wat er nu staat: Slangen, 2048, Mijnenveger,
 Geheugen, Simon zegt, Boter-kaas-en-eieren, Vier op een rij, Schuifpuzzel, Lichten uit, Mastermind,
 Galgje, Woordzoeker, Reakentest, Botsbal, Pingpong, Mollen slaan, Anagrammen en Rekenen.
 

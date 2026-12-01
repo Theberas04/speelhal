@@ -1,0 +1,351 @@
+nummer,groep,naam,soort,meetlint,uitleg
+101,Puzzel en logica,Sudoku 8×8,puzzel,tijd,Acht bij acht met blokken van 2×4.
+102,Puzzel en logica,Sudoku 10×10,puzzel,tijd,Tien bij tien
+103,Puzzel en logica,Sudoku 18×18,puzzel,tijd,Voor wie nooit genoeg heeft.
+104,Puzzel en logica,Sudoku X,puzzel,tijd,Beide diagonalen én de blokken.
+105,Puzzel en logica,Windoku,puzzel,tijd,Vier extra vensters die elk hun eigen cijfers hebben.
+106,Puzzel en logica,Hyper sudoku,puzzel,tijd,Extra gekleurde vakken met eigen getallen.
+107,Puzzel en logica,Samurai sudoku,puzzel,tijd,Vijf sudoku's die elkaar overlappen.
+108,Puzzel en logica,Sudoku met letters,puzzel,tijd,A tot en met I in plaats van cijfers.
+109,Puzzel en logica,Sudoku tegen de klok,puzzel,tijd,Tien minuten voor een hele sudoku.
+110,Puzzel en logica,Sudoku van de dag,puzzel,tijd,Elke dag één
+111,Puzzel en logica,Nonogram 5×5,puzzel,tijd,Klein beginnen
+112,Puzzel en logica,Nonogram 10×10,puzzel,tijd,De maat die de meeste mensen het prettigst vinden.
+113,Puzzel en logica,Nonogram 15×15,puzzel,tijd,Groter en lastiger.
+114,Puzzel en logica,Nonogram in kleur,puzzel,tijd,Meer kleuren betekent meer regels tegelijk.
+115,Puzzel en logica,Nonogram 20×20,puzzel,tijd,Groot werk
+116,Puzzel en logica,Picross met hints,puzzel,tijd,Met een hintknop als je vastloopt.
+117,Puzzel en logica,Nonogram van de dag,puzzel,tijd,Elke dag één nieuwe.
+118,Puzzel en logica,Kakuro klein,puzzel,tijd,Somkruiswoord van vijf bij vijf.
+119,Puzzel en logica,Kakuro groot,puzzel,tijd,Tien bij tien met meercijferige sommen.
+120,Puzzel en logica,KenKen,puzzel,tijd,Sudoku met rekensommen in elk hokje.
+121,Puzzel en logica,Calcudoku,puzzel,tijd,Zelfde idee
+122,Puzzel en logica,Mathdoku,puzzel,tijd,Sommen en cijfers door elkaar.
+123,Puzzel en logica,Pijlpuzzel,puzzel,tijd,Pijlen wijzen naar de oplossing.
+124,Puzzel en logica,Getallenkruiswoord,puzzel,tijd,Kruiswoord
+125,Puzzel en logica,Sommenrooster,puzzel,tijd,Elke rij en kolom heeft een eigen som.
+126,Puzzel en logica,Nurikabe,puzzel,tijd,Maak eilanden in een zee van vakjes.
+127,Puzzel en logica,Heyawake,puzzel,tijd,Kamers vullen volgens de getallen.
+128,Puzzel en logica,Kuromasu,puzzel,tijd,Zwarte vakjes met zichtlijnen.
+129,Puzzel en logica,Shikaku,puzzel,tijd,Verdeel het bord in rechthoeken met het juiste getal.
+130,Puzzel en logica,Fillomino,puzzel,tijd,Vul het bord met gebieden van dezelfde grootte.
+131,Puzzel en logica,Statue Park,puzzel,tijd,Beelden in het park plaatsen zonder ze te laten zien.
+132,Puzzel en logica,Landweg,puzzel,tijd,Teken één weg door alle vakjes.
+133,Puzzel en logica,Yajilin,puzzel,tijd,Pijlen
+134,Puzzel en logica,Shakashaka,puzzel,tijd,Vouw driehoeken tot vierkanten.
+135,Puzzel en logica,Arukone,puzzel,tijd,Verbind de gelijke cijfers zonder te kruisen.
+136,Puzzel en logica,Hashi,puzzel,tijd,Bouw bruggen tussen de eilanden.
+137,Puzzel en logica,Logiquiz 4×4,denken,zetten,Wie woont waar: de kleinste logicaquiz.
+138,Puzzel en logica,Logiquiz 6×6,denken,zetten,Zes mensen
+139,Puzzel en logica,Zebra-puzzel,denken,zetten,De klassieke wie-heeft-de-zebra.
+140,Puzzel en logica,Wie woont waar,denken,zetten,Aanwijzingen combineren tot één oplossing.
+141,Puzzel en logica,Einsteinraadsel,denken,zetten,Beroemd en verrassend oplosbaar.
+142,Puzzel en logica,Volgordepuzzel,denken,zetten,Zet de gebeurtenissen in de juiste volgorde.
+143,Puzzel en logica,Zweedse puzzel groot,puzzel,tijd,Kruiswoord met een lange woordenlijst.
+144,Puzzel en logica,Filippine,puzzel,tijd,Puzzel waarbij je zelf letters moet vinden.
+145,Puzzel en logica,Doorloper,puzzel,tijd,Kruiswoord waarvan de woorden doorlopen.
+146,Puzzel en logica,Cryptogram makkelijk,puzzel,tijd,Bekende gezegdes met cijfers.
+147,Puzzel en logica,Kruiswoord 10×10,puzzel,tijd,Prettig formaat voor even tussendoor.
+148,Puzzel en logica,Blokken schuiven,puzzel,zetten,Rush Hour: schuif de rode auto eruit.
+149,Puzzel en logica,Sokoban,puzzel,zetten,Duw de kisten op de juiste plek.
+150,Puzzel en logica,Vloeistofpuzzel,puzzel,zetten,Schenk tot alle kleuren gescheiden zijn.
+151,Puzzel en logica,Buizen leggen,puzzel,tijd,Draai de stukken tot het water erdoor kan.
+152,Puzzel en logica,Torens van Hanoi,puzzel,zetten,Verplaats de stapel zonder groter op kleiner.
+153,Puzzel en logica,Wolf, geit en kool,puzzel,zetten
+154,Puzzel en logica,Rivieroversteek,puzzel,zetten,Breng iedereen heelhuids naar de overkant.
+155,Puzzel en logica,Kano-puzzel,puzzel,zetten,Roeien met een gewichtslimiet.
+156,Puzzel en logica,Zakkenvuller,denken,punten,Zoveel mogelijk waarde in een beperkte tas.
+157,Puzzel en logica,Tangram,puzzel,tijd,Zeven stukken
+158,Puzzel en logica,Pentomino,puzzel,tijd,Twaalf vormen in een rechthoek passen.
+159,Puzzel en logica,T-puzzel,puzzel,zetten,Het beroemde vierkante T-stuk.
+160,Puzzel en logica,Lucifersom,puzzel,zetten,Verplaats één lucifer en de som klopt.
+161,Puzzel en logica,Doolhof,puzzel,tijd,De weg naar de uitgang vinden.
+162,Puzzel en logica,Doolhof met sleutels,puzzel,tijd,Eerst sleutels
+163,Puzzel en logica,Puzzelstukjes leggen,puzzel,tijd,Een plaatje opbouwen uit stukken.
+164,Puzzel en logica,Blokkenpuzzel 3D,puzzel,zetten,Zet de blokken zó dat het kubus wordt.
+165,Puzzel en logica,Kubus oplossen,puzzel,tijd,Draai de kubus naar één kleur per kant.
+166,Puzzel en logica,Rubiks 2×2,puzzel,tijd,De kleine kubus
+167,Puzzel en logica,Schaakpuzzel: mat in 1,denken,gewonnen,Vind de winnende zet.
+168,Puzzel en logica,Mat in 2,denken,gewonnen,Twee zetten vooruit denken.
+169,Puzzel en logica,Schaakmat voorkomen,denken,gewonnen,Vind de enige zet die niet verliest.
+170,Puzzel en logica,Zeeslag met hints,puzzel,tijd,Zeeslag logisch oplossen.
+171,Puzzel en logica,Raad de kaart,kaart,gewonnen,Hoger of lager
+172,Puzzel en logica,Puzzel van de dag,puzzel,tijd,Elke dag één nieuwe puzzel.
+173,Puzzel en logica,Tijdpuzzel,puzzel,tijd,Klokken en tijdstippen combineren.
+174,Puzzel en logica,Vormen tellen,denken,punten,Hoeveel driehoeken zie je?
+175,Puzzel en logica,Spiegels en lichtstralen,puzzel,zetten,Leg de spiegel zó dat het licht het doel raakt.
+176,Puzzel en logica,Gewichten wegen,denken,zetten,Vind de zwaarste met zo min mogelijk wegingen.
+177,Puzzel en logica,Waterverdelen,denken,zetten,Verdeel het water in gelijke delen.
+178,Puzzel en logica,Getallenrad,puzzel,tijd,Draai de ringen tot de sommen kloppen.
+179,Puzzel en logica,Schuifpuzzel groot,puzzel,zetten,Vijf bij vijf in plaats van vier.
+180,Puzzel en logica,Schuifpuzzel met plaatje,puzzel,zetten,De tegels vormen samen een tekening.
+181,Puzzel en logica,Puzzelreeks,puzzel,tijd,Los tien kleine puzzels achter elkaar op.
+182,Puzzel en logica,Vijfhoekpuzzel,puzzel,zetten,Vul de vijfhoek met de juiste getallen.
+183,Puzzel en logica,Kakuro met grote getallen,puzzel,tijd,Sommen van drie cijfers per vakje.
+184,Kaart en bord,Canfield-patience,kaart,tijd,Lastige patience met een hulpstapel.
+185,Kaart en bord,Beecher-patience,kaart,tijd,Twee dekken en een eigen tempo.
+186,Kaart en bord,Bristol-patience,kaart,tijd,Alles open
+187,Kaart en bord,King Albert,kaart,tijd,Negentien stapels en één doel.
+188,Kaart en bord,Klondike met drie kaarten,kaart,tijd,De moeilijke variant van de klassieke patience.
+189,Kaart en bord,Patience van de dag,kaart,tijd,Elke dag dezelfde kaarten
+190,Kaart en bord,Tijdrace patience,kaart,tijd,Haal het binnen vijf minuten.
+191,Kaart en bord,Accordion-patience,kaart,tijd,Alles op één stapel zien te krijgen.
+192,Kaart en bord,Aces Up,kaart,tijd,Ruim de kaarten op met de azen.
+193,Kaart en bord,Monte Carlo-patience,kaart,tijd,Paren wegklikken naast elkaar.
+194,Kaart en bord,Boerenbridge,kaart,gewonnen,Bieden hoeveel slagen je haalt.
+195,Kaart en bord,Toepen,kaart,gewonnen,Bekend Nederlands kaartspel tot vier punten.
+196,Kaart en bord,Jokeren,kaart,punten,Reeksen en sets met twee jokers.
+197,Kaart en bord,Rummikub-lite,kaart,punten,Steentjes leggen in reeksen en sets.
+198,Kaart en bord,Zwarte Pieten,kaart,gewonnen,Wie blijft er met de zwarte piet zitten?
+199,Kaart en bord,Oorlog,kaart,gewonnen,Snel kaartspel dat iedereen kent.
+200,Kaart en bord,Hoge kaart,kaart,gewonnen,Elke ronde één kaart
+201,Kaart en bord,Blackjack,kaart,punten,Zo dicht mogelijk bij 21
+202,Kaart en bord,Poker: vijf kaarten,kaart,punten,Trekken
+203,Kaart en bord,Texas hold'em tegen de computer,kaart,punten,Met blinde inleg en drie rondes.
+204,Kaart en bord,Kwartet,kaart,gewonnen,Vraag de kaarten bij elkaar.
+205,Kaart en bord,Domino,kaart,gewonnen,Leg aan bij de cijfers aan de uiteinden.
+206,Kaart en bord,Mahjong solitaire,kaart,tijd,Haal de steentjes in paren van het bord.
+207,Kaart en bord,Mahjong verbinden,kaart,tijd,Verbind gelijke steentjes met maximaal twee bochten.
+208,Kaart en bord,Tegels matchen,kaart,punten,Chinese tegels in paren wegspelen.
+209,Kaart en bord,Schaken 960 (Fischer random),bord,gewonnen,Stukken staan op een willekeurige beginplek.
+210,Kaart en bord,Schaken tegen de klok,bord,gewonnen,Wie het eerst door zijn tijd is
+211,Kaart en bord,Pionneneindspel,bord,gewonnen,Leer de fijne kneepjes van het eindspel.
+212,Kaart en bord,Toreneindspel,bord,gewonnen,Tegen de computer
+213,Kaart en bord,Internationaal dammen,bord,gewonnen,Tien bij tien met terugslag.
+214,Kaart en bord,Pools dammen,bord,gewonnen,Snel en agressief.
+215,Kaart en bord,Dammen 8×8 tegen de computer,bord,gewonnen,De klassieke Nederlandse versie.
+216,Kaart en bord,Reversi 6×6,bord,gewonnen,Snelle potjes
+217,Kaart en bord,Reversi 10×10,bord,gewonnen,Meer ruimte
+218,Kaart en bord,Vier op een rij 8×8,bord,gewonnen,Groter bord
+219,Kaart en bord,Vijf op een rij 15×15,bord,gewonnen,Gomoku op het grote bord.
+220,Kaart en bord,Boter-kaas-en-eieren 4×4,bord,gewonnen,Vier keer vier
+221,Kaart en bord,Molenspel met twaalf stukken,bord,gewonnen,Langer spel met meer materiaal.
+222,Kaart en bord,Halma 8×8,bord,zetten,Zo snel mogelijk naar de overkant.
+223,Kaart en bord,Chinese dammen,bord,zetten,Stervormig bord
+224,Kaart en bord,Backgammon,bord,gewonnen,Dobbelstenen plus strategie.
+225,Kaart en bord,Hex,bord,gewonnen,Verbind de twee zijden van het bord.
+226,Kaart en bord,Twixt,bord,gewonnen,Verbind je eigen punten met bruggen.
+227,Kaart en bord,Blokus-lite,bord,punten,Leg zoveel mogelijk blokken aan.
+228,Kaart en bord,Quoridor,bord,gewonnen,Loop naar de overkant en zet muren neer.
+229,Kaart en bord,Amazone,bord,gewonnen,Schaken met koninginnen op een groot bord.
+230,Kaart en bord,Hive,bord,gewonnen,Beestjes leggen
+231,Kaart en bord,Mancala,bord,gewonnen,Zaadjes verdelen en buitmaken.
+232,Kaart en bord,Awele,bord,gewonnen,De Afrikaanse variant van mancala.
+233,Kaart en bord,Carcassonne-lite,bord,punten,Tegels leggen en steden bouwen.
+234,Kaart en bord,Yahtzee,kaart,punten,Vijf dobbelstenen
+235,Kaart en bord,Dobbelpoker,kaart,punten,Vijf dobbelstenen
+236,Kaart en bord,Farkle,kaart,punten,Durf je door of neem je de punten?
+237,Kaart en bord,Honderdduizend,kaart,punten,Dobbelen en strepen.
+238,Kaart en bord,Domino leggen tegen de computer,kaart,gewonnen,Zo snel mogelijk van je stenen af.
+239,Kaart en bord,Bordspel: ganzenbord,bord,gewonnen,De klassieke ronde met tegenslagen.
+240,Kaart en bord,Bordspel: mens erger je niet,bord,gewonnen,Tegen drie computers.
+241,Kaart en bord,Bordspel: stratego-lite,bord,gewonnen,Radet je het leger van de ander?
+242,Kaart en bord,Bordspel: cluedo-lite,bord,gewonnen,Vraag slim en vind de dader.
+243,Kaart en bord,Bordspel: monopoly-lite,bord,punten,Kort potje
+244,Woord en taal,Wordle met zes letters,woord,zetten,Langer woord
+245,Woord en taal,Wordle met zeven letters,woord,zetten,Voor de echte liefhebber.
+246,Woord en taal,Lingo met zes letters,woord,punten,Extra letter
+247,Woord en taal,Boggle 4×4,woord,punten,Zestien letters
+248,Woord en taal,Boggle 5×5,woord,punten,Vijfentwintig letters: meer woorden
+249,Woord en taal,Woordzoeker: dieren,woord,tijd,Vijftien dieren verstoppen.
+250,Woord en taal,Woordzoeker: eten,woord,tijd,Van andijvie tot zuurkool.
+251,Woord en taal,Woordzoeker: landen,woord,tijd,Wereldwijd zoeken.
+252,Woord en taal,Woordzoeker: beroepen,woord,tijd,Vijftien beroepen verstoppen.
+253,Woord en taal,Woordzoeker: muziek,woord,tijd,Instrumenten en muziekwoorden.
+254,Woord en taal,Woordketting met thema,woord,punten,Elk woord begint met de laatste letter.
+255,Woord en taal,Anagramrace,woord,tijd,Zoveel mogelijk anagrammen in één minuut.
+256,Woord en taal,Lettergrepen scheiden,woord,punten,Hoe verdeel je het woord?
+257,Woord en taal,Woordraden met hints,woord,zetten,Elke foute gok geeft een tip.
+258,Woord en taal,Galgje met onderwerpen,woord,gewonnen,Kies een onderwerp: dieren
+259,Woord en taal,Letterdobbelsteen,woord,punten,Maak woorden met de letters die je gooit.
+260,Woord en taal,Woordmix,woord,tijd,Hussel de zin terug naar een bestaande zin.
+261,Woord en taal,Rijmwoorden zoeken,woord,punten,Hoeveel rijmwoorden vind je?
+262,Woord en taal,Synoniemen,woord,punten,Kies het juiste synoniem.
+263,Woord en taal,Antoniemen,woord,punten,Kies het tegenovergestelde.
+264,Woord en taal,Meervoud,woord,punten,Wat is het meervoud van dit woord?
+265,Woord en taal,Verkleinwoorden,woord,punten,Van huis naar huisje.
+266,Woord en taal,Werkwoordtijden,woord,punten,Tegenwoordige of verleden tijd?
+267,Woord en taal,Voltooid deelwoord,woord,punten,Met d
+268,Woord en taal,Lidwoorden,woord,punten,De
+269,Woord en taal,Trappen van vergelijking,woord,punten,Groot
+270,Woord en taal,Spelling: d of t,woord,punten,De eeuwige twijfel
+271,Woord en taal,Spelling: leenwoorden,woord,punten,Bureau
+272,Woord en taal,Woordsoorten,woord,punten,Zelfstandig naamwoord of bijvoeglijk?
+273,Woord en taal,Interpunctie,woord,punten,Waar horen de komma's?
+274,Woord en taal,Samenstellingen,woord,punten,Twee woorden aan elkaar.
+275,Woord en taal,Zinsontleding,woord,punten,Wie doet wat?
+276,Woord en taal,Spreekwoorden,woord,punten,Maak het spreekwoord af.
+277,Woord en taal,Uitdrukkingen,woord,punten,Wat betekent het precies?
+278,Woord en taal,Gezegdes,woord,punten,Van 'de kat uit de boom kijken' tot 'boter bij de vis'.
+279,Woord en taal,Leenwoorden uit het Frans,woord,punten,Herkomst raden.
+280,Woord en taal,Leenwoorden uit het Engels,woord,punten,Van 'computer' tot 'manager'.
+281,Woord en taal,Beroepen raden,woord,punten,Uit een omschrijving het beroep halen.
+282,Woord en taal,Dieren in spreekwoorden,woord,punten,Welk dier hoort erin?
+283,Woord en taal,Betekenis van namen,woord,punten,Wat betekent jouw naam?
+284,Woord en taal,Dialectwoorden,woord,punten,Wat betekent dit Brabantse woord?
+285,Woord en taal,Verouderde woorden,woord,punten,Wat betekende dit woord in 1900?
+286,Woord en taal,Rijmwoorden maken,woord,punten,Hoeveel rijm vind je?
+287,Woord en taal,Verhaal in vijf woorden,woord,punten,Vat de scène samen in vijf woorden.
+288,Woord en taal,Kruiswoord zelf maken,puzzel,zetten,Bedenk woorden en bouw een kruiswoord.
+289,Woord en taal,Zinnen bouwen,woord,punten,Zet de woorden in de juiste volgorde.
+290,Woord en taal,Woord van de dag,woord,punten,Elke dag een nieuw woord met uitleg.
+291,Woord en taal,Taalquiz: hoe zeg je dat?,woord,punten,Kies de netste formulering.
+292,Woord en taal,Kruiswoord 7×7,puzzel,tijd,Klein en fijn.
+293,Woord en taal,Kruiswoord 13×13,puzzel,tijd,Voor de zondagochtend.
+294,Woord en taal,Filippine met thema,puzzel,tijd,Alle woorden uit één onderwerp.
+295,Woord en taal,Doorloper met hints,puzzel,tijd,Hulp als je vastloopt.
+296,Woord en taal,Cryptogram met thema,puzzel,tijd,Alle woorden uit dezelfde hoek.
+297,Woord en taal,Letterwoord zoeken,woord,tijd,Zoek het langste woord in het rooster.
+298,Woord en taal,Woorden tellen,woord,punten,Hoeveel woorden zitten er in deze letterreeks?
+299,Arcade en reflex,Snake klassiek,arcade,punten,De slang van weleer.
+300,Arcade en reflex,Snake met twee spelers,arcade,gewonnen,Op één toetsenbord
+301,Arcade en reflex,Snake met muren,arcade,punten,Overal obstakels.
+302,Arcade en reflex,Tetris sprint,arcade,tijd,Veertig rijen zo snel mogelijk.
+303,Arcade en reflex,Tetris met voorraadblok,arcade,punten,Zie welk blok eraan komt.
+304,Arcade en reflex,Pong twee spelers,arcade,gewonnen,Samen op één toetsenbord.
+305,Arcade en reflex,Breakout met levels,arcade,punten,Elk level een andere opstelling.
+306,Arcade en reflex,Arkanoid met power-ups,arcade,punten,Verbreden
+307,Arcade en reflex,Space Invaders met snelle golven,arcade,punten,Elke golf een tandje sneller.
+308,Arcade en reflex,Galaga-lite,arcade,punten,Ruimtewezens die duiken.
+309,Arcade en reflex,Centipede,arcade,punten,Duizendpoot in een paddenstoelenveld.
+310,Arcade en reflex,Frogger met vlot,arcade,punten,Auto's
+311,Arcade en reflex,Pac-Man-lite,arcade,punten,Puntjes eten en spoken ontwijken.
+312,Arcade en reflex,Ms. Pac-Man-lite,arcade,punten,Sneller
+313,Arcade en reflex,Q*bert-lite,arcade,punten,Spring de blokjes naar één kleur.
+314,Arcade en reflex,Digger,arcade,punten,Graven en stenen verplaatsen.
+315,Arcade en reflex,Bomberman-lite,arcade,punten,Bommen leggen en muren opblazen.
+316,Arcade en reflex,Boulder Dash,arcade,punten,Stenen rollen en diamanten rapen.
+317,Arcade en reflex,Lode Runner,arcade,punten,Gaten graven om achtervolgers te vangen.
+318,Arcade en reflex,Joust,arcade,punten,Vliegen op een struisvogel.
+319,Arcade en reflex,Reactietijd,arcade,tijd,Hoe snel kun je klikken?
+320,Arcade en reflex,Reactie met kleuren,arcade,tijd,Klik alleen bij de juiste kleur.
+321,Arcade en reflex,Doelwitten klikken,arcade,punten,Raak elk doelwit voor het verdwijnt.
+322,Arcade en reflex,Ballonnen prikken,arcade,punten,Prik ze voordat ze wegzweven.
+323,Arcade en reflex,Mollen slaan snel,arcade,punten,Steeds korter de tijd.
+324,Arcade en reflex,Kleur matchen,arcade,punten,Klik wat er gevraagd wordt.
+325,Arcade en reflex,Vangen en ontwijken,arcade,punten,Vang de goede
+326,Arcade en reflex,Vallende blokken ontwijken,arcade,punten,Blijf zo lang mogelijk staan.
+327,Arcade en reflex,Snel typen,arcade,punten,Woorden zo snel mogelijk overtypen.
+328,Arcade en reflex,Snel klikken,arcade,punten,Zoveel klikken in tien seconden.
+329,Arcade en reflex,Tegels tikken,arcade,punten,Zoveel mogelijk tegels in korte tijd.
+330,Arcade en reflex,Timingbalk,arcade,punten,Stop de balk precies in het midden.
+331,Arcade en reflex,Ritme tikken,arcade,punten,Tik op de maat van de muziek.
+332,Arcade en reflex,Seintje volgen,arcade,punten,Volg de volgorde van de lichten.
+333,Arcade en reflex,Endless runner,arcade,punten,Blijf rennen en springen.
+334,Arcade en reflex,Springen over gaten,arcade,punten,Goed mikken en op tijd springen.
+335,Arcade en reflex,Dubbel springen,arcade,punten,Twee keer zoveel hoogte.
+336,Arcade en reflex,Dakloper,arcade,punten,Van dak naar dak.
+337,Arcade en reflex,Tunnelrace,arcade,tijd,Door een draaiende tunnel.
+338,Arcade en reflex,Motorrace,arcade,tijd,Race tegen de klok.
+339,Arcade en reflex,Zweefvliegen,arcade,punten,Blijf in de lucht met thermiek.
+340,Arcade en reflex,Raketten ontwijken,arcade,punten,Overal kogels.
+341,Arcade en reflex,Klimmen,arcade,punten,Klim zo hoog mogelijk.
+342,Arcade en reflex,Glijden,arcade,punten,Blijf glijden zonder te vallen.
+343,Arcade en reflex,Doelwit schieten,arcade,punten,Mik en schiet.
+344,Arcade en reflex,Kanon mikken,arcade,punten,Reken met de zwaartekracht.
+345,Arcade en reflex,Boogschieten,arcade,punten,Mik op de roos.
+346,Arcade en reflex,Katapult,arcade,punten,Slinger en raak.
+347,Arcade en reflex,Ballen gooien,arcade,punten,Raak de blikken.
+348,Arcade en reflex,Basketbal mikken,arcade,punten,Mik vanaf steeds grotere afstand.
+349,Arcade en reflex,Voetbalpenalty,arcade,punten,Schiet langs de keeper.
+350,Arcade en reflex,Hockey mikken,arcade,punten,Schiet in de hoek.
+351,Arcade en reflex,Bowling,arcade,punten,Tien keer gooien
+352,Arcade en reflex,Curling,arcade,punten,Schuif de steen in het doel.
+353,Arcade en reflex,Simon met tonen,denken,punten,Onthoud de melodie.
+354,Arcade en reflex,Ritmespel,arcade,punten,Tik op de maat van de maatstrepen.
+355,Arcade en reflex,Piano tikken,arcade,punten,Speel de noten na.
+356,Arcade en reflex,Drums tikken,arcade,punten,Houd het ritme vast.
+357,Arcade en reflex,Noten lezen,arcade,punten,Welke noot staat er?
+358,Arcade en reflex,Melodie naspelen,denken,punten,Luister en speel het na.
+359,Arcade en reflex,Maat houden,arcade,punten,Klop precies op de tel.
+360,Arcade en reflex,Stapelen,arcade,punten,Leg het blok zo recht mogelijk op het vorige.
+361,Arcade en reflex,Toren bouwen,arcade,punten,Hoe hoog kom je?
+362,Arcade en reflex,Balanceren op een bal,arcade,tijd,Blijf zo lang mogelijk staan.
+363,Arcade en reflex,Touwtje springen,arcade,punten,Spring op het juiste moment.
+364,Arcade en reflex,Hinkelen,arcade,punten,Blijf in het vak.
+365,Arcade en reflex,Zeilen,arcade,tijd,Vaar het parcours uit.
+366,Arcade en reflex,Vliegen,arcade,tijd,Door de ringen vliegen.
+367,Arcade en reflex,Rijden,arcade,tijd,Rondjes zonder te botsen.
+368,Arcade en reflex,Parkeren,arcade,tijd,Parkeer de auto zonder schade.
+369,Arcade en reflex,Lopen op een lijn,arcade,tijd,Blijf op het koord.
+370,Arcade en reflex,Springtouw met vrienden,arcade,punten,Sprong na sprong.
+371,Arcade en reflex,Blokken vangen,arcade,punten,Vang de blokken op tijd.
+372,Arcade en reflex,Muntjes vangen,arcade,punten,Vang het goud
+373,Arcade en reflex,Bal hooghouden,arcade,punten,Hoe vaak raak je de bal?
+374,Arcade en reflex,Vliegtuigjes vouwen,arcade,punten,Gooi zo ver mogelijk.
+375,Arcade en reflex,Tikspel met achtervolgers,arcade,punten,Blijf uit handen van de achtervolgers.
+376,Getal en rekenen,Tafels van 1 tot 10,getal,punten,De basis
+377,Getal en rekenen,Tafels van 11 tot 20,getal,punten,Voor wie de basis kent.
+378,Getal en rekenen,Optellen onder tijdsdruk,getal,tijd,Zoveel mogelijk sommen in één minuut.
+379,Getal en rekenen,Aftrekken onder tijdsdruk,getal,tijd,Nu met aftrekken.
+380,Getal en rekenen,Vermenigvuldigen met grote getallen,getal,punten,Tweecijferig keer tweecijferig.
+381,Getal en rekenen,Delen met rest,getal,punten,Hoeveel blijft er over?
+382,Getal en rekenen,Machten,getal,punten,Reken met kwadraten en derde machten.
+383,Getal en rekenen,Wortels,getal,punten,Vind de wortel.
+384,Getal en rekenen,Percentage van een getal,getal,punten,Snel rekenen met procenten.
+385,Getal en rekenen,Kortingen uitrekenen,getal,punten,Wat kost het na 30 procent korting?
+386,Getal en rekenen,Gemiddelden,getal,punten,Bereken het gemiddelde.
+387,Getal en rekenen,Schatten,getal,punten,Hoeveel is het ongeveer?
+388,Getal en rekenen,2048 op 6×6,getal,punten,Zes bij zes: veel meer manoeuvreren.
+389,Getal en rekenen,2048 met blokkers,getal,punten,Er verschijnen blokken die niet meegaan.
+390,Getal en rekenen,Threes,getal,punten,1 en 2 maken 3
+391,Getal en rekenen,Zwaartekracht 2048,getal,punten,Blokken vallen naar beneden.
+392,Getal en rekenen,Getallenmolen,getal,punten,Zoek het getal dat aan alle eisen voldoet.
+393,Getal en rekenen,24-spel,getal,punten,Maak 24 met vier getallen.
+394,Getal en rekenen,Bewerkingen kiezen,getal,punten,Vul de ontbrekende bewerking in.
+395,Getal en rekenen,Getallenreeksen,getal,punten,Wat komt er hierna?
+396,Getal en rekenen,Priemgetallen zoeken,getal,punten,Klik alle priemgetallen aan.
+397,Getal en rekenen,Delers zoeken,getal,punten,Welke getallen delen precies?
+398,Getal en rekenen,Grootste gemene deler,getal,punten,Vind de GGD.
+399,Getal en rekenen,Kleinste gemene veelvoud,getal,punten,Vind de KGV.
+400,Getal en rekenen,Faculteiten,getal,punten,Reken met uitroeptekens.
+401,Getal en rekenen,Fibonacci,getal,punten,Volg de beroemde reeks.
+402,Getal en rekenen,Getallen ontbinden,getal,punten,Schrijf als product van priemgetallen.
+403,Getal en rekenen,Negatieve getallen,getal,punten,Rekenen onder nul.
+404,Getal en rekenen,Kommagetallen,getal,punten,Optellen en vermenigvuldigen met komma's.
+405,Getal en rekenen,Afronden,getal,punten,Op decimalen
+406,Getal en rekenen,Romeinse cijfers,getal,punten,Van MCMXC tot 1990.
+407,Getal en rekenen,Rekenen met tijd,getal,punten,Hoe laat is het over 2 uur en 45 minuten?
+408,Getal en rekenen,Rekenen met geld,getal,punten,Teruggeven en wisselen.
+409,Getal en rekenen,Gemiddelde van een reeks,getal,punten,Met uitschieters erbij.
+410,Getal en rekenen,Mediaan,getal,tijd,Het middelste getal.
+411,Getal en rekenen,Modus,getal,tijd,Welk getal komt het vaakst voor?
+412,Getal en rekenen,Spreiding,getal,punten,Hoe ver uit elkaar liggen de getallen?
+413,Getal en rekenen,Kans met dobbelstenen,getal,punten,Hoe groot is de kans?
+414,Getal en rekenen,Kans met kaarten,getal,punten,Reken met een dek van 52.
+415,Getal en rekenen,Kans met knikkers,getal,punten,Trekken zonder terugleggen.
+416,Geheugen en denken,Memory met dieren,puzzel,zetten,Paren zoeken en dieren herkennen.
+417,Geheugen en denken,Memory met vlaggen,puzzel,zetten,Paren zoeken en landen leren.
+418,Geheugen en denken,Memory met letters,puzzel,zetten,Hoofdletters tegen kleine letters.
+419,Geheugen en denken,Memory met getallen,puzzel,zetten,Cijfers en stippen bij elkaar zoeken.
+420,Geheugen en denken,Memory met vormen,puzzel,zetten,Vormen in paren.
+421,Geheugen en denken,Memory met muziek,denken,zetten,Paren die hetzelfde klinken.
+422,Geheugen en denken,Memory 6×6,puzzel,zetten,Achttien paren: een lange zit.
+423,Geheugen en denken,Memory tegen de klok,puzzel,tijd,Alles binnen twee minuten.
+424,Geheugen en denken,Memory oplopend,puzzel,zetten,Elk level een paar erbij.
+425,Geheugen en denken,Memory met kleuren,puzzel,zetten,Kleurnuances uit elkaar houden.
+426,Geheugen en denken,Memory reeksen,denken,zetten,Onthoud waar de reeks begon.
+427,Geheugen en denken,Memory voor twee spelers,puzzel,gewonnen,Om de beurt
+428,Geheugen en denken,Simon met kleuren en tonen,denken,punten,Zie én hoor de reeks.
+429,Geheugen en denken,Reeksen nazeggen,denken,punten,Steeds één erbij.
+430,Geheugen en denken,Cijfers achterstevoren,denken,punten,Zeg de reeks omgekeerd na.
+431,Geheugen en denken,Woorden onthouden,denken,punten,Onthoud de woorden en tik ze in volgorde.
+432,Geheugen en denken,Patronen herkennen,denken,punten,Welk patroon wijkt af?
+433,Geheugen en denken,Patronen afmaken,denken,punten,Wat komt er in de reeks?
+434,Geheugen en denken,Spiegelbeelden,denken,punten,Welke vorm is de spiegelversie?
+435,Geheugen en denken,Rotaties,denken,punten,Hoe ziet de vorm er gedraaid uit?
+436,Geheugen en denken,Vouwbladen,denken,punten,Wat zie je als je het papier openvouwt?
+437,Geheugen en denken,Kubusuitslagen,denken,punten,Welke uitslag vouwt tot deze kubus?
+438,Geheugen en denken,Zoek de verschillen,puzzel,tijd,Twee plaatjes
+439,Geheugen en denken,Spot het verschil in een rij,denken,punten,Eén teken wijkt af.
+440,Geheugen en denken,Wie is het? (logisch),denken,zetten,Stel de juiste vragen.
+441,Geheugen en denken,Moordmysterie,denken,zetten,Lees de aanwijzingen
+442,Geheugen en denken,Logische raadsels,denken,punten,Korte raadsels met een verrassend antwoord.
+443,Geheugen en denken,Waarheid en leugen,denken,zetten,Eén van hen liegt altijd.
+444,Geheugen en denken,Rekenraadsels,denken,punten,Raadsels waar je moet rekenen.
+445,Geheugen en denken,Kruisend verkeer,denken,zetten,Los de verkeersopstopping op.
+446,Geheugen en denken,Volgorde raden,denken,zetten,Zet de rij in de juiste volgorde.
+447,Geheugen en denken,Gewicht raden,denken,zetten,Welke kist is het zwaarst?
+448,Geheugen en denken,Water schenken,denken,zetten,Krijg precies de juiste hoeveelheid.
+449,Geheugen en denken,Wie liegt er?,denken,zetten,Vind de leugenaar met drie uitspraken.
+450,Geheugen en denken,Rekenkundig denken,denken,punten,Hoeveel handen geven elkaar een hand?
