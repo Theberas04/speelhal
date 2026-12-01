@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-monopoly-lite",
+  "naam": "Bordspel: monopoly-lite",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Kort potje: dobbel rond en houd je kaspositie op peil.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

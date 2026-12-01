@@ -1,0 +1,12 @@
+{
+  "id": "katapult",
+  "naam": "Katapult",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Slinger en raak.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

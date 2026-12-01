@@ -1,0 +1,11 @@
+{
+  "id": "puzzelreeks",
+  "naam": "Puzzelreeks",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Los tien kleine puzzels achter elkaar op.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

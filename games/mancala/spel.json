@@ -1,0 +1,11 @@
+{
+  "id": "mancala",
+  "naam": "Mancala",
+  "soort": "bord",
+  "icoon": "🟤",
+  "uitleg": "Zaadjes verdelen en buitmaken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

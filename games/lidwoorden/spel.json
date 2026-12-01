@@ -1,0 +1,11 @@
+{
+  "id": "lidwoorden",
+  "naam": "Lidwoorden",
+  "soort": "woord",
+  "icoon": "📖",
+  "uitleg": "De of het? Kies het juiste lidwoord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

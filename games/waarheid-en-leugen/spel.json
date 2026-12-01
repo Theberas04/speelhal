@@ -1,0 +1,11 @@
+{
+  "id": "waarheid-en-leugen",
+  "naam": "Waarheid en leugen",
+  "soort": "denken",
+  "icoon": "🤥",
+  "uitleg": "Eén van hen liegt altijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

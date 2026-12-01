@@ -1,0 +1,12 @@
+{
+  "id": "blokken-vangen",
+  "naam": "Blokken vangen",
+  "soort": "arcade",
+  "icoon": "🧺",
+  "uitleg": "Vang de blokken op tijd.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

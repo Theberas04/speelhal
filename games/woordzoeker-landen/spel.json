@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-landen",
+  "naam": "Woordzoeker: landen",
+  "soort": "woord",
+  "icoon": "🌍",
+  "uitleg": "Wereldwijd zoeken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

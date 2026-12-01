@@ -1,0 +1,11 @@
+{
+  "id": "memory-6x6",
+  "naam": "Memory 6×6",
+  "soort": "puzzel",
+  "icoon": "▦",
+  "uitleg": "Achttien paren: een lange zit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

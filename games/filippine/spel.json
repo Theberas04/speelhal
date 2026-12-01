@@ -1,0 +1,11 @@
+{
+  "id": "filippine",
+  "naam": "Filippine",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "Puzzel waarbij je zelf letters moet vinden: maak woorden van de gegeven letters.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

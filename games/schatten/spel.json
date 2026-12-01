@@ -1,0 +1,12 @@
+{
+  "id": "schatten",
+  "naam": "Schatten",
+  "soort": "getal",
+  "icoon": "🔭",
+  "uitleg": "Hoeveel is het ongeveer?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

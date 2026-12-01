@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-letters",
+  "naam": "Memory met letters",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "Hoofdletters tegen kleine letters.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

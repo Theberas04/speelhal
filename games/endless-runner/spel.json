@@ -1,0 +1,9 @@
+{
+  "id": "endless-runner",
+  "naam": "Endless runner",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Blijf rennen en springen.",
+  "besturing": "spatiebalk",
+  "scoreSoort": "punten"
+}

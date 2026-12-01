@@ -1,0 +1,11 @@
+{
+  "id": "24-spel",
+  "naam": "24-spel",
+  "soort": "getal",
+  "icoon": "🃏",
+  "uitleg": "Maak 24 met vier getallen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

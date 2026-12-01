@@ -1,0 +1,12 @@
+{
+  "id": "gemiddelden",
+  "naam": "Gemiddelden",
+  "soort": "getal",
+  "icoon": "⚖",
+  "uitleg": "Bereken het gemiddelde.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

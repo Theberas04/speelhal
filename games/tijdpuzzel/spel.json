@@ -1,0 +1,11 @@
+{
+  "id": "tijdpuzzel",
+  "naam": "Tijdpuzzel",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Klokken en tijdstippen combineren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

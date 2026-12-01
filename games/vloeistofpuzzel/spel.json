@@ -1,0 +1,11 @@
+{
+  "id": "vloeistofpuzzel",
+  "naam": "Vloeistofpuzzel",
+  "soort": "puzzel",
+  "icoon": "🧪",
+  "uitleg": "Schenk de buisjes leeg tot elke kleur apart zit. Je schenkt alleen op dezelfde kleur of in een leeg buisje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

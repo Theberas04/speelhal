@@ -1,0 +1,11 @@
+{
+  "id": "hive",
+  "naam": "Hive",
+  "soort": "bord",
+  "icoon": "🐝",
+  "uitleg": "Beestjes leggen: omsingel de koningin van de tegenstander.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

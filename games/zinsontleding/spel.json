@@ -1,0 +1,11 @@
+{
+  "id": "zinsontleding",
+  "naam": "Zinsontleding",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Wie doet wat? Kies het juiste zinsdeel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

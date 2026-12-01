@@ -1,0 +1,11 @@
+{
+  "id": "hoge-kaart",
+  "naam": "Hoge kaart",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Elke ronde één kaart",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

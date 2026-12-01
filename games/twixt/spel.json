@@ -1,0 +1,11 @@
+{
+  "id": "twixt",
+  "naam": "Twixt",
+  "soort": "bord",
+  "icoon": "🔗",
+  "uitleg": "Verbind je eigen punten met bruggen over je tegenstander heen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

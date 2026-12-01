@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-dieren",
+  "naam": "Memory met dieren",
+  "soort": "puzzel",
+  "icoon": "🐾",
+  "uitleg": "Paren zoeken en dieren herkennen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

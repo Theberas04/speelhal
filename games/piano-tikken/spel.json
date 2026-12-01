@@ -1,0 +1,11 @@
+{
+  "id": "piano-tikken",
+  "naam": "Piano tikken",
+  "soort": "arcade",
+  "icoon": "🎹",
+  "uitleg": "Speel de noten na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "melodie-naspelen",
+  "naam": "Melodie naspelen",
+  "soort": "denken",
+  "icoon": "🎶",
+  "uitleg": "Luister en speel het na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

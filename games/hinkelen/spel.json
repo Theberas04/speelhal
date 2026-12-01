@@ -1,0 +1,12 @@
+{
+  "id": "hinkelen",
+  "naam": "Hinkelen",
+  "soort": "arcade",
+  "icoon": "🦶",
+  "uitleg": "Blijf in het vak.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "zebra-puzzel",
+  "naam": "Zebra-puzzel",
+  "soort": "denken",
+  "icoon": "𞤯",
+  "uitleg": "De klassieke wie-heeft-de-zebra: vijf huizen, drie eigenschappen. Aanwijzingen combineren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

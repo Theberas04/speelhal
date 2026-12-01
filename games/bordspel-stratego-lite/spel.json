@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-stratego-lite",
+  "naam": "Bordspel: stratego-lite",
+  "soort": "bord",
+  "icoon": "🎯",
+  "uitleg": "Radet je het leger van de ander? Vind de vlag voordat je op een bom stuit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

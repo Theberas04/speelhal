@@ -1,0 +1,11 @@
+{
+  "id": "verhaal-in-vijf-woorden",
+  "naam": "Verhaal in vijf woorden",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Vat de scène samen in vijf woorden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

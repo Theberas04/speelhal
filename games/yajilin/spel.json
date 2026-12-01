@@ -1,0 +1,12 @@
+{
+  "id": "yajilin",
+  "naam": "Yajilin",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Pijlen wijzen naar de zwarte vakjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

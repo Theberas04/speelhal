@@ -1,0 +1,11 @@
+{
+  "id": "blackjack",
+  "naam": "Blackjack",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Zo dicht mogelijk bij 21",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

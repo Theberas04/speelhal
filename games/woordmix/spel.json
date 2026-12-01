@@ -1,0 +1,11 @@
+{
+  "id": "woordmix",
+  "naam": "Woordmix",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de zin terug naar een bestaande zin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

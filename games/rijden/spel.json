@@ -1,0 +1,11 @@
+{
+  "id": "rijden",
+  "naam": "Rijden",
+  "soort": "arcade",
+  "icoon": "🚗",
+  "uitleg": "Rondjes zonder te botsen.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

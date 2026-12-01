@@ -1,0 +1,12 @@
+{
+  "id": "kakuro-klein",
+  "naam": "Kakuro klein",
+  "soort": "puzzel",
+  "icoon": "➕",
+  "uitleg": "Somkruiswoord van vijf bij vijf.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

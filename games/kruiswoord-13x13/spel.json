@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-13x13",
+  "naam": "Kruiswoord 13×13",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Voor de zondagochtend.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

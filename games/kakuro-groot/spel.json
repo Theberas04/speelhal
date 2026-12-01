@@ -1,0 +1,12 @@
+{
+  "id": "kakuro-groot",
+  "naam": "Kakuro groot",
+  "soort": "puzzel",
+  "icoon": "✖️",
+  "uitleg": "Tien bij tien met meercijferige sommen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "klondike-met-drie-kaarten",
+  "naam": "Klondike met drie kaarten",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "De moeilijke variant van de klassieke patience.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

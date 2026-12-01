@@ -1,0 +1,11 @@
+{
+  "id": "schaken-960-fischer-random",
+  "naam": "Schaken 960 (Fischer random)",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "De stukken staan op een willekeurige achterste rij. Koning slaan wint.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

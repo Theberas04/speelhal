@@ -1,0 +1,12 @@
+{
+  "id": "frogger-met-vlot",
+  "naam": "Frogger met vlot",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Auto's en vlotten op de rivier.",
+  "besturing": [
+    "pijltjestoetsen",
+    "WASD"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "basketbal-mikken",
+  "naam": "Basketbal mikken",
+  "soort": "arcade",
+  "icoon": "🏀",
+  "uitleg": "Mik vanaf steeds grotere afstand.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

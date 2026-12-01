@@ -1,0 +1,11 @@
+{
+  "id": "memory-voor-twee-spelers",
+  "naam": "Memory voor twee spelers",
+  "soort": "puzzel",
+  "icoon": "👥",
+  "uitleg": "Om de beurt, wie vindt de meeste paren?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "springtouw-met-vrienden",
+  "naam": "Springtouw met vrienden",
+  "soort": "arcade",
+  "icoon": "👫",
+  "uitleg": "Sprong na sprong.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

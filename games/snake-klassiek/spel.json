@@ -1,0 +1,12 @@
+{
+  "id": "snake-klassiek",
+  "naam": "Snake klassiek",
+  "soort": "arcade",
+  "icoon": "🐍",
+  "uitleg": "De slang van weleer.",
+  "besturing": [
+    "pijltjestoetsen",
+    "WASD"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-tellen",
+  "naam": "Woorden tellen",
+  "soort": "woord",
+  "icoon": "🔢",
+  "uitleg": "Hoeveel woorden zitten er in deze letterreeks?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

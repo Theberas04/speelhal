@@ -1,0 +1,11 @@
+{
+  "id": "jokeren",
+  "naam": "Jokeren",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Reeksen en sets met twee jokers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

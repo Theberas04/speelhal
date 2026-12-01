@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-van-de-dag",
+  "naam": "Puzzel van de dag",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Elke dag één nieuwe puzzel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

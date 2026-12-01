@@ -1,0 +1,11 @@
+{
+  "id": "vier-op-een-rij-8x8",
+  "naam": "Vier op een rij 8x8",
+  "soort": "bord",
+  "icoon": "🔴",
+  "uitleg": "Laat vier schijven op een rij vallen op een groter bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

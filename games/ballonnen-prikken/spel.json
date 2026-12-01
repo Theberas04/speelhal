@@ -1,0 +1,9 @@
+{
+  "id": "ballonnen-prikken",
+  "naam": "Ballonnen prikken",
+  "soort": "arcade",
+  "icoon": "🎈",
+  "uitleg": "Prik ze voordat ze wegzweven.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "glijden",
+  "naam": "Glijden",
+  "soort": "arcade",
+  "icoon": "🛷",
+  "uitleg": "Blijf glijden zonder te vallen.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

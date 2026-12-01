@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-hoe-zeg-je-dat",
+  "naam": "Taalquiz: hoe zeg je dat?",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Kies de netste formulering.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

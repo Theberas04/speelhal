@@ -1,0 +1,12 @@
+{
+  "id": "windoku",
+  "naam": "Windoku",
+  "soort": "puzzel",
+  "icoon": "🪟",
+  "uitleg": "Vier extra vensters die elk hun eigen cijfers hebben.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

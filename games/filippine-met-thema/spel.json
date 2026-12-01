@@ -1,0 +1,12 @@
+{
+  "id": "filippine-met-thema",
+  "naam": "Filippine met thema",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Alle woorden uit één onderwerp.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

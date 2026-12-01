@@ -1,0 +1,11 @@
+{
+  "id": "gewicht-raden",
+  "naam": "Gewicht raden",
+  "soort": "denken",
+  "icoon": "⚖️",
+  "uitleg": "Welke kist is het zwaarst?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

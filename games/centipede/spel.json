@@ -1,0 +1,12 @@
+{
+  "id": "centipede",
+  "naam": "Centipede",
+  "soort": "arcade",
+  "icoon": "🐛",
+  "uitleg": "Duizendpoot in een paddenstoelenveld.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5",
+  "naam": "Nonogram 5×5",
+  "soort": "puzzel",
+  "icoon": "🖼️",
+  "uitleg": "Klein beginnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

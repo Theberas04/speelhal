@@ -1,0 +1,11 @@
+{
+  "id": "blokus-lite",
+  "naam": "Blokus-lite",
+  "soort": "bord",
+  "icoon": "🟦",
+  "uitleg": "Leg zoveel mogelijk blokken aan en bedek het bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

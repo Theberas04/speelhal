@@ -1,0 +1,9 @@
+{
+  "id": "motorrace",
+  "naam": "Motorrace",
+  "soort": "arcade",
+  "icoon": "🏍️",
+  "uitleg": "Race tegen de klok.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "tijd"
+}

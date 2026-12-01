@@ -1,0 +1,11 @@
+{
+  "id": "boerenbridge",
+  "naam": "Boerenbridge",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Bieden hoeveel slagen je haalt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

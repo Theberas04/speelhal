@@ -1,0 +1,12 @@
+{
+  "id": "percentage-van-een-getal",
+  "naam": "Percentage van een getal",
+  "soort": "getal",
+  "icoon": "💯",
+  "uitleg": "Snel rekenen met procenten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

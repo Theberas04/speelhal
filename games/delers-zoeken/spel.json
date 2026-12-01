@@ -1,0 +1,11 @@
+{
+  "id": "delers-zoeken",
+  "naam": "Delers zoeken",
+  "soort": "getal",
+  "icoon": "✂",
+  "uitleg": "Welke getallen delen precies?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

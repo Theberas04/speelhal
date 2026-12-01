@@ -1,0 +1,11 @@
+{
+  "id": "leenwoorden-uit-het-engels",
+  "naam": "Leenwoorden uit het Engels",
+  "soort": "woord",
+  "icoon": "🇬🇧",
+  "uitleg": "Van 'computer' tot 'manager'.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

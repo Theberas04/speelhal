@@ -1,0 +1,12 @@
+{
+  "id": "arukone",
+  "naam": "Arukone",
+  "soort": "puzzel",
+  "icoon": "🔀",
+  "uitleg": "Verbind de gelijke cijfers zonder te kruisen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

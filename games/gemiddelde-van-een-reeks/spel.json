@@ -1,0 +1,12 @@
+{
+  "id": "gemiddelde-van-een-reeks",
+  "naam": "Gemiddelde van een reeks",
+  "soort": "getal",
+  "icoon": "📊",
+  "uitleg": "Met uitschieters erbij.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

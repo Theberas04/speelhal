@@ -1,0 +1,11 @@
+{
+  "id": "synoniemen",
+  "naam": "Synoniemen",
+  "soort": "woord",
+  "icoon": "🤝",
+  "uitleg": "Kies het juiste synoniem.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

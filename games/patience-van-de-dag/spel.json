@@ -1,0 +1,11 @@
+{
+  "id": "patience-van-de-dag",
+  "naam": "Patience van de dag",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Elke dag dezelfde kaarten",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

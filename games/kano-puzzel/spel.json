@@ -1,0 +1,11 @@
+{
+  "id": "kano-puzzel",
+  "naam": "Kano-puzzel",
+  "soort": "puzzel",
+  "icoon": "🛶",
+  "uitleg": "Roei met een gewichtslimiet: alles moet naar de overkant.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

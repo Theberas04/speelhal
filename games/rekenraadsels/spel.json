@@ -1,0 +1,11 @@
+{
+  "id": "rekenraadsels",
+  "naam": "Rekenraadsels",
+  "soort": "denken",
+  "icoon": "➗",
+  "uitleg": "Raadsels waar je moet rekenen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

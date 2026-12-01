@@ -1,0 +1,11 @@
+{
+  "id": "dieren-in-spreekwoorden",
+  "naam": "Dieren in spreekwoorden",
+  "soort": "woord",
+  "icoon": "🦁",
+  "uitleg": "Welk dier hoort erin?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

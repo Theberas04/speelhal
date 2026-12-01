@@ -1,0 +1,11 @@
+{
+  "id": "logiquiz-4x4",
+  "naam": "Logiquiz 4×4",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Vier huizen, vier namen en vier dieren. Vul de tabel zó in dat elke aanwijzing klopt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

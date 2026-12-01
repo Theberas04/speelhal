@@ -1,0 +1,12 @@
+{
+  "id": "fibonacci",
+  "naam": "Fibonacci",
+  "soort": "getal",
+  "icoon": "🐚",
+  "uitleg": "Volg de beroemde reeks.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

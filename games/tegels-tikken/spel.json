@@ -1,0 +1,9 @@
+{
+  "id": "tegels-tikken",
+  "naam": "Tegels tikken",
+  "soort": "arcade",
+  "icoon": "🔲",
+  "uitleg": "Zoveel mogelijk tegels in korte tijd.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "joust",
+  "naam": "Joust",
+  "soort": "arcade",
+  "icoon": "🦤",
+  "uitleg": "Vliegen op een struisvogel.",
+  "besturing": "spatiebalk",
+  "scoreSoort": "punten"
+}

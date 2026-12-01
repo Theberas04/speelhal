@@ -1,0 +1,11 @@
+{
+  "id": "voltooid-deelwoord",
+  "naam": "Voltooid deelwoord",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies het juiste voltooid deelwoord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

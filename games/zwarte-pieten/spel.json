@@ -1,0 +1,11 @@
+{
+  "id": "zwarte-pieten",
+  "naam": "Zwarte Pieten",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Wie blijft er met de zwarte piet zitten?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

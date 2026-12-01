@@ -22,6 +22,10 @@ DOCS = os.path.join(WORTEL, "docs", "spelen")
 POORT = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 8232
 BASIS = "http://127.0.0.1:{}".format(POORT)
 BEELDEN = "--geen-beelden" not in sys.argv
+ALLEEN = []
+for i, argument in enumerate(sys.argv):
+    if argument == "--alleen" and i + 1 < len(sys.argv):
+        ALLEEN = [s for s in sys.argv[i + 1].split(",") if s]
 PROFIEL = os.path.join(tempfile.gettempdir(), "speelhal-controle-profiel")
 
 # Deze code loopt mee in elke spelpagina voordat het spel zelf begint.
@@ -120,6 +124,11 @@ def main():
         b.call("Runtime.enable")
         b.call("Page.addScriptToEvaluateOnNewDocument", source=VANG)
         lijst = spellen()
+        if ALLEEN:
+            lijst = [s for s in lijst if s["id"] in ALLEEN]
+            ontbreekt = [s for s in ALLEEN if s not in [x["id"] for x in lijst]]
+            if ontbreekt:
+                sys.exit("Niet gevonden (spel.json ontbreekt of is ongeldig): " + ", ".join(ontbreekt))
         print("{} spellen; elk wordt in een echte browser geopend en bespeeld.\n".format(len(lijst)))
         fout = 0
         for spel in lijst:

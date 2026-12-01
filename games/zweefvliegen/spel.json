@@ -1,0 +1,9 @@
+{
+  "id": "zweefvliegen",
+  "naam": "Zweefvliegen",
+  "soort": "arcade",
+  "icoon": "🛩️",
+  "uitleg": "Blijf in de lucht met thermiek.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

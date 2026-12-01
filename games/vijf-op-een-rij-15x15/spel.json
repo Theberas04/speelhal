@@ -1,0 +1,11 @@
+{
+  "id": "vijf-op-een-rij-15x15",
+  "naam": "Vijf op een rij 15x15",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Gomoku op het grote bord: vijf op een rij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

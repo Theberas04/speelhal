@@ -1,0 +1,11 @@
+{
+  "id": "awele",
+  "naam": "Awele",
+  "soort": "bord",
+  "icoon": "🟤",
+  "uitleg": "De Afrikaanse variant van mancala: verdeel en oogst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

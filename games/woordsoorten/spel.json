@@ -1,0 +1,11 @@
+{
+  "id": "woordsoorten",
+  "naam": "Woordsoorten",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Zelfstandig naamwoord of bijvoeglijk? Kies de juiste soort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

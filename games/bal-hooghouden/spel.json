@@ -1,0 +1,12 @@
+{
+  "id": "bal-hooghouden",
+  "naam": "Bal hooghouden",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Hoe vaak raak je de bal?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

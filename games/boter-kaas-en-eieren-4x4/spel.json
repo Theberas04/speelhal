@@ -1,0 +1,11 @@
+{
+  "id": "boter-kaas-en-eieren-4x4",
+  "naam": "Boter-kaas-en-eieren 4x4",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Vier keer vier: maak vier op een rij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

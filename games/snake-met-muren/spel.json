@@ -1,0 +1,12 @@
+{
+  "id": "snake-met-muren",
+  "naam": "Snake met muren",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Overal obstakels.",
+  "besturing": [
+    "pijltjestoetsen",
+    "WASD"
+  ],
+  "scoreSoort": "punten"
+}

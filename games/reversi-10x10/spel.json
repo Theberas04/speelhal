@@ -1,0 +1,11 @@
+{
+  "id": "reversi-10x10",
+  "naam": "Reversi 10x10",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "Meer ruimte op tien bij tien. Draai zoveel mogelijk schijven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

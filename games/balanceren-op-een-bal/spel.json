@@ -1,0 +1,11 @@
+{
+  "id": "balanceren-op-een-bal",
+  "naam": "Balanceren op een bal",
+  "soort": "arcade",
+  "icoon": "🤸",
+  "uitleg": "Blijf zo lang mogelijk staan.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "backgammon",
+  "naam": "Backgammon",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Dobbelstenen plus strategie: breng je schijven thuis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

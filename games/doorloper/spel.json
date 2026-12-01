@@ -1,0 +1,12 @@
+{
+  "id": "doorloper",
+  "naam": "Doorloper",
+  "soort": "puzzel",
+  "icoon": "✏️",
+  "uitleg": "Kruiswoord waarvan de woorden doorlopen: elke letter hoort bij een horizontaal en een verticaal woord.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

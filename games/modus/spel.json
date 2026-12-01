@@ -1,0 +1,12 @@
+{
+  "id": "modus",
+  "naam": "Modus",
+  "soort": "getal",
+  "icoon": "🔁",
+  "uitleg": "Welk getal komt het vaakst voor?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

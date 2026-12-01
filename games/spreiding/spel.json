@@ -1,0 +1,12 @@
+{
+  "id": "spreiding",
+  "naam": "Spreiding",
+  "soort": "getal",
+  "icoon": "↔",
+  "uitleg": "Hoe ver uit elkaar liggen de getallen?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

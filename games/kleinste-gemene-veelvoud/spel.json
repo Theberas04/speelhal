@@ -1,0 +1,12 @@
+{
+  "id": "kleinste-gemene-veelvoud",
+  "naam": "Kleinste gemene veelvoud",
+  "soort": "getal",
+  "icoon": "🔗",
+  "uitleg": "Vind de KGV.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

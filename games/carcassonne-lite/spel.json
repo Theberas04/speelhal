@@ -1,0 +1,11 @@
+{
+  "id": "carcassonne-lite",
+  "naam": "Carcassonne-lite",
+  "soort": "bord",
+  "icoon": "🏰",
+  "uitleg": "Tegels leggen en steden bouwen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

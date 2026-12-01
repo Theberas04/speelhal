@@ -1,0 +1,11 @@
+{
+  "id": "tegels-matchen",
+  "naam": "Tegels matchen",
+  "soort": "kaart",
+  "icoon": "🧩",
+  "uitleg": "Chinese tegels in paren wegspelen. Hoe meer op een rij, hoe meer punten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

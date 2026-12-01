@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 101,
+  "id": "sudoku-8x8",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 8×8",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Acht bij acht met blokken van 2×4."
+ },
+ {
+  "nummer": 102,
+  "id": "sudoku-10x10",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 10×10",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien bij tien"
+ },
+ {
+  "nummer": 103,
+  "id": "sudoku-18x18",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 18×18",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor wie nooit genoeg heeft."
+ },
+ {
+  "nummer": 104,
+  "id": "sudoku-x",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku X",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Beide diagonalen én de blokken."
+ },
+ {
+  "nummer": 105,
+  "id": "windoku",
+  "groep": "Puzzel en logica",
+  "naam": "Windoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vier extra vensters die elk hun eigen cijfers hebben."
+ },
+ {
+  "nummer": 106,
+  "id": "hyper-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Hyper sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Extra gekleurde vakken met eigen getallen."
+ },
+ {
+  "nummer": 107,
+  "id": "samurai-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Samurai sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijf sudoku's die elkaar overlappen."
+ },
+ {
+  "nummer": 108,
+  "id": "sudoku-met-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "A tot en met I in plaats van cijfers."
+ },
+ {
+  "nummer": 109,
+  "id": "sudoku-tegen-de-klok",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku tegen de klok",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien minuten voor een hele sudoku."
+ },
+ {
+  "nummer": 110,
+  "id": "sudoku-van-de-dag",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku van de dag",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag één"
+ },
+ {
+  "nummer": 111,
+  "id": "nonogram-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein beginnen"
+ },
+ {
+  "nummer": 112,
+  "id": "nonogram-10x10",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10×10",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De maat die de meeste mensen het prettigst vinden."
+ },
+ {
+  "nummer": 113,
+  "id": "nonogram-15x15",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 15×15",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groter en lastiger."
+ },
+ {
+  "nummer": 114,
+  "id": "nonogram-in-kleur",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Meer kleuren betekent meer regels tegelijk."
+ },
+ {
+  "nummer": 115,
+  "id": "nonogram-20x20",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20×20",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot werk"
+ },
+ {
+  "nummer": 116,
+  "id": "picross-met-hints",
+  "groep": "Puzzel en logica",
+  "naam": "Picross met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Met een hintknop als je vastloopt."
+ },
+ {
+  "nummer": 117,
+  "id": "nonogram-van-de-dag",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram van de dag",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag één nieuwe."
+ },
+ {
+  "nummer": 118,
+  "id": "kakuro-klein",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro klein",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Somkruiswoord van vijf bij vijf."
+ },
+ {
+  "nummer": 119,
+  "id": "kakuro-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien bij tien met meercijferige sommen."
+ },
+ {
+  "nummer": 120,
+  "id": "kenken",
+  "groep": "Puzzel en logica",
+  "naam": "KenKen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku met rekensommen in elk hokje."
+ },
+ {
+  "nummer": 121,
+  "id": "calcudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Calcudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zelfde idee"
+ },
+ {
+  "nummer": 122,
+  "id": "mathdoku",
+  "groep": "Puzzel en logica",
+  "naam": "Mathdoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sommen en cijfers door elkaar."
+ },
+ {
+  "nummer": 123,
+  "id": "pijlpuzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Pijlpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Pijlen wijzen naar de oplossing."
+ },
+ {
+  "nummer": 124,
+  "id": "getallenkruiswoord",
+  "groep": "Puzzel en logica",
+  "naam": "Getallenkruiswoord",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kruiswoord"
+ },
+ {
+  "nummer": 125,
+  "id": "sommenrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Sommenrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke rij en kolom heeft een eigen som."
+ },
+ {
+  "nummer": 126,
+  "id": "nurikabe",
+  "groep": "Puzzel en logica",
+  "naam": "Nurikabe",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Maak eilanden in een zee van vakjes."
+ },
+ {
+  "nummer": 127,
+  "id": "heyawake",
+  "groep": "Puzzel en logica",
+  "naam": "Heyawake",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kamers vullen volgens de getallen."
+ },
+ {
+  "nummer": 128,
+  "id": "kuromasu",
+  "groep": "Puzzel en logica",
+  "naam": "Kuromasu",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zwarte vakjes met zichtlijnen."
+ },
+ {
+  "nummer": 129,
+  "id": "shikaku",
+  "groep": "Puzzel en logica",
+  "naam": "Shikaku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Verdeel het bord in rechthoeken met het juiste getal."
+ },
+ {
+  "nummer": 130,
+  "id": "fillomino",
+  "groep": "Puzzel en logica",
+  "naam": "Fillomino",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul het bord met gebieden van dezelfde grootte."
+ },
+ {
+  "nummer": 131,
+  "id": "statue-park",
+  "groep": "Puzzel en logica",
+  "naam": "Statue Park",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Beelden in het park plaatsen zonder ze te laten zien."
+ },
+ {
+  "nummer": 132,
+  "id": "landweg",
+  "groep": "Puzzel en logica",
+  "naam": "Landweg",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Teken één weg door alle vakjes."
+ },
+ {
+  "nummer": 133,
+  "id": "yajilin",
+  "groep": "Puzzel en logica",
+  "naam": "Yajilin",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Pijlen"
+ },
+ {
+  "nummer": 134,
+  "id": "shakashaka",
+  "groep": "Puzzel en logica",
+  "naam": "Shakashaka",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vouw driehoeken tot vierkanten."
+ },
+ {
+  "nummer": 135,
+  "id": "arukone",
+  "groep": "Puzzel en logica",
+  "naam": "Arukone",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind de gelijke cijfers zonder te kruisen."
+ }
+]

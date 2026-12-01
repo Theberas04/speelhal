@@ -1,0 +1,12 @@
+{
+  "id": "mathdoku",
+  "naam": "Mathdoku",
+  "soort": "puzzel",
+  "icoon": "➗",
+  "uitleg": "Sommen en cijfers door elkaar.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

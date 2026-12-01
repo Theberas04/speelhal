@@ -1,0 +1,11 @@
+{
+  "id": "meervoud",
+  "naam": "Meervoud",
+  "soort": "woord",
+  "icoon": "➕",
+  "uitleg": "Wat is het meervoud van dit woord?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

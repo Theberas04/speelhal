@@ -1,0 +1,12 @@
+{
+  "id": "wordle-met-zeven-letters",
+  "naam": "Wordle met zeven letters",
+  "soort": "woord",
+  "icoon": "🟪",
+  "uitleg": "Voor de echte liefhebber.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

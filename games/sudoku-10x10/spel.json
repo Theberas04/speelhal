@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-10x10",
+  "naam": "Sudoku 10×10",
+  "soort": "puzzel",
+  "icoon": "🧮",
+  "uitleg": "Tien bij tien.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

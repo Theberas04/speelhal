@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-maken",
+  "naam": "Rijmwoorden maken",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Hoeveel rijm vind je?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

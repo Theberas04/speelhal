@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 241,
+  "id": "bordspel-stratego-lite",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: stratego-lite",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Radet je het leger van de ander?"
+ },
+ {
+  "nummer": 242,
+  "id": "bordspel-cluedo-lite",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: cluedo-lite",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vraag slim en vind de dader."
+ },
+ {
+  "nummer": 243,
+  "id": "bordspel-monopoly-lite",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: monopoly-lite",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Kort potje"
+ },
+ {
+  "nummer": 244,
+  "id": "wordle-met-zes-letters",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zes letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Langer woord"
+ },
+ {
+  "nummer": 245,
+  "id": "wordle-met-zeven-letters",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zeven letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Voor de echte liefhebber."
+ },
+ {
+  "nummer": 246,
+  "id": "lingo-met-zes-letters",
+  "groep": "Woord en taal",
+  "naam": "Lingo met zes letters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Extra letter"
+ },
+ {
+  "nummer": 247,
+  "id": "boggle-4x4",
+  "groep": "Woord en taal",
+  "naam": "Boggle 4×4",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zestien letters"
+ },
+ {
+  "nummer": 248,
+  "id": "boggle-5x5",
+  "groep": "Woord en taal",
+  "naam": "Boggle 5×5",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Vijfentwintig letters: meer woorden"
+ },
+ {
+  "nummer": 249,
+  "id": "woordzoeker-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien dieren verstoppen."
+ },
+ {
+  "nummer": 250,
+  "id": "woordzoeker-eten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: eten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van andijvie tot zuurkool."
+ },
+ {
+  "nummer": 251,
+  "id": "woordzoeker-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Wereldwijd zoeken."
+ },
+ {
+  "nummer": 252,
+  "id": "woordzoeker-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien beroepen verstoppen."
+ },
+ {
+  "nummer": 253,
+  "id": "woordzoeker-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Instrumenten en muziekwoorden."
+ },
+ {
+  "nummer": 254,
+  "id": "woordketting-met-thema",
+  "groep": "Woord en taal",
+  "naam": "Woordketting met thema",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Elk woord begint met de laatste letter."
+ },
+ {
+  "nummer": 255,
+  "id": "anagramrace",
+  "groep": "Woord en taal",
+  "naam": "Anagramrace",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoveel mogelijk anagrammen in één minuut."
+ },
+ {
+  "nummer": 256,
+  "id": "lettergrepen-scheiden",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen scheiden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe verdeel je het woord?"
+ },
+ {
+  "nummer": 257,
+  "id": "woordraden-met-hints",
+  "groep": "Woord en taal",
+  "naam": "Woordraden met hints",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Elke foute gok geeft een tip."
+ },
+ {
+  "nummer": 258,
+  "id": "galgje-met-onderwerpen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met onderwerpen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kies een onderwerp: dieren"
+ },
+ {
+  "nummer": 259,
+  "id": "letterdobbelsteen",
+  "groep": "Woord en taal",
+  "naam": "Letterdobbelsteen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden met de letters die je gooit."
+ },
+ {
+  "nummer": 260,
+  "id": "woordmix",
+  "groep": "Woord en taal",
+  "naam": "Woordmix",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de zin terug naar een bestaande zin."
+ },
+ {
+  "nummer": 261,
+  "id": "rijmwoorden-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel rijmwoorden vind je?"
+ },
+ {
+  "nummer": 262,
+  "id": "synoniemen",
+  "groep": "Woord en taal",
+  "naam": "Synoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het juiste synoniem."
+ },
+ {
+  "nummer": 263,
+  "id": "antoniemen",
+  "groep": "Woord en taal",
+  "naam": "Antoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het tegenovergestelde."
+ },
+ {
+  "nummer": 264,
+  "id": "meervoud",
+  "groep": "Woord en taal",
+  "naam": "Meervoud",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat is het meervoud van dit woord?"
+ },
+ {
+  "nummer": 265,
+  "id": "verkleinwoorden",
+  "groep": "Woord en taal",
+  "naam": "Verkleinwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Van huis naar huisje."
+ },
+ {
+  "nummer": 266,
+  "id": "werkwoordtijden",
+  "groep": "Woord en taal",
+  "naam": "Werkwoordtijden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tegenwoordige of verleden tijd?"
+ },
+ {
+  "nummer": 267,
+  "id": "voltooid-deelwoord",
+  "groep": "Woord en taal",
+  "naam": "Voltooid deelwoord",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Met d"
+ },
+ {
+  "nummer": 268,
+  "id": "lidwoorden",
+  "groep": "Woord en taal",
+  "naam": "Lidwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "De"
+ },
+ {
+  "nummer": 269,
+  "id": "trappen-van-vergelijking",
+  "groep": "Woord en taal",
+  "naam": "Trappen van vergelijking",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Groot"
+ },
+ {
+  "nummer": 270,
+  "id": "spelling-d-of-t",
+  "groep": "Woord en taal",
+  "naam": "Spelling: d of t",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "De eeuwige twijfel"
+ },
+ {
+  "nummer": 271,
+  "id": "spelling-leenwoorden",
+  "groep": "Woord en taal",
+  "naam": "Spelling: leenwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bureau"
+ },
+ {
+  "nummer": 272,
+  "id": "woordsoorten",
+  "groep": "Woord en taal",
+  "naam": "Woordsoorten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zelfstandig naamwoord of bijvoeglijk?"
+ },
+ {
+  "nummer": 273,
+  "id": "interpunctie",
+  "groep": "Woord en taal",
+  "naam": "Interpunctie",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Waar horen de komma's?"
+ },
+ {
+  "nummer": 274,
+  "id": "samenstellingen",
+  "groep": "Woord en taal",
+  "naam": "Samenstellingen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Twee woorden aan elkaar."
+ },
+ {
+  "nummer": 275,
+  "id": "zinsontleding",
+  "groep": "Woord en taal",
+  "naam": "Zinsontleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wie doet wat?"
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "anagramrace",
+  "naam": "Anagramrace",
+  "soort": "woord",
+  "icoon": "🔁",
+  "uitleg": "Zoveel mogelijk anagrammen in één minuut.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

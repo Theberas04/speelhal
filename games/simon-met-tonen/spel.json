@@ -1,0 +1,11 @@
+{
+  "id": "simon-met-tonen",
+  "naam": "Simon met tonen",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Onthoud de melodie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

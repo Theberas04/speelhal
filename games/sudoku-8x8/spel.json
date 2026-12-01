@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-8x8",
+  "naam": "Sudoku 8×8",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Acht bij acht met blokken van 2×4.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

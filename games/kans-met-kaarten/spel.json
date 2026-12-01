@@ -1,0 +1,12 @@
+{
+  "id": "kans-met-kaarten",
+  "naam": "Kans met kaarten",
+  "soort": "getal",
+  "icoon": "🃏",
+  "uitleg": "Reken met een dek van 52.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

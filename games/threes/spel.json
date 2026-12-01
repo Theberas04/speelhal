@@ -1,0 +1,12 @@
+{
+  "id": "threes",
+  "naam": "Threes",
+  "soort": "getal",
+  "icoon": "🎲",
+  "uitleg": "1 en 2 maken 3.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

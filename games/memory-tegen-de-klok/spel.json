@@ -1,0 +1,11 @@
+{
+  "id": "memory-tegen-de-klok",
+  "naam": "Memory tegen de klok",
+  "soort": "puzzel",
+  "icoon": "⏱️",
+  "uitleg": "Alles binnen twee minuten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

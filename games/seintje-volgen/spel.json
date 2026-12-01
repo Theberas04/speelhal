@@ -1,0 +1,9 @@
+{
+  "id": "seintje-volgen",
+  "naam": "Seintje volgen",
+  "soort": "arcade",
+  "icoon": "🚦",
+  "uitleg": "Volg de volgorde van de lichten.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

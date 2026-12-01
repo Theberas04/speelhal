@@ -1,0 +1,11 @@
+{
+  "id": "honderdduizend",
+  "naam": "Honderdduizend",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelen en strepen op weg naar honderdduizend.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

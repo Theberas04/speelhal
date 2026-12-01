@@ -1,0 +1,11 @@
+{
+  "id": "dialectwoorden",
+  "naam": "Dialectwoorden",
+  "soort": "woord",
+  "icoon": "🏡",
+  "uitleg": "Wat betekent dit Brabantse woord?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

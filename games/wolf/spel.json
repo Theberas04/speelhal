@@ -1,0 +1,11 @@
+{
+  "id": "wolf",
+  "naam": "Wolf, geit en kool",
+  "soort": "puzzel",
+  "icoon": "🐺",
+  "uitleg": "Breng de wolf, de geit en de kool over de rivier. Laat je de wolf alleen met de geit, of de geit met de kool, dan gaat het mis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

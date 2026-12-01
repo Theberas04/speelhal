@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-onderwerpen",
+  "naam": "Galgje met onderwerpen",
+  "soort": "woord",
+  "icoon": "🎭",
+  "uitleg": "Kies een onderwerp: dieren, eten of landen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

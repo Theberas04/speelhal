@@ -1,0 +1,11 @@
+{
+  "id": "bowling",
+  "naam": "Bowling",
+  "soort": "arcade",
+  "icoon": "🎳",
+  "uitleg": "Tien keer gooien.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

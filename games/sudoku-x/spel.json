@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-x",
+  "naam": "Sudoku X",
+  "soort": "puzzel",
+  "icoon": "❌",
+  "uitleg": "Beide diagonalen én de blokken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

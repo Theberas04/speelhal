@@ -1,0 +1,11 @@
+{
+  "id": "leenwoorden-uit-het-frans",
+  "naam": "Leenwoorden uit het Frans",
+  "soort": "woord",
+  "icoon": "🇫🇷",
+  "uitleg": "Herkomst raden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

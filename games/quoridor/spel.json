@@ -1,0 +1,11 @@
+{
+  "id": "quoridor",
+  "naam": "Quoridor",
+  "soort": "bord",
+  "icoon": "🚧",
+  "uitleg": "Loop naar de overkant en zet muren neer om de ander te stuiten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

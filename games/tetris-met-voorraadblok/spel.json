@@ -1,0 +1,12 @@
+{
+  "id": "tetris-met-voorraadblok",
+  "naam": "Tetris met voorraadblok",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Zie welk blok eraan komt.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

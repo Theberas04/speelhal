@@ -1,0 +1,11 @@
+{
+  "id": "spreekwoorden",
+  "naam": "Spreekwoorden",
+  "soort": "woord",
+  "icoon": "💬",
+  "uitleg": "Maak het spreekwoord af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

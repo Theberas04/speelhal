@@ -1,0 +1,11 @@
+{
+  "id": "rummikub-lite",
+  "naam": "Rummikub-lite",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Steentjes leggen in reeksen en sets.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

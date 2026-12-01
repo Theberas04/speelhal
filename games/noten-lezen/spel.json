@@ -1,0 +1,11 @@
+{
+  "id": "noten-lezen",
+  "naam": "Noten lezen",
+  "soort": "arcade",
+  "icoon": "🎼",
+  "uitleg": "Welke noot staat er?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

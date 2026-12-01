@@ -1,0 +1,11 @@
+{
+  "id": "ballen-gooien",
+  "naam": "Ballen gooien",
+  "soort": "arcade",
+  "icoon": "🧃",
+  "uitleg": "Raak de blikken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

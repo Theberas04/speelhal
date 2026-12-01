@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-7x7",
+  "naam": "Kruiswoord 7×7",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Klein en fijn.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

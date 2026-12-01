@@ -1,0 +1,12 @@
+{
+  "id": "sommenrooster",
+  "naam": "Sommenrooster",
+  "soort": "puzzel",
+  "icoon": "🧾",
+  "uitleg": "Elke rij en kolom heeft een eigen som.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 171,
+  "id": "raad-de-kaart",
+  "groep": "Puzzel en logica",
+  "naam": "Raad de kaart",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Hoger of lager"
+ },
+ {
+  "nummer": 172,
+  "id": "puzzel-van-de-dag",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel van de dag",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag één nieuwe puzzel."
+ },
+ {
+  "nummer": 173,
+  "id": "tijdpuzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Tijdpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Klokken en tijdstippen combineren."
+ },
+ {
+  "nummer": 174,
+  "id": "vormen-tellen",
+  "groep": "Puzzel en logica",
+  "naam": "Vormen tellen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel driehoeken zie je?"
+ },
+ {
+  "nummer": 175,
+  "id": "spiegels-en-lichtstralen",
+  "groep": "Puzzel en logica",
+  "naam": "Spiegels en lichtstralen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Leg de spiegel zó dat het licht het doel raakt."
+ },
+ {
+  "nummer": 176,
+  "id": "gewichten-wegen",
+  "groep": "Puzzel en logica",
+  "naam": "Gewichten wegen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind de zwaarste met zo min mogelijk wegingen."
+ },
+ {
+  "nummer": 177,
+  "id": "waterverdelen",
+  "groep": "Puzzel en logica",
+  "naam": "Waterverdelen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Verdeel het water in gelijke delen."
+ },
+ {
+  "nummer": 178,
+  "id": "getallenrad",
+  "groep": "Puzzel en logica",
+  "naam": "Getallenrad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Draai de ringen tot de sommen kloppen."
+ },
+ {
+  "nummer": 179,
+  "id": "schuifpuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Vijf bij vijf in plaats van vier."
+ },
+ {
+  "nummer": 180,
+  "id": "schuifpuzzel-met-plaatje",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel met plaatje",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "De tegels vormen samen een tekening."
+ },
+ {
+  "nummer": 181,
+  "id": "puzzelreeks",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzelreeks",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los tien kleine puzzels achter elkaar op."
+ },
+ {
+  "nummer": 182,
+  "id": "vijfhoekpuzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Vijfhoekpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Vul de vijfhoek met de juiste getallen."
+ },
+ {
+  "nummer": 183,
+  "id": "kakuro-met-grote-getallen",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro met grote getallen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sommen van drie cijfers per vakje."
+ },
+ {
+  "nummer": 184,
+  "id": "canfield-patience",
+  "groep": "Kaart en bord",
+  "naam": "Canfield-patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Lastige patience met een hulpstapel."
+ },
+ {
+  "nummer": 185,
+  "id": "beecher-patience",
+  "groep": "Kaart en bord",
+  "naam": "Beecher-patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee dekken en een eigen tempo."
+ },
+ {
+  "nummer": 186,
+  "id": "bristol-patience",
+  "groep": "Kaart en bord",
+  "naam": "Bristol-patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles open"
+ },
+ {
+  "nummer": 187,
+  "id": "king-albert",
+  "groep": "Kaart en bord",
+  "naam": "King Albert",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Negentien stapels en één doel."
+ },
+ {
+  "nummer": 188,
+  "id": "klondike-met-drie-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Klondike met drie kaarten",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "De moeilijke variant van de klassieke patience."
+ },
+ {
+  "nummer": 189,
+  "id": "patience-van-de-dag",
+  "groep": "Kaart en bord",
+  "naam": "Patience van de dag",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag dezelfde kaarten"
+ },
+ {
+  "nummer": 190,
+  "id": "tijdrace-patience",
+  "groep": "Kaart en bord",
+  "naam": "Tijdrace patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Haal het binnen vijf minuten."
+ },
+ {
+  "nummer": 191,
+  "id": "accordion-patience",
+  "groep": "Kaart en bord",
+  "naam": "Accordion-patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles op één stapel zien te krijgen."
+ },
+ {
+  "nummer": 192,
+  "id": "aces-up",
+  "groep": "Kaart en bord",
+  "naam": "Aces Up",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Ruim de kaarten op met de azen."
+ },
+ {
+  "nummer": 193,
+  "id": "monte-carlo-patience",
+  "groep": "Kaart en bord",
+  "naam": "Monte Carlo-patience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Paren wegklikken naast elkaar."
+ },
+ {
+  "nummer": 194,
+  "id": "boerenbridge",
+  "groep": "Kaart en bord",
+  "naam": "Boerenbridge",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bieden hoeveel slagen je haalt."
+ },
+ {
+  "nummer": 195,
+  "id": "toepen",
+  "groep": "Kaart en bord",
+  "naam": "Toepen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bekend Nederlands kaartspel tot vier punten."
+ },
+ {
+  "nummer": 196,
+  "id": "jokeren",
+  "groep": "Kaart en bord",
+  "naam": "Jokeren",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Reeksen en sets met twee jokers."
+ },
+ {
+  "nummer": 197,
+  "id": "rummikub-lite",
+  "groep": "Kaart en bord",
+  "naam": "Rummikub-lite",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Steentjes leggen in reeksen en sets."
+ },
+ {
+  "nummer": 198,
+  "id": "zwarte-pieten",
+  "groep": "Kaart en bord",
+  "naam": "Zwarte Pieten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Wie blijft er met de zwarte piet zitten?"
+ },
+ {
+  "nummer": 199,
+  "id": "oorlog",
+  "groep": "Kaart en bord",
+  "naam": "Oorlog",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel kaartspel dat iedereen kent."
+ },
+ {
+  "nummer": 200,
+  "id": "hoge-kaart",
+  "groep": "Kaart en bord",
+  "naam": "Hoge kaart",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Elke ronde één kaart"
+ },
+ {
+  "nummer": 201,
+  "id": "blackjack",
+  "groep": "Kaart en bord",
+  "naam": "Blackjack",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Zo dicht mogelijk bij 21"
+ },
+ {
+  "nummer": 202,
+  "id": "poker-vijf-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Poker: vijf kaarten",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Trekken"
+ },
+ {
+  "nummer": 203,
+  "id": "texas-hold-em-tegen-de-computer",
+  "groep": "Kaart en bord",
+  "naam": "Texas hold'em tegen de computer",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Met blinde inleg en drie rondes."
+ },
+ {
+  "nummer": 204,
+  "id": "kwartet",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vraag de kaarten bij elkaar."
+ },
+ {
+  "nummer": 205,
+  "id": "domino",
+  "groep": "Kaart en bord",
+  "naam": "Domino",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Leg aan bij de cijfers aan de uiteinden."
+ }
+]

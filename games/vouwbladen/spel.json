@@ -1,0 +1,11 @@
+{
+  "id": "vouwbladen",
+  "naam": "Vouwbladen",
+  "soort": "denken",
+  "icoon": "📄",
+  "uitleg": "Wat zie je als je het papier openvouwt?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

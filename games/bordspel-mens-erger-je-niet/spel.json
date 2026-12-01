@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-mens-erger-je-niet",
+  "naam": "Bordspel: mens erger je niet",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Tegen drie computers: breng al je pionnen thuis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

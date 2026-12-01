@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15",
+  "naam": "Nonogram 15×15",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Groter en lastiger.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

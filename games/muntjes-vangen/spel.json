@@ -1,0 +1,12 @@
+{
+  "id": "muntjes-vangen",
+  "naam": "Muntjes vangen",
+  "soort": "arcade",
+  "icoon": "🪙",
+  "uitleg": "Vang het goud.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

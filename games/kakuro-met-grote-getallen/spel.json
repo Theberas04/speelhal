@@ -1,0 +1,11 @@
+{
+  "id": "kakuro-met-grote-getallen",
+  "naam": "Kakuro met grote getallen",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Sommen van drie cijfers per vakje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

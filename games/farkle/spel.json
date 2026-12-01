@@ -1,0 +1,11 @@
+{
+  "id": "farkle",
+  "naam": "Farkle",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Durf je door of neem je de punten?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

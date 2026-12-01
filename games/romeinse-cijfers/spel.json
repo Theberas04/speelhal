@@ -1,0 +1,11 @@
+{
+  "id": "romeinse-cijfers",
+  "naam": "Romeinse cijfers",
+  "soort": "getal",
+  "icoon": "🏛",
+  "uitleg": "Van MCMXC tot 1990.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

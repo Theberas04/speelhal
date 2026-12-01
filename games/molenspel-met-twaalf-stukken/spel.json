@@ -1,0 +1,11 @@
+{
+  "id": "molenspel-met-twaalf-stukken",
+  "naam": "Molenspel met twaalf stukken",
+  "soort": "bord",
+  "icoon": "⭕",
+  "uitleg": "Langer spel met meer materiaal. Maak een molen van drie op een rij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

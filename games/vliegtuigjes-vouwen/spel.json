@@ -1,0 +1,12 @@
+{
+  "id": "vliegtuigjes-vouwen",
+  "naam": "Vliegtuigjes vouwen",
+  "soort": "arcade",
+  "icoon": "✈",
+  "uitleg": "Gooi zo ver mogelijk.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

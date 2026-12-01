@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-vlaggen",
+  "naam": "Memory met vlaggen",
+  "soort": "puzzel",
+  "icoon": "🏳️",
+  "uitleg": "Paren zoeken en landen leren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

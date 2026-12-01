@@ -1,0 +1,11 @@
+{
+  "id": "king-albert",
+  "naam": "King Albert",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Negentien stapels en één doel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

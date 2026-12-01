@@ -1,0 +1,11 @@
+{
+  "id": "spelling-leenwoorden",
+  "naam": "Spelling: leenwoorden",
+  "soort": "woord",
+  "icoon": "🌐",
+  "uitleg": "Bureau of buro? Kies de juiste spelling.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

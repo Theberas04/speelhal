@@ -1,0 +1,12 @@
+{
+  "id": "kommagetallen",
+  "naam": "Kommagetallen",
+  "soort": "getal",
+  "icoon": "🔸",
+  "uitleg": "Optellen en vermenigvuldigen met komma's.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

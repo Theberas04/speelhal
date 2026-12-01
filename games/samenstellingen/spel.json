@@ -1,0 +1,11 @@
+{
+  "id": "samenstellingen",
+  "naam": "Samenstellingen",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Twee woorden aan elkaar: kies de juiste delen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

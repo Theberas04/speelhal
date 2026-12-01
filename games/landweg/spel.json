@@ -1,0 +1,12 @@
+{
+  "id": "landweg",
+  "naam": "Landweg",
+  "soort": "puzzel",
+  "icoon": "🛣️",
+  "uitleg": "Teken één weg door alle vakjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

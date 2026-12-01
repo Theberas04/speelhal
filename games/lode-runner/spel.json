@@ -1,0 +1,9 @@
+{
+  "id": "lode-runner",
+  "naam": "Lode Runner",
+  "soort": "arcade",
+  "icoon": "🪜",
+  "uitleg": "Gaten graven om achtervolgers te vangen.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

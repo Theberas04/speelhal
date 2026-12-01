@@ -1,0 +1,9 @@
+{
+  "id": "mollen-slaan-snel",
+  "naam": "Mollen slaan snel",
+  "soort": "arcade",
+  "icoon": "🐹",
+  "uitleg": "Steeds korter de tijd.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pijlpuzzel",
+  "naam": "Pijlpuzzel",
+  "soort": "puzzel",
+  "icoon": "➡️",
+  "uitleg": "Pijlen wijzen naar de oplossing.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

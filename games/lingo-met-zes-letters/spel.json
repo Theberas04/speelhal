@@ -1,0 +1,12 @@
+{
+  "id": "lingo-met-zes-letters",
+  "naam": "Lingo met zes letters",
+  "soort": "woord",
+  "icoon": "💬",
+  "uitleg": "Extra letter: de eerste letter is al bekend.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

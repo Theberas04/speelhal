@@ -1,0 +1,12 @@
+{
+  "id": "woordketting-met-thema",
+  "naam": "Woordketting met thema",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Elk woord begint met de laatste letter van het vorige.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

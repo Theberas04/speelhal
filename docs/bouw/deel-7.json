@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 311,
+  "id": "pac-man-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Puntjes eten en spoken ontwijken."
+ },
+ {
+  "nummer": 312,
+  "id": "ms-pac-man-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Ms. Pac-Man-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sneller"
+ },
+ {
+  "nummer": 313,
+  "id": "q-bert-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Q*bert-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring de blokjes naar één kleur."
+ },
+ {
+  "nummer": 314,
+  "id": "digger",
+  "groep": "Arcade en reflex",
+  "naam": "Digger",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Graven en stenen verplaatsen."
+ },
+ {
+  "nummer": 315,
+  "id": "bomberman-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Bomberman-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Bommen leggen en muren opblazen."
+ },
+ {
+  "nummer": 316,
+  "id": "boulder-dash",
+  "groep": "Arcade en reflex",
+  "naam": "Boulder Dash",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stenen rollen en diamanten rapen."
+ },
+ {
+  "nummer": 317,
+  "id": "lode-runner",
+  "groep": "Arcade en reflex",
+  "naam": "Lode Runner",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gaten graven om achtervolgers te vangen."
+ },
+ {
+  "nummer": 318,
+  "id": "joust",
+  "groep": "Arcade en reflex",
+  "naam": "Joust",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vliegen op een struisvogel."
+ },
+ {
+  "nummer": 319,
+  "id": "reactietijd",
+  "groep": "Arcade en reflex",
+  "naam": "Reactietijd",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Hoe snel kun je klikken?"
+ },
+ {
+  "nummer": 320,
+  "id": "reactie-met-kleuren",
+  "groep": "Arcade en reflex",
+  "naam": "Reactie met kleuren",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Klik alleen bij de juiste kleur."
+ },
+ {
+  "nummer": 321,
+  "id": "doelwitten-klikken",
+  "groep": "Arcade en reflex",
+  "naam": "Doelwitten klikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Raak elk doelwit voor het verdwijnt."
+ },
+ {
+  "nummer": 322,
+  "id": "ballonnen-prikken",
+  "groep": "Arcade en reflex",
+  "naam": "Ballonnen prikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Prik ze voordat ze wegzweven."
+ },
+ {
+  "nummer": 323,
+  "id": "mollen-slaan-snel",
+  "groep": "Arcade en reflex",
+  "naam": "Mollen slaan snel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds korter de tijd."
+ },
+ {
+  "nummer": 324,
+  "id": "kleur-matchen",
+  "groep": "Arcade en reflex",
+  "naam": "Kleur matchen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klik wat er gevraagd wordt."
+ },
+ {
+  "nummer": 325,
+  "id": "vangen-en-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Vangen en ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de goede"
+ },
+ {
+  "nummer": 326,
+  "id": "vallende-blokken-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Vallende blokken ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf zo lang mogelijk staan."
+ },
+ {
+  "nummer": 327,
+  "id": "snel-typen",
+  "groep": "Arcade en reflex",
+  "naam": "Snel typen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Woorden zo snel mogelijk overtypen."
+ },
+ {
+  "nummer": 328,
+  "id": "snel-klikken",
+  "groep": "Arcade en reflex",
+  "naam": "Snel klikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoveel klikken in tien seconden."
+ },
+ {
+  "nummer": 329,
+  "id": "tegels-tikken",
+  "groep": "Arcade en reflex",
+  "naam": "Tegels tikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoveel mogelijk tegels in korte tijd."
+ },
+ {
+  "nummer": 330,
+  "id": "timingbalk",
+  "groep": "Arcade en reflex",
+  "naam": "Timingbalk",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stop de balk precies in het midden."
+ },
+ {
+  "nummer": 331,
+  "id": "ritme-tikken",
+  "groep": "Arcade en reflex",
+  "naam": "Ritme tikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op de maat van de muziek."
+ },
+ {
+  "nummer": 332,
+  "id": "seintje-volgen",
+  "groep": "Arcade en reflex",
+  "naam": "Seintje volgen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Volg de volgorde van de lichten."
+ },
+ {
+  "nummer": 333,
+  "id": "endless-runner",
+  "groep": "Arcade en reflex",
+  "naam": "Endless runner",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf rennen en springen."
+ },
+ {
+  "nummer": 334,
+  "id": "springen-over-gaten",
+  "groep": "Arcade en reflex",
+  "naam": "Springen over gaten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Goed mikken en op tijd springen."
+ },
+ {
+  "nummer": 335,
+  "id": "dubbel-springen",
+  "groep": "Arcade en reflex",
+  "naam": "Dubbel springen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Twee keer zoveel hoogte."
+ },
+ {
+  "nummer": 336,
+  "id": "dakloper",
+  "groep": "Arcade en reflex",
+  "naam": "Dakloper",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Van dak naar dak."
+ },
+ {
+  "nummer": 337,
+  "id": "tunnelrace",
+  "groep": "Arcade en reflex",
+  "naam": "Tunnelrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Door een draaiende tunnel."
+ },
+ {
+  "nummer": 338,
+  "id": "motorrace",
+  "groep": "Arcade en reflex",
+  "naam": "Motorrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok."
+ },
+ {
+  "nummer": 339,
+  "id": "zweefvliegen",
+  "groep": "Arcade en reflex",
+  "naam": "Zweefvliegen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf in de lucht met thermiek."
+ },
+ {
+  "nummer": 340,
+  "id": "raketten-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Raketten ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Overal kogels."
+ },
+ {
+  "nummer": 341,
+  "id": "klimmen",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klim zo hoog mogelijk."
+ },
+ {
+  "nummer": 342,
+  "id": "glijden",
+  "groep": "Arcade en reflex",
+  "naam": "Glijden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf glijden zonder te vallen."
+ },
+ {
+  "nummer": 343,
+  "id": "doelwit-schieten",
+  "groep": "Arcade en reflex",
+  "naam": "Doelwit schieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik en schiet."
+ },
+ {
+  "nummer": 344,
+  "id": "kanon-mikken",
+  "groep": "Arcade en reflex",
+  "naam": "Kanon mikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met de zwaartekracht."
+ },
+ {
+  "nummer": 345,
+  "id": "boogschieten",
+  "groep": "Arcade en reflex",
+  "naam": "Boogschieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik op de roos."
+ }
+]

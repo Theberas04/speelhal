@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-beroepen",
+  "naam": "Woordzoeker: beroepen",
+  "soort": "woord",
+  "icoon": "👷",
+  "uitleg": "Vijftien beroepen verstoppen in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

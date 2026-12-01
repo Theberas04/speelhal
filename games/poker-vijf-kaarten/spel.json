@@ -1,0 +1,11 @@
+{
+  "id": "poker-vijf-kaarten",
+  "naam": "Poker: vijf kaarten",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Trekken",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

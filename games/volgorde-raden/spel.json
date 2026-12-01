@@ -1,0 +1,11 @@
+{
+  "id": "volgorde-raden",
+  "naam": "Volgorde raden",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Zet de rij in de juiste volgorde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

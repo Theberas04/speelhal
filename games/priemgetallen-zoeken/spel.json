@@ -1,0 +1,11 @@
+{
+  "id": "priemgetallen-zoeken",
+  "naam": "Priemgetallen zoeken",
+  "soort": "getal",
+  "icoon": "🔍",
+  "uitleg": "Klik alle priemgetallen aan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

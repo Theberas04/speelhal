@@ -1,0 +1,12 @@
+{
+  "id": "kans-met-knikkers",
+  "naam": "Kans met knikkers",
+  "soort": "getal",
+  "icoon": "🔴",
+  "uitleg": "Trekken zonder terugleggen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

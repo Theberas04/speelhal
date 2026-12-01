@@ -1,0 +1,9 @@
+{
+  "id": "boogschieten",
+  "naam": "Boogschieten",
+  "soort": "arcade",
+  "icoon": "🏹",
+  "uitleg": "Mik op de roos.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

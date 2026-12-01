@@ -1,0 +1,12 @@
+{
+  "id": "tafels-van-11-tot-20",
+  "naam": "Tafels van 11 tot 20",
+  "soort": "getal",
+  "icoon": "✖",
+  "uitleg": "Voor wie de basis kent.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

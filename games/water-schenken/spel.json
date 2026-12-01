@@ -1,0 +1,11 @@
+{
+  "id": "water-schenken",
+  "naam": "Water schenken",
+  "soort": "denken",
+  "icoon": "💧",
+  "uitleg": "Krijg precies de juiste hoeveelheid.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

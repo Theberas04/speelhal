@@ -1,0 +1,11 @@
+{
+  "id": "dobbelpoker",
+  "naam": "Dobbelpoker",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Vijf dobbelstenen en pokercombinaties.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dammen-8x8-tegen-de-computer",
+  "naam": "Dammen 8x8 tegen de computer",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "De klassieke Nederlandse versie op acht bij acht. Slaan is verplicht.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

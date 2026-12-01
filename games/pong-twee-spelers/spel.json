@@ -1,0 +1,12 @@
+{
+  "id": "pong-twee-spelers",
+  "naam": "Pong twee spelers",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Samen op één toetsenbord.",
+  "besturing": [
+    "WASD",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "gewonnen"
+}

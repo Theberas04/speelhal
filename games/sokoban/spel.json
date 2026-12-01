@@ -1,0 +1,12 @@
+{
+  "id": "sokoban",
+  "naam": "Sokoban",
+  "soort": "puzzel",
+  "icoon": "📦",
+  "uitleg": "Duw de kisten op de juiste plek. Je kunt alleen duwen, niet trekken.",
+  "besturing": [
+    "pijltjes",
+    "WASD"
+  ],
+  "scoreSoort": "zetten"
+}

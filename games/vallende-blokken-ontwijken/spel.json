@@ -1,0 +1,9 @@
+{
+  "id": "vallende-blokken-ontwijken",
+  "naam": "Vallende blokken ontwijken",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Blijf zo lang mogelijk staan.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

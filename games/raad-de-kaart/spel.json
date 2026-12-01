@@ -1,0 +1,11 @@
+{
+  "id": "raad-de-kaart",
+  "naam": "Raad de kaart",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Hoger of lager",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

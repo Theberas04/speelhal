@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-kleuren",
+  "naam": "Memory met kleuren",
+  "soort": "puzzel",
+  "icoon": "🎨",
+  "uitleg": "Kleurnuances uit elkaar houden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

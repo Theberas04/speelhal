@@ -1,0 +1,11 @@
+{
+  "id": "schuifpuzzel-groot",
+  "naam": "Schuifpuzzel groot",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Vijf bij vijf in plaats van vier.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

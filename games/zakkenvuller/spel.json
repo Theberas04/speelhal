@@ -1,0 +1,11 @@
+{
+  "id": "zakkenvuller",
+  "naam": "Zakkenvuller",
+  "soort": "denken",
+  "icoon": "🎒",
+  "uitleg": "Zoveel mogelijk waarde in een beperkte tas: kies de spullen met het beste rendement.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "reactietijd",
+  "naam": "Reactietijd",
+  "soort": "arcade",
+  "icoon": "⚡",
+  "uitleg": "Hoe snel kun je klikken?",
+  "besturing": "muis",
+  "scoreSoort": "tijd"
+}

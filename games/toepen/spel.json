@@ -1,0 +1,11 @@
+{
+  "id": "toepen",
+  "naam": "Toepen",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Bekend Nederlands kaartspel tot vier punten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

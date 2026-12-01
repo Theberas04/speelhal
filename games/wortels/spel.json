@@ -1,0 +1,12 @@
+{
+  "id": "wortels",
+  "naam": "Wortels",
+  "soort": "getal",
+  "icoon": "🌱",
+  "uitleg": "Vind de wortel.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

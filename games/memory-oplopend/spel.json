@@ -1,0 +1,11 @@
+{
+  "id": "memory-oplopend",
+  "naam": "Memory oplopend",
+  "soort": "puzzel",
+  "icoon": "📈",
+  "uitleg": "Elk level een paar erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rekenkundig-denken",
+  "naam": "Rekenkundig denken",
+  "soort": "denken",
+  "icoon": "🧮",
+  "uitleg": "Hoeveel handen geven elkaar een hand?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

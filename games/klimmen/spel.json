@@ -1,0 +1,9 @@
+{
+  "id": "klimmen",
+  "naam": "Klimmen",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Klim zo hoog mogelijk.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

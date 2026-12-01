@@ -1,0 +1,11 @@
+{
+  "id": "yahtzee",
+  "naam": "Yahtzee",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Vijf dobbelstenen, drie worpen, dertien vakjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

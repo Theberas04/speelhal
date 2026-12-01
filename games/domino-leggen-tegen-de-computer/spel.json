@@ -1,0 +1,11 @@
+{
+  "id": "domino-leggen-tegen-de-computer",
+  "naam": "Domino leggen tegen de computer",
+  "soort": "kaart",
+  "icoon": "🎴",
+  "uitleg": "Zo snel mogelijk van je stenen af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

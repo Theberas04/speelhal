@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 276,
+  "id": "spreekwoorden",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak het spreekwoord af."
+ },
+ {
+  "nummer": 277,
+  "id": "uitdrukkingen",
+  "groep": "Woord en taal",
+  "naam": "Uitdrukkingen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent het precies?"
+ },
+ {
+  "nummer": 278,
+  "id": "gezegdes",
+  "groep": "Woord en taal",
+  "naam": "Gezegdes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Van 'de kat uit de boom kijken' tot 'boter bij de vis'."
+ },
+ {
+  "nummer": 279,
+  "id": "leenwoorden-uit-het-frans",
+  "groep": "Woord en taal",
+  "naam": "Leenwoorden uit het Frans",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Herkomst raden."
+ },
+ {
+  "nummer": 280,
+  "id": "leenwoorden-uit-het-engels",
+  "groep": "Woord en taal",
+  "naam": "Leenwoorden uit het Engels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Van 'computer' tot 'manager'."
+ },
+ {
+  "nummer": 281,
+  "id": "beroepen-raden",
+  "groep": "Woord en taal",
+  "naam": "Beroepen raden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Uit een omschrijving het beroep halen."
+ },
+ {
+  "nummer": 282,
+  "id": "dieren-in-spreekwoorden",
+  "groep": "Woord en taal",
+  "naam": "Dieren in spreekwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Welk dier hoort erin?"
+ },
+ {
+  "nummer": 283,
+  "id": "betekenis-van-namen",
+  "groep": "Woord en taal",
+  "naam": "Betekenis van namen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent jouw naam?"
+ },
+ {
+  "nummer": 284,
+  "id": "dialectwoorden",
+  "groep": "Woord en taal",
+  "naam": "Dialectwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent dit Brabantse woord?"
+ },
+ {
+  "nummer": 285,
+  "id": "verouderde-woorden",
+  "groep": "Woord en taal",
+  "naam": "Verouderde woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekende dit woord in 1900?"
+ },
+ {
+  "nummer": 286,
+  "id": "rijmwoorden-maken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden maken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel rijm vind je?"
+ },
+ {
+  "nummer": 287,
+  "id": "verhaal-in-vijf-woorden",
+  "groep": "Woord en taal",
+  "naam": "Verhaal in vijf woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Vat de scène samen in vijf woorden."
+ },
+ {
+  "nummer": 288,
+  "id": "kruiswoord-zelf-maken",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoord zelf maken",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Bedenk woorden en bouw een kruiswoord."
+ },
+ {
+  "nummer": 289,
+  "id": "zinnen-bouwen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen bouwen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de woorden in de juiste volgorde."
+ },
+ {
+  "nummer": 290,
+  "id": "woord-van-de-dag",
+  "groep": "Woord en taal",
+  "naam": "Woord van de dag",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Elke dag een nieuw woord met uitleg."
+ },
+ {
+  "nummer": 291,
+  "id": "taalquiz-hoe-zeg-je-dat",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: hoe zeg je dat?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de netste formulering."
+ },
+ {
+  "nummer": 292,
+  "id": "kruiswoord-7x7",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoord 7×7",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein en fijn."
+ },
+ {
+  "nummer": 293,
+  "id": "kruiswoord-13x13",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoord 13×13",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor de zondagochtend."
+ },
+ {
+  "nummer": 294,
+  "id": "filippine-met-thema",
+  "groep": "Woord en taal",
+  "naam": "Filippine met thema",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle woorden uit één onderwerp."
+ },
+ {
+  "nummer": 295,
+  "id": "doorloper-met-hints",
+  "groep": "Woord en taal",
+  "naam": "Doorloper met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Hulp als je vastloopt."
+ },
+ {
+  "nummer": 296,
+  "id": "cryptogram-met-thema",
+  "groep": "Woord en taal",
+  "naam": "Cryptogram met thema",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle woorden uit dezelfde hoek."
+ },
+ {
+  "nummer": 297,
+  "id": "letterwoord-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Letterwoord zoeken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek het langste woord in het rooster."
+ },
+ {
+  "nummer": 298,
+  "id": "woorden-tellen",
+  "groep": "Woord en taal",
+  "naam": "Woorden tellen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel woorden zitten er in deze letterreeks?"
+ },
+ {
+  "nummer": 299,
+  "id": "snake-klassiek",
+  "groep": "Arcade en reflex",
+  "naam": "Snake klassiek",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "De slang van weleer."
+ },
+ {
+  "nummer": 300,
+  "id": "snake-met-twee-spelers",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Op één toetsenbord"
+ },
+ {
+  "nummer": 301,
+  "id": "snake-met-muren",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met muren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Overal obstakels."
+ },
+ {
+  "nummer": 302,
+  "id": "tetris-sprint",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris sprint",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Veertig rijen zo snel mogelijk."
+ },
+ {
+  "nummer": 303,
+  "id": "tetris-met-voorraadblok",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met voorraadblok",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zie welk blok eraan komt."
+ },
+ {
+  "nummer": 304,
+  "id": "pong-twee-spelers",
+  "groep": "Arcade en reflex",
+  "naam": "Pong twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Samen op één toetsenbord."
+ },
+ {
+  "nummer": 305,
+  "id": "breakout-met-levels",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met levels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elk level een andere opstelling."
+ },
+ {
+  "nummer": 306,
+  "id": "arkanoid-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Arkanoid met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verbreden"
+ },
+ {
+  "nummer": 307,
+  "id": "space-invaders-met-snelle-golven",
+  "groep": "Arcade en reflex",
+  "naam": "Space Invaders met snelle golven",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elke golf een tandje sneller."
+ },
+ {
+  "nummer": 308,
+  "id": "galaga-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Galaga-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ruimtewezens die duiken."
+ },
+ {
+  "nummer": 309,
+  "id": "centipede",
+  "groep": "Arcade en reflex",
+  "naam": "Centipede",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duizendpoot in een paddenstoelenveld."
+ },
+ {
+  "nummer": 310,
+  "id": "frogger-met-vlot",
+  "groep": "Arcade en reflex",
+  "naam": "Frogger met vlot",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Auto's"
+ }
+]

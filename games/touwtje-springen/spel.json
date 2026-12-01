@@ -1,0 +1,12 @@
+{
+  "id": "touwtje-springen",
+  "naam": "Touwtje springen",
+  "soort": "arcade",
+  "icoon": "🩢",
+  "uitleg": "Spring op het juiste moment.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

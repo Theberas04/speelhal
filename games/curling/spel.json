@@ -1,0 +1,12 @@
+{
+  "id": "curling",
+  "naam": "Curling",
+  "soort": "arcade",
+  "icoon": "🥌",
+  "uitleg": "Schuif de steen in het doel.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

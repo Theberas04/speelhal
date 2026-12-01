@@ -1,0 +1,9 @@
+{
+  "id": "raketten-ontwijken",
+  "naam": "Raketten ontwijken",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Overal kogels.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

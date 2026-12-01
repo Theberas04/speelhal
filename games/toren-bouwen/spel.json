@@ -1,0 +1,12 @@
+{
+  "id": "toren-bouwen",
+  "naam": "Toren bouwen",
+  "soort": "arcade",
+  "icoon": "🏗",
+  "uitleg": "Hoe hoog kom je?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

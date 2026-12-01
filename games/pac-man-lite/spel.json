@@ -1,0 +1,9 @@
+{
+  "id": "pac-man-lite",
+  "naam": "Pac-Man-lite",
+  "soort": "arcade",
+  "icoon": "🟡",
+  "uitleg": "Puntjes eten en spoken ontwijken.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

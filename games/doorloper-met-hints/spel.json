@@ -1,0 +1,12 @@
+{
+  "id": "doorloper-met-hints",
+  "naam": "Doorloper met hints",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Hulp als je vastloopt.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

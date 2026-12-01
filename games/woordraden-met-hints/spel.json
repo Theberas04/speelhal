@@ -1,0 +1,12 @@
+{
+  "id": "woordraden-met-hints",
+  "naam": "Woordraden met hints",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Elke foute gok geeft een tip.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

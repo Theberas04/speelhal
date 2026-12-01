@@ -1,0 +1,12 @@
+{
+  "id": "arkanoid-met-power-ups",
+  "naam": "Arkanoid met power-ups",
+  "soort": "arcade",
+  "icoon": "🧨",
+  "uitleg": "Verbreden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "A en D"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "2048-met-blokkers",
+  "naam": "2048 met blokkers",
+  "soort": "getal",
+  "icoon": "🧱",
+  "uitleg": "Er verschijnen blokken die niet meegaan.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

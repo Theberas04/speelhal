@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-vormen",
+  "naam": "Memory met vormen",
+  "soort": "puzzel",
+  "icoon": "⬟",
+  "uitleg": "Vormen in paren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

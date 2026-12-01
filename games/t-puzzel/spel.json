@@ -1,0 +1,12 @@
+{
+  "id": "t-puzzel",
+  "naam": "T-puzzel",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Schuif de blokken zodat het grote blok onderin het midden komt.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "getallenreeksen",
+  "naam": "Getallenreeksen",
+  "soort": "getal",
+  "icoon": "📈",
+  "uitleg": "Wat komt er hierna?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

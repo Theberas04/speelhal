@@ -1,0 +1,11 @@
+{
+  "id": "domino",
+  "naam": "Domino",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Leg aan bij de cijfers aan de uiteinden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

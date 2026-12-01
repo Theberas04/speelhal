@@ -1,0 +1,12 @@
+{
+  "id": "2048-op-6x6",
+  "naam": "2048 op 6×6",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Zes bij zes: veel meer manoeuvreren.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

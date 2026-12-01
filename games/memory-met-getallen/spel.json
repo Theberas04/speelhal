@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-getallen",
+  "naam": "Memory met getallen",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Cijfers en stippen bij elkaar zoeken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "boggle-4x4",
+  "naam": "Boggle 4×4",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Zestien letters: vind zo veel woorden als je kunt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

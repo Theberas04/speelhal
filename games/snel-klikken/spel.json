@@ -1,0 +1,9 @@
+{
+  "id": "snel-klikken",
+  "naam": "Snel klikken",
+  "soort": "arcade",
+  "icoon": "🖱️",
+  "uitleg": "Zoveel klikken in tien seconden.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

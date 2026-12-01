@@ -1,0 +1,12 @@
+{
+  "id": "hockey-mikken",
+  "naam": "Hockey mikken",
+  "soort": "arcade",
+  "icoon": "🏒",
+  "uitleg": "Schiet in de hoek.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

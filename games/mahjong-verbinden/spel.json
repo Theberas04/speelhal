@@ -1,0 +1,11 @@
+{
+  "id": "mahjong-verbinden",
+  "naam": "Mahjong verbinden",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Verbind gelijke steentjes met een pad van hoogstens twee bochten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

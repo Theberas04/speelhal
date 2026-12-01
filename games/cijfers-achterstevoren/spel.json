@@ -1,0 +1,11 @@
+{
+  "id": "cijfers-achterstevoren",
+  "naam": "Cijfers achterstevoren",
+  "soort": "denken",
+  "icoon": "🔁",
+  "uitleg": "Zeg de reeks omgekeerd na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

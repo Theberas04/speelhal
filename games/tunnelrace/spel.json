@@ -1,0 +1,9 @@
+{
+  "id": "tunnelrace",
+  "naam": "Tunnelrace",
+  "soort": "arcade",
+  "icoon": "🚇",
+  "uitleg": "Door een draaiende tunnel.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "tijd"
+}

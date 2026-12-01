@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 381,
+  "id": "delen-met-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Delen met rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel blijft er over?"
+ },
+ {
+  "nummer": 382,
+  "id": "machten",
+  "groep": "Getal en rekenen",
+  "naam": "Machten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met kwadraten en derde machten."
+ },
+ {
+  "nummer": 383,
+  "id": "wortels",
+  "groep": "Getal en rekenen",
+  "naam": "Wortels",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vind de wortel."
+ },
+ {
+  "nummer": 384,
+  "id": "percentage-van-een-getal",
+  "groep": "Getal en rekenen",
+  "naam": "Percentage van een getal",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Snel rekenen met procenten."
+ },
+ {
+  "nummer": 385,
+  "id": "kortingen-uitrekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kortingen uitrekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat kost het na 30 procent korting?"
+ },
+ {
+  "nummer": 386,
+  "id": "gemiddelden",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Bereken het gemiddelde."
+ },
+ {
+  "nummer": 387,
+  "id": "schatten",
+  "groep": "Getal en rekenen",
+  "naam": "Schatten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel is het ongeveer?"
+ },
+ {
+  "nummer": 388,
+  "id": "2048-op-6x6",
+  "groep": "Getal en rekenen",
+  "naam": "2048 op 6×6",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zes bij zes: veel meer manoeuvreren."
+ },
+ {
+  "nummer": 389,
+  "id": "2048-met-blokkers",
+  "groep": "Getal en rekenen",
+  "naam": "2048 met blokkers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Er verschijnen blokken die niet meegaan."
+ },
+ {
+  "nummer": 390,
+  "id": "threes",
+  "groep": "Getal en rekenen",
+  "naam": "Threes",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "1 en 2 maken 3"
+ },
+ {
+  "nummer": 391,
+  "id": "zwaartekracht-2048",
+  "groep": "Getal en rekenen",
+  "naam": "Zwaartekracht 2048",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Blokken vallen naar beneden."
+ },
+ {
+  "nummer": 392,
+  "id": "getallenmolen",
+  "groep": "Getal en rekenen",
+  "naam": "Getallenmolen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek het getal dat aan alle eisen voldoet."
+ },
+ {
+  "nummer": 393,
+  "id": "24-spel",
+  "groep": "Getal en rekenen",
+  "naam": "24-spel",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Maak 24 met vier getallen."
+ },
+ {
+  "nummer": 394,
+  "id": "bewerkingen-kiezen",
+  "groep": "Getal en rekenen",
+  "naam": "Bewerkingen kiezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vul de ontbrekende bewerking in."
+ },
+ {
+  "nummer": 395,
+  "id": "getallenreeksen",
+  "groep": "Getal en rekenen",
+  "naam": "Getallenreeksen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat komt er hierna?"
+ },
+ {
+  "nummer": 396,
+  "id": "priemgetallen-zoeken",
+  "groep": "Getal en rekenen",
+  "naam": "Priemgetallen zoeken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Klik alle priemgetallen aan."
+ },
+ {
+  "nummer": 397,
+  "id": "delers-zoeken",
+  "groep": "Getal en rekenen",
+  "naam": "Delers zoeken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Welke getallen delen precies?"
+ },
+ {
+  "nummer": 398,
+  "id": "grootste-gemene-deler",
+  "groep": "Getal en rekenen",
+  "naam": "Grootste gemene deler",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vind de GGD."
+ },
+ {
+  "nummer": 399,
+  "id": "kleinste-gemene-veelvoud",
+  "groep": "Getal en rekenen",
+  "naam": "Kleinste gemene veelvoud",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vind de KGV."
+ },
+ {
+  "nummer": 400,
+  "id": "faculteiten",
+  "groep": "Getal en rekenen",
+  "naam": "Faculteiten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met uitroeptekens."
+ },
+ {
+  "nummer": 401,
+  "id": "fibonacci",
+  "groep": "Getal en rekenen",
+  "naam": "Fibonacci",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Volg de beroemde reeks."
+ },
+ {
+  "nummer": 402,
+  "id": "getallen-ontbinden",
+  "groep": "Getal en rekenen",
+  "naam": "Getallen ontbinden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf als product van priemgetallen."
+ },
+ {
+  "nummer": 403,
+  "id": "negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenen onder nul."
+ },
+ {
+  "nummer": 404,
+  "id": "kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Optellen en vermenigvuldigen met komma's."
+ },
+ {
+  "nummer": 405,
+  "id": "afronden",
+  "groep": "Getal en rekenen",
+  "naam": "Afronden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Op decimalen"
+ },
+ {
+  "nummer": 406,
+  "id": "romeinse-cijfers",
+  "groep": "Getal en rekenen",
+  "naam": "Romeinse cijfers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van MCMXC tot 1990."
+ },
+ {
+  "nummer": 407,
+  "id": "rekenen-met-tijd",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe laat is het over 2 uur en 45 minuten?"
+ },
+ {
+  "nummer": 408,
+  "id": "rekenen-met-geld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Teruggeven en wisselen."
+ },
+ {
+  "nummer": 409,
+  "id": "gemiddelde-van-een-reeks",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van een reeks",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Met uitschieters erbij."
+ },
+ {
+  "nummer": 410,
+  "id": "mediaan",
+  "groep": "Getal en rekenen",
+  "naam": "Mediaan",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Het middelste getal."
+ },
+ {
+  "nummer": 411,
+  "id": "modus",
+  "groep": "Getal en rekenen",
+  "naam": "Modus",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Welk getal komt het vaakst voor?"
+ },
+ {
+  "nummer": 412,
+  "id": "spreiding",
+  "groep": "Getal en rekenen",
+  "naam": "Spreiding",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe ver uit elkaar liggen de getallen?"
+ },
+ {
+  "nummer": 413,
+  "id": "kans-met-dobbelstenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kans met dobbelstenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe groot is de kans?"
+ },
+ {
+  "nummer": 414,
+  "id": "kans-met-kaarten",
+  "groep": "Getal en rekenen",
+  "naam": "Kans met kaarten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met een dek van 52."
+ },
+ {
+  "nummer": 415,
+  "id": "kans-met-knikkers",
+  "groep": "Getal en rekenen",
+  "naam": "Kans met knikkers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Trekken zonder terugleggen."
+ }
+]

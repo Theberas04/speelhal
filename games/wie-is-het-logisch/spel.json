@@ -1,0 +1,11 @@
+{
+  "id": "wie-is-het-logisch",
+  "naam": "Wie is het? (logisch)",
+  "soort": "denken",
+  "icoon": "🕵️",
+  "uitleg": "Stel de juiste vragen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

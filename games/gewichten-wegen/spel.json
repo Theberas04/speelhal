@@ -1,0 +1,11 @@
+{
+  "id": "gewichten-wegen",
+  "naam": "Gewichten wegen",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Vind de zwaarste met zo min mogelijk wegingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

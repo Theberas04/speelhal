@@ -1,0 +1,12 @@
+{
+  "id": "vermenigvuldigen-met-grote-getallen",
+  "naam": "Vermenigvuldigen met grote getallen",
+  "soort": "getal",
+  "icoon": "✖",
+  "uitleg": "Tweecijferig keer tweecijferig.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

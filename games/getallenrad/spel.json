@@ -1,0 +1,11 @@
+{
+  "id": "getallenrad",
+  "naam": "Getallenrad",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Draai de ringen tot de sommen kloppen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

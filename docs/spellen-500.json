@@ -1,0 +1,4502 @@
+[
+ {
+  "nummer": 451,
+  "id": "sudoku-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijf bij vijf met blokken van 2 en 3."
+ },
+ {
+  "nummer": 452,
+  "id": "sudoku-7x7",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 7×7",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zeven bij zeven, blokken van 3 en 4."
+ },
+ {
+  "nummer": 453,
+  "id": "sudoku-met-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "A tot en met I in plaats van cijfers."
+ },
+ {
+  "nummer": 454,
+  "id": "sudoku-voor-kinderen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku voor kinderen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Met plaatjes in plaats van cijfers."
+ },
+ {
+  "nummer": 455,
+  "id": "sudoku-met-kleuren",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met kleuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleurvlakken die je moet vullen."
+ },
+ {
+  "nummer": 456,
+  "id": "sudoku-in-het-donker",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku in het donker",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zwarte achtergrond, rustig voor de ogen."
+ },
+ {
+  "nummer": 457,
+  "id": "sudoku-met-tips",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met tips",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Het spel wijst de volgende logische stap aan."
+ },
+ {
+  "nummer": 458,
+  "id": "sudoku-samen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku samen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee spelers om de beurt op één bord."
+ },
+ {
+  "nummer": 459,
+  "id": "sudoku-estafette",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-estafette",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke ronde een andere moeilijkheid."
+ },
+ {
+  "nummer": 460,
+  "id": "sudoku-expert",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-expert",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen met de zwaarste technieken op te lossen."
+ },
+ {
+  "nummer": 461,
+  "id": "killer-sudoku-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleine killer voor beginners."
+ },
+ {
+  "nummer": 462,
+  "id": "killer-sudoku-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Grote killer met lange sommen."
+ },
+ {
+  "nummer": 463,
+  "id": "thermo-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Thermo sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Warmtemeters die oplopen."
+ },
+ {
+  "nummer": 464,
+  "id": "renban-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Renban sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Opeenvolgende reeksen in één vakje."
+ },
+ {
+  "nummer": 465,
+  "id": "arrow-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Arrow sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Pijlen met een som."
+ },
+ {
+  "nummer": 466,
+  "id": "little-killer",
+  "groep": "Puzzel en logica",
+  "naam": "Little Killer",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De som staat buiten het bord."
+ },
+ {
+  "nummer": 467,
+  "id": "sudoku-met-oneven-vakken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met oneven vakken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen oneven cijfers in de grijze vakken."
+ },
+ {
+  "nummer": 468,
+  "id": "sudoku-met-even-vakken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met even vakken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen even cijfers in de grijze vakken."
+ },
+ {
+  "nummer": 469,
+  "id": "sudoku-torens",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-torens",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zichtlijnen van buitenaf."
+ },
+ {
+  "nummer": 470,
+  "id": "nonogram-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Prettig tussendoortje."
+ },
+ {
+  "nummer": 471,
+  "id": "nonogram-25x25",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 25×25",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot werk voor een lange avond."
+ },
+ {
+  "nummer": 472,
+  "id": "nonogram-met-twee-kleuren",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram met twee kleuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Beperkt palet, extra regels."
+ },
+ {
+  "nummer": 473,
+  "id": "nonogram-dieren",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram-dieren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle plaatjes zijn dieren."
+ },
+ {
+  "nummer": 474,
+  "id": "nonogram-gebouwen",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram-gebouwen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Van molen tot flatgebouw."
+ },
+ {
+  "nummer": 475,
+  "id": "kakuro-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein sommenkruiswoord."
+ },
+ {
+  "nummer": 476,
+  "id": "kakuro-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot en pittig."
+ },
+ {
+  "nummer": 477,
+  "id": "nurikabe-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Nurikabe groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twintig bij twintig eilanden."
+ },
+ {
+  "nummer": 478,
+  "id": "heyawake-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Heyawake groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel kamers, veel regels."
+ },
+ {
+  "nummer": 479,
+  "id": "kuromasu-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Kuromasu groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange zichtlijnen."
+ },
+ {
+  "nummer": 480,
+  "id": "shikaku-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Shikaku groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot bord, veel rechthoeken."
+ },
+ {
+  "nummer": 481,
+  "id": "fillomino-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Fillomino groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Grote gebieden van gelijke grootte."
+ },
+ {
+  "nummer": 482,
+  "id": "yajilin-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Yajilin groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange lus met veel pijlen."
+ },
+ {
+  "nummer": 483,
+  "id": "shakashaka-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Shakashaka groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel driehoeken vouwen."
+ },
+ {
+  "nummer": 484,
+  "id": "arukone-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Arukone groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel getallen verbinden."
+ },
+ {
+  "nummer": 485,
+  "id": "hashi-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Hashi groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Bruggen bouwen op een groot bord."
+ },
+ {
+  "nummer": 486,
+  "id": "tapa",
+  "groep": "Puzzel en logica",
+  "naam": "Tapa",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zwarte vakjes met aanwijzingen."
+ },
+ {
+  "nummer": 487,
+  "id": "kropki",
+  "groep": "Puzzel en logica",
+  "naam": "Kropki",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Stippen tussen de vakjes."
+ },
+ {
+  "nummer": 488,
+  "id": "kropki-met-breuken",
+  "groep": "Puzzel en logica",
+  "naam": "Kropki met breuken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Ook delingen en vermenigvuldigingen."
+ },
+ {
+  "nummer": 489,
+  "id": "zebra-puzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Zebra-puzzel groot",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zes personen, zes huizen."
+ },
+ {
+  "nummer": 490,
+  "id": "logiquiz-met-huizen",
+  "groep": "Puzzel en logica",
+  "naam": "Logiquiz met huizen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie woont waar?"
+ },
+ {
+  "nummer": 491,
+  "id": "logiquiz-met-beroepen",
+  "groep": "Puzzel en logica",
+  "naam": "Logiquiz met beroepen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie doet wat?"
+ },
+ {
+  "nummer": 492,
+  "id": "waarheidsraadsel",
+  "groep": "Puzzel en logica",
+  "naam": "Waarheidsraadsel",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Eén liegt, één spreekt de waarheid."
+ },
+ {
+  "nummer": 493,
+  "id": "ridder-en-schurk",
+  "groep": "Puzzel en logica",
+  "naam": "Ridder en schurk",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie liegt er altijd?"
+ },
+ {
+  "nummer": 494,
+  "id": "oversteekpuzzel-met-drie-stellen",
+  "groep": "Puzzel en logica",
+  "naam": "Oversteekpuzzel met drie stellen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Drie stellen over de rivier."
+ },
+ {
+  "nummer": 495,
+  "id": "water-en-emmer",
+  "groep": "Puzzel en logica",
+  "naam": "Water en emmer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Meet precies vier liter af."
+ },
+ {
+  "nummer": 496,
+  "id": "luciferspuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Luciferspuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Verplaats twee lucifers."
+ },
+ {
+  "nummer": 497,
+  "id": "tangram-met-voorbeelden",
+  "groep": "Puzzel en logica",
+  "naam": "Tangram met voorbeelden",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Honderd figuren om na te leggen."
+ },
+ {
+  "nummer": 498,
+  "id": "pentomino-6x10",
+  "groep": "Puzzel en logica",
+  "naam": "Pentomino 6×10",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De klassieke rechthoek."
+ },
+ {
+  "nummer": 499,
+  "id": "sokoban-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Sokoban groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Meer kisten, meer hoeken."
+ },
+ {
+  "nummer": 500,
+  "id": "rush-hour-moeilijk",
+  "groep": "Puzzel en logica",
+  "naam": "Rush Hour moeilijk",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Veel blokken, weinig ruimte."
+ },
+ {
+  "nummer": 501,
+  "id": "buizenpuzzel-met-afsluiters",
+  "groep": "Puzzel en logica",
+  "naam": "Buizenpuzzel met afsluiters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kranen die open en dicht moeten."
+ },
+ {
+  "nummer": 502,
+  "id": "vloeistofpuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Vloeistofpuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Meer kleuren, minder ruimte."
+ },
+ {
+  "nummer": 503,
+  "id": "blokkenpuzzel-met-gewichten",
+  "groep": "Puzzel en logica",
+  "naam": "Blokkenpuzzel met gewichten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Elk blok heeft een gewicht."
+ },
+ {
+  "nummer": 504,
+  "id": "puzzel-met-spiegels",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met spiegels",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Laat het licht alle doelen raken."
+ },
+ {
+  "nummer": 505,
+  "id": "domino-puzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Domino-puzzel",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alle sommen moeten kloppen."
+ },
+ {
+  "nummer": 506,
+  "id": "torens-van-hanoi-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Torens van Hanoi groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeven schijven."
+ },
+ {
+  "nummer": 507,
+  "id": "doolhof-met-sleutels-en-deuren",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels en deuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Eerst zoeken, dan pas verder."
+ },
+ {
+  "nummer": 508,
+  "id": "doolhof-van-de-dag",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof van de dag",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag een nieuw doolhof."
+ },
+ {
+  "nummer": 509,
+  "id": "doolhof-in-het-donker",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof in het donker",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Je ziet alleen wat dichtbij is."
+ },
+ {
+  "nummer": 510,
+  "id": "schuifpuzzel-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zes bij zes: flink schuiven."
+ },
+ {
+  "nummer": 511,
+  "id": "schuifpuzzel-met-tekens",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel met tekens",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Cijfers en letters door elkaar."
+ },
+ {
+  "nummer": 512,
+  "id": "kubuspuzzel-4x4",
+  "groep": "Puzzel en logica",
+  "naam": "Kubuspuzzel 4×4",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De wraak van de kubus."
+ },
+ {
+  "nummer": 513,
+  "id": "kubuspuzzel-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Kubuspuzzel 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor de doorgewinterde draaier."
+ },
+ {
+  "nummer": 514,
+  "id": "kubus-met-patroon",
+  "groep": "Puzzel en logica",
+  "naam": "Kubus met patroon",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Geen kleur per kant, maar een tekening."
+ },
+ {
+  "nummer": 515,
+  "id": "schaakpuzzel-mat-in-3",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: mat in 3",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie zetten vooruit denken."
+ },
+ {
+  "nummer": 516,
+  "id": "schaakpuzzel-het-offer",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: het offer",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind het offer dat wint."
+ },
+ {
+  "nummer": 517,
+  "id": "schaakpuzzel-torenmat",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: torenmat",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat met toren en koning."
+ },
+ {
+  "nummer": 518,
+  "id": "schaakpuzzel-loperparen",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: loperparen",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee lopers tegen een koning."
+ },
+ {
+  "nummer": 519,
+  "id": "schaakpuzzel-pionpromotie",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: pionpromotie",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Haal de dame."
+ },
+ {
+  "nummer": 520,
+  "id": "schaakpuzzel-de-vork",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de vork",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Val twee stukken tegelijk aan."
+ },
+ {
+  "nummer": 521,
+  "id": "schaakpuzzel-de-penning",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de penning",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zet een stuk vast."
+ },
+ {
+  "nummer": 522,
+  "id": "schaakpuzzel-de-ontdekking",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de ontdekking",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Val aan door weg te gaan."
+ },
+ {
+  "nummer": 523,
+  "id": "schaakpuzzel-dame-eindspel",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: dame-eindspel",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat in het eindspel."
+ },
+ {
+  "nummer": 524,
+  "id": "schaakpuzzel-verdedigen",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: verdedigen",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind de enige redding."
+ },
+ {
+  "nummer": 525,
+  "id": "woordzoeker-20x20",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker 20×20",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot rooster, veel woorden."
+ },
+ {
+  "nummer": 526,
+  "id": "woordzoeker-met-diagonalen",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker met diagonalen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles staat schuin."
+ },
+ {
+  "nummer": 527,
+  "id": "woordzoeker-achterstevoren",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker achterstevoren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woorden staan omgekeerd."
+ },
+ {
+  "nummer": 528,
+  "id": "woordzoeker-met-twee-thema-s",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker met twee thema's",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee onderwerpen door elkaar."
+ },
+ {
+  "nummer": 529,
+  "id": "woordzoeker-tegen-de-klok",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker tegen de klok",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles binnen drie minuten."
+ },
+ {
+  "nummer": 530,
+  "id": "kruiswoord-15x15",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord 15×15",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een flink kruiswoord."
+ },
+ {
+  "nummer": 531,
+  "id": "kruiswoord-met-thema",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord met thema",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles uit één onderwerp."
+ },
+ {
+  "nummer": 532,
+  "id": "kruiswoord-met-hints",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Hulp bij de lastige woorden."
+ },
+ {
+  "nummer": 533,
+  "id": "zweedse-puzzel-met-plaatjes",
+  "groep": "Puzzel en logica",
+  "naam": "Zweedse puzzel met plaatjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Met afbeeldingen als aanwijzing."
+ },
+ {
+  "nummer": 534,
+  "id": "filippine-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Filippine groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel letters zelf te vinden."
+ },
+ {
+  "nummer": 535,
+  "id": "cryptogram-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Cryptogram groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange zinnen met cijfers."
+ },
+ {
+  "nummer": 536,
+  "id": "cryptogram-met-hints",
+  "groep": "Puzzel en logica",
+  "naam": "Cryptogram met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Letters die je cadeau krijgt."
+ },
+ {
+  "nummer": 537,
+  "id": "puzzelreeks-van-tien",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzelreeks van tien",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien kleine puzzels na elkaar."
+ },
+ {
+  "nummer": 538,
+  "id": "puzzel-van-de-week",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel van de week",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke week één grote puzzel."
+ },
+ {
+  "nummer": 539,
+  "id": "getallenkruiswoord-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Getallenkruiswoord groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange getallen, veel kruisjes."
+ },
+ {
+  "nummer": 540,
+  "id": "pijlenpuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Pijlenpuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel pijlen, één oplossing."
+ },
+ {
+  "nummer": 541,
+  "id": "magisch-vierkant-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Magisch vierkant 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Som 65 in elke richting."
+ },
+ {
+  "nummer": 542,
+  "id": "zevensprong-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Zevensprong groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Groter bord, meer stappen."
+ },
+ {
+  "nummer": 543,
+  "id": "vormenpuzzel-in-de-ruimte",
+  "groep": "Puzzel en logica",
+  "naam": "Vormenpuzzel in de ruimte",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Bouw het blok passend."
+ },
+ {
+  "nummer": 544,
+  "id": "puzzel-met-water-en-vuur",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met water en vuur",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Ontwijk wat pijn doet."
+ },
+ {
+  "nummer": 545,
+  "id": "rekenen-met-lucifers",
+  "groep": "Puzzel en logica",
+  "naam": "Rekenen met lucifers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Maak de som kloppend."
+ },
+ {
+  "nummer": 546,
+  "id": "puzzel-met-gewichten-en-schalen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met gewichten en schalen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind het gewicht van elk blok."
+ },
+ {
+  "nummer": 547,
+  "id": "puzzel-met-de-oneerlijke-handelaar",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de oneerlijke handelaar",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie bedriegt er?"
+ },
+ {
+  "nummer": 548,
+  "id": "puzzel-met-de-lift",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de lift",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie stapt waar in en uit?"
+ },
+ {
+  "nummer": 549,
+  "id": "puzzel-met-de-kaarsen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de kaarsen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe lang branden ze?"
+ },
+ {
+  "nummer": 550,
+  "id": "puzzel-met-de-veerboot",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de veerboot",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe vaak moet hij heen en weer?"
+ },
+ {
+  "nummer": 551,
+  "id": "puzzel-met-de-klok",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de klok",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wanneer staan de wijzers gelijk?"
+ },
+ {
+  "nummer": 552,
+  "id": "puzzel-met-de-trap",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de trap",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoeveel treden telt de trap?"
+ },
+ {
+  "nummer": 553,
+  "id": "puzzel-met-het-touw",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met het touw",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe lang is het touw?"
+ },
+ {
+  "nummer": 554,
+  "id": "puzzel-met-de-schaduw",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de schaduw",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe laat is het?"
+ },
+ {
+  "nummer": 555,
+  "id": "sudoku-trein",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-trein",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke wagon een eigen vakje."
+ },
+ {
+  "nummer": 556,
+  "id": "nonogram-met-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De oplossing spelt een woord."
+ },
+ {
+  "nummer": 557,
+  "id": "kakuro-met-breuken",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro met breuken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Ook delen en vermenigvuldigen."
+ },
+ {
+  "nummer": 558,
+  "id": "doolhof-met-twee-lagen",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met twee lagen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De ene laag beïnvloedt de andere."
+ },
+ {
+  "nummer": 559,
+  "id": "puzzel-met-tandwielen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met tandwielen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Laat ze de juiste kant op draaien."
+ },
+ {
+  "nummer": 560,
+  "id": "puzzel-met-zwaartekracht",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met zwaartekracht",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles valt naar beneden."
+ },
+ {
+  "nummer": 561,
+  "id": "patience-klondike-met-een-kaart",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Klondike met één kaart",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "De makkelijkste variant."
+ },
+ {
+  "nummer": 562,
+  "id": "patience-klondike-groot",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Klondike groot",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Met twee jokers."
+ },
+ {
+  "nummer": 563,
+  "id": "patience-russisch",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Russisch",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Snel en lastig."
+ },
+ {
+  "nummer": 564,
+  "id": "patience-duizendpoot",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Duizendpoot",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles op volgorde zien te krijgen."
+ },
+ {
+  "nummer": 565,
+  "id": "patience-napoleon",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Napoleon",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor de liefhebber."
+ },
+ {
+  "nummer": 566,
+  "id": "patience-oorlogspatience",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Oorlogspatience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee dekken, veel stapels."
+ },
+ {
+  "nummer": 567,
+  "id": "patience-spinnenweb",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Spinnenweb",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Willekeurige beginstand."
+ },
+ {
+  "nummer": 568,
+  "id": "patience-fortuin",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Fortuin",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Geluk en geduld."
+ },
+ {
+  "nummer": 569,
+  "id": "patience-piramide-met-twee-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Piramide met twee kaarten",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Tel door tot dertien."
+ },
+ {
+  "nummer": 570,
+  "id": "patience-oplopend",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Oplopend",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Van zeven naar aas."
+ },
+ {
+  "nummer": 571,
+  "id": "patience-canfield-met-hulpstapel",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Canfield met hulpstapel",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Een extra stapel helpt."
+ },
+ {
+  "nummer": 572,
+  "id": "patience-beecher",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Beecher",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee dekken, eigen tempo."
+ },
+ {
+  "nummer": 573,
+  "id": "patience-bristol",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Bristol",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles open, veel schuiven."
+ },
+ {
+  "nummer": 574,
+  "id": "patience-king-albert",
+  "groep": "Kaart en bord",
+  "naam": "Patience: King Albert",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Negentien stapels en één doel."
+ },
+ {
+  "nummer": 575,
+  "id": "patience-aces-up",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Aces Up",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Ruim op met de azen."
+ },
+ {
+  "nummer": 576,
+  "id": "hartenjagen-met-drie-spelers",
+  "groep": "Kaart en bord",
+  "naam": "Hartenjagen met drie spelers",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Met zijn drieën."
+ },
+ {
+  "nummer": 577,
+  "id": "schoppenjagen",
+  "groep": "Kaart en bord",
+  "naam": "Schoppenjagen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "De lastigste kaarten."
+ },
+ {
+  "nummer": 578,
+  "id": "ruitenjagen",
+  "groep": "Kaart en bord",
+  "naam": "Ruitenjagen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Vermijd de ruiten."
+ },
+ {
+  "nummer": 579,
+  "id": "boerenbridge-met-bieden",
+  "groep": "Kaart en bord",
+  "naam": "Boerenbridge met bieden",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bied precies wat je haalt."
+ },
+ {
+  "nummer": 580,
+  "id": "klaverjassen-met-troefkeuze",
+  "groep": "Kaart en bord",
+  "naam": "Klaverjassen met troefkeuze",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kies je troefkleur."
+ },
+ {
+  "nummer": 581,
+  "id": "jokeren-met-straatjes",
+  "groep": "Kaart en bord",
+  "naam": "Jokeren met straatjes",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Reeksen van vijf."
+ },
+ {
+  "nummer": 582,
+  "id": "pesten-met-stapels",
+  "groep": "Kaart en bord",
+  "naam": "Pesten met stapels",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee spelers tegelijk."
+ },
+ {
+  "nummer": 583,
+  "id": "zevenen",
+  "groep": "Kaart en bord",
+  "naam": "Zevenen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Alles met zevens."
+ },
+ {
+  "nummer": 584,
+  "id": "honderdzevenen",
+  "groep": "Kaart en bord",
+  "naam": "Honderdzevenen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Tel tot 107."
+ },
+ {
+  "nummer": 585,
+  "id": "kwartet-met-thema",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet met thema",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Dieren, landen of beroepen."
+ },
+ {
+  "nummer": 586,
+  "id": "memory-met-speelkaarten",
+  "groep": "Kaart en bord",
+  "naam": "Memory met speelkaarten",
+  "soort": "kaart",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud waar de kaarten liggen."
+ },
+ {
+  "nummer": 587,
+  "id": "oorlog-met-jokers",
+  "groep": "Kaart en bord",
+  "naam": "Oorlog met jokers",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Jokers winnen alles."
+ },
+ {
+  "nummer": 588,
+  "id": "hoger-lager-met-inzet",
+  "groep": "Kaart en bord",
+  "naam": "Hoger-lager met inzet",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Waag je erop of niet?"
+ },
+ {
+  "nummer": 589,
+  "id": "blackjack-met-splitsen",
+  "groep": "Kaart en bord",
+  "naam": "Blackjack met splitsen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Splits je kaarten."
+ },
+ {
+  "nummer": 590,
+  "id": "blackjack-met-verdubbelen",
+  "groep": "Kaart en bord",
+  "naam": "Blackjack met verdubbelen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Verdubbel je inzet."
+ },
+ {
+  "nummer": 591,
+  "id": "poker-met-zeven-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Poker met zeven kaarten",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de beste vijf."
+ },
+ {
+  "nummer": 592,
+  "id": "rummy",
+  "groep": "Kaart en bord",
+  "naam": "Rummy",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Leg rijtjes en setjes."
+ },
+ {
+  "nummer": 593,
+  "id": "canasta-lite",
+  "groep": "Kaart en bord",
+  "naam": "Canasta-lite",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Zeven kaarten op een rij."
+ },
+ {
+  "nummer": 594,
+  "id": "rikken",
+  "groep": "Kaart en bord",
+  "naam": "Rikken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee tegen twee, met troef."
+ },
+ {
+  "nummer": 595,
+  "id": "domino-met-blokkeren",
+  "groep": "Kaart en bord",
+  "naam": "Domino met blokkeren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Aanleggen én tegenhouden."
+ },
+ {
+  "nummer": 596,
+  "id": "mahjong-met-seizoenen",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong met seizoenen",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Extra steentjes die je kunt wegspelen."
+ },
+ {
+  "nummer": 597,
+  "id": "mahjong-tegen-de-klok",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong tegen de klok",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles binnen vijf minuten."
+ },
+ {
+  "nummer": 598,
+  "id": "tegels-verbinden-met-bochten",
+  "groep": "Kaart en bord",
+  "naam": "Tegels verbinden met bochten",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Maximaal twee bochten."
+ },
+ {
+  "nummer": 599,
+  "id": "yahtzee-met-bonus",
+  "groep": "Kaart en bord",
+  "naam": "Yahtzee met bonus",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Streef naar 63 punten."
+ },
+ {
+  "nummer": 600,
+  "id": "dobbelpoker-met-drie-worpen",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelpoker met drie worpen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Drie worpen per beurt."
+ },
+ {
+  "nummer": 601,
+  "id": "farkle-met-risico",
+  "groep": "Kaart en bord",
+  "naam": "Farkle met risico",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Stop op tijd."
+ },
+ {
+  "nummer": 602,
+  "id": "sjoelbak",
+  "groep": "Kaart en bord",
+  "naam": "Sjoelbak",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif de stenen in de vakken."
+ },
+ {
+  "nummer": 603,
+  "id": "mikado",
+  "groep": "Kaart en bord",
+  "naam": "Mikado",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Trek een stokje zonder te bewegen."
+ },
+ {
+  "nummer": 604,
+  "id": "kaartenhuis-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenhuis bouwen",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe hoog kom je?"
+ },
+ {
+  "nummer": 605,
+  "id": "schaak-met-hulpstukken",
+  "groep": "Kaart en bord",
+  "naam": "Schaak met hulpstukken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Extra stukken erbij."
+ },
+ {
+  "nummer": 606,
+  "id": "pionnenrace-op-het-schaakbord",
+  "groep": "Kaart en bord",
+  "naam": "Pionnenrace op het schaakbord",
+  "soort": "bord",
+  "scoreSoort": "tijd",
+  "uitleg": "Wie het eerst de overkant haalt."
+ },
+ {
+  "nummer": 607,
+  "id": "dammen-met-koningen",
+  "groep": "Kaart en bord",
+  "naam": "Dammen met koningen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verplicht slaan, dubbel slaan."
+ },
+ {
+  "nummer": 608,
+  "id": "dammen-met-blokkades",
+  "groep": "Kaart en bord",
+  "naam": "Dammen met blokkades",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Ga staan waar de ander moet slaan."
+ },
+ {
+  "nummer": 609,
+  "id": "reversi-met-tijdklok",
+  "groep": "Kaart en bord",
+  "naam": "Reversi met tijdklok",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Denk niet te lang na."
+ },
+ {
+  "nummer": 610,
+  "id": "vier-op-een-rij-met-blokkade",
+  "groep": "Kaart en bord",
+  "naam": "Vier op een rij met blokkade",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Er staat een steen in de weg."
+ },
+ {
+  "nummer": 611,
+  "id": "vijf-op-een-rij-met-drie-spelers",
+  "groep": "Kaart en bord",
+  "naam": "Vijf op een rij met drie spelers",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Met zijn drieën op één bord."
+ },
+ {
+  "nummer": 612,
+  "id": "boter-kaas-en-eieren-5x5",
+  "groep": "Kaart en bord",
+  "naam": "Boter-kaas-en-eieren 5×5",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vijf op een rij op een groot bord."
+ },
+ {
+  "nummer": 613,
+  "id": "molenspel-met-vliegen",
+  "groep": "Kaart en bord",
+  "naam": "Molenspel met vliegen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Schijven die mogen springen."
+ },
+ {
+  "nummer": 614,
+  "id": "halma-met-springen",
+  "groep": "Kaart en bord",
+  "naam": "Halma met springen",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Spring over alles heen."
+ },
+ {
+  "nummer": 615,
+  "id": "chinese-dammen-groot",
+  "groep": "Kaart en bord",
+  "naam": "Chinese dammen groot",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeshoekig bord, ver springen."
+ },
+ {
+  "nummer": 616,
+  "id": "backgammon-met-verdubbelaar",
+  "groep": "Kaart en bord",
+  "naam": "Backgammon met verdubbelaar",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zet de inzet op het spel."
+ },
+ {
+  "nummer": 617,
+  "id": "hex-11x11",
+  "groep": "Kaart en bord",
+  "naam": "Hex 11×11",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Het klassieke verbindingsspel."
+ },
+ {
+  "nummer": 618,
+  "id": "twixt-met-bruggen",
+  "groep": "Kaart en bord",
+  "naam": "Twixt met bruggen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bouw over de gaten heen."
+ },
+ {
+  "nummer": 619,
+  "id": "quoridor-met-muren",
+  "groep": "Kaart en bord",
+  "naam": "Quoridor met muren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Tien muren om te verdedigen."
+ },
+ {
+  "nummer": 620,
+  "id": "blokus-met-alle-stukken",
+  "groep": "Kaart en bord",
+  "naam": "Blokus met alle stukken",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Zo groot mogelijk leggen."
+ },
+ {
+  "nummer": 621,
+  "id": "amazone-met-muren",
+  "groep": "Kaart en bord",
+  "naam": "Amazone met muren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Elke zet blokkeert een vakje."
+ },
+ {
+  "nummer": 622,
+  "id": "carcassonne-met-kloosters",
+  "groep": "Kaart en bord",
+  "naam": "Carcassonne met kloosters",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Tegels leggen en tellen."
+ },
+ {
+  "nummer": 623,
+  "id": "stratego",
+  "groep": "Kaart en bord",
+  "naam": "Stratego",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verover de vlag."
+ },
+ {
+  "nummer": 624,
+  "id": "cluedo-met-drie-verdachten",
+  "groep": "Kaart en bord",
+  "naam": "Cluedo met drie verdachten",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kortere potjes."
+ },
+ {
+  "nummer": 625,
+  "id": "monopoly-met-straten",
+  "groep": "Kaart en bord",
+  "naam": "Monopoly met straten",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Handelen met de bank."
+ },
+ {
+  "nummer": 626,
+  "id": "levensweg",
+  "groep": "Kaart en bord",
+  "naam": "Levensweg",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Wie eindigt het beste?"
+ },
+ {
+  "nummer": 627,
+  "id": "triviant-lite",
+  "groep": "Kaart en bord",
+  "naam": "Triviant-lite",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Vragen uit zes vakken."
+ },
+ {
+  "nummer": 628,
+  "id": "pim-pam-pet",
+  "groep": "Kaart en bord",
+  "naam": "Pim-pam-pet",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Snel woorden bedenken."
+ },
+ {
+  "nummer": 629,
+  "id": "zeeslag-met-radar",
+  "groep": "Kaart en bord",
+  "naam": "Zeeslag met radar",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Je ziet maar één plek per keer."
+ },
+ {
+  "nummer": 630,
+  "id": "zeeslag-met-mijnen",
+  "groep": "Kaart en bord",
+  "naam": "Zeeslag met mijnen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vakken waar je niet mag schieten."
+ },
+ {
+  "nummer": 631,
+  "id": "ganzenbord-met-tegenslagen",
+  "groep": "Kaart en bord",
+  "naam": "Ganzenbord met tegenslagen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Terug naar af."
+ },
+ {
+  "nummer": 632,
+  "id": "mens-erger-je-niet-met-drie",
+  "groep": "Kaart en bord",
+  "naam": "Mens erger je niet met drie",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie computers."
+ },
+ {
+  "nummer": 633,
+  "id": "tafelvoetbal",
+  "groep": "Kaart en bord",
+  "naam": "Tafelvoetbal",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Draaien en schieten."
+ },
+ {
+  "nummer": 634,
+  "id": "airhockey",
+  "groep": "Kaart en bord",
+  "naam": "Airhockey",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel reageren."
+ },
+ {
+  "nummer": 635,
+  "id": "wordle-voor-beginners",
+  "groep": "Woord en taal",
+  "naam": "Wordle voor beginners",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Met een letter cadeau."
+ },
+ {
+  "nummer": 636,
+  "id": "wordle-met-moeilijke-woorden",
+  "groep": "Woord en taal",
+  "naam": "Wordle met moeilijke woorden",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeldzame woorden."
+ },
+ {
+  "nummer": 637,
+  "id": "wordle-met-zes-letters",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zes letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Langer woord, even wennen."
+ },
+ {
+  "nummer": 638,
+  "id": "wordle-met-zeven-letters",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zeven letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Voor de echte liefhebber."
+ },
+ {
+  "nummer": 639,
+  "id": "lingo-met-zeven-letters",
+  "groep": "Woord en taal",
+  "naam": "Lingo met zeven letters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Extra lang."
+ },
+ {
+  "nummer": 640,
+  "id": "lingo-met-hints",
+  "groep": "Woord en taal",
+  "naam": "Lingo met hints",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Letters bijkopen."
+ },
+ {
+  "nummer": 641,
+  "id": "lingo-in-twee-teams",
+  "groep": "Woord en taal",
+  "naam": "Lingo in twee teams",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Om de beurt raden."
+ },
+ {
+  "nummer": 642,
+  "id": "boggle-6x6",
+  "groep": "Woord en taal",
+  "naam": "Boggle 6×6",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zesendertig letters."
+ },
+ {
+  "nummer": 643,
+  "id": "boggle-met-thema",
+  "groep": "Woord en taal",
+  "naam": "Boggle met thema",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alle woorden uit één hoek."
+ },
+ {
+  "nummer": 644,
+  "id": "boggle-met-zelfstandige-naamwoorden",
+  "groep": "Woord en taal",
+  "naam": "Boggle met zelfstandige naamwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen dingen."
+ },
+ {
+  "nummer": 645,
+  "id": "woordzoeker-met-tien-woorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met tien woorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein en fijn."
+ },
+ {
+  "nummer": 646,
+  "id": "woordzoeker-met-kleuren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met kleuren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleuren erbij zoeken."
+ },
+ {
+  "nummer": 647,
+  "id": "woordzoeker-met-namen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met namen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Jongens- en meisjesnamen."
+ },
+ {
+  "nummer": 648,
+  "id": "woordzoeker-met-werkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met werkwoorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Allemaal werkwoorden."
+ },
+ {
+  "nummer": 649,
+  "id": "woordzoeker-met-spreekwoorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met spreekwoorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Losse woorden uit gezegdes."
+ },
+ {
+  "nummer": 650,
+  "id": "woordzoeker-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien dieren verstoppen."
+ },
+ {
+  "nummer": 651,
+  "id": "woordzoeker-eten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: eten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van andijvie tot zuurkool."
+ },
+ {
+  "nummer": 652,
+  "id": "woordzoeker-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Wereldwijd zoeken."
+ },
+ {
+  "nummer": 653,
+  "id": "woordzoeker-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien beroepen."
+ },
+ {
+  "nummer": 654,
+  "id": "woordzoeker-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Instrumenten en muziekwoorden."
+ },
+ {
+  "nummer": 655,
+  "id": "woordzoeker-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat je doet."
+ },
+ {
+  "nummer": 656,
+  "id": "woordzoeker-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van sok tot jas."
+ },
+ {
+  "nummer": 657,
+  "id": "woordzoeker-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van fiets tot vliegtuig."
+ },
+ {
+  "nummer": 658,
+  "id": "woordzoeker-fruit",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: fruit",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat zoet is."
+ },
+ {
+  "nummer": 659,
+  "id": "woordzoeker-groenten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: groenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat groen is."
+ },
+ {
+  "nummer": 660,
+  "id": "woordzoeker-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat vliegt."
+ },
+ {
+  "nummer": 661,
+  "id": "woordzoeker-bloemen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: bloemen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat bloeit."
+ },
+ {
+  "nummer": 662,
+  "id": "woordzoeker-gereedschap",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: gereedschap",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles uit de schuur."
+ },
+ {
+  "nummer": 663,
+  "id": "woordzoeker-provincies",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: provincies",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle twaalf."
+ },
+ {
+  "nummer": 664,
+  "id": "woordzoeker-hoofdsteden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: hoofdsteden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van Brussel tot Warschau."
+ },
+ {
+  "nummer": 665,
+  "id": "woordzoeker-waternamen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: waternamen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Rivieren en meren."
+ },
+ {
+  "nummer": 666,
+  "id": "woordzoeker-molens",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: molens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle soorten molens."
+ },
+ {
+  "nummer": 667,
+  "id": "woordzoeker-dorpen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: dorpen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van Bathmen tot Zutphen."
+ },
+ {
+  "nummer": 668,
+  "id": "taalquiz-welk-woord-is-goed-gespeld",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: welk woord is goed gespeld?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Twee woorden, één is goed."
+ },
+ {
+  "nummer": 669,
+  "id": "taalquiz-meervoud-of-enkelvoud",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: meervoud of enkelvoud",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste vorm."
+ },
+ {
+  "nummer": 670,
+  "id": "taalquiz-verkleinwoord",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: verkleinwoord",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak het klein."
+ },
+ {
+  "nummer": 671,
+  "id": "taalquiz-werkwoord-vervoegen",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: werkwoord vervoegen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Ik, jij, wij."
+ },
+ {
+  "nummer": 672,
+  "id": "taalquiz-sterke-werkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: sterke werkwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Loop, liep, gelopen."
+ },
+ {
+  "nummer": 673,
+  "id": "taalquiz-hulpwerkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: hulpwerkwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hebben, zijn, worden."
+ },
+ {
+  "nummer": 674,
+  "id": "taalquiz-voorzetsels",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: voorzetsels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "In, op, achter, naast."
+ },
+ {
+  "nummer": 675,
+  "id": "taalquiz-voegwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: voegwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "En, maar, want, omdat."
+ },
+ {
+  "nummer": 676,
+  "id": "taalquiz-bijvoeglijke-naamwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: bijvoeglijke naamwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe is het?"
+ },
+ {
+  "nummer": 677,
+  "id": "taalquiz-trappen-van-vergelijking",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: trappen van vergelijking",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Goed, beter, best."
+ },
+ {
+  "nummer": 678,
+  "id": "taalquiz-getallen-in-woorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: getallen in woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het getal uit."
+ },
+ {
+  "nummer": 679,
+  "id": "taalquiz-afkortingen",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: afkortingen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent bijv.?"
+ },
+ {
+  "nummer": 680,
+  "id": "taalquiz-tussenletters",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: tussenletters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hondenbelasting of hondbelasting?"
+ },
+ {
+  "nummer": 681,
+  "id": "taalquiz-koppelteken",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: koppelteken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wanneer een streepje?"
+ },
+ {
+  "nummer": 682,
+  "id": "taalquiz-aan-elkaar-of-los",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: aan elkaar of los",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Groene thee of groenetee?"
+ },
+ {
+  "nummer": 683,
+  "id": "taalquiz-hoofdletters",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: hoofdletters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat schrijf je groot?"
+ },
+ {
+  "nummer": 684,
+  "id": "taalquiz-leestekens",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: leestekens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Waar horen de komma's?"
+ },
+ {
+  "nummer": 685,
+  "id": "taalquiz-synoniemen-van-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: synoniemen van gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Blij, verdrietig, boos."
+ },
+ {
+  "nummer": 686,
+  "id": "taalquiz-woorden-met-ie-of-ei",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met ie of ei",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "De bekende valkuil."
+ },
+ {
+  "nummer": 687,
+  "id": "taalquiz-woorden-met-au-of-ou",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met au of ou",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Lauw of flauw?"
+ },
+ {
+  "nummer": 688,
+  "id": "taalquiz-woorden-met-ij-of-ei",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met ij of ei",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Rijm of rijm?"
+ },
+ {
+  "nummer": 689,
+  "id": "taalquiz-woorden-met-g-of-ch",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met g of ch",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Ligt of licht?"
+ },
+ {
+  "nummer": 690,
+  "id": "taalquiz-samenstellingen-met-streepje",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: samenstellingen met streepje",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Niet-bestaand of niet bestaand?"
+ },
+ {
+  "nummer": 691,
+  "id": "synoniemen",
+  "groep": "Woord en taal",
+  "naam": "Synoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het juiste synoniem."
+ },
+ {
+  "nummer": 692,
+  "id": "antoniemen",
+  "groep": "Woord en taal",
+  "naam": "Antoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het tegenovergestelde."
+ },
+ {
+  "nummer": 693,
+  "id": "spreekwoorden-maak-af",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: maak af",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Het bekende vervolg."
+ },
+ {
+  "nummer": 694,
+  "id": "spreekwoorden-welk-dier",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: welk dier?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Vul het dier in."
+ },
+ {
+  "nummer": 695,
+  "id": "spreekwoorden-wat-betekent-het",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: wat betekent het?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste uitleg."
+ },
+ {
+  "nummer": 696,
+  "id": "uitdrukkingen-letterlijk-of-figuurlijk",
+  "groep": "Woord en taal",
+  "naam": "Uitdrukkingen: letterlijk of figuurlijk",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Denk aan de betekenis."
+ },
+ {
+  "nummer": 697,
+  "id": "gezegdes-rijmend-afmaken",
+  "groep": "Woord en taal",
+  "naam": "Gezegdes: rijmend afmaken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Rijm helpt."
+ },
+ {
+  "nummer": 698,
+  "id": "beroepen-uit-een-zin-raden",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: uit een zin raden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat doet deze persoon?"
+ },
+ {
+  "nummer": 699,
+  "id": "beroepen-welk-gereedschap",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: welk gereedschap?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bij welk beroep hoort het?"
+ },
+ {
+  "nummer": 700,
+  "id": "beroepen-vroeger-en-nu",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: vroeger en nu",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Oude beroepen."
+ },
+ {
+  "nummer": 701,
+  "id": "dieren-mannetje-vrouwtje-jong",
+  "groep": "Woord en taal",
+  "naam": "Dieren: mannetje, vrouwtje, jong",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe heten ze?"
+ },
+ {
+  "nummer": 702,
+  "id": "dieren-geluiden",
+  "groep": "Woord en taal",
+  "naam": "Dieren: geluiden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe klinkt het dier?"
+ },
+ {
+  "nummer": 703,
+  "id": "dieren-groepen",
+  "groep": "Woord en taal",
+  "naam": "Dieren: groepen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Een kudde, een zwerm."
+ },
+ {
+  "nummer": 704,
+  "id": "kleuren-schakeringen",
+  "groep": "Woord en taal",
+  "naam": "Kleuren: schakeringen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Welke kleur is dit precies?"
+ },
+ {
+  "nummer": 705,
+  "id": "weer-wolken-en-wind",
+  "groep": "Woord en taal",
+  "naam": "Weer: wolken en wind",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe heet het?"
+ },
+ {
+  "nummer": 706,
+  "id": "keuken-kookwoorden",
+  "groep": "Woord en taal",
+  "naam": "Keuken: kookwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bakken, braden, stomen."
+ },
+ {
+  "nummer": 707,
+  "id": "verkeer-bordentaal",
+  "groep": "Woord en taal",
+  "naam": "Verkeer: bordentaal",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent dit bord?"
+ },
+ {
+  "nummer": 708,
+  "id": "wonen-huiswoorden",
+  "groep": "Woord en taal",
+  "naam": "Wonen: huiswoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Van zolder tot kelder."
+ },
+ {
+  "nummer": 709,
+  "id": "feestdagen-woorden",
+  "groep": "Woord en taal",
+  "naam": "Feestdagen: woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bij welke dag hoort het?"
+ },
+ {
+  "nummer": 710,
+  "id": "rijmwoorden-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel rijm vind je?"
+ },
+ {
+  "nummer": 711,
+  "id": "lettergrepen-tellen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen tellen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel lettergrepen?"
+ },
+ {
+  "nummer": 712,
+  "id": "klinkers-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Klinkers zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen de klinkers."
+ },
+ {
+  "nummer": 713,
+  "id": "medeklinkers-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Medeklinkers zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen de medeklinkers."
+ },
+ {
+  "nummer": 714,
+  "id": "dubbele-letters",
+  "groep": "Woord en taal",
+  "naam": "Dubbele letters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de woorden met dubbele letters."
+ },
+ {
+  "nummer": 715,
+  "id": "woordpiramide",
+  "groep": "Woord en taal",
+  "naam": "Woordpiramide",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elk woord één letter langer."
+ },
+ {
+  "nummer": 716,
+  "id": "woordtrap",
+  "groep": "Woord en taal",
+  "naam": "Woordtrap",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Van onder naar boven."
+ },
+ {
+  "nummer": 717,
+  "id": "zin-in-stukjes",
+  "groep": "Woord en taal",
+  "naam": "Zin in stukjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet de zin weer in elkaar."
+ },
+ {
+  "nummer": 718,
+  "id": "letterwoord-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Letterwoord zoeken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek het langste woord in het rooster."
+ },
+ {
+  "nummer": 719,
+  "id": "snake-met-snelheidskeuze",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met snelheidskeuze",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Kies je eigen tempo."
+ },
+ {
+  "nummer": 720,
+  "id": "snake-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Snake in het donker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Je ziet alleen een stukje."
+ },
+ {
+  "nummer": 721,
+  "id": "snake-met-portalen",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met portalen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Door de rand er weer in."
+ },
+ {
+  "nummer": 722,
+  "id": "snake-met-gouden-appels",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met gouden appels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Soms een bonus."
+ },
+ {
+  "nummer": 723,
+  "id": "snake-met-gif",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met gif",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Niet alles is goed."
+ },
+ {
+  "nummer": 724,
+  "id": "snake-met-twee-spelers",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Op één toetsenbord."
+ },
+ {
+  "nummer": 725,
+  "id": "tetris-met-twee-spelers",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Wie het langst overleeft."
+ },
+ {
+  "nummer": 726,
+  "id": "tetris-met-gaten",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met gaten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Extra gaten in de stapel."
+ },
+ {
+  "nummer": 727,
+  "id": "tetris-met-bommen",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met bommen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blokken die je kunt opblazen."
+ },
+ {
+  "nummer": 728,
+  "id": "tetris-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris in het donker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen het onderste stuk is zichtbaar."
+ },
+ {
+  "nummer": 729,
+  "id": "tetris-tegen-de-klok",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris tegen de klok",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee minuten, zoveel rijen als je kunt."
+ },
+ {
+  "nummer": 730,
+  "id": "tetris-sprint",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris sprint",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Veertig rijen zo snel mogelijk."
+ },
+ {
+  "nummer": 731,
+  "id": "breakout-met-twee-ballen",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met twee ballen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Twee keer zo druk."
+ },
+ {
+  "nummer": 732,
+  "id": "breakout-met-onverwoestbare-blokken",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met onverwoestbare blokken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Die moet je ontwijken."
+ },
+ {
+  "nummer": 733,
+  "id": "breakout-met-een-baas",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met een baas",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elke tien levels een baas."
+ },
+ {
+  "nummer": 734,
+  "id": "arkanoid-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Arkanoid met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verbreden, splitsen, lasers."
+ },
+ {
+  "nummer": 735,
+  "id": "space-invaders-met-schilden",
+  "groep": "Arcade en reflex",
+  "naam": "Space Invaders met schilden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Je kunt je verschuilen."
+ },
+ {
+  "nummer": 736,
+  "id": "space-invaders-van-twee-kanten",
+  "groep": "Arcade en reflex",
+  "naam": "Space Invaders van twee kanten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ook van onderen."
+ },
+ {
+  "nummer": 737,
+  "id": "asteroids-met-splitstenen",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroids met splitstenen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Grote stenen splitsen."
+ },
+ {
+  "nummer": 738,
+  "id": "asteroids-met-wormgat",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroids met wormgat",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoef naar de andere kant."
+ },
+ {
+  "nummer": 739,
+  "id": "mijnenveld-in-de-ruimte",
+  "groep": "Arcade en reflex",
+  "naam": "Mijnenveld in de ruimte",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg voorzichtig."
+ },
+ {
+  "nummer": 740,
+  "id": "pac-man-met-gangen",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met gangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Doolhof met doodlopende stukken."
+ },
+ {
+  "nummer": 741,
+  "id": "pac-man-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Meer dan alleen de puntjes."
+ },
+ {
+  "nummer": 742,
+  "id": "pac-man-met-spookhuis",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met spookhuis",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Waar de spoken geboren worden."
+ },
+ {
+  "nummer": 743,
+  "id": "frogger-met-verkeer",
+  "groep": "Arcade en reflex",
+  "naam": "Frogger met verkeer",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Drukke weg, drukke rivier."
+ },
+ {
+  "nummer": 744,
+  "id": "frogger-met-stapelen",
+  "groep": "Arcade en reflex",
+  "naam": "Frogger met stapelen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Op de ruggen van andere kikkers."
+ },
+ {
+  "nummer": 745,
+  "id": "centipede",
+  "groep": "Arcade en reflex",
+  "naam": "Centipede",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duizendpoot in een paddenstoelenveld."
+ },
+ {
+  "nummer": 746,
+  "id": "galaga-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Galaga-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ruimtewezens die duiken."
+ },
+ {
+  "nummer": 747,
+  "id": "q-bert-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Q*bert-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring de blokjes naar één kleur."
+ },
+ {
+  "nummer": 748,
+  "id": "digger",
+  "groep": "Arcade en reflex",
+  "naam": "Digger",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Graven en stenen verplaatsen."
+ },
+ {
+  "nummer": 749,
+  "id": "bomberman-lite",
+  "groep": "Arcade en reflex",
+  "naam": "Bomberman-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Bommen leggen en muren opblazen."
+ },
+ {
+  "nummer": 750,
+  "id": "boulder-dash",
+  "groep": "Arcade en reflex",
+  "naam": "Boulder Dash",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stenen rollen en diamanten rapen."
+ },
+ {
+  "nummer": 751,
+  "id": "lode-runner",
+  "groep": "Arcade en reflex",
+  "naam": "Lode Runner",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gaten graven om achtervolgers te vangen."
+ },
+ {
+  "nummer": 752,
+  "id": "joust",
+  "groep": "Arcade en reflex",
+  "naam": "Joust",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vliegen op een struisvogel."
+ },
+ {
+  "nummer": 753,
+  "id": "pingpong-met-vier-plankjes",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met vier plankjes",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Van alle kanten."
+ },
+ {
+  "nummer": 754,
+  "id": "pingpong-met-versnelling",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met versnelling",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Elke slag sneller."
+ },
+ {
+  "nummer": 755,
+  "id": "pingpong-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Langere plank, snellere bal."
+ },
+ {
+  "nummer": 756,
+  "id": "pingpong-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong in het donker",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Alleen de bal licht op."
+ },
+ {
+  "nummer": 757,
+  "id": "pingpong-met-twee-ballen",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met twee ballen",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Dubbel zo hectisch."
+ },
+ {
+  "nummer": 758,
+  "id": "runner-met-schuiven",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met schuiven",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Springen en glijden."
+ },
+ {
+  "nummer": 759,
+  "id": "runner-met-raketaandrijving",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met raketaandrijving",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Even omhoog vliegen."
+ },
+ {
+  "nummer": 760,
+  "id": "runner-met-obstakels-van-boven",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met obstakels van boven",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ook opletten wat er valt."
+ },
+ {
+  "nummer": 761,
+  "id": "runner-in-de-stad",
+  "groep": "Arcade en reflex",
+  "naam": "Runner in de stad",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Over daken en door steegjes."
+ },
+ {
+  "nummer": 762,
+  "id": "ruimteschietspel-met-levels",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met levels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds meer vijanden."
+ },
+ {
+  "nummer": 763,
+  "id": "ruimteschietspel-met-upgrades",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met upgrades",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Beter geschut per level."
+ },
+ {
+  "nummer": 764,
+  "id": "ruimteschietspel-met-baasgevecht",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met baasgevecht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elk level eindigt met een baas."
+ },
+ {
+  "nummer": 765,
+  "id": "vechtspel-met-blokkades",
+  "groep": "Arcade en reflex",
+  "naam": "Vechtspel met blokkades",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verdedigen en aanvallen."
+ },
+ {
+  "nummer": 766,
+  "id": "vechtspel-met-combo-s",
+  "groep": "Arcade en reflex",
+  "naam": "Vechtspel met combo's",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Snel achter elkaar slaan."
+ },
+ {
+  "nummer": 767,
+  "id": "toernooi-met-acht-tegenstanders",
+  "groep": "Arcade en reflex",
+  "naam": "Toernooi met acht tegenstanders",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Knock-out tot de finale."
+ },
+ {
+  "nummer": 768,
+  "id": "basketbal-met-zwaartekracht",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal met zwaartekracht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik met de boog."
+ },
+ {
+  "nummer": 769,
+  "id": "basketbal-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "De wind duwt mee."
+ },
+ {
+  "nummer": 770,
+  "id": "voetbal-met-keeper",
+  "groep": "Arcade en reflex",
+  "naam": "Voetbal met keeper",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mik langs de keeper."
+ },
+ {
+  "nummer": 771,
+  "id": "voetbal-met-vrije-trap",
+  "groep": "Arcade en reflex",
+  "naam": "Voetbal met vrije trap",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Over de muur heen."
+ },
+ {
+  "nummer": 772,
+  "id": "tennis-met-timing",
+  "groep": "Arcade en reflex",
+  "naam": "Tennis met timing",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raak de bal op het juiste moment."
+ },
+ {
+  "nummer": 773,
+  "id": "tafeltennis",
+  "groep": "Arcade en reflex",
+  "naam": "Tafeltennis",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel en klein."
+ },
+ {
+  "nummer": 774,
+  "id": "squash",
+  "groep": "Arcade en reflex",
+  "naam": "Squash",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "De muur als tegenstander."
+ },
+ {
+  "nummer": 775,
+  "id": "biljart",
+  "groep": "Arcade en reflex",
+  "naam": "Biljart",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stoot de ballen in de gaten."
+ },
+ {
+  "nummer": 776,
+  "id": "darten",
+  "groep": "Arcade en reflex",
+  "naam": "Darten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik op de roos."
+ },
+ {
+  "nummer": 777,
+  "id": "boogschieten-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Boogschieten met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met de wind."
+ },
+ {
+  "nummer": 778,
+  "id": "kleiduiven-schieten",
+  "groep": "Arcade en reflex",
+  "naam": "Kleiduiven schieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik vooruit."
+ },
+ {
+  "nummer": 779,
+  "id": "ballonvaart",
+  "groep": "Arcade en reflex",
+  "naam": "Ballonvaart",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf zweven en ontwijk de vogels."
+ },
+ {
+  "nummer": 780,
+  "id": "zweefvliegen-met-thermiek",
+  "groep": "Arcade en reflex",
+  "naam": "Zweefvliegen met thermiek",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de opwaartse lucht."
+ },
+ {
+  "nummer": 781,
+  "id": "parachutespringen",
+  "groep": "Arcade en reflex",
+  "naam": "Parachutespringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land precies op het doel."
+ },
+ {
+  "nummer": 782,
+  "id": "rodelen",
+  "groep": "Arcade en reflex",
+  "naam": "Rodelen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Snel de baan af."
+ },
+ {
+  "nummer": 783,
+  "id": "skateboarden",
+  "groep": "Arcade en reflex",
+  "naam": "Skateboarden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Trucs maken en niet vallen."
+ },
+ {
+  "nummer": 784,
+  "id": "skien-met-poortjes",
+  "groep": "Arcade en reflex",
+  "naam": "Skien met poortjes",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Neem alle poortjes mee."
+ },
+ {
+  "nummer": 785,
+  "id": "ijshockey-met-keeper",
+  "groep": "Arcade en reflex",
+  "naam": "IJshockey met keeper",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel schieten."
+ },
+ {
+  "nummer": 786,
+  "id": "basketbalvrije-worpen",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbalvrije worpen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tien keer mikken."
+ },
+ {
+  "nummer": 787,
+  "id": "klimmen-met-grepen",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmen met grepen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de beste route."
+ },
+ {
+  "nummer": 788,
+  "id": "touwtrekken",
+  "groep": "Arcade en reflex",
+  "naam": "Touwtrekken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het juiste ritme."
+ },
+ {
+  "nummer": 789,
+  "id": "boksen-met-timing",
+  "groep": "Arcade en reflex",
+  "naam": "Boksen met timing",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Ontwijk en sla terug."
+ },
+ {
+  "nummer": 790,
+  "id": "sumoworstelen",
+  "groep": "Arcade en reflex",
+  "naam": "Sumoworstelen",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Duw de ander uit de ring."
+ },
+ {
+  "nummer": 791,
+  "id": "touwspringen-met-tempo",
+  "groep": "Arcade en reflex",
+  "naam": "Touwspringen met tempo",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe langer, hoe sneller."
+ },
+ {
+  "nummer": 792,
+  "id": "jongleren",
+  "groep": "Arcade en reflex",
+  "naam": "Jongleren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de ballen in de lucht."
+ },
+ {
+  "nummer": 793,
+  "id": "bal-hooghouden",
+  "groep": "Arcade en reflex",
+  "naam": "Bal hooghouden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo vaak mogelijk de bal raken."
+ },
+ {
+  "nummer": 794,
+  "id": "frisbee-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Frisbee gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat hem precies landen."
+ },
+ {
+  "nummer": 795,
+  "id": "knikkeren",
+  "groep": "Arcade en reflex",
+  "naam": "Knikkeren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik de knikkers uit het vak."
+ },
+ {
+  "nummer": 796,
+  "id": "vliegtuigje-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegtuigje gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zover mogelijk."
+ },
+ {
+  "nummer": 797,
+  "id": "zeepkistenrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zeepkistenrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Bergaf, bochtjes nemen."
+ },
+ {
+  "nummer": 798,
+  "id": "zeilrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zeilrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Gebruik de wind."
+ },
+ {
+  "nummer": 799,
+  "id": "roeiwedstrijd",
+  "groep": "Arcade en reflex",
+  "naam": "Roeiwedstrijd",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Houd het ritme vast."
+ },
+ {
+  "nummer": 800,
+  "id": "doolhofrace",
+  "groep": "Arcade en reflex",
+  "naam": "Doolhofrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitgang het snelst."
+ },
+ {
+  "nummer": 801,
+  "id": "achtervolging-met-politie",
+  "groep": "Arcade en reflex",
+  "naam": "Achtervolging met politie",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf uit de buurt."
+ },
+ {
+  "nummer": 802,
+  "id": "parkeerpuzzel",
+  "groep": "Arcade en reflex",
+  "naam": "Parkeerpuzzel",
+  "soort": "arcade",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de auto's eruit."
+ },
+ {
+  "nummer": 803,
+  "id": "vrachtwagen-lossen",
+  "groep": "Arcade en reflex",
+  "naam": "Vrachtwagen lossen",
+  "soort": "arcade",
+  "scoreSoort": "zetten",
+  "uitleg": "Ruim de kratten op."
+ },
+ {
+  "nummer": 804,
+  "id": "stapelrace",
+  "groep": "Arcade en reflex",
+  "naam": "Stapelrace",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo hoog mogelijk in korte tijd."
+ },
+ {
+  "nummer": 805,
+  "id": "torens-bouwen-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Torens bouwen met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd rekening met de wind."
+ },
+ {
+  "nummer": 806,
+  "id": "katapult-met-mikken",
+  "groep": "Arcade en reflex",
+  "naam": "Katapult met mikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Slingeren precies goed."
+ },
+ {
+  "nummer": 807,
+  "id": "kanon-met-kruit",
+  "groep": "Arcade en reflex",
+  "naam": "Kanon met kruit",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laad niet te veel."
+ },
+ {
+  "nummer": 808,
+  "id": "raketlancering",
+  "groep": "Arcade en reflex",
+  "naam": "Raketlancering",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stijg op zonder te ontploffen."
+ },
+ {
+  "nummer": 809,
+  "id": "maanlanding",
+  "groep": "Arcade en reflex",
+  "naam": "Maanlanding",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land zachtjes."
+ },
+ {
+  "nummer": 810,
+  "id": "astronaut-in-het-ruimtestation",
+  "groep": "Arcade en reflex",
+  "naam": "Astronaut in het ruimtestation",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Repareer alles op tijd."
+ },
+ {
+  "nummer": 811,
+  "id": "robot-programmeren",
+  "groep": "Arcade en reflex",
+  "naam": "Robot programmeren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zet de commando's in de juiste volgorde."
+ },
+ {
+  "nummer": 812,
+  "id": "lego-auto-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Lego-auto bouwen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Kies de juiste onderdelen."
+ },
+ {
+  "nummer": 813,
+  "id": "trampoline-met-salto-s",
+  "groep": "Arcade en reflex",
+  "naam": "Trampoline met salto's",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Draai rondjes in de lucht."
+ },
+ {
+  "nummer": 814,
+  "id": "bmx-parcours",
+  "groep": "Arcade en reflex",
+  "naam": "BMX-parcours",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Neem alle heuvels."
+ },
+ {
+  "nummer": 815,
+  "id": "klimmuur",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmuur",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Bovenaan zien te komen."
+ },
+ {
+  "nummer": 816,
+  "id": "springkussen",
+  "groep": "Arcade en reflex",
+  "naam": "Springkussen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo hoog mogelijk."
+ },
+ {
+  "nummer": 817,
+  "id": "glijbaanrace",
+  "groep": "Arcade en reflex",
+  "naam": "Glijbaanrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Wie het eerst beneden is."
+ },
+ {
+  "nummer": 818,
+  "id": "waterglijbaan",
+  "groep": "Arcade en reflex",
+  "naam": "Waterglijbaan",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf in de baan."
+ },
+ {
+  "nummer": 819,
+  "id": "zwemmen-met-hindernissen",
+  "groep": "Arcade en reflex",
+  "naam": "Zwemmen met hindernissen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Tussen de boeien door."
+ },
+ {
+  "nummer": 820,
+  "id": "duiken-naar-de-bodem",
+  "groep": "Arcade en reflex",
+  "naam": "Duiken naar de bodem",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe diep kom je?"
+ },
+ {
+  "nummer": 821,
+  "id": "vissen-met-geduld",
+  "groep": "Arcade en reflex",
+  "naam": "Vissen met geduld",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Wacht op de juiste ruk."
+ },
+ {
+  "nummer": 822,
+  "id": "verstoppertje-zoeken",
+  "groep": "Arcade en reflex",
+  "naam": "Verstoppertje zoeken",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind iedereen."
+ },
+ {
+  "nummer": 823,
+  "id": "tikkertje-met-obstakels",
+  "groep": "Arcade en reflex",
+  "naam": "Tikkertje met obstakels",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf uit handen."
+ },
+ {
+  "nummer": 824,
+  "id": "vlaggenroof",
+  "groep": "Arcade en reflex",
+  "naam": "Vlaggenroof",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Pak de vlag en kom terug."
+ },
+ {
+  "nummer": 825,
+  "id": "estafette-met-vier-lopers",
+  "groep": "Arcade en reflex",
+  "naam": "Estafette met vier lopers",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Geef het stokje op tijd door."
+ },
+ {
+  "nummer": 826,
+  "id": "hordelopen",
+  "groep": "Arcade en reflex",
+  "naam": "Hordelopen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Spring over alles heen."
+ },
+ {
+  "nummer": 827,
+  "id": "verspringen",
+  "groep": "Arcade en reflex",
+  "naam": "Verspringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Neem een goede afzet."
+ },
+ {
+  "nummer": 828,
+  "id": "hoogspringen",
+  "groep": "Arcade en reflex",
+  "naam": "Hoogspringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds hoger."
+ },
+ {
+  "nummer": 829,
+  "id": "speerwerpen",
+  "groep": "Arcade en reflex",
+  "naam": "Speerwerpen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik en zwaai."
+ },
+ {
+  "nummer": 830,
+  "id": "marathon",
+  "groep": "Arcade en reflex",
+  "naam": "Marathon",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Houd het tempo vol."
+ },
+ {
+  "nummer": 831,
+  "id": "ballenkanon",
+  "groep": "Arcade en reflex",
+  "naam": "Ballenkanon",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet zoveel mogelijk ballen op tijd."
+ },
+ {
+  "nummer": 832,
+  "id": "luchtballonnenrace",
+  "groep": "Arcade en reflex",
+  "naam": "Luchtballonnenrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Zweef naar de finish."
+ },
+ {
+  "nummer": 833,
+  "id": "duikbootrace",
+  "groep": "Arcade en reflex",
+  "naam": "Duikbootrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Onder water, tussen de rotsen."
+ },
+ {
+  "nummer": 834,
+  "id": "bliksemontwijker",
+  "groep": "Arcade en reflex",
+  "naam": "Bliksemontwijker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Wijk uit voor de bliksem."
+ },
+ {
+  "nummer": 835,
+  "id": "tafel-van-1",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 1",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Begin bij het begin."
+ },
+ {
+  "nummer": 836,
+  "id": "tafel-van-2",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 2",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Alles in tweetallen."
+ },
+ {
+  "nummer": 837,
+  "id": "tafel-van-3",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 3",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Drie keer zo veel."
+ },
+ {
+  "nummer": 838,
+  "id": "tafel-van-4",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 4",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vier keer zo veel."
+ },
+ {
+  "nummer": 839,
+  "id": "tafel-van-5",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 5",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Eindigt op 0 of 5."
+ },
+ {
+  "nummer": 840,
+  "id": "tafel-van-6",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 6",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zes keer zo veel."
+ },
+ {
+  "nummer": 841,
+  "id": "tafel-van-7",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 7",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "De lastigste tafel."
+ },
+ {
+  "nummer": 842,
+  "id": "tafel-van-8",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 8",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Acht keer zo veel."
+ },
+ {
+  "nummer": 843,
+  "id": "tafel-van-9",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 9",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Truc met de vingers."
+ },
+ {
+  "nummer": 844,
+  "id": "tafel-van-10",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Even makkelijk."
+ },
+ {
+  "nummer": 845,
+  "id": "tafel-van-11",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 11",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Verrassend simpel."
+ },
+ {
+  "nummer": 846,
+  "id": "tafel-van-12",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 12",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Twaalf is bijzonder."
+ },
+ {
+  "nummer": 847,
+  "id": "tafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles door elkaar, onder tijdsdruk."
+ },
+ {
+  "nummer": 848,
+  "id": "tafels-van-twee-kanten",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels van twee kanten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Ook 56 gedeeld door 7."
+ },
+ {
+  "nummer": 849,
+  "id": "optellen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Optellen tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kleine sommen, veel herhaling."
+ },
+ {
+  "nummer": 850,
+  "id": "optellen-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Optellen tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Iets meer werk."
+ },
+ {
+  "nummer": 851,
+  "id": "aftrekken-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Aftrekken tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Terugtellen."
+ },
+ {
+  "nummer": 852,
+  "id": "aftrekken-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Aftrekken tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Ook lenen."
+ },
+ {
+  "nummer": 853,
+  "id": "vermenigvuldigen-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Vermenigvuldigen tot 20",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Getallen boven de tien."
+ },
+ {
+  "nummer": 854,
+  "id": "delen-zonder-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Delen zonder rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Precies uitkomen."
+ },
+ {
+  "nummer": 855,
+  "id": "delen-met-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Delen met rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel blijft er over?"
+ },
+ {
+  "nummer": 856,
+  "id": "rekenen-met-breuken",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Optellen en vereenvoudigen."
+ },
+ {
+  "nummer": 857,
+  "id": "breuken-naar-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Breuken naar kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van een kwart naar 0,25."
+ },
+ {
+  "nummer": 858,
+  "id": "procenten-in-het-hoofd",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten in het hoofd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien, twintig, vijfentwintig procent."
+ },
+ {
+  "nummer": 859,
+  "id": "procenten-met-korting",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten met korting",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betaal je echt?"
+ },
+ {
+  "nummer": 860,
+  "id": "procenten-met-btw",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten met btw",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken terug."
+ },
+ {
+  "nummer": 861,
+  "id": "verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Deel in de juiste verhouding."
+ },
+ {
+  "nummer": 862,
+  "id": "schaalrekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Schaalrekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van kaart naar werkelijkheid."
+ },
+ {
+  "nummer": 863,
+  "id": "omrekenen-lengte",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen lengte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van millimeter tot kilometer."
+ },
+ {
+  "nummer": 864,
+  "id": "omrekenen-gewicht",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen gewicht",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van gram tot ton."
+ },
+ {
+  "nummer": 865,
+  "id": "omrekenen-inhoud",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen inhoud",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van milliliter tot liter."
+ },
+ {
+  "nummer": 866,
+  "id": "omrekenen-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van vierkante centimeter tot hectare."
+ },
+ {
+  "nummer": 867,
+  "id": "omrekenen-tijd",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen tijd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Seconden, minuten, uren."
+ },
+ {
+  "nummer": 868,
+  "id": "omrekenen-snelheid",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen snelheid",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kilometer per uur."
+ },
+ {
+  "nummer": 869,
+  "id": "rekenen-met-geld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Betalen en teruggeven."
+ },
+ {
+  "nummer": 870,
+  "id": "rekenen-met-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met wisselgeld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat krijg je terug?"
+ },
+ {
+  "nummer": 871,
+  "id": "rekenen-met-recepten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met recepten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Voor zes personen in plaats van twee."
+ },
+ {
+  "nummer": 872,
+  "id": "gemiddelde-van-twee-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van twee getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Het midden vinden."
+ },
+ {
+  "nummer": 873,
+  "id": "gemiddelde-van-een-reeks",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van een reeks",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Met veel getallen."
+ },
+ {
+  "nummer": 874,
+  "id": "gewogen-gemiddelde",
+  "groep": "Getal en rekenen",
+  "naam": "Gewogen gemiddelde",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Met weging."
+ },
+ {
+  "nummer": 875,
+  "id": "mediaan-en-modus",
+  "groep": "Getal en rekenen",
+  "naam": "Mediaan en modus",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "De middelste en de meest voorkomende."
+ },
+ {
+  "nummer": 876,
+  "id": "kansen-met-een-munt",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met een munt",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kop of munt."
+ },
+ {
+  "nummer": 877,
+  "id": "kansen-met-dobbelstenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met dobbelstenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zes kanten."
+ },
+ {
+  "nummer": 878,
+  "id": "kansen-met-kaarten",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met kaarten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenen met 52 kaarten."
+ },
+ {
+  "nummer": 879,
+  "id": "kansen-met-knikkers",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met knikkers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zonder terugleggen."
+ },
+ {
+  "nummer": 880,
+  "id": "grafieken-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Grafieken lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat zie je in de grafiek?"
+ },
+ {
+  "nummer": 881,
+  "id": "tabellen-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Tabellen lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de juiste waarde."
+ },
+ {
+  "nummer": 882,
+  "id": "getallen-op-volgorde-zetten",
+  "groep": "Getal en rekenen",
+  "naam": "Getallen op volgorde zetten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein naar groot, snel."
+ },
+ {
+  "nummer": 883,
+  "id": "afronden-op-tientallen",
+  "groep": "Getal en rekenen",
+  "naam": "Afronden op tientallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Het dichtstbijzijnde tiental."
+ },
+ {
+  "nummer": 884,
+  "id": "afronden-op-decimalen",
+  "groep": "Getal en rekenen",
+  "naam": "Afronden op decimalen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Twee cijfers achter de komma."
+ },
+ {
+  "nummer": 885,
+  "id": "schatten-van-aantallen",
+  "groep": "Getal en rekenen",
+  "naam": "Schatten van aantallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel ongeveer?"
+ },
+ {
+  "nummer": 886,
+  "id": "priemgetallen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Priemgetallen tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Welke zijn het?"
+ },
+ {
+  "nummer": 887,
+  "id": "delers-vinden",
+  "groep": "Getal en rekenen",
+  "naam": "Delers vinden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Welke getallen passen erin?"
+ },
+ {
+  "nummer": 888,
+  "id": "grootste-gemene-deler",
+  "groep": "Getal en rekenen",
+  "naam": "Grootste gemene deler",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat past in beide?"
+ },
+ {
+  "nummer": 889,
+  "id": "kleinste-gemene-veelvoud",
+  "groep": "Getal en rekenen",
+  "naam": "Kleinste gemene veelvoud",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wanneer lopen ze samen?"
+ },
+ {
+  "nummer": 890,
+  "id": "ontbinden-in-priemfactoren",
+  "groep": "Getal en rekenen",
+  "naam": "Ontbinden in priemfactoren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf als product."
+ },
+ {
+  "nummer": 891,
+  "id": "kwadraten-uit-het-hoofd",
+  "groep": "Getal en rekenen",
+  "naam": "Kwadraten uit het hoofd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tot 25 in ieder geval."
+ },
+ {
+  "nummer": 892,
+  "id": "worteltrekken",
+  "groep": "Getal en rekenen",
+  "naam": "Worteltrekken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van 144 naar 12."
+ },
+ {
+  "nummer": 893,
+  "id": "rekenen-met-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Onder nul."
+ },
+ {
+  "nummer": 894,
+  "id": "romeinse-cijfers-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Romeinse cijfers lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van I tot M."
+ },
+ {
+  "nummer": 895,
+  "id": "binair-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Binair rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen nullen en enen."
+ },
+ {
+  "nummer": 896,
+  "id": "hexadecimaal-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Hexadecimaal rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tot F."
+ },
+ {
+  "nummer": 897,
+  "id": "memory-met-dieren-in-het-water",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met dieren in het water",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Vissen en kikkers."
+ },
+ {
+  "nummer": 898,
+  "id": "memory-met-vogels",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vogels",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat vliegt."
+ },
+ {
+  "nummer": 899,
+  "id": "memory-met-groenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met groenten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat groeit."
+ },
+ {
+  "nummer": 900,
+  "id": "memory-met-fruit",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met fruit",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat zoet is."
+ },
+ {
+  "nummer": 901,
+  "id": "memory-met-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met weer",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zon, wolk, regen."
+ },
+ {
+  "nummer": 902,
+  "id": "memory-met-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met gevoelens",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Blije en boze gezichtjes."
+ },
+ {
+  "nummer": 903,
+  "id": "memory-met-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met muziekinstrumenten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van harp tot trommel."
+ },
+ {
+  "nummer": 904,
+  "id": "memory-met-vervoer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vervoer",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van fiets tot raket."
+ },
+ {
+  "nummer": 905,
+  "id": "memory-met-beroepen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met beroepen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van bakker tot piloot."
+ },
+ {
+  "nummer": 906,
+  "id": "memory-met-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met sprookjes",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie hoort bij welk verhaal?"
+ },
+ {
+  "nummer": 907,
+  "id": "memory-met-voetbalclubs",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met voetbalclubs",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Paren van clubs."
+ },
+ {
+  "nummer": 908,
+  "id": "memory-met-verkeersborden",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met verkeersborden",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Weet je wat ze betekenen?"
+ },
+ {
+  "nummer": 909,
+  "id": "memory-met-cijfers-en-stippen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met cijfers en stippen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Tellen en matchen."
+ },
+ {
+  "nummer": 910,
+  "id": "memory-met-sommen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met sommen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de som bij het antwoord."
+ },
+ {
+  "nummer": 911,
+  "id": "memory-met-tegenstellingen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met tegenstellingen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Groot bij klein."
+ },
+ {
+  "nummer": 912,
+  "id": "memory-met-vertalingen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vertalingen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Nederlands bij Engels."
+ },
+ {
+  "nummer": 913,
+  "id": "geheugen-reeks-van-vijf",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van vijf",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud vijf dingen."
+ },
+ {
+  "nummer": 914,
+  "id": "geheugen-reeks-van-tien",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van tien",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Nu tien."
+ },
+ {
+  "nummer": 915,
+  "id": "geheugen-reeks-van-twintig",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van twintig",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Voor de durvers."
+ },
+ {
+  "nummer": 916,
+  "id": "geheugen-kaartspel-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kaartspel onthouden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud waar de kaarten liggen."
+ },
+ {
+  "nummer": 917,
+  "id": "geheugen-kleurenreeks",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kleurenreeks",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke kleur kwam eerst?"
+ },
+ {
+  "nummer": 918,
+  "id": "geheugen-getallenreeks",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: getallenreeks",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zeg de getallen na."
+ },
+ {
+  "nummer": 919,
+  "id": "geheugen-woorden-in-thema",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: woorden in thema",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de dieren."
+ },
+ {
+  "nummer": 920,
+  "id": "geheugen-kleur-en-vorm-tegelijk",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kleur en vorm tegelijk",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Twee dingen onthouden."
+ },
+ {
+  "nummer": 921,
+  "id": "geheugen-wat-is-erbij-gekomen",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: wat is erbij gekomen?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek het nieuwe voorwerp."
+ },
+ {
+  "nummer": 922,
+  "id": "geheugen-wat-is-er-weg",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: wat is er weg?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat ontbreekt er?"
+ },
+ {
+  "nummer": 923,
+  "id": "geheugen-voorwerpen-in-een-kamer",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: voorwerpen in een kamer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat lag waar?"
+ },
+ {
+  "nummer": 924,
+  "id": "geheugen-boodschappenlijstje",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: boodschappenlijstje",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat moest er gekocht worden?"
+ },
+ {
+  "nummer": 925,
+  "id": "simon-met-vier-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met vier kleuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "De klassieker."
+ },
+ {
+  "nummer": 926,
+  "id": "simon-met-zes-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met zes kleuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Lastiger te onderscheiden."
+ },
+ {
+  "nummer": 927,
+  "id": "simon-met-geluid",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met geluid",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen horen, niet zien."
+ },
+ {
+  "nummer": 928,
+  "id": "simon-met-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met cijfers",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de getallenreeks."
+ },
+ {
+  "nummer": 929,
+  "id": "simon-met-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met vormen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Vierkant, driehoek, cirkel."
+ },
+ {
+  "nummer": 930,
+  "id": "simon-achterstevoren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon achterstevoren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Doe de reeks omgekeerd na."
+ },
+ {
+  "nummer": 931,
+  "id": "simon-met-twee-reeksen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met twee reeksen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Twee door elkaar."
+ },
+ {
+  "nummer": 932,
+  "id": "simon-met-tonen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met tonen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de melodie."
+ },
+ {
+  "nummer": 933,
+  "id": "patronen-wat-komt-erna",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: wat komt erna?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de reeks voort."
+ },
+ {
+  "nummer": 934,
+  "id": "patronen-verspringend",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: verspringend",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Elke stap anders."
+ },
+ {
+  "nummer": 935,
+  "id": "patronen-in-een-matrix",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: in een matrix",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Rijen en kolommen samen."
+ },
+ {
+  "nummer": 936,
+  "id": "patronen-grafisch",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: grafisch",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke vorm past erin?"
+ },
+ {
+  "nummer": 937,
+  "id": "patronen-getallen-met-sprongen",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: getallen met sprongen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Ontdek de regel."
+ },
+ {
+  "nummer": 938,
+  "id": "spiegelbeelden-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Spiegelbeelden: letters",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke letter is gespiegeld?"
+ },
+ {
+  "nummer": 939,
+  "id": "spiegelbeelden-figuren",
+  "groep": "Geheugen en denken",
+  "naam": "Spiegelbeelden: figuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de echte spiegelversie."
+ },
+ {
+  "nummer": 940,
+  "id": "draaisels-90-graden",
+  "groep": "Geheugen en denken",
+  "naam": "Draaisels: 90 graden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe ziet het er gedraaid uit?"
+ },
+ {
+  "nummer": 941,
+  "id": "draaisels-180-graden",
+  "groep": "Geheugen en denken",
+  "naam": "Draaisels: 180 graden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Half rond."
+ },
+ {
+  "nummer": 942,
+  "id": "vouwen-een-keer",
+  "groep": "Geheugen en denken",
+  "naam": "Vouwen: één keer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat zie je door het gat?"
+ },
+ {
+  "nummer": 943,
+  "id": "vouwen-twee-keer",
+  "groep": "Geheugen en denken",
+  "naam": "Vouwen: twee keer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Dubbele vouw."
+ },
+ {
+  "nummer": 944,
+  "id": "kubus-welke-uitslag",
+  "groep": "Geheugen en denken",
+  "naam": "Kubus: welke uitslag?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke past bij de kubus?"
+ },
+ {
+  "nummer": 945,
+  "id": "kubus-tegenoverliggende-vlakken",
+  "groep": "Geheugen en denken",
+  "naam": "Kubus: tegenoverliggende vlakken",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat ligt tegenover elkaar?"
+ },
+ {
+  "nummer": 946,
+  "id": "zoek-de-verschillen-huis",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: huis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen in een huis."
+ },
+ {
+  "nummer": 947,
+  "id": "zoek-de-verschillen-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: dieren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen in de wei."
+ },
+ {
+  "nummer": 948,
+  "id": "zoek-de-verschillen-stad",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: stad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen op straat."
+ },
+ {
+  "nummer": 949,
+  "id": "zoek-de-verschillen-strand",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: strand",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen op het zand."
+ },
+ {
+  "nummer": 950,
+  "id": "puzzel-met-een-geheim",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met een geheim",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Onderweg kom je letters tegen die samen een woord vormen."
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "bewerkingen-kiezen",
+  "naam": "Bewerkingen kiezen",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Vul de ontbrekende bewerking in.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

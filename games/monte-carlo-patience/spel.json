@@ -1,0 +1,11 @@
+{
+  "id": "monte-carlo-patience",
+  "naam": "Monte Carlo-patience",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Paren wegklikken naast elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

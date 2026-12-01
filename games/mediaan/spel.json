@@ -1,0 +1,12 @@
+{
+  "id": "mediaan",
+  "naam": "Mediaan",
+  "soort": "getal",
+  "icoon": "📏",
+  "uitleg": "Het middelste getal.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

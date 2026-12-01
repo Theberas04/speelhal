@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 346,
+  "id": "katapult",
+  "groep": "Arcade en reflex",
+  "naam": "Katapult",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Slinger en raak."
+ },
+ {
+  "nummer": 347,
+  "id": "ballen-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Ballen gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Raak de blikken."
+ },
+ {
+  "nummer": 348,
+  "id": "basketbal-mikken",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal mikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik vanaf steeds grotere afstand."
+ },
+ {
+  "nummer": 349,
+  "id": "voetbalpenalty",
+  "groep": "Arcade en reflex",
+  "naam": "Voetbalpenalty",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet langs de keeper."
+ },
+ {
+  "nummer": 350,
+  "id": "hockey-mikken",
+  "groep": "Arcade en reflex",
+  "naam": "Hockey mikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet in de hoek."
+ },
+ {
+  "nummer": 351,
+  "id": "bowling",
+  "groep": "Arcade en reflex",
+  "naam": "Bowling",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tien keer gooien"
+ },
+ {
+  "nummer": 352,
+  "id": "curling",
+  "groep": "Arcade en reflex",
+  "naam": "Curling",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif de steen in het doel."
+ },
+ {
+  "nummer": 353,
+  "id": "simon-met-tonen",
+  "groep": "Arcade en reflex",
+  "naam": "Simon met tonen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de melodie."
+ },
+ {
+  "nummer": 354,
+  "id": "ritmespel",
+  "groep": "Arcade en reflex",
+  "naam": "Ritmespel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op de maat van de maatstrepen."
+ },
+ {
+  "nummer": 355,
+  "id": "piano-tikken",
+  "groep": "Arcade en reflex",
+  "naam": "Piano tikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Speel de noten na."
+ },
+ {
+  "nummer": 356,
+  "id": "drums-tikken",
+  "groep": "Arcade en reflex",
+  "naam": "Drums tikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd het ritme vast."
+ },
+ {
+  "nummer": 357,
+  "id": "noten-lezen",
+  "groep": "Arcade en reflex",
+  "naam": "Noten lezen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Welke noot staat er?"
+ },
+ {
+  "nummer": 358,
+  "id": "melodie-naspelen",
+  "groep": "Arcade en reflex",
+  "naam": "Melodie naspelen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Luister en speel het na."
+ },
+ {
+  "nummer": 359,
+  "id": "maat-houden",
+  "groep": "Arcade en reflex",
+  "naam": "Maat houden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klop precies op de tel."
+ },
+ {
+  "nummer": 360,
+  "id": "stapelen",
+  "groep": "Arcade en reflex",
+  "naam": "Stapelen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Leg het blok zo recht mogelijk op het vorige."
+ },
+ {
+  "nummer": 361,
+  "id": "toren-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Toren bouwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe hoog kom je?"
+ },
+ {
+  "nummer": 362,
+  "id": "balanceren-op-een-bal",
+  "groep": "Arcade en reflex",
+  "naam": "Balanceren op een bal",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf zo lang mogelijk staan."
+ },
+ {
+  "nummer": 363,
+  "id": "touwtje-springen",
+  "groep": "Arcade en reflex",
+  "naam": "Touwtje springen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring op het juiste moment."
+ },
+ {
+  "nummer": 364,
+  "id": "hinkelen",
+  "groep": "Arcade en reflex",
+  "naam": "Hinkelen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf in het vak."
+ },
+ {
+  "nummer": 365,
+  "id": "zeilen",
+  "groep": "Arcade en reflex",
+  "naam": "Zeilen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Vaar het parcours uit."
+ },
+ {
+  "nummer": 366,
+  "id": "vliegen",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Door de ringen vliegen."
+ },
+ {
+  "nummer": 367,
+  "id": "rijden",
+  "groep": "Arcade en reflex",
+  "naam": "Rijden",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Rondjes zonder te botsen."
+ },
+ {
+  "nummer": 368,
+  "id": "parkeren",
+  "groep": "Arcade en reflex",
+  "naam": "Parkeren",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Parkeer de auto zonder schade."
+ },
+ {
+  "nummer": 369,
+  "id": "lopen-op-een-lijn",
+  "groep": "Arcade en reflex",
+  "naam": "Lopen op een lijn",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf op het koord."
+ },
+ {
+  "nummer": 370,
+  "id": "springtouw-met-vrienden",
+  "groep": "Arcade en reflex",
+  "naam": "Springtouw met vrienden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sprong na sprong."
+ },
+ {
+  "nummer": 371,
+  "id": "blokken-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Blokken vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de blokken op tijd."
+ },
+ {
+  "nummer": 372,
+  "id": "muntjes-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Muntjes vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang het goud"
+ },
+ {
+  "nummer": 373,
+  "id": "bal-hooghouden",
+  "groep": "Arcade en reflex",
+  "naam": "Bal hooghouden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe vaak raak je de bal?"
+ },
+ {
+  "nummer": 374,
+  "id": "vliegtuigjes-vouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegtuigjes vouwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi zo ver mogelijk."
+ },
+ {
+  "nummer": 375,
+  "id": "tikspel-met-achtervolgers",
+  "groep": "Arcade en reflex",
+  "naam": "Tikspel met achtervolgers",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf uit handen van de achtervolgers."
+ },
+ {
+  "nummer": 376,
+  "id": "tafels-van-1-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels van 1 tot 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "De basis"
+ },
+ {
+  "nummer": 377,
+  "id": "tafels-van-11-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels van 11 tot 20",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Voor wie de basis kent."
+ },
+ {
+  "nummer": 378,
+  "id": "optellen-onder-tijdsdruk",
+  "groep": "Getal en rekenen",
+  "naam": "Optellen onder tijdsdruk",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoveel mogelijk sommen in één minuut."
+ },
+ {
+  "nummer": 379,
+  "id": "aftrekken-onder-tijdsdruk",
+  "groep": "Getal en rekenen",
+  "naam": "Aftrekken onder tijdsdruk",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Nu met aftrekken."
+ },
+ {
+  "nummer": 380,
+  "id": "vermenigvuldigen-met-grote-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Vermenigvuldigen met grote getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tweecijferig keer tweecijferig."
+ }
+]

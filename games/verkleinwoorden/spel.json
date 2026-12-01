@@ -1,0 +1,11 @@
+{
+  "id": "verkleinwoorden",
+  "naam": "Verkleinwoorden",
+  "soort": "woord",
+  "icoon": "🐞",
+  "uitleg": "Van huis naar huisje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-d-of-t",
+  "naam": "Spelling: d of t",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "De eeuwige twijfel: kies de juiste spelling.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

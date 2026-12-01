@@ -1,0 +1,11 @@
+{
+  "id": "interpunctie",
+  "naam": "Interpunctie",
+  "soort": "woord",
+  "icoon": "❗",
+  "uitleg": "Waar horen de komma's en andere leestekens?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

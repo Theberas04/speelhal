@@ -1,0 +1,11 @@
+{
+  "id": "patronen-afmaken",
+  "naam": "Patronen afmaken",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Wat komt er in de reeks?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

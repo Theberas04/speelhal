@@ -1,0 +1,11 @@
+{
+  "id": "gezegdes",
+  "naam": "Gezegdes",
+  "soort": "woord",
+  "icoon": "📜",
+  "uitleg": "Van 'de kat uit de boom kijken' tot 'boter bij de vis'.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

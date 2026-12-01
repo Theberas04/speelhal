@@ -1,0 +1,11 @@
+{
+  "id": "reeksen-nazeggen",
+  "naam": "Reeksen nazeggen",
+  "soort": "denken",
+  "icoon": "🔊",
+  "uitleg": "Steeds één erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

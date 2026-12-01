@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-18x18",
+  "naam": "Sudoku 18×18",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Voor wie nooit genoeg heeft.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

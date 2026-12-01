@@ -1,0 +1,11 @@
+{
+  "id": "reversi-6x6",
+  "naam": "Reversi 6x6",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "Snelle potjes op zes bij zes. Draai zoveel mogelijk schijven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

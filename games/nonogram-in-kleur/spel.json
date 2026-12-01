@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-in-kleur",
+  "naam": "Nonogram in kleur",
+  "soort": "puzzel",
+  "icoon": "🎨",
+  "uitleg": "Meer kleuren betekent meer regels tegelijk.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

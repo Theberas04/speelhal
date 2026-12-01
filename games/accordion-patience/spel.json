@@ -1,0 +1,11 @@
+{
+  "id": "accordion-patience",
+  "naam": "Accordion-patience",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Alles op één stapel zien te krijgen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

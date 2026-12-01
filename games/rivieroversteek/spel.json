@@ -1,0 +1,11 @@
+{
+  "id": "rivieroversteek",
+  "naam": "Rivieroversteek",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Breng iedereen heelhuids naar de overkant. Er passen hoogstens twee mensen op de brug en je hebt altijd de fakkel nodig.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "faculteiten",
+  "naam": "Faculteiten",
+  "soort": "getal",
+  "icoon": "❗",
+  "uitleg": "Reken met uitroeptekens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

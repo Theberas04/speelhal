@@ -1,0 +1,12 @@
+{
+  "id": "calcudoku",
+  "naam": "Calcudoku",
+  "soort": "puzzel",
+  "icoon": "🧮",
+  "uitleg": "Zelfde idee met wat meer ruimte.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

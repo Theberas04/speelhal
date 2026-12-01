@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-zelf-maken",
+  "naam": "Kruiswoord zelf maken",
+  "soort": "puzzel",
+  "icoon": "✏",
+  "uitleg": "Bedenk woorden en bouw een kruiswoord.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

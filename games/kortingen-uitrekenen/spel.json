@@ -1,0 +1,12 @@
+{
+  "id": "kortingen-uitrekenen",
+  "naam": "Kortingen uitrekenen",
+  "soort": "getal",
+  "icoon": "🏷",
+  "uitleg": "Wat kost het na de korting?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

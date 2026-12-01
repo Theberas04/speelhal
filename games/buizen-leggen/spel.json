@@ -1,0 +1,11 @@
+{
+  "id": "buizen-leggen",
+  "naam": "Buizen leggen",
+  "soort": "puzzel",
+  "icoon": "🚰",
+  "uitleg": "Draai de stukken tot het water van linksboven naar rechtsonder kan stromen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

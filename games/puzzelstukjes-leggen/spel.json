@@ -1,0 +1,11 @@
+{
+  "id": "puzzelstukjes-leggen",
+  "naam": "Puzzelstukjes leggen",
+  "soort": "puzzel",
+  "icoon": "🧵",
+  "uitleg": "Een plaatje opbouwen uit stukken. Klik twee stukken om ze te ruilen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

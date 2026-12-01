@@ -1,0 +1,11 @@
+{
+  "id": "chinese-dammen",
+  "naam": "Chinese dammen",
+  "soort": "bord",
+  "icoon": "⭐",
+  "uitleg": "Stervormig bord: breng je stukken naar de overkant.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

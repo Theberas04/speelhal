@@ -1,0 +1,12 @@
+{
+  "id": "zweedse-puzzel-groot",
+  "naam": "Zweedse puzzel groot",
+  "soort": "puzzel",
+  "icoon": "✏️",
+  "uitleg": "Kruiswoord met een lange woordenlijst: alle letters haken in elkaar, zonder zwarte vakjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

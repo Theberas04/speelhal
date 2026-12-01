@@ -1,0 +1,11 @@
+{
+  "id": "aces-up",
+  "naam": "Aces Up",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Ruim de kaarten op met de azen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

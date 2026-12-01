@@ -1,0 +1,9 @@
+{
+  "id": "dakloper",
+  "naam": "Dakloper",
+  "soort": "arcade",
+  "icoon": "🏙️",
+  "uitleg": "Van dak naar dak.",
+  "besturing": "spatiebalk",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "getallenkruiswoord",
+  "naam": "Getallenkruiswoord",
+  "soort": "puzzel",
+  "icoon": "🔠",
+  "uitleg": "Een kruiswoord van getallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

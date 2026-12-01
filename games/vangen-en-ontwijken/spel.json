@@ -1,0 +1,9 @@
+{
+  "id": "vangen-en-ontwijken",
+  "naam": "Vangen en ontwijken",
+  "soort": "arcade",
+  "icoon": "🧺",
+  "uitleg": "Vang de goede en ontwijk de slechte.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

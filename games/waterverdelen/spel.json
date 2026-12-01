@@ -1,0 +1,11 @@
+{
+  "id": "waterverdelen",
+  "naam": "Waterverdelen",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Verdeel het water in gelijke delen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

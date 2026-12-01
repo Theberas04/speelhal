@@ -1,0 +1,11 @@
+{
+  "id": "drums-tikken",
+  "naam": "Drums tikken",
+  "soort": "arcade",
+  "icoon": "🥁",
+  "uitleg": "Houd het ritme vast.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

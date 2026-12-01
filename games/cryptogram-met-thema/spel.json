@@ -1,0 +1,12 @@
+{
+  "id": "cryptogram-met-thema",
+  "naam": "Cryptogram met thema",
+  "soort": "puzzel",
+  "icoon": "🔐",
+  "uitleg": "Alle woorden uit dezelfde hoek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

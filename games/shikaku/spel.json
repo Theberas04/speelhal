@@ -1,0 +1,12 @@
+{
+  "id": "shikaku",
+  "naam": "Shikaku",
+  "soort": "puzzel",
+  "icoon": "🟥",
+  "uitleg": "Verdeel het bord in rechthoeken met het juiste getal.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

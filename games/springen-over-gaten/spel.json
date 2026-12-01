@@ -1,0 +1,9 @@
+{
+  "id": "springen-over-gaten",
+  "naam": "Springen over gaten",
+  "soort": "arcade",
+  "icoon": "🕳️",
+  "uitleg": "Goed mikken en op tijd springen.",
+  "besturing": "spatiebalk",
+  "scoreSoort": "punten"
+}

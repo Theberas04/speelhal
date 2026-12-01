@@ -1,0 +1,11 @@
+{
+  "id": "moordmysterie",
+  "naam": "Moordmysterie",
+  "soort": "denken",
+  "icoon": "🔍",
+  "uitleg": "Lees de aanwijzingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

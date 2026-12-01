@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-bouwen",
+  "naam": "Zinnen bouwen",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Zet de woorden in de juiste volgorde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "maat-houden",
+  "naam": "Maat houden",
+  "soort": "arcade",
+  "icoon": "🕰",
+  "uitleg": "Klop precies op de tel.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

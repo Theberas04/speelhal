@@ -1,0 +1,9 @@
+{
+  "id": "ritme-tikken",
+  "naam": "Ritme tikken",
+  "soort": "arcade",
+  "icoon": "🥁",
+  "uitleg": "Tik op de maat van de muziek.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

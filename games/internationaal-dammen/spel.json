@@ -1,0 +1,11 @@
+{
+  "id": "internationaal-dammen",
+  "naam": "Internationaal dammen",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Tien bij tien met terugslag. Slaan is verplicht.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

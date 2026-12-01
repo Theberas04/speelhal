@@ -1,0 +1,11 @@
+{
+  "id": "betekenis-van-namen",
+  "naam": "Betekenis van namen",
+  "soort": "woord",
+  "icoon": "📖",
+  "uitleg": "Wat betekent jouw naam?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

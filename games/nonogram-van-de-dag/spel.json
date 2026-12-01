@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-van-de-dag",
+  "naam": "Nonogram van de dag",
+  "soort": "puzzel",
+  "icoon": "🗓️",
+  "uitleg": "Elke dag één nieuwe.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

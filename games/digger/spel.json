@@ -1,0 +1,9 @@
+{
+  "id": "digger",
+  "naam": "Digger",
+  "soort": "arcade",
+  "icoon": "⛏️",
+  "uitleg": "Graven en stenen verplaatsen.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

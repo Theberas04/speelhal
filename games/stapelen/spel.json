@@ -1,0 +1,12 @@
+{
+  "id": "stapelen",
+  "naam": "Stapelen",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Leg het blok zo recht mogelijk op het vorige.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

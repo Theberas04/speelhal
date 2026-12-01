@@ -1,0 +1,11 @@
+{
+  "id": "pools-dammen",
+  "naam": "Pools dammen",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Snel en agressief: schijven mogen ook achteruit slaan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

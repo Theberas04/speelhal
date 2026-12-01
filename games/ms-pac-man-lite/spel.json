@@ -1,0 +1,9 @@
+{
+  "id": "ms-pac-man-lite",
+  "naam": "Ms. Pac-Man-lite",
+  "soort": "arcade",
+  "icoon": "🟠",
+  "uitleg": "Sneller, met twee spoken.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

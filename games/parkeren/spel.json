@@ -1,0 +1,11 @@
+{
+  "id": "parkeren",
+  "naam": "Parkeren",
+  "soort": "arcade",
+  "icoon": "🅿",
+  "uitleg": "Parkeer de auto zonder schade.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

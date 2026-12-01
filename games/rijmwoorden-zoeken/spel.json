@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-zoeken",
+  "naam": "Rijmwoorden zoeken",
+  "soort": "woord",
+  "icoon": "🎶",
+  "uitleg": "Hoeveel rijmwoorden vind je bij het doelwoord?",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

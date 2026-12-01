@@ -1,0 +1,9 @@
+{
+  "id": "bomberman-lite",
+  "naam": "Bomberman-lite",
+  "soort": "arcade",
+  "icoon": "💣",
+  "uitleg": "Bommen leggen en muren opblazen.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

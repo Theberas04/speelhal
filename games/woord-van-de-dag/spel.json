@@ -1,0 +1,11 @@
+{
+  "id": "woord-van-de-dag",
+  "naam": "Woord van de dag",
+  "soort": "woord",
+  "icoon": "📅",
+  "uitleg": "Elke dag een nieuw woord met uitleg.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

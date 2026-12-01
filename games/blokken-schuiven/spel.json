@@ -1,0 +1,12 @@
+{
+  "id": "blokken-schuiven",
+  "naam": "Blokken schuiven",
+  "soort": "puzzel",
+  "icoon": "🚗",
+  "uitleg": "Rush Hour: schuif de blokken zodat de rode auto bij de uitgang rechts kan.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "zetten"
+}

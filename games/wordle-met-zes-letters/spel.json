@@ -1,0 +1,12 @@
+{
+  "id": "wordle-met-zes-letters",
+  "naam": "Wordle met zes letters",
+  "soort": "woord",
+  "icoon": "🟩",
+  "uitleg": "Langer woord: raad het in zes pogingen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

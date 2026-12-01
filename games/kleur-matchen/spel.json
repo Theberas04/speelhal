@@ -1,0 +1,9 @@
+{
+  "id": "kleur-matchen",
+  "naam": "Kleur matchen",
+  "soort": "arcade",
+  "icoon": "🟩",
+  "uitleg": "Klik wat er gevraagd wordt.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

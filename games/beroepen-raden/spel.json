@@ -1,0 +1,11 @@
+{
+  "id": "beroepen-raden",
+  "naam": "Beroepen raden",
+  "soort": "woord",
+  "icoon": "👷",
+  "uitleg": "Uit een omschrijving het beroep halen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

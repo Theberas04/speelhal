@@ -1,0 +1,11 @@
+{
+  "id": "toreneindspel",
+  "naam": "Toreneindspel",
+  "soort": "bord",
+  "icoon": "♜",
+  "uitleg": "Tegen de computer: zet de zwarte koning klem met je toren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

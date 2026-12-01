@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels",
+  "naam": "Doolhof met sleutels",
+  "soort": "puzzel",
+  "icoon": "🗝",
+  "uitleg": "Eerst sleutels, dan de uitgang.",
+  "besturing": [
+    "pijltjes",
+    "WASD"
+  ],
+  "scoreSoort": "tijd"
+}

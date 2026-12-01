@@ -1,0 +1,11 @@
+{
+  "id": "halma-8x8",
+  "naam": "Halma 8x8",
+  "soort": "bord",
+  "icoon": "🔺",
+  "uitleg": "Zo snel mogelijk naar de overkant met zo weinig zetten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

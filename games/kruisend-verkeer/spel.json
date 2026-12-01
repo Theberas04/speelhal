@@ -1,0 +1,11 @@
+{
+  "id": "kruisend-verkeer",
+  "naam": "Kruisend verkeer",
+  "soort": "denken",
+  "icoon": "🚗",
+  "uitleg": "Los de verkeersopstopping op.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

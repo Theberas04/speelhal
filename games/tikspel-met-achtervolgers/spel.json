@@ -1,0 +1,11 @@
+{
+  "id": "tikspel-met-achtervolgers",
+  "naam": "Tikspel met achtervolgers",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Blijf uit handen van de achtervolgers.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

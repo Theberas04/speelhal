@@ -1,0 +1,12 @@
+{
+  "id": "fillomino",
+  "naam": "Fillomino",
+  "soort": "puzzel",
+  "icoon": "🟦",
+  "uitleg": "Vul het bord met gebieden van dezelfde grootte.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nurikabe",
+  "naam": "Nurikabe",
+  "soort": "puzzel",
+  "icoon": "🌊",
+  "uitleg": "Maak eilanden in een zee van vakjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

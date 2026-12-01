@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-tegen-de-klok",
+  "naam": "Sudoku tegen de klok",
+  "soort": "puzzel",
+  "icoon": "⏱️",
+  "uitleg": "Tien minuten voor een hele sudoku.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ritmespel",
+  "naam": "Ritmespel",
+  "soort": "arcade",
+  "icoon": "🥁",
+  "uitleg": "Tik op de maat van de maatstrepen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

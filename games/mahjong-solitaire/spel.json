@@ -1,0 +1,11 @@
+{
+  "id": "mahjong-solitaire",
+  "naam": "Mahjong solitaire",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Haal de steentjes in paren van het bord. Een steentje mag als er links of rechts een leeg vakje naast zit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "picross-met-hints",
+  "naam": "Picross met hints",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Met een hintknop als je vastloopt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kenken",
+  "naam": "KenKen",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Sudoku met rekensommen in elk hokje.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "reactie-met-kleuren",
+  "naam": "Reactie met kleuren",
+  "soort": "arcade",
+  "icoon": "🎨",
+  "uitleg": "Klik alleen bij de juiste kleur.",
+  "besturing": "muis",
+  "scoreSoort": "tijd"
+}

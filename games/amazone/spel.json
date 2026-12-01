@@ -1,0 +1,11 @@
+{
+  "id": "amazone",
+  "naam": "Amazone",
+  "soort": "bord",
+  "icoon": "👑",
+  "uitleg": "Schaken met koninginnen op een groot bord; schiet pijlen neer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

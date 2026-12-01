@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-10x10",
+  "naam": "Nonogram 10×10",
+  "soort": "puzzel",
+  "icoon": "⬛",
+  "uitleg": "De maat die de meeste mensen het prettigst vinden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

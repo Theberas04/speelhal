@@ -1,0 +1,9 @@
+{
+  "id": "snel-typen",
+  "naam": "Snel typen",
+  "soort": "arcade",
+  "icoon": "⌨️",
+  "uitleg": "Woorden zo snel mogelijk overtypen.",
+  "besturing": "toetsenbord",
+  "scoreSoort": "punten"
+}

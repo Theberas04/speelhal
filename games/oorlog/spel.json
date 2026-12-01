@@ -1,0 +1,11 @@
+{
+  "id": "oorlog",
+  "naam": "Oorlog",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Snel kaartspel dat iedereen kent.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

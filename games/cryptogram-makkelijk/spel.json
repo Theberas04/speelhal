@@ -1,0 +1,12 @@
+{
+  "id": "cryptogram-makkelijk",
+  "naam": "Cryptogram makkelijk",
+  "soort": "puzzel",
+  "icoon": "🔐",
+  "uitleg": "Bekende gezegdes in cijfers. Elk cijfer staat voor één letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

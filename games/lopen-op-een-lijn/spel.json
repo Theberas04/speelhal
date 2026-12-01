@@ -1,0 +1,11 @@
+{
+  "id": "lopen-op-een-lijn",
+  "naam": "Lopen op een lijn",
+  "soort": "arcade",
+  "icoon": "🚶",
+  "uitleg": "Blijf op het koord.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

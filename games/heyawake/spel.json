@@ -1,0 +1,12 @@
+{
+  "id": "heyawake",
+  "naam": "Heyawake",
+  "soort": "puzzel",
+  "icoon": "🏠",
+  "uitleg": "Kamers vullen volgens de getallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

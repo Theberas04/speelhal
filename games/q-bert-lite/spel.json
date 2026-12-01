@@ -1,0 +1,9 @@
+{
+  "id": "q-bert-lite",
+  "naam": "Q*bert-lite",
+  "soort": "arcade",
+  "icoon": "🟪",
+  "uitleg": "Spring de blokjes naar één kleur.",
+  "besturing": "pijltjestoetsen",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "negatieve-getallen",
+  "naam": "Negatieve getallen",
+  "soort": "getal",
+  "icoon": "🧊",
+  "uitleg": "Rekenen onder nul.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

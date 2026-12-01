@@ -1,0 +1,11 @@
+{
+  "id": "patronen-herkennen",
+  "naam": "Patronen herkennen",
+  "soort": "denken",
+  "icoon": "🔍",
+  "uitleg": "Welk patroon wijkt af?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

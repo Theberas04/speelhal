@@ -1,0 +1,11 @@
+{
+  "id": "simon-met-kleuren-en-tonen",
+  "naam": "Simon met kleuren en tonen",
+  "soort": "denken",
+  "icoon": "🔔",
+  "uitleg": "Zie én hoor de reeks.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

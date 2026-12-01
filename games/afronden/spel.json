@@ -1,0 +1,12 @@
+{
+  "id": "afronden",
+  "naam": "Afronden",
+  "soort": "getal",
+  "icoon": "🎯",
+  "uitleg": "Op decimalen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

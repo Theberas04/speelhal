@@ -1,0 +1,11 @@
+{
+  "id": "schuifpuzzel-met-plaatje",
+  "naam": "Schuifpuzzel met plaatje",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "De tegels vormen samen een tekening.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

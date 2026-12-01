@@ -1,0 +1,11 @@
+{
+  "id": "kubusuitslagen",
+  "naam": "Kubusuitslagen",
+  "soort": "denken",
+  "icoon": "🧊",
+  "uitleg": "Welke uitslag vouwt tot deze kubus?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

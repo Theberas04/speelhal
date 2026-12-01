@@ -1,0 +1,11 @@
+{
+  "id": "logische-raadsels",
+  "naam": "Logische raadsels",
+  "soort": "denken",
+  "icoon": "💡",
+  "uitleg": "Korte raadsels met een verrassend antwoord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

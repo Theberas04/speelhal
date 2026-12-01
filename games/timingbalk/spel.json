@@ -1,0 +1,9 @@
+{
+  "id": "timingbalk",
+  "naam": "Timingbalk",
+  "soort": "arcade",
+  "icoon": "📏",
+  "uitleg": "Stop de balk precies in het midden.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

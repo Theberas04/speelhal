@@ -1,0 +1,11 @@
+{
+  "id": "vormen-tellen",
+  "naam": "Vormen tellen",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Hoeveel driehoeken zie je?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

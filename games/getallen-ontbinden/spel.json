@@ -1,0 +1,11 @@
+{
+  "id": "getallen-ontbinden",
+  "naam": "Getallen ontbinden",
+  "soort": "getal",
+  "icoon": "🌳",
+  "uitleg": "Schrijf als product van priemgetallen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

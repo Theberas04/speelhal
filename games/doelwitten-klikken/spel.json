@@ -1,0 +1,9 @@
+{
+  "id": "doelwitten-klikken",
+  "naam": "Doelwitten klikken",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Raak elk doelwit voor het verdwijnt.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

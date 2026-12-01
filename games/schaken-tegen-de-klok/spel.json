@@ -1,0 +1,11 @@
+{
+  "id": "schaken-tegen-de-klok",
+  "naam": "Schaken tegen de klok",
+  "soort": "bord",
+  "icoon": "⏱️",
+  "uitleg": "Wie het eerst door zijn tijd is, verliest. Koning slaan wint.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "space-invaders-met-snelle-golven",
+  "naam": "Space Invaders met snelle golven",
+  "soort": "arcade",
+  "icoon": "👾",
+  "uitleg": "Elke golf een tandje sneller.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

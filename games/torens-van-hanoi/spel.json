@@ -1,0 +1,11 @@
+{
+  "id": "torens-van-hanoi",
+  "naam": "Torens van Hanoi",
+  "soort": "puzzel",
+  "icoon": "🗼",
+  "uitleg": "Verplaats de hele stapel naar de derde paal; nooit een grotere schijf op een kleinere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

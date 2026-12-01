@@ -1,0 +1,11 @@
+{
+  "id": "hashi",
+  "naam": "Hashi",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Bouw bruggen tussen de eilanden. Elk eiland heeft het aantal bruggen dat erop staat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

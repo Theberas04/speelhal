@@ -1,0 +1,11 @@
+{
+  "id": "zoek-de-verschillen",
+  "naam": "Zoek de verschillen",
+  "soort": "puzzel",
+  "icoon": "🔎",
+  "uitleg": "Twee plaatjes met verschillen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

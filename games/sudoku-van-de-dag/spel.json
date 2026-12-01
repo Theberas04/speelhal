@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-van-de-dag",
+  "naam": "Sudoku van de dag",
+  "soort": "puzzel",
+  "icoon": "📅",
+  "uitleg": "Elke dag één.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

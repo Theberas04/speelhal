@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-10x10",
+  "naam": "Kruiswoord 10×10",
+  "soort": "puzzel",
+  "icoon": "✏️",
+  "uitleg": "Prettig formaat voor even tussendoor: vul de letters in met behulp van de omschrijvingen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

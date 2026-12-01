@@ -1,0 +1,11 @@
+{
+  "id": "pionneneindspel",
+  "naam": "Pionneneindspel",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Leer de fijne kneepjes van het eindspel: breng je pion naar de overkant.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

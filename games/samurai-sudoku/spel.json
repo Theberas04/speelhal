@@ -1,0 +1,12 @@
+{
+  "id": "samurai-sudoku",
+  "naam": "Samurai sudoku",
+  "soort": "puzzel",
+  "icoon": "⚔️",
+  "uitleg": "Vijf sudoku's die elkaar overlappen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

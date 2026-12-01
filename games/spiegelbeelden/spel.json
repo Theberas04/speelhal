@@ -1,0 +1,11 @@
+{
+  "id": "spiegelbeelden",
+  "naam": "Spiegelbeelden",
+  "soort": "denken",
+  "icoon": "🪞",
+  "uitleg": "Welke vorm is de spiegelversie?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-onthouden",
+  "naam": "Woorden onthouden",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de woorden en tik ze in volgorde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-scheiden",
+  "naam": "Lettergrepen scheiden",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Hoe verdeel je het woord? Kies de juiste splitsing.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

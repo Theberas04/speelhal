@@ -1,0 +1,12 @@
+{
+  "id": "getallenmolen",
+  "naam": "Getallenmolen",
+  "soort": "getal",
+  "icoon": "🎰",
+  "uitleg": "Zoek het getal dat aan alle eisen voldoet.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

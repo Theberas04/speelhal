@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-muziek",
+  "naam": "Memory met muziek",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Paren die hetzelfde klinken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

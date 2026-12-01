@@ -1,0 +1,12 @@
+{
+  "id": "galaga-lite",
+  "naam": "Galaga-lite",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Ruimtewezens die duiken.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

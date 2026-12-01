@@ -1,0 +1,11 @@
+{
+  "id": "bristol-patience",
+  "naam": "Bristol-patience",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Alles open",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

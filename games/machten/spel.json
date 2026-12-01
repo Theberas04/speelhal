@@ -1,0 +1,12 @@
+{
+  "id": "machten",
+  "naam": "Machten",
+  "soort": "getal",
+  "icoon": "⚡",
+  "uitleg": "Reken met kwadraten en derde machten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

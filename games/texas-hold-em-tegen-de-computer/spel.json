@@ -1,0 +1,11 @@
+{
+  "id": "texas-hold-em-tegen-de-computer",
+  "naam": "Texas hold'em tegen de computer",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Met blinde inleg en drie rondes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

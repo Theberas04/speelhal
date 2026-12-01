@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 206,
+  "id": "mahjong-solitaire",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong solitaire",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Haal de steentjes in paren van het bord."
+ },
+ {
+  "nummer": 207,
+  "id": "mahjong-verbinden",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong verbinden",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind gelijke steentjes met maximaal twee bochten."
+ },
+ {
+  "nummer": 208,
+  "id": "tegels-matchen",
+  "groep": "Kaart en bord",
+  "naam": "Tegels matchen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Chinese tegels in paren wegspelen."
+ },
+ {
+  "nummer": 209,
+  "id": "schaken-960-fischer-random",
+  "groep": "Kaart en bord",
+  "naam": "Schaken 960 (Fischer random)",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Stukken staan op een willekeurige beginplek."
+ },
+ {
+  "nummer": 210,
+  "id": "schaken-tegen-de-klok",
+  "groep": "Kaart en bord",
+  "naam": "Schaken tegen de klok",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Wie het eerst door zijn tijd is"
+ },
+ {
+  "nummer": 211,
+  "id": "pionneneindspel",
+  "groep": "Kaart en bord",
+  "naam": "Pionneneindspel",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Leer de fijne kneepjes van het eindspel."
+ },
+ {
+  "nummer": 212,
+  "id": "toreneindspel",
+  "groep": "Kaart en bord",
+  "naam": "Toreneindspel",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Tegen de computer"
+ },
+ {
+  "nummer": 213,
+  "id": "internationaal-dammen",
+  "groep": "Kaart en bord",
+  "naam": "Internationaal dammen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Tien bij tien met terugslag."
+ },
+ {
+  "nummer": 214,
+  "id": "pools-dammen",
+  "groep": "Kaart en bord",
+  "naam": "Pools dammen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel en agressief."
+ },
+ {
+  "nummer": 215,
+  "id": "dammen-8x8-tegen-de-computer",
+  "groep": "Kaart en bord",
+  "naam": "Dammen 8×8 tegen de computer",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "De klassieke Nederlandse versie."
+ },
+ {
+  "nummer": 216,
+  "id": "reversi-6x6",
+  "groep": "Kaart en bord",
+  "naam": "Reversi 6×6",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snelle potjes"
+ },
+ {
+  "nummer": 217,
+  "id": "reversi-10x10",
+  "groep": "Kaart en bord",
+  "naam": "Reversi 10×10",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Meer ruimte"
+ },
+ {
+  "nummer": 218,
+  "id": "vier-op-een-rij-8x8",
+  "groep": "Kaart en bord",
+  "naam": "Vier op een rij 8×8",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Groter bord"
+ },
+ {
+  "nummer": 219,
+  "id": "vijf-op-een-rij-15x15",
+  "groep": "Kaart en bord",
+  "naam": "Vijf op een rij 15×15",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Gomoku op het grote bord."
+ },
+ {
+  "nummer": 220,
+  "id": "boter-kaas-en-eieren-4x4",
+  "groep": "Kaart en bord",
+  "naam": "Boter-kaas-en-eieren 4×4",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vier keer vier"
+ },
+ {
+  "nummer": 221,
+  "id": "molenspel-met-twaalf-stukken",
+  "groep": "Kaart en bord",
+  "naam": "Molenspel met twaalf stukken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Langer spel met meer materiaal."
+ },
+ {
+  "nummer": 222,
+  "id": "halma-8x8",
+  "groep": "Kaart en bord",
+  "naam": "Halma 8×8",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Zo snel mogelijk naar de overkant."
+ },
+ {
+  "nummer": 223,
+  "id": "chinese-dammen",
+  "groep": "Kaart en bord",
+  "naam": "Chinese dammen",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Stervormig bord"
+ },
+ {
+  "nummer": 224,
+  "id": "backgammon",
+  "groep": "Kaart en bord",
+  "naam": "Backgammon",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Dobbelstenen plus strategie."
+ },
+ {
+  "nummer": 225,
+  "id": "hex",
+  "groep": "Kaart en bord",
+  "naam": "Hex",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verbind de twee zijden van het bord."
+ },
+ {
+  "nummer": 226,
+  "id": "twixt",
+  "groep": "Kaart en bord",
+  "naam": "Twixt",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verbind je eigen punten met bruggen."
+ },
+ {
+  "nummer": 227,
+  "id": "blokus-lite",
+  "groep": "Kaart en bord",
+  "naam": "Blokus-lite",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Leg zoveel mogelijk blokken aan."
+ },
+ {
+  "nummer": 228,
+  "id": "quoridor",
+  "groep": "Kaart en bord",
+  "naam": "Quoridor",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Loop naar de overkant en zet muren neer."
+ },
+ {
+  "nummer": 229,
+  "id": "amazone",
+  "groep": "Kaart en bord",
+  "naam": "Amazone",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Schaken met koninginnen op een groot bord."
+ },
+ {
+  "nummer": 230,
+  "id": "hive",
+  "groep": "Kaart en bord",
+  "naam": "Hive",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Beestjes leggen"
+ },
+ {
+  "nummer": 231,
+  "id": "mancala",
+  "groep": "Kaart en bord",
+  "naam": "Mancala",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zaadjes verdelen en buitmaken."
+ },
+ {
+  "nummer": 232,
+  "id": "awele",
+  "groep": "Kaart en bord",
+  "naam": "Awele",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "De Afrikaanse variant van mancala."
+ },
+ {
+  "nummer": 233,
+  "id": "carcassonne-lite",
+  "groep": "Kaart en bord",
+  "naam": "Carcassonne-lite",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Tegels leggen en steden bouwen."
+ },
+ {
+  "nummer": 234,
+  "id": "yahtzee",
+  "groep": "Kaart en bord",
+  "naam": "Yahtzee",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Vijf dobbelstenen"
+ },
+ {
+  "nummer": 235,
+  "id": "dobbelpoker",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelpoker",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Vijf dobbelstenen"
+ },
+ {
+  "nummer": 236,
+  "id": "farkle",
+  "groep": "Kaart en bord",
+  "naam": "Farkle",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Durf je door of neem je de punten?"
+ },
+ {
+  "nummer": 237,
+  "id": "honderdduizend",
+  "groep": "Kaart en bord",
+  "naam": "Honderdduizend",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelen en strepen."
+ },
+ {
+  "nummer": 238,
+  "id": "domino-leggen-tegen-de-computer",
+  "groep": "Kaart en bord",
+  "naam": "Domino leggen tegen de computer",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zo snel mogelijk van je stenen af."
+ },
+ {
+  "nummer": 239,
+  "id": "bordspel-ganzenbord",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: ganzenbord",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "De klassieke ronde met tegenslagen."
+ },
+ {
+  "nummer": 240,
+  "id": "bordspel-mens-erger-je-niet",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: mens erger je niet",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Tegen drie computers."
+ }
+]

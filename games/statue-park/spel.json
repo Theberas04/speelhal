@@ -1,0 +1,12 @@
+{
+  "id": "statue-park",
+  "naam": "Statue Park",
+  "soort": "puzzel",
+  "icoon": "🗿",
+  "uitleg": "Beelden in het park plaatsen zonder ze te laten zien.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

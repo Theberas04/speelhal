@@ -1,0 +1,11 @@
+{
+  "id": "rotaties",
+  "naam": "Rotaties",
+  "soort": "denken",
+  "icoon": "🔄",
+  "uitleg": "Hoe ziet de vorm er gedraaid uit?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

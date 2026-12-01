@@ -1,0 +1,12 @@
+{
+  "id": "shakashaka",
+  "naam": "Shakashaka",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Vouw driehoeken tot vierkanten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

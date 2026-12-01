@@ -1,0 +1,11 @@
+{
+  "id": "uitdrukkingen",
+  "naam": "Uitdrukkingen",
+  "soort": "woord",
+  "icoon": "🗣",
+  "uitleg": "Wat betekent het precies?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

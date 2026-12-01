@@ -1,0 +1,9 @@
+{
+  "id": "dubbel-springen",
+  "naam": "Dubbel springen",
+  "soort": "arcade",
+  "icoon": "🦘",
+  "uitleg": "Twee keer zoveel hoogte.",
+  "besturing": "spatiebalk",
+  "scoreSoort": "punten"
+}

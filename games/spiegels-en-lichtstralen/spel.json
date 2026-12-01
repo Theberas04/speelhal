@@ -1,0 +1,11 @@
+{
+  "id": "spiegels-en-lichtstralen",
+  "naam": "Spiegels en lichtstralen",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Leg de spiegel zó dat het licht het doel raakt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vijfhoekpuzzel",
+  "naam": "Vijfhoekpuzzel",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Vul de vijfhoek met de juiste getallen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

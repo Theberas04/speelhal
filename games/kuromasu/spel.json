@@ -1,0 +1,12 @@
+{
+  "id": "kuromasu",
+  "naam": "Kuromasu",
+  "soort": "puzzel",
+  "icoon": "⚫",
+  "uitleg": "Zwarte vakjes met zichtlijnen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

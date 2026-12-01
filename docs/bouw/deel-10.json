@@ -1,0 +1,317 @@
+[
+ {
+  "nummer": 416,
+  "id": "memory-met-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met dieren",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Paren zoeken en dieren herkennen."
+ },
+ {
+  "nummer": 417,
+  "id": "memory-met-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vlaggen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Paren zoeken en landen leren."
+ },
+ {
+  "nummer": 418,
+  "id": "memory-met-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met letters",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoofdletters tegen kleine letters."
+ },
+ {
+  "nummer": 419,
+  "id": "memory-met-getallen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met getallen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Cijfers en stippen bij elkaar zoeken."
+ },
+ {
+  "nummer": 420,
+  "id": "memory-met-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vormen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Vormen in paren."
+ },
+ {
+  "nummer": 421,
+  "id": "memory-met-muziek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met muziek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Paren die hetzelfde klinken."
+ },
+ {
+  "nummer": 422,
+  "id": "memory-6x6",
+  "groep": "Geheugen en denken",
+  "naam": "Memory 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Achttien paren: een lange zit."
+ },
+ {
+  "nummer": 423,
+  "id": "memory-tegen-de-klok",
+  "groep": "Geheugen en denken",
+  "naam": "Memory tegen de klok",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles binnen twee minuten."
+ },
+ {
+  "nummer": 424,
+  "id": "memory-oplopend",
+  "groep": "Geheugen en denken",
+  "naam": "Memory oplopend",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Elk level een paar erbij."
+ },
+ {
+  "nummer": 425,
+  "id": "memory-met-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met kleuren",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Kleurnuances uit elkaar houden."
+ },
+ {
+  "nummer": 426,
+  "id": "memory-reeksen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory reeksen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud waar de reeks begon."
+ },
+ {
+  "nummer": 427,
+  "id": "memory-voor-twee-spelers",
+  "groep": "Geheugen en denken",
+  "naam": "Memory voor twee spelers",
+  "soort": "puzzel",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Om de beurt"
+ },
+ {
+  "nummer": 428,
+  "id": "simon-met-kleuren-en-tonen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met kleuren en tonen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zie én hoor de reeks."
+ },
+ {
+  "nummer": 429,
+  "id": "reeksen-nazeggen",
+  "groep": "Geheugen en denken",
+  "naam": "Reeksen nazeggen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds één erbij."
+ },
+ {
+  "nummer": 430,
+  "id": "cijfers-achterstevoren",
+  "groep": "Geheugen en denken",
+  "naam": "Cijfers achterstevoren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zeg de reeks omgekeerd na."
+ },
+ {
+  "nummer": 431,
+  "id": "woorden-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Woorden onthouden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de woorden en tik ze in volgorde."
+ },
+ {
+  "nummer": 432,
+  "id": "patronen-herkennen",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen herkennen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welk patroon wijkt af?"
+ },
+ {
+  "nummer": 433,
+  "id": "patronen-afmaken",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen afmaken",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat komt er in de reeks?"
+ },
+ {
+  "nummer": 434,
+  "id": "spiegelbeelden",
+  "groep": "Geheugen en denken",
+  "naam": "Spiegelbeelden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke vorm is de spiegelversie?"
+ },
+ {
+  "nummer": 435,
+  "id": "rotaties",
+  "groep": "Geheugen en denken",
+  "naam": "Rotaties",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe ziet de vorm er gedraaid uit?"
+ },
+ {
+  "nummer": 436,
+  "id": "vouwbladen",
+  "groep": "Geheugen en denken",
+  "naam": "Vouwbladen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat zie je als je het papier openvouwt?"
+ },
+ {
+  "nummer": 437,
+  "id": "kubusuitslagen",
+  "groep": "Geheugen en denken",
+  "naam": "Kubusuitslagen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke uitslag vouwt tot deze kubus?"
+ },
+ {
+  "nummer": 438,
+  "id": "zoek-de-verschillen",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee plaatjes"
+ },
+ {
+  "nummer": 439,
+  "id": "spot-het-verschil-in-een-rij",
+  "groep": "Geheugen en denken",
+  "naam": "Spot het verschil in een rij",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Eén teken wijkt af."
+ },
+ {
+  "nummer": 440,
+  "id": "wie-is-het-logisch",
+  "groep": "Geheugen en denken",
+  "naam": "Wie is het? (logisch)",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Stel de juiste vragen."
+ },
+ {
+  "nummer": 441,
+  "id": "moordmysterie",
+  "groep": "Geheugen en denken",
+  "naam": "Moordmysterie",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Lees de aanwijzingen"
+ },
+ {
+  "nummer": 442,
+  "id": "logische-raadsels",
+  "groep": "Geheugen en denken",
+  "naam": "Logische raadsels",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Korte raadsels met een verrassend antwoord."
+ },
+ {
+  "nummer": 443,
+  "id": "waarheid-en-leugen",
+  "groep": "Geheugen en denken",
+  "naam": "Waarheid en leugen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Eén van hen liegt altijd."
+ },
+ {
+  "nummer": 444,
+  "id": "rekenraadsels",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenraadsels",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raadsels waar je moet rekenen."
+ },
+ {
+  "nummer": 445,
+  "id": "kruisend-verkeer",
+  "groep": "Geheugen en denken",
+  "naam": "Kruisend verkeer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Los de verkeersopstopping op."
+ },
+ {
+  "nummer": 446,
+  "id": "volgorde-raden",
+  "groep": "Geheugen en denken",
+  "naam": "Volgorde raden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zet de rij in de juiste volgorde."
+ },
+ {
+  "nummer": 447,
+  "id": "gewicht-raden",
+  "groep": "Geheugen en denken",
+  "naam": "Gewicht raden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Welke kist is het zwaarst?"
+ },
+ {
+  "nummer": 448,
+  "id": "water-schenken",
+  "groep": "Geheugen en denken",
+  "naam": "Water schenken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Krijg precies de juiste hoeveelheid."
+ },
+ {
+  "nummer": 449,
+  "id": "wie-liegt-er",
+  "groep": "Geheugen en denken",
+  "naam": "Wie liegt er?",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind de leugenaar met drie uitspraken."
+ },
+ {
+  "nummer": 450,
+  "id": "rekenkundig-denken",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenkundig denken",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel handen geven elkaar een hand?"
+ }
+]

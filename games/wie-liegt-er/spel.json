@@ -1,0 +1,11 @@
+{
+  "id": "wie-liegt-er",
+  "naam": "Wie liegt er?",
+  "soort": "denken",
+  "icoon": "🎭",
+  "uitleg": "Vind de leugenaar met drie uitspraken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

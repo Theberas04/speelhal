@@ -1,0 +1,12 @@
+{
+  "id": "letterdobbelsteen",
+  "naam": "Letterdobbelsteen",
+  "soort": "woord",
+  "icoon": "🎲",
+  "uitleg": "Maak woorden met de letters die je gooit.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

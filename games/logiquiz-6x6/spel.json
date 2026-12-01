@@ -1,0 +1,11 @@
+{
+  "id": "logiquiz-6x6",
+  "naam": "Logiquiz 6×6",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Zes mensen, zes huizen en zes huisdieren. Combineer de aanwijzingen tot één oplossing.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

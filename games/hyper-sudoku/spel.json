@@ -1,0 +1,12 @@
+{
+  "id": "hyper-sudoku",
+  "naam": "Hyper sudoku",
+  "soort": "puzzel",
+  "icoon": "🟪",
+  "uitleg": "Extra gekleurde vakken met eigen getallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

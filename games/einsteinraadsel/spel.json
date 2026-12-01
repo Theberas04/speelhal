@@ -1,0 +1,11 @@
+{
+  "id": "einsteinraadsel",
+  "naam": "Einsteinraadsel",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Beroemd en verrassend oplosbaar: wie houdt de vis? Vul de vijf huizen in.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wie-woont-waar",
+  "naam": "Wie woont waar",
+  "soort": "denken",
+  "icoon": "🏠",
+  "uitleg": "Vier bewoners en vier huisdieren. Aanwijzingen combineren tot één oplossing.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

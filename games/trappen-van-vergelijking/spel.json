@@ -1,0 +1,11 @@
+{
+  "id": "trappen-van-vergelijking",
+  "naam": "Trappen van vergelijking",
+  "soort": "woord",
+  "icoon": "📈",
+  "uitleg": "Groot, groter, grootst: kies de juiste trap.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

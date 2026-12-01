@@ -1,0 +1,11 @@
+{
+  "id": "hex",
+  "naam": "Hex",
+  "soort": "bord",
+  "icoon": "⬡",
+  "uitleg": "Verbind de twee zijden van het bord voor de tegenstander dat doet.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

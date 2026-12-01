@@ -1,0 +1,11 @@
+{
+  "id": "spot-het-verschil-in-een-rij",
+  "naam": "Spot het verschil in een rij",
+  "soort": "denken",
+  "icoon": "👀",
+  "uitleg": "Eén teken wijkt af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

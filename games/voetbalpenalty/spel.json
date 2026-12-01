@@ -1,0 +1,11 @@
+{
+  "id": "voetbalpenalty",
+  "naam": "Voetbalpenalty",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Schiet langs de keeper.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

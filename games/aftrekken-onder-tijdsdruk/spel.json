@@ -1,0 +1,12 @@
+{
+  "id": "aftrekken-onder-tijdsdruk",
+  "naam": "Aftrekken onder tijdsdruk",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Nu met aftrekken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

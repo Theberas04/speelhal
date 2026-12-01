@@ -1,0 +1,11 @@
+{
+  "id": "werkwoordtijden",
+  "naam": "Werkwoordtijden",
+  "soort": "woord",
+  "icoon": "⏳",
+  "uitleg": "Tegenwoordige of verleden tijd? Kies de juiste vorm.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

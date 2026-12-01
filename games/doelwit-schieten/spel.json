@@ -1,0 +1,9 @@
+{
+  "id": "doelwit-schieten",
+  "naam": "Doelwit schieten",
+  "soort": "arcade",
+  "icoon": "🔫",
+  "uitleg": "Mik en schiet.",
+  "besturing": "muis",
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "volgordepuzzel",
+  "naam": "Volgordepuzzel",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Zet de gebeurtenissen in de juiste volgorde met de pijltjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

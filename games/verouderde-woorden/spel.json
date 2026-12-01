@@ -1,0 +1,11 @@
+{
+  "id": "verouderde-woorden",
+  "naam": "Verouderde woorden",
+  "soort": "woord",
+  "icoon": "📜",
+  "uitleg": "Wat betekende dit woord in 1900?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

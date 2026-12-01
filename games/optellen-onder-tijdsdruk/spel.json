@@ -1,0 +1,12 @@
+{
+  "id": "optellen-onder-tijdsdruk",
+  "naam": "Optellen onder tijdsdruk",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Zoveel mogelijk sommen in één minuut.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

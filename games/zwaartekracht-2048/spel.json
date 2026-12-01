@@ -1,0 +1,12 @@
+{
+  "id": "zwaartekracht-2048",
+  "naam": "Zwaartekracht 2048",
+  "soort": "getal",
+  "icoon": "⬇",
+  "uitleg": "Blokken vallen naar beneden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

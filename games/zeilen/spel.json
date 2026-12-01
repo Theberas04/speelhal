@@ -1,0 +1,11 @@
+{
+  "id": "zeilen",
+  "naam": "Zeilen",
+  "soort": "arcade",
+  "icoon": "⛵",
+  "uitleg": "Vaar het parcours uit.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}
