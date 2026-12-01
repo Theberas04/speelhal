@@ -1,0 +1,11 @@
+{
+  "id": "molslaan",
+  "naam": "Mollen slaan",
+  "soort": "arcade",
+  "icoon": "🦦",
+  "uitleg": "Sla de mollen die tevoorschijn komen voordat ze weer wegduiken. Dertig seconden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

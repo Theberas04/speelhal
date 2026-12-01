@@ -1,0 +1,11 @@
+{
+  "id": "verbindvier",
+  "naam": "Vier op een rij",
+  "soort": "bord",
+  "icoon": "🔵",
+  "uitleg": "Laat vier van jouw schijven op een rij komen, voor de computer dat doet. Zeven kolommen, zes rijen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

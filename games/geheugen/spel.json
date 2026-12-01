@@ -1,0 +1,11 @@
+{
+  "id": "geheugen",
+  "naam": "Geheugen",
+  "soort": "puzzel",
+  "icoon": "🃏",
+  "uitleg": "Draai twee kaartjes om. Vind alle acht paren met zo min mogelijk zetten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

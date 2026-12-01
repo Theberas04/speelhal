@@ -1,0 +1,11 @@
+{
+  "id": "schuifpuzzel",
+  "naam": "Schuifpuzzel",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Schuif de tegels tot de cijfers van 1 tot 15 op hun plek staan. Rechtsonder blijft leeg.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

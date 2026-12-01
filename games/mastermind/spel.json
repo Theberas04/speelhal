@@ -1,0 +1,11 @@
+{
+  "id": "mastermind",
+  "naam": "Mastermind",
+  "soort": "denken",
+  "icoon": "🎯",
+  "uitleg": "Raad de vier kleuren in de juiste volgorde. Zwart is goed en op de juiste plek, wit is goed maar op de verkeerde plek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

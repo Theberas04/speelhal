@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speelhal -- spelen en bijhouden</title>
+<link rel="stylesheet" href="/portal.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127918;</text></svg>">
+</head>
+<body>
+<header class="kop">
+  <a class="merk" href="#spellen">
+    <span class="merk-teken">&#127918;</span>
+    <span>
+      <strong>Speelhal</strong>
+      <small>spelen, bijhouden, doorgaan</small>
+    </span>
+  </a>
+  <nav class="tabs">
+    <button class="tab actief" data-paneel="spellen">Spellen</button>
+    <button class="tab" data-paneel="voortgang">Mijn voortgang</button>
+    <button class="tab verborgen" id="tab-beheer" data-paneel="beheer">Beheer</button>
+  </nav>
+  <div class="wie">
+    <span id="wie-naam" class="chip verborgen"></span>
+    <button id="knop-account" class="knop">Inloggen</button>
+    <button id="knop-uit" class="knop zacht verborgen">Uitloggen</button>
+  </div>
+</header>
+
+<main>
+  <section id="paneel-spellen" class="paneel actief">
+    <div class="balk">
+      <input id="zoek" type="search" placeholder="Zoek een spel..." autocomplete="off">
+      <div id="soorten" class="soorten"></div>
+      <span id="telling" class="tellertje"></span>
+    </div>
+    <div id="rooster" class="rooster"></div>
+    <p id="leeg" class="leeg verborgen">Geen spel gevonden met deze zoekterm.</p>
+  </section>
+
+  <section id="paneel-voortgang" class="paneel">
+    <div id="cijfers" class="cijfers"></div>
+    <h2>Wat je al hebt</h2>
+    <div id="prestaties" class="prestaties"></div>
+    <h2>Per spel</h2>
+    <div class="tabelvak">
+      <table class="tabel" id="vorderingen">
+        <thead><tr><th>Spel</th><th>Gespeeld</th><th>Beste score</th><th>Beste tijd</th><th>Beste zetten</th><th>Laatst</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p id="voortgang-leeg" class="leeg verborgen">Je hebt nog niets gespeeld. Kies een spel en begin.</p>
+  </section>
+
+  <section id="paneel-beheer" class="paneel">
+    <div class="kaart-beheer">
+      <h2>Versie en bijwerken</h2>
+      <p>
+        Deze site draait op <strong id="beheer-versie">?</strong>.
+        <span id="beheer-update-stand"></span>
+      </p>
+      <button id="knop-bijwerken" class="knop">Bijwerken vanaf GitHub</button>
+      <p id="beheer-update-uitslag" class="melding"></p>
+    </div>
+    <div class="kaart-beheer">
+      <h2>Gebruikers</h2>
+      <div class="tabelvak">
+        <table class="tabel" id="gebruikers">
+          <thead><tr><th>Naam</th><th>Rol</th><th>Potjes</th><th>Laatst ingelogd</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="speelscherm" class="speelscherm verborgen">
+  <div class="speelkop">
+    <button id="sluit-spel" class="knop zacht">&#8592; Terug</button>
+    <strong id="speel-naam"></strong>
+    <span id="speel-stand" class="chip"></span>
+    <span id="speel-score" class="chip zacht"></span>
+    <button id="speel-ranglijst" class="knop zacht">Ranglijst</button>
+  </div>
+  <div class="speelvlak">
+    <iframe id="speel-frame" title="Spel" src="about:blank"></iframe>
+    <aside id="ranglijst" class="ranglijst verborgen">
+      <h3>Top 10</h3>
+      <ol id="ranglijst-lijst"></ol>
+    </aside>
+  </div>
+</div>
+
+<div id="account" class="luik verborgen">
+  <div class="luik-inhoud">
+    <h2 id="account-titel">Inloggen</h2>
+    <p class="zaak-uitleg">Met een account onthoudt de speelhal je scores, je beste tijden en je voortgang.</p>
+    <label>Naam <input id="account-naam" autocomplete="username" spellcheck="false"></label>
+    <label>Wachtwoord <input id="account-wachtwoord" type="password" autocomplete="current-password"></label>
+    <p id="account-melding" class="melding"></p>
+    <div class="luik-knoppen">
+      <button id="account-doen" class="knop">Inloggen</button>
+      <button id="account-wissel" class="knop zacht">Nog geen account? Maak er een</button>
+      <button id="account-sluit" class="knop zacht">Sluiten</button>
+    </div>
+  </div>
+</div>
+
+<div id="bevestig" class="luik verborgen">
+  <div class="luik-inhoud klein">
+    <h2 id="bevestig-titel">Weet je het zeker?</h2>
+    <p id="bevestig-tekst" class="zaak-uitleg"></p>
+    <div class="luik-knoppen">
+      <button id="bevestig-ja" class="knop">Ja</button>
+      <button id="bevestig-nee" class="knop zacht">Nee</button>
+    </div>
+  </div>
+</div>
+
+<script src="/portal.js"></script>
+</body>
+</html>

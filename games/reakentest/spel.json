@@ -1,0 +1,11 @@
+{
+  "id": "reakentest",
+  "naam": "Reakentest",
+  "soort": "arcade",
+  "icoon": "⚡",
+  "uitleg": "Wacht tot het scherm groen wordt en klik zo snel je kunt. Vijf pogingen; je snelste telt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

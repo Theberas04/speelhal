@@ -1,0 +1,12 @@
+{
+  "id": "botsbal",
+  "naam": "Botsbal",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Kaats de bal met je plankje en tik alle blokken weg. Je hebt drie ballen.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

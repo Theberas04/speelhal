@@ -1,0 +1,11 @@
+{
+  "id": "2048",
+  "naam": "2048",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Schuif de blokken met de pijltjes. Twee gelijke getallen smelten samen. Haal 2048.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

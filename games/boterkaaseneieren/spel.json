@@ -1,0 +1,11 @@
+{
+  "id": "boterkaaseneieren",
+  "naam": "Boter-kaas-en-eieren",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Drie op een rij tegen de computer. Je bent de rode kruisjes; de computer speelt rondjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

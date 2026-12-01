@@ -1,0 +1,11 @@
+{
+  "id": "lichtenuit",
+  "naam": "Lichten uit",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Klik een vakje: dat vakje en zijn buren klappen om. Krijg alle lichten uit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

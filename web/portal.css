@@ -1,0 +1,171 @@
+:root {
+  --accent: #2563eb;
+  --accent-2: #7c3aed;
+  --goed: #0f9d58;
+  --tekst: #1b1f2a;
+  --muted: #6b7280;
+  --lijn: #e6e8f0;
+  --vlak: #ffffff;
+  --achter: #f5f6fb;
+  --schaduw: 0 1px 2px rgba(20, 24, 40, .06), 0 8px 24px rgba(20, 24, 40, .06);
+  --rond: 14px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--achter);
+  color: var(--tekst);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { line-height: 1.25; }
+h2 { font-size: 1.05rem; margin: 1.6rem 0 .7rem; letter-spacing: .01em; }
+.verborgen { display: none !important; }
+
+/* kop */
+.kop {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 1rem;
+  padding: .7rem clamp(.8rem, 3vw, 2rem);
+  background: rgba(255, 255, 255, .88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--lijn);
+  flex-wrap: wrap;
+}
+.merk { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: inherit; }
+.merk-teken {
+  display: grid; place-items: center;
+  width: 2.4rem; height: 2.4rem; border-radius: 12px; font-size: 1.3rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+.merk small { display: block; color: var(--muted); font-size: .74rem; letter-spacing: .02em; }
+.merk strong { font-size: 1.1rem; }
+.tabs { display: flex; gap: .25rem; margin-right: auto; }
+.tab {
+  border: 0; background: none; font: inherit; color: var(--muted);
+  padding: .45rem .8rem; border-radius: 999px; cursor: pointer;
+}
+.tab:hover { background: #eef1f9; color: var(--tekst); }
+.tab.actief { background: #e8efff; color: var(--accent); font-weight: 600; }
+.wie { display: flex; align-items: center; gap: .5rem; }
+.chip {
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .3rem .7rem; border-radius: 999px;
+  background: #e8efff; color: var(--accent); font-size: .85rem; font-weight: 600;
+}
+.chip.zacht { background: #f1f2f7; color: var(--muted); font-weight: 500; }
+.knop {
+  font: inherit; font-weight: 600; cursor: pointer;
+  padding: .55rem 1rem; border-radius: 10px; border: 1px solid transparent;
+  background: var(--accent); color: #fff;
+}
+.knop:hover { filter: brightness(1.06); }
+.knop.zacht { background: #fff; color: var(--tekst); border-color: var(--lijn); font-weight: 500; }
+.knop.zacht:hover { background: #f7f8fc; }
+.knop:disabled { opacity: .5; cursor: default; filter: none; }
+
+main { padding: clamp(.9rem, 3vw, 2rem); max-width: 1180px; margin: 0 auto; }
+.paneel { display: none; }
+.paneel.actief { display: block; }
+
+/* balk */
+.balk { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+#zoek {
+  flex: 1 1 14rem; font: inherit; padding: .6rem .9rem;
+  border: 1px solid var(--lijn); border-radius: 10px; background: #fff;
+}
+#zoek:focus { outline: 2px solid #c7d7ff; border-color: var(--accent); }
+.soorten { display: flex; gap: .3rem; flex-wrap: wrap; }
+.soort {
+  border: 1px solid var(--lijn); background: #fff; color: var(--muted);
+  font: inherit; font-size: .85rem; padding: .35rem .75rem; border-radius: 999px; cursor: pointer;
+}
+.soort.actief { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.tellertje { color: var(--muted); font-size: .85rem; }
+
+/* rooster */
+.rooster { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.spelkaart {
+  position: relative; display: flex; flex-direction: column; gap: .35rem;
+  padding: .95rem; text-align: left; cursor: pointer;
+  background: var(--vlak); border: 1px solid var(--lijn); border-radius: var(--rond);
+  box-shadow: var(--schaduw); transition: transform .08s ease, box-shadow .12s ease;
+}
+.spelkaart:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(20,24,40,.08), 0 14px 30px rgba(20,24,40,.08); }
+.spelkaart .teken { font-size: 1.7rem; line-height: 1; }
+.spelkaart h3 { margin: .1rem 0 0; font-size: 1rem; }
+.spelkaart p { margin: 0; color: var(--muted); font-size: .85rem; }
+.spelkaart .onderaan { display: flex; align-items: center; gap: .4rem; margin-top: .35rem; font-size: .78rem; color: var(--muted); }
+.spelkaart .soortje {
+  padding: .15rem .5rem; border-radius: 999px; background: #f1f2f7; color: var(--muted); text-transform: capitalize;
+}
+.spelkaart .beste { color: var(--goed); font-weight: 600; }
+.spelkaart .gespeeld { position: absolute; top: .8rem; right: .9rem; color: var(--goed); font-size: .9rem; }
+.leeg { color: var(--muted); }
+
+/* cijfers en prestaties */
+.cijfers { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.cijfer {
+  background: var(--vlak); border: 1px solid var(--lijn); border-radius: var(--rond);
+  padding: .9rem 1rem; box-shadow: var(--schaduw);
+}
+.cijfer b { display: block; font-size: 1.7rem; line-height: 1.1; }
+.cijfer span { color: var(--muted); font-size: .85rem; }
+.prestaties { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.prestatie {
+  display: flex; align-items: center; gap: .6rem; padding: .7rem .9rem;
+  background: var(--vlak); border: 1px solid var(--lijn); border-radius: 12px;
+}
+.prestatie.gehaald { border-color: #bfe6d2; background: #f4fbf7; }
+.prestatie .bol { font-size: 1.2rem; }
+.prestatie small { display: block; color: var(--muted); font-size: .78rem; }
+
+/* tabellen */
+.tabelvak { overflow-x: auto; background: var(--vlak); border: 1px solid var(--lijn); border-radius: var(--rond); box-shadow: var(--schaduw); }
+.tabel { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.tabel th, .tabel td { padding: .6rem .8rem; text-align: left; border-bottom: 1px solid var(--lijn); white-space: nowrap; }
+.tabel th { color: var(--muted); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+.tabel tr:last-child td { border-bottom: 0; }
+.tabel a { color: var(--accent); }
+
+/* beheer */
+.kaart-beheer {
+  background: var(--vlak); border: 1px solid var(--lijn); border-radius: var(--rond);
+  padding: 1rem 1.1rem; box-shadow: var(--schaduw); margin-bottom: 1rem;
+}
+.kaart-beheer h2 { margin-top: 0; }
+.melding { font-size: .9rem; color: var(--muted); min-height: 1.2em; }
+.melding.goed { color: var(--goed); }
+.melding.fout { color: #c0272d; }
+
+/* speelscherm */
+.speelscherm { position: fixed; inset: 0; z-index: 40; background: var(--achter); display: flex; flex-direction: column; }
+.speelkop {
+  display: flex; align-items: center; gap: .7rem; padding: .6rem clamp(.7rem, 2vw, 1.4rem);
+  background: #fff; border-bottom: 1px solid var(--lijn); flex-wrap: wrap;
+}
+.speelkop strong { margin-right: auto; }
+.speelvlak { flex: 1; display: flex; min-height: 0; }
+#speel-frame { flex: 1; border: 0; background: #fff; width: 100%; height: 100%; }
+.ranglijst { width: min(320px, 34vw); border-left: 1px solid var(--lijn); background: #fff; padding: .9rem 1rem; overflow-y: auto; }
+.ranglijst h3 { margin: 0 0 .6rem; font-size: .95rem; }
+.ranglijst ol { margin: 0; padding-left: 1.4rem; }
+.ranglijst li { margin-bottom: .35rem; font-size: .9rem; }
+.ranglijst .ik { font-weight: 700; color: var(--accent); }
+
+/* luiken */
+.luik { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(18, 22, 34, .45); padding: 1rem; }
+.luik-inhoud { background: #fff; border-radius: 18px; padding: 1.4rem 1.5rem; width: min(420px, 100%); box-shadow: 0 20px 60px rgba(10,14,30,.3); }
+.luik-inhoud.klein { width: min(380px, 100%); }
+.luik-inhoud h2 { margin-top: 0; }
+.luik-inhoud label { display: block; margin: .7rem 0; font-size: .9rem; color: var(--muted); }
+.luik-inhoud input { display: block; width: 100%; margin-top: .25rem; font: inherit; padding: .6rem .8rem; border: 1px solid var(--lijn); border-radius: 10px; }
+.zaak-uitleg { color: var(--muted); font-size: .9rem; }
+.luik-knoppen { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; }
+
+@media (max-width: 560px) {
+  .tabs { order: 3; width: 100%; overflow-x: auto; }
+  .speelkop strong { width: 100%; }
+  .ranglijst { width: 100%; }
+  .speelvlak { flex-direction: column; }
+}

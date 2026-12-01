@@ -1,0 +1,152 @@
+# Speelhal
+
+Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen onder één dak, met
+een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
+naar de server, en de volgende keer ga je verder waar je gebleven was.
+
+![Spellen](https://img.shields.io/badge/spellen-18%20van%20100-2563eb)
+![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
+![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
+![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
+![Versie](https://img.shields.io/badge/versie-1.0.0-1b1f2a)
+![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
+
+## Wat er is
+
+- **Spelen**: achttien spellen, van Slangen en 2048 tot Mijnenveger, Mastermind, Woordzoeker en
+  Rekenen. Elk spel werkt op een telefoon, met muis of met het toetsenbord.
+- **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
+  **beheerder** van de site.
+- **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,
+  je minste zetten, wanneer je het laatst speelde, en je plek in de ranglijst (top 10 per spel).
+  Daar bovenop zijn er zeven prestaties, van je eerste potje tot alle spellen gespeeld.
+- **Bijwerken door de beheerder**: één knop in het beheerpaneel haalt de nieuwste versie van GitHub
+  en start de server opnieuw. Wie ingelogd was blijft ingelogd. Op de commandoregel kan het ook met
+  `deploy/proxmox/update-speelhal.sh`.
+
+## Zo ziet het eruit
+
+| Spellen rooster | Een spel spelen | Ranglijst |
+| --- | --- | --- |
+| ![Spellen](docs/speelhal-spellen.png) | ![Spelen](docs/speelhal-spelen.png) | ![Ranglijst](docs/speelhal-ranglijst.png) |
+
+| Mijn voortgang | Beheerder | Op de telefoon |
+| --- | --- | --- |
+| ![Voortgang](docs/speelhal-voortgang.png) | ![Beheer](docs/speelhal-beheer.png) | ![Telefoon](docs/speelhal-telefoon.png) |
+
+Een korte ronde door de site (rooster, een potje, de ranglijst, de voortgang, het beheer):
+**[docs/speelhal.mp4](docs/speelhal.mp4)**
+
+Van elk spel staat er ook een schermafbeelding in `docs/spelen/`.
+
+## Installeren op Proxmox
+
+Draai dit als root op je Proxmox-host. Het script haalt de kit op, maakt een LXC, zet Python en git
+erin, zet de dienst op en start hem.
+
+```bash
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/Theberas04/speelhal/main/deploy/proxmox/install.sh)"
+```
+
+- Eerst kijken wat er zou gebeuren: zet `DROOG=1` ervoor.
+- Alleen de kit ophalen en niets aanmaken: `FETCH_ONLY=1`.
+- Andere naam, poort of grootte: `CT_HOSTNAME=spelhal2 SPEELHAL_POORT=8080 CORES=2 GEHEUGEN=1024 SCHIJF=8`.
+
+Daarna:
+
+```bash
+pct exec <id> -- bash /opt/speelhal/deploy/proxmox/check-speelhal.sh     # controle
+pct exec <id> -- bash /opt/speelhal/deploy/proxmox/update-speelhal.sh    # bijwerken
+pct exec <id> -- journalctl -u speelhal -f                               # logboek
+```
+
+Op de site zelf: ga naar `http://<ip>:8080`, maak een account en je bent beheerder.
+
+## Hoe het werkt
+
+De server is één bestand Python met alleen de standaardbibliotheek erin: geen pakketten, geen
+bouwwerf, niets dat kan verouderen. De gegevens staan in SQLite (`/var/lib/speelhal/speelhal.db`).
+Wachtwoorden worden met scrypt (n=2¹⁴) gehasht en de sessie is een httpOnly-koekje van 120 dagen.
+Een schrijfactie vraagt om het kopje `X-Speelhal: 1`; een andere site kan dat niet meesturen, dus
+meepraten van buitenaf kan niet.
+
+Elk spel draait in een eigen iframe met een eigen map. Het spel praat met de Speelhal met drie
+dingen: `Speelhal.bezig(score)` voor een tussenstand, `Speelhal.klaar({...})` als het potje af is, en
+`window.spelOpnieuw` voor het knopje Opnieuw. De titel, de uitleg, de score, de klok en de opmaak
+komen van de schil eromheen, dus elk spel ziet er hetzelfde uit zonder dat een spel daar iets voor
+hoeft te doen.
+
+### Zelf een spel toevoegen
+
+Maak `games/mijnspel/` met twee bestanden:
+
+```json
+// games/mijnspel/spel.json
+{ "id": "mijnspel", "naam": "Mijn spel", "soort": "puzzel", "icoon": "🧩",
+  "uitleg": "Eén regel uitleg in het Nederlands.", "besturing": ["muis"], "scoreSoort": "punten" }
+```
+
+```js
+// games/mijnspel/spel.js
+(function () {
+  function nieuw() { Speelhal.bezig(0); /* ... je spel ... */ }
+  window.spelOpnieuw = nieuw;   // verplicht: het knopje Opnieuw
+  nieuw();
+})();
+```
+
+Meer is het niet. `soort` is een van arcade, puzzel, woord, bord, kaart, denken, getal en
+`scoreSoort` is punten, tijd, zetten of gewonnen — daaruit volgt wat "beste" betekent en hoe de
+ranglijst sorteert. De server vindt het spel vanzelf en tekent de pagina.
+
+## Toetsen
+
+```bash
+python3 tests/test_server.py                 # 21 toetsen op de server (accounts, bijhouden, beheer, rechten)
+python3 scripts/controle-spellen.py          # opent en bespeelt elk spel in een echte browser
+node --check web/*.js games/*/spel.js        # de spellen zijn geldige JavaScript-bestanden
+```
+
+De controleronde langs de spellen kijkt of elke pagina laadt, of het knopje Opnieuw bestaat, en of
+er tijdens het spelen een JavaScript-fout optreedt. Laatst: **18 van 18 spellen zonder fouten.**
+
+## Wat er nog komt
+
+De bedoeling is honderd spellen; er staan er nu achttien. Nieuwe spellen komen in tranches bij, elk
+met dezelfde twee bestanden en dezelfde controle. Wat er nu staat: Slangen, 2048, Mijnenveger,
+Geheugen, Simon zegt, Boter-kaas-en-eieren, Vier op een rij, Schuifpuzzel, Lichten uit, Mastermind,
+Galgje, Woordzoeker, Reakentest, Botsbal, Pingpong, Mollen slaan, Anagrammen en Rekenen.
+
+## Bestanden
+
+| Bestand | Wat het doet |
+| --- | --- |
+| `engine/server.py` | de hele server: accounts, sessies, scores, ranglijsten, beheer, bijwerken |
+| `web/index.html`, `web/portal.css`, `web/portal.js` | de site zelf: rooster, speler, voortgang, beheerpaneel |
+| `web/spel.js` | het contract tussen de Speelhal en een spel |
+| `web/schil.js`, `web/spel.css` | de schil om elk spel: titel, score, klok, opnieuw, opmaak |
+| `games/<id>/spel.json`, `games/<id>/spel.js` | één spel: metagegevens en de logica |
+| `tests/test_server.py` | de toetsen op de server |
+| `scripts/controle-spellen.py` | opent en bespeelt elk spel in een echte browser |
+| `scripts/shoot.py` | maakt de beelden en de video in `docs/` |
+| `deploy/proxmox/` | de installatiekit: installeren, inrichten, controleren, bijwerken |
+
+## Ontwerpkeuzes
+
+- **Geen externe pakketten.** Alleen Python 3 en de standaardbibliotheek. Een site die je jaren laat
+  staan mag niet stukgaan omdat een pakket verdwijnt.
+- **Een eigen iframe per spel.** Zo kan een spel niets kapotmaken aan de site en kan de site niets
+  kapotmaken aan een spel; de opmaak van de schil is voor alle spellen hetzelfde.
+- **De server tekent de spelpagina.** Daardoor hoeft een nieuw spel geen HTML te bevatten en ziet
+  elk spel er automatisch hetzelfde uit.
+- **Bijwerken in dezelfde map.** De beheerder haalt de nieuwste stand op en de server start opnieuw
+  met `execv`; sessies staan in de database en blijven dus werken. Geen tweede dienst, geen
+  uitrolstraat.
+- **`X-Speelhal` als eis bij schrijfacties.** Simpeler dan een CSRF-token en net zo effectief voor
+  een site zonder derde partijen.
+
+## Licentie
+
+Alle rechten voorbehouden. Dit is eigen werk; er zit geen code van derden in en er is geen
+opensource-licentie op gezet. De spellen zijn zelf geschreven (geen overgenomen spelmotoren), met
+de klassieke spellen als functionele inspiratie.

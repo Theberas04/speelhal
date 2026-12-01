@@ -1,0 +1,12 @@
+{
+  "id": "mijnenveger",
+  "naam": "Mijnenveger",
+  "soort": "puzzel",
+  "icoon": "💣",
+  "uitleg": "Klik een vakje open, rechtsklik om een mijn te markeren. Alle veilige vakjes open is gewonnen.",
+  "besturing": [
+    "links klikken",
+    "rechts klikken"
+  ],
+  "scoreSoort": "tijd"
+}
