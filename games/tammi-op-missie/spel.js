@@ -73,6 +73,7 @@
     kluiten: [],
     sporen: [],
     cam: { x: 0, y: 0 },
+    moten: [],
     schud: 0,
     tint: 0                // knippertijd na een vondst
   };
@@ -117,30 +118,54 @@
       T.schatten.push({ x: x, y: y, soort: (T.schatten.length % 3), op: false, gat: 0, wiebel: tussen(r, 0, 6) });
     }
 
-    // decor: bomen, stronken, rotsen, varens, paddenstoelen, bloemen, bosjes
+    // decor: bomen, stronken, rotsen, varens, paddenstoelen, bloemen, bosjes.
+    // De plaatjes worden één keer voorgerekend; daarna is het alleen nog neerzetten.
     T.decor = [];
+    var sprBoom = [], sprStrunk = [], sprRots = [], sprVaren = [], sprPad = [], sprBloem = [], sprBosje = [];
+    for (var sb = 0; sb < 6; sb++) sprBoom.push(boomSprite(sb));
+    for (var ss = 0; ss < 4; ss++) sprStrunk.push(strunkSprite(ss));
+    for (var sr = 0; sr < 4; sr++) sprRots.push(rotsSprite(sr));
+    for (var sv = 0; sv < 3; sv++) sprVaren.push(varenSprite(sv));
+    for (var sp2 = 0; sp2 < 2; sp2++) sprPad.push(padSprite(sp2));
+    for (var sbl = 0; sbl < 4; sbl++) sprBloem.push(bloemSprite(sbl));
+    for (var sbo = 0; sbo < 2; sbo++) sprBosje.push(bosjeSprite(sbo));
+
     for (var b = 0; b < m.bomen; b++) {
-      T.decor.push({ t: "boom", x: tussen(r, 60, m.b - 60), y: tussen(r, 60, m.h - 60), g: tussen(r, 0.8, 1.35), soort: r() > 0.45 ? "den" : "loof" });
+      T.decor.push({ t: "boom", x: tussen(r, 70, m.b - 70), y: tussen(r, 70, m.h - 70),
+        g: tussen(r, 0.85, 1.3), spr: kies(r, sprBoom) });
     }
     for (var st = 0; st < m.stronken; st++) {
-      T.decor.push({ t: "strunk", x: tussen(r, 80, m.b - 80), y: tussen(r, 80, m.h - 80), a: tussen(r, -1, 1), l: tussen(r, 150, 260) });
+      T.decor.push({ t: "strunk", x: tussen(r, 90, m.b - 90), y: tussen(r, 90, m.h - 90),
+        a: tussen(r, -1, 1), g: tussen(r, 0.8, 1.1), spr: kies(r, sprStrunk) });
     }
     for (var ro = 0; ro < 10 + i * 3; ro++) {
-      T.decor.push({ t: "rots", x: tussen(r, 60, m.b - 60), y: tussen(r, 60, m.h - 60), g: tussen(r, 0.6, 1.3) });
+      T.decor.push({ t: "rots", x: tussen(r, 60, m.b - 60), y: tussen(r, 60, m.h - 60),
+        g: tussen(r, 0.6, 1.3), spr: kies(r, sprRots) });
     }
     for (var va = 0; va < 90 + i * 25; va++) {
-      T.decor.push({ t: "varen", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20), g: tussen(r, 0.7, 1.2) });
+      T.decor.push({ t: "varen", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
+        g: tussen(r, 0.7, 1.2), spr: kies(r, sprVaren) });
     }
     for (var pa = 0; pa < 34; pa++) {
-      T.decor.push({ t: "paddestoel", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20), g: tussen(r, 0.7, 1.2), rood: r() > 0.5 });
+      T.decor.push({ t: "paddestoel", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
+        g: tussen(r, 0.7, 1.2), spr: kies(r, sprPad) });
     }
     for (var bl = 0; bl < 70; bl++) {
-      T.decor.push({ t: "bloem", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20), g: tussen(r, 0.7, 1.1), kleur: kies(r, ["#f7d54e", "#f28bb6", "#c58cf0", "#fff"]) });
+      T.decor.push({ t: "bloem", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
+        g: tussen(r, 0.7, 1.1), spr: kies(r, sprBloem) });
     }
     for (var bo = 0; bo < 40; bo++) {
-      T.decor.push({ t: "bosje", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20), g: tussen(r, 0.7, 1.25) });
+      T.decor.push({ t: "bosje", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
+        g: tussen(r, 0.7, 1.25), spr: kies(r, sprBosje) });
     }
     T.decor.sort(function (a, b2) { return a.y - b2.y; });
+
+    // stofjes in het licht (in het scherm zelf, dus onafhankelijk van de camera)
+    T.moten = [];
+    for (var mo = 0; mo < 70; mo++) {
+      T.moten.push({ x: tussen(r, 0, DB), y: tussen(r, 0, DH), r: tussen(r, 0.7, 1.9),
+        vx: tussen(r, -6, 6), vy: tussen(r, -9, -2), a: tussen(r, 0.15, 0.5) });
+    }
 
     T.bodem = maakBodem(i, r);
     T.stand = "spelen";
@@ -209,152 +234,276 @@
   }
 
   // ---------------------------------------------------------------- decor
-  function tekenBoom(d) {
-    var g = d.g, loof = d.soort === "loof";
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    // schaduw naar beneden-rechts
-    s.fillStyle = "rgba(30,50,20,0.22)";
-    s.beginPath(); s.ellipse(12, 6, 46, 20, 0.2, 0, 7); s.fill();
-    // stam met wortelvoet
-    s.fillStyle = "#6b4a2c";
-    s.beginPath();
-    s.moveTo(-9, 2); s.quadraticCurveTo(-6, -38, -5, -76); s.lineTo(5, -76);
-    s.quadraticCurveTo(6, -38, 9, 2); s.closePath(); s.fill();
-    s.fillStyle = "rgba(255,255,255,0.12)";
-    s.beginPath(); s.moveTo(-4, 2); s.quadraticCurveTo(-3, -38, -3, -76); s.lineTo(0, -76); s.lineTo(1, 2); s.closePath(); s.fill();
-
-    if (loof) {
-      // loofboom: drie overlappende bollen
-      var groenL = ["#356b2c", "#417c33", "#4f923d"];
-      for (var l2 = 0; l2 < 3; l2++) {
-        s.fillStyle = groenL[l2];
-        var lx = [-19, 0, 19][l2], ly = [-84, -99, -82][l2], lr = [25, 28, 24][l2];
-        s.beginPath();
-        for (var k2 = 0; k2 < 11; k2++) {
-          var a2 = k2 / 11 * Math.PI * 2;
-          var rr2 = lr * (0.82 + 0.24 * Math.sin(k2 * 1.9 + l2));
-          var xx2 = lx + Math.cos(a2) * rr2, yy2 = ly + Math.sin(a2) * rr2 * 0.78;
-          if (k2 === 0) s.moveTo(xx2, yy2); else s.lineTo(xx2, yy2);
-        }
-        s.closePath(); s.fill();
-      }
-      s.fillStyle = "rgba(255,255,210,0.14)";
-      s.beginPath(); s.ellipse(-9, -106, 18, 10, -0.5, 0, 7); s.fill();
-    } else {
-      // den: drie lagen
-      var groen = ["#2f5d2a", "#3c7433", "#4b8c3e"];
-      for (var laag = 0; laag < 3; laag++) {
-        s.fillStyle = groen[laag];
-        var yc = -82 - laag * 13, straal = 37 - laag * 7;
-        s.beginPath();
-        for (var k = 0; k < 9; k++) {
-          var a = k / 9 * Math.PI * 2;
-          var rr = straal * (0.8 + 0.28 * Math.sin(k * 2.1 + laag));
-          var xx = Math.cos(a) * rr, yy = yc + Math.sin(a) * rr * 0.72;
-          if (k === 0) s.moveTo(xx, yy); else s.lineTo(xx, yy);
-        }
-        s.closePath(); s.fill();
-      }
-      s.fillStyle = "rgba(255,255,220,0.10)";
-      s.beginPath(); s.ellipse(-12, -102, 17, 10, -0.5, 0, 7); s.fill();
-    }
-    s.restore();
+  // Elk sieraad wordt één keer voorgerekend en daarna als plaatje neergezet.
+  // Daardoor kan er veel meer detail in zitten zonder dat het spel langzamer wordt.
+  function sprite(b, h, fn) {
+    var c = document.createElement("canvas");
+    c.width = b; c.height = h;
+    var oud = s;
+    s = c.getContext("2d");
+    fn();
+    s = oud;
+    return c;
   }
 
+  function grasPol(len, dik, kleur) {
+    s.strokeStyle = kleur; s.lineWidth = dik; s.lineCap = "round";
+    for (var i = 0; i < len; i++) {
+      var bx = (i - (len - 1) / 2) * 2.3;
+      s.beginPath(); s.moveTo(bx, 0);
+      s.quadraticCurveTo(bx + 2, -7, bx + 4.5, -13); s.stroke();
+    }
+  }
+
+  var BOOMB = 210, BOOMH = 272, BOOMX = 105, BOOMY = 238;
+
+  function boomSprite(i) {
+    var den = i < 3;
+    return sprite(BOOMB, BOOMH, function () {
+      s.translate(BOOMX, BOOMY);
+      // zachte schaduw op de grond, zon van linksboven
+      s.fillStyle = "rgba(24,38,14,0.30)";
+      s.beginPath(); s.ellipse(18, 1, 56, 17, 0.16, 0, 7); s.fill();
+      // stam met nerf
+      var stam = s.createLinearGradient(-11, 0, 11, 0);
+      stam.addColorStop(0, "#4f371f"); stam.addColorStop(0.34, "#7d5733"); stam.addColorStop(1, "#422c19");
+      s.fillStyle = stam;
+      s.beginPath();
+      s.moveTo(-11, 2); s.quadraticCurveTo(-7, -44, -5, -84); s.lineTo(5, -84);
+      s.quadraticCurveTo(7, -44, 11, 2); s.closePath(); s.fill();
+      s.strokeStyle = "rgba(52,36,21,0.5)"; s.lineWidth = 1.1;
+      for (var n = 0; n < 4; n++) {
+        var nx = -7 + n * 4.6;
+        s.beginPath(); s.moveTo(nx, 0); s.quadraticCurveTo(nx + 1.5, -44, nx - 1, -82); s.stroke();
+      }
+      s.strokeStyle = "rgba(255,235,200,0.10)"; s.lineWidth = 2.4;
+      s.beginPath(); s.moveTo(-7, 0); s.quadraticCurveTo(-5, -44, -4, -82); s.stroke();
+      // mos aan de voet
+      s.fillStyle = "rgba(88,124,54,0.92)";
+      s.beginPath(); s.ellipse(-8, 0, 15, 8, 0.15, 0, 7); s.fill();
+      s.beginPath(); s.ellipse(10, 1, 10, 6, -0.15, 0, 7); s.fill();
+      s.fillStyle = "rgba(146,182,90,0.65)";
+      s.beginPath(); s.ellipse(-10, -2.5, 8, 4, 0.1, 0, 7); s.fill();
+
+      if (den) {
+        var la = [["#245021", 48, -88], ["#2f6629", 38, -110], ["#3d7d33", 27, -132]];
+        for (var k = 0; k < la.length; k++) {
+          var kleur = la[k][0], str = la[k][1], yc = la[k][2];
+          s.fillStyle = kleur;
+          s.beginPath();
+          for (var t = 0; t <= 12; t++) {
+            var aa = t / 12 * Math.PI * 2;
+            var rr = str * (0.78 + 0.3 * Math.sin(t * 2.3 + k));
+            var xx = Math.cos(aa) * rr, yy = yc + Math.sin(aa) * rr * 0.66;
+            if (t === 0) s.moveTo(xx, yy); else s.lineTo(xx, yy);
+          }
+          s.closePath(); s.fill();
+          // lichtrand van de zon
+          s.strokeStyle = "rgba(226,244,170,0.30)"; s.lineWidth = 2;
+          s.beginPath();
+          for (var t2 = 4; t2 <= 8; t2++) {
+            var a2 = t2 / 12 * Math.PI * 2;
+            var r2 = str * (0.78 + 0.3 * Math.sin(t2 * 2.3 + k));
+            var x2 = Math.cos(a2) * r2, y2 = yc + Math.sin(a2) * r2 * 0.66;
+            if (t2 === 4) s.moveTo(x2, y2); else s.lineTo(x2, y2);
+          }
+          s.stroke();
+        }
+        s.fillStyle = "rgba(255,250,200,0.20)";
+        s.beginPath(); s.ellipse(-12, -138, 16, 8, -0.5, 0, 7); s.fill();
+      } else {
+        var lb = [[-20, -92, 27, "#2b5726"], [1, -108, 30, "#356b2c"], [21, -90, 26, "#417c33"]];
+        for (var q = 0; q < lb.length; q++) {
+          var lx = lb[q][0], ly = lb[q][1], lr = lb[q][2];
+          s.fillStyle = lb[q][3];
+          s.beginPath();
+          for (var t3 = 0; t3 <= 14; t3++) {
+            var a3 = t3 / 14 * Math.PI * 2;
+            var r3 = lr * (0.82 + 0.24 * Math.sin(t3 * 1.7 + q));
+            var x3 = lx + Math.cos(a3) * r3, y3 = ly + Math.sin(a3) * r3 * 0.8;
+            if (t3 === 0) s.moveTo(x3, y3); else s.lineTo(x3, y3);
+          }
+          s.closePath(); s.fill();
+        }
+        // losse blaadjes als textuur
+        var rl = rnd(7 + i * 31);
+        s.fillStyle = "rgba(120,170,80,0.5)";
+        for (var lf = 0; lf < 26; lf++) {
+          var fx = tussen(rl, -40, 40), fy = tussen(rl, -126, -74);
+          s.beginPath(); s.ellipse(fx, fy, tussen(rl, 2, 4), tussen(rl, 1.2, 2.4), tussen(rl, 0, 3.14), 0, 7); s.fill();
+        }
+        s.fillStyle = "rgba(255,250,205,0.22)";
+        s.beginPath(); s.ellipse(-14, -122, 20, 10, -0.5, 0, 7); s.fill();
+      }
+    });
+  }
+
+  function strunkSprite(i) {
+    var r = rnd(90 + i * 17);
+    return sprite(300, 96, function () {
+      s.translate(150, 56);
+      s.fillStyle = "rgba(24,38,14,0.28)";
+      s.beginPath(); s.ellipse(4, 12, 132, 15, 0, 0, 7); s.fill();
+      var lg = s.createLinearGradient(0, -20, 0, 20);
+      lg.addColorStop(0, "#7d5733"); lg.addColorStop(0.45, "#6a4728"); lg.addColorStop(1, "#4a3220");
+      s.fillStyle = lg;
+      rond(0, 0, 130, 20, 18); s.fill();
+      // nerven over de lengte
+      s.strokeStyle = "rgba(48,32,18,0.4)"; s.lineWidth = 1.2;
+      for (var n = 0; n < 6; n++) {
+        var ny = -14 + n * 5.6;
+        s.beginPath(); s.moveTo(-124, ny); s.lineTo(118, ny + tussen(r, -2, 2)); s.stroke();
+      }
+      // mosplekken en barsten
+      s.fillStyle = "rgba(88,124,54,0.85)";
+      for (var m = 0; m < 5; m++) {
+        var mx = tussen(r, -110, 100);
+        s.beginPath(); s.ellipse(mx, tussen(r, -12, -4), tussen(r, 12, 26), tussen(r, 4, 7), tussen(r, -0.2, 0.2), 0, 7); s.fill();
+      }
+      s.fillStyle = "rgba(148,184,92,0.5)";
+      for (var m2 = 0; m2 < 4; m2++) {
+        s.beginPath(); s.ellipse(tussen(r, -100, 90), tussen(r, -13, -6), tussen(r, 7, 14), tussen(r, 2, 4), 0, 0, 7); s.fill();
+      }
+      // kopse kant met jaarringen
+      s.fillStyle = "#54371f";
+      s.beginPath(); s.ellipse(-130, 0, 11, 20, 0, 0, 7); s.fill();
+      s.strokeStyle = "rgba(30,20,10,0.6)"; s.lineWidth = 1.4;
+      for (var jr = 1; jr <= 3; jr++) {
+        s.beginPath(); s.ellipse(-130, 0, jr * 3, jr * 5.4, 0, 0, 7); s.stroke();
+      }
+    });
+  }
+
+  function rotsSprite(i) {
+    var r = rnd(300 + i * 23);
+    return sprite(120, 96, function () {
+      s.translate(60, 84);
+      s.fillStyle = "rgba(24,38,14,0.28)";
+      s.beginPath(); s.ellipse(6, 2, 42, 12, 0, 0, 7); s.fill();
+      var rg = s.createLinearGradient(-20, -60, 24, 0);
+      rg.addColorStop(0, "#b3b6bd"); rg.addColorStop(0.5, "#8d8f96"); rg.addColorStop(1, "#6d6f77");
+      s.fillStyle = rg;
+      s.beginPath();
+      s.moveTo(-38, 4); s.quadraticCurveTo(-42, -22, -22, -38);
+      s.quadraticCurveTo(-2, -54, 22, -40); s.quadraticCurveTo(40, -28, 34, 4);
+      s.closePath(); s.fill();
+      // lichte vlakken en spikkels
+      s.fillStyle = "rgba(255,255,255,0.22)";
+      s.beginPath();
+      s.moveTo(-24, -6); s.quadraticCurveTo(-26, -26, -8, -34);
+      s.quadraticCurveTo(8, -40, 14, -20); s.closePath(); s.fill();
+      s.fillStyle = "rgba(70,72,80,0.35)";
+      for (var sp = 0; sp < 16; sp++) {
+        s.beginPath(); s.arc(tussen(r, -28, 26), tussen(r, -34, -2), tussen(r, 1, 2.4), 0, 7); s.fill();
+      }
+      // mos op de noordkant
+      s.fillStyle = "rgba(88,124,54,0.8)";
+      s.beginPath(); s.ellipse(-14, -30, 16, 8, 0.4, 0, 7); s.fill();
+      s.beginPath(); s.ellipse(6, -38, 11, 6, 0.2, 0, 7); s.fill();
+      s.fillStyle = "rgba(150,186,94,0.6)";
+      s.beginPath(); s.ellipse(-16, -32, 9, 4, 0.4, 0, 7); s.fill();
+    });
+  }
+
+  function varenSprite(i) {
+    var r = rnd(500 + i * 13);
+    return sprite(70, 52, function () {
+      s.translate(35, 48);
+      s.strokeStyle = "#3d7a34"; s.lineWidth = 1.8; s.lineCap = "round";
+      for (var k = 0; k < 9; k++) {
+        var a = -Math.PI / 2 + (k - 4) * 0.3;
+        var lx = Math.cos(a) * 22, ly = Math.sin(a) * 22;
+        s.beginPath(); s.moveTo(0, 2); s.quadraticCurveTo(lx * 0.6, ly * 0.6 - 5, lx, ly); s.stroke();
+        s.fillStyle = "rgba(96,150,62,0.6)";
+        s.beginPath(); s.ellipse(lx * 0.68, ly * 0.68, tussen(r, 2.6, 3.6), 1.6, a, 0, 7); s.fill();
+      }
+      s.fillStyle = "rgba(150,190,96,0.5)";
+      s.beginPath(); s.ellipse(-6, -14, 5, 2.6, -0.7, 0, 7); s.fill();
+    });
+  }
+
+  function padSprite(i) {
+    var rood = i % 2 === 0;
+    return sprite(34, 38, function () {
+      s.translate(17, 34);
+      s.fillStyle = "rgba(24,38,14,0.24)";
+      s.beginPath(); s.ellipse(1, 1, 9, 3.4, 0, 0, 7); s.fill();
+      var st = s.createLinearGradient(-3, 0, 3, 0);
+      st.addColorStop(0, "#fffaf0"); st.addColorStop(1, "#ded6c4");
+      s.fillStyle = st;
+      s.beginPath(); s.moveTo(-3, 0); s.quadraticCurveTo(-3.4, -9, -2.6, -13);
+      s.lineTo(2.6, -13); s.quadraticCurveTo(3.4, -9, 3, 0); s.closePath(); s.fill();
+      var hg = s.createLinearGradient(-8, -22, 8, -10);
+      hg.addColorStop(0, rood ? "#e35b45" : "#e0ab63"); hg.addColorStop(1, rood ? "#a7301f" : "#b07c3c");
+      s.fillStyle = hg;
+      s.beginPath(); s.moveTo(-10, -13); s.quadraticCurveTo(-9, -25, 0, -25);
+      s.quadraticCurveTo(9, -25, 10, -13); s.closePath(); s.fill();
+      s.fillStyle = "rgba(255,255,255,0.8)";
+      stip(-3.6, -18, 1.6, "rgba(255,255,255,0.85)");
+      stip(3.2, -17, 1.2, "rgba(255,255,255,0.7)");
+      stip(0.4, -21.5, 1.1, "rgba(255,255,255,0.6)");
+    });
+  }
+
+  function bloemSprite(i) {
+    var kleuren = ["#f7d54e", "#f28bb6", "#c58cf0", "#ffffff"];
+    var kleur = kleuren[i % 4];
+    return sprite(24, 28, function () {
+      s.translate(12, 26);
+      s.strokeStyle = "rgba(74,124,52,0.9)"; s.lineWidth = 1.4;
+      s.beginPath(); s.moveTo(0, 0); s.quadraticCurveTo(2, -4, 0, -8); s.stroke();
+      s.fillStyle = "rgba(96,150,62,0.85)";
+      s.beginPath(); s.ellipse(-3, -3, 3, 1.6, -0.5, 0, 7); s.fill();
+      for (var k = 0; k < 5; k++) {
+        var a = k / 5 * Math.PI * 2 + i * 0.4;
+        stip(Math.cos(a) * 3.4, -9 + Math.sin(a) * 3.4, 2.4, kleur);
+      }
+      stip(0, -9, 1.8, "#e8a92a");
+    });
+  }
+
+  function bosjeSprite(i) {
+    var metBes = i % 2 === 0;
+    return sprite(84, 60, function () {
+      s.translate(42, 56);
+      s.fillStyle = "rgba(24,38,14,0.24)";
+      s.beginPath(); s.ellipse(2, 1, 30, 8, 0, 0, 7); s.fill();
+      var groen = ["#2f6127", "#3b7031", "#498239"];
+      for (var k = 0; k < 5; k++) {
+        var bx = [-20, -9, 4, 15, 0][k], by = [-10, -18, -12, -8, -24][k], br = [14, 15, 13, 12, 14][k];
+        s.fillStyle = groen[k % 3];
+        s.beginPath();
+        for (var t = 0; t <= 10; t++) {
+          var a = t / 10 * Math.PI * 2;
+          var rr = br * (0.8 + 0.26 * Math.sin(t * 2.1 + k));
+          var xx = bx + Math.cos(a) * rr, yy = by + Math.sin(a) * rr * 0.8;
+          if (t === 0) s.moveTo(xx, yy); else s.lineTo(xx, yy);
+        }
+        s.closePath(); s.fill();
+      }
+      s.fillStyle = "rgba(150,190,96,0.42)";
+      s.beginPath(); s.ellipse(-12, -26, 12, 5, -0.4, 0, 7); s.fill();
+      if (metBes) {
+        stip(-8, -20, 2, "#c8402f"); stip(4, -24, 2, "#c8402f"); stip(10, -12, 2, "#c8402f");
+      }
+    });
+  }
+
+  function tekenBoom(d) {
+    s.drawImage(d.spr, d.x - BOOMX * d.g, d.y - BOOMY * d.g, BOOMB * d.g, BOOMH * d.g);
+  }
   function tekenStrunk(d) {
     s.save(); s.translate(d.x, d.y); s.rotate(d.a);
-    var hl = d.l / 2;
-    s.fillStyle = "rgba(30,50,20,0.2)";
-    s.beginPath(); s.ellipse(4, 8, hl, 16, 0, 0, 7); s.fill();
-    s.fillStyle = "#6d4a2b";
-    rond(0, 0, hl, 13, 12); s.fill();
-    s.fillStyle = "#7d5632";
-    rond(0, -3, hl, 8, 8); s.fill();
-    s.fillStyle = "rgba(46,86,36,0.8)"; // mos
-    s.beginPath(); s.ellipse(-hl * 0.4, -6, hl * 0.22, 6, 0.1, 0, 7); s.fill();
-    s.beginPath(); s.ellipse(hl * 0.25, -7, hl * 0.18, 5, -0.1, 0, 7); s.fill();
-    s.fillStyle = "#54371f"; // kopse kant
-    s.beginPath(); s.ellipse(-hl, 0, 7, 13, 0, 0, 7); s.fill();
-    s.strokeStyle = "#3f2a16"; s.lineWidth = 2;
-    s.beginPath(); s.ellipse(-hl, 0, 4, 8, 0, 0, 7); s.stroke();
+    s.drawImage(d.spr, -d.spr.width / 2, -d.spr.height + 14);
     s.restore();
   }
-
   function tekenRots(d) {
-    var g = d.g;
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    s.fillStyle = "rgba(30,50,20,0.22)";
-    s.beginPath(); s.ellipse(5, 6, 30, 12, 0, 0, 7); s.fill();
-    s.fillStyle = "#8d8f96";
-    s.beginPath();
-    s.moveTo(-26, 6); s.quadraticCurveTo(-30, -12, -12, -20);
-    s.quadraticCurveTo(6, -30, 22, -14); s.quadraticCurveTo(30, -4, 24, 7);
-    s.closePath(); s.fill();
-    s.fillStyle = "#a7aab1";
-    s.beginPath();
-    s.moveTo(-18, 2); s.quadraticCurveTo(-18, -14, -4, -18);
-    s.quadraticCurveTo(8, -22, 14, -10); s.closePath(); s.fill();
-    s.fillStyle = "rgba(70,90,50,0.65)";
-    s.beginPath(); s.ellipse(-8, -16, 11, 5, 0.3, 0, 7); s.fill();
-    s.fillStyle = "rgba(255,255,255,0.22)";
-    s.beginPath(); s.ellipse(-6, -18, 6, 3, 0.3, 0, 7); s.fill();
-    s.restore();
+    s.drawImage(d.spr, d.x - d.spr.width * d.g / 2, d.y - d.spr.height * d.g + 8 * d.g,
+      d.spr.width * d.g, d.spr.height * d.g);
   }
-
-  function tekenVaren(d) {
-    var g = d.g;
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    s.strokeStyle = "#3d7a34"; s.lineWidth = 2; s.lineCap = "round";
-    for (var k = 0; k < 7; k++) {
-      var a = -Math.PI / 2 + (k - 3) * 0.34;
-      var lx = Math.cos(a) * 17, ly = Math.sin(a) * 17;
-      s.beginPath(); s.moveTo(0, 2); s.quadraticCurveTo(lx * 0.6, ly * 0.6 - 4, lx, ly); s.stroke();
-      s.fillStyle = "rgba(90,150,60,0.55)";
-      s.beginPath(); s.ellipse(lx * 0.7, ly * 0.7, 3, 1.6, a, 0, 7); s.fill();
-    }
-    s.restore();
-  }
-
-  function tekenPaddestoel(d) {
-    var g = d.g;
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    s.fillStyle = "rgba(30,50,20,0.18)";
-    s.beginPath(); s.ellipse(1, 2, 7, 3, 0, 0, 7); s.fill();
-    s.fillStyle = "#f4efe2";
-    s.beginPath(); s.moveTo(-2.5, 1); s.lineTo(-2, -6); s.lineTo(2, -6); s.lineTo(2.5, 1); s.closePath(); s.fill();
-    s.fillStyle = d.rood ? "#c8402f" : "#d9a25a";
-    s.beginPath(); s.ellipse(0, -6, 8, 5, 0, Math.PI, 0); s.fill();
-    s.fillStyle = "rgba(255,255,255,0.75)";
-    stip(-3, -8, 1.4, "rgba(255,255,255,0.8)"); stip(3, -7.5, 1.1, "rgba(255,255,255,0.7)");
-    s.restore();
-  }
-
-  function tekenBloem(d) {
-    var g = d.g;
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    s.strokeStyle = "rgba(70,120,50,0.85)"; s.lineWidth = 1.4;
-    s.beginPath(); s.moveTo(0, 0); s.lineTo(0, -5); s.stroke();
-    s.fillStyle = d.kleur;
-    for (var k = 0; k < 5; k++) {
-      var a = k / 5 * Math.PI * 2;
-      stip(Math.cos(a) * 2.6, -5 + Math.sin(a) * 2.6, 1.9, d.kleur);
-    }
-    stip(0, -5, 1.4, "#f2c14e");
-    s.restore();
-  }
-
-  function tekenBosje(d) {
-    var g = d.g;
-    s.save(); s.translate(d.x, d.y); s.scale(g, g);
-    s.fillStyle = "rgba(30,50,20,0.18)";
-    s.beginPath(); s.ellipse(2, 3, 18, 6, 0, 0, 7); s.fill();
-    s.fillStyle = "#3b7031";
-    s.beginPath(); s.ellipse(-8, -4, 12, 9, 0, 0, 7); s.fill();
-    s.beginPath(); s.ellipse(8, -5, 13, 10, 0, 0, 7); s.fill();
-    s.fillStyle = "#4c8a3d";
-    s.beginPath(); s.ellipse(0, -9, 14, 10, 0, 0, 7); s.fill();
-    if (d.bes) { stip(-4, -8, 1.6, "#c8402f"); stip(5, -10, 1.6, "#c8402f"); }
-    s.restore();
+  function tekenKlein(d) {
+    s.drawImage(d.spr, d.x - d.spr.width * d.g / 2, d.y - d.spr.height * d.g + 2,
+      d.spr.width * d.g, d.spr.height * d.g);
   }
 
   // ---------------------------------------------------------------- Tammi
@@ -421,25 +570,45 @@
     lg.addColorStop(0, "#f7e0bb"); lg.addColorStop(0.55, "#e0aa68"); lg.addColorStop(1, "#c58c4c");
     s.fillStyle = lg;
     s.beginPath(); s.ellipse(0, -19, 23, 13.5, 0, 0, 7); s.fill();
+    s.strokeStyle = "rgba(92,62,32,0.35)"; s.lineWidth = 1.4;
+    s.beginPath(); s.ellipse(0, -19, 23, 13.5, 0, 0, 7); s.stroke();
+    // lichtrand van de zon langs de rug
+    s.strokeStyle = "rgba(255,248,220,0.45)"; s.lineWidth = 2.6; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-19, -25); s.quadraticCurveTo(-6, -33, 11, -29); s.stroke();
 
     // witte borst en bef
     s.fillStyle = "#fff6e8";
     s.beginPath(); s.ellipse(12, -15, 9, 10, 0, 0, 7); s.fill();
     s.beginPath(); s.ellipse(15, -24, 8, 8, 0, 0, 7); s.fill();
+    s.strokeStyle = "rgba(150,120,80,0.28)"; s.lineWidth = 1.1;
+    s.beginPath(); s.ellipse(12, -15, 9, 10, 0, 0, 7); s.stroke();
 
-    // vachtplukjes alleen op de rug en de borst
-    s.strokeStyle = "rgba(255,244,222,0.9)"; s.lineWidth = 2;
-    for (var v = 0; v < 4; v++) {
-      var vx = -18 + v * 11;
-      s.beginPath(); s.moveTo(vx, -30); s.quadraticCurveTo(vx + 2, -36, vx + 6, -34); s.stroke();
+    // vacht: losse haren op de rug en een pluk op de borst
+    s.strokeStyle = "rgba(255,246,224,0.85)"; s.lineWidth = 1.7; s.lineCap = "round";
+    for (var v = 0; v < 8; v++) {
+      var vx = -20 + v * 5.2;
+      s.beginPath(); s.moveTo(vx, -30 + 1.5 * Math.sin(v));
+      s.quadraticCurveTo(vx + 1.5, -35, vx + 4.5, -33.5); s.stroke();
     }
-    s.beginPath(); s.moveTo(16, -20); s.quadraticCurveTo(22, -18, 20, -14); s.stroke();
+    s.strokeStyle = "rgba(200,160,110,0.5)"; s.lineWidth = 1.3;
+    for (var v2 = 0; v2 < 6; v2++) {
+      var wx = -14 + v2 * 5.4;
+      s.beginPath(); s.moveTo(wx, -8);
+      s.quadraticCurveTo(wx + 1, -3, wx + 3, -1.5); s.stroke();
+    }
+    s.strokeStyle = "rgba(255,250,240,0.8)"; s.lineWidth = 1.8;
+    for (var v3 = 0; v3 < 3; v3++) {
+      s.beginPath(); s.moveTo(10 + v3 * 4, -20);
+      s.quadraticCurveTo(18 + v3 * 3, -16, 17 + v3 * 3, -10); s.stroke();
+    }
 
     // kop
     var kg = s.createRadialGradient(22, -35, 3, 24, -31, 18);
     kg.addColorStop(0, "#f7e2c0"); kg.addColorStop(1, "#cd9350");
     s.fillStyle = kg;
     s.beginPath(); s.arc(23, -31, 12, 0, 7); s.fill();
+    s.strokeStyle = "rgba(92,62,32,0.32)"; s.lineWidth = 1.3;
+    s.beginPath(); s.arc(23, -31, 12, 0, 7); s.stroke();
 
     // oor: naar voren gevouwen lap, zoals bij Tammi
     var flap = stap ? Math.sin(loopf * 1.6) * 1.8 : 0;
@@ -459,6 +628,10 @@
     // snuit met neus en bek
     s.fillStyle = "#fbeed8";
     s.beginPath(); s.ellipse(35, -28, 10, 7.5, 0, 0, 7); s.fill();
+    s.strokeStyle = "rgba(140,110,70,0.3)"; s.lineWidth = 1.1;
+    s.beginPath(); s.ellipse(35, -28, 10, 7.5, 0, 0, 7); s.stroke();
+    // glans op de neus
+    stip(41.6, -30.4, 1.5, "rgba(255,255,255,0.75)");
     stip(42, -30, 3.2, "#3a2a20");
     stip(41, -31, 1.1, "rgba(255,255,255,0.6)");
     s.strokeStyle = "rgba(120,80,50,0.5)"; s.lineWidth = 1.1;
@@ -593,10 +766,7 @@
       if (D.t === "boom") tekenBoom(D);
       else if (D.t === "strunk") tekenStrunk(D);
       else if (D.t === "rots") tekenRots(D);
-      else if (D.t === "varen") tekenVaren(D);
-      else if (D.t === "paddestoel") tekenPaddestoel(D);
-      else if (D.t === "bloem") tekenBloem(D);
-      else if (D.t === "bosje") tekenBosje(D);
+      else tekenKlein(D);
     }
 
     // vonken bij een vondst
@@ -616,6 +786,35 @@
     }
 
     s.restore();
+
+    // zonnebundels die door het bladerdak vallen (zon van linksboven)
+    s.save();
+    s.globalCompositeOperation = "lighter";
+    for (var bnd = 0; bnd < 5; bnd++) {
+      var bx2 = ((bnd * 230 + T.tijd * 6) % (DB + 460)) - 300;
+      var bg2 = s.createLinearGradient(bx2, 0, bx2 + 150, DH);
+      bg2.addColorStop(0, "rgba(255,240,180,0.115)");
+      bg2.addColorStop(0.55, "rgba(255,240,180,0.05)");
+      bg2.addColorStop(1, "rgba(255,240,180,0)");
+      s.fillStyle = bg2;
+      s.beginPath();
+      s.moveTo(bx2, -10); s.lineTo(bx2 + 80, -10);
+      s.lineTo(bx2 + 250, DH + 10); s.lineTo(bx2 + 130, DH + 10);
+      s.closePath(); s.fill();
+    }
+    s.restore();
+
+    // stofjes die in het licht zweven
+    for (var dm = 0; dm < T.moten.length; dm++) {
+      var MO = T.moten[dm];
+      s.globalAlpha = MO.a;
+      stip(MO.x, MO.y, MO.r, "#fff8d8");
+      s.globalAlpha = 1;
+    }
+
+    // warme kleurtoon over het geheel
+    s.fillStyle = "rgba(255,198,110,0.055)";
+    s.fillRect(0, 0, DB, DH);
 
     // zachte verdonkering aan de randen, dat geeft het bos diepte
     var vg = s.createRadialGradient(DB / 2, DH / 2, DH * 0.34, DB / 2, DH / 2, DH * 0.9);
@@ -923,6 +1122,13 @@
     if (T.vonken.length > 260) T.vonken.splice(0, T.vonken.length - 260);
     if (T.kluiten.length > 160) T.kluiten.splice(0, T.kluiten.length - 160);
     if (T.sporen.length > 120) T.sporen.splice(0, T.sporen.length - 120);
+    for (i = 0; i < T.moten.length; i++) {
+      var MO2 = T.moten[i];
+      MO2.x += MO2.vx * dt; MO2.y += MO2.vy * dt;
+      if (MO2.y < -6) { MO2.y = DH + 6; MO2.x = Math.random() * DB; }
+      if (MO2.x < -6) MO2.x = DB + 6;
+      if (MO2.x > DB + 6) MO2.x = -6;
+    }
     if (T.schud > 0) T.schud = Math.max(0, T.schud - dt * 1.2);
     if (T.tint > 0) T.tint = Math.max(0, T.tint - dt * 1.1);
   }
