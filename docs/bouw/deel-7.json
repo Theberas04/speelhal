@@ -18,15 +18,6 @@
   "uitleg": "Sneller"
  },
  {
-  "nummer": 313,
-  "id": "q-bert-lite",
-  "groep": "Arcade en reflex",
-  "naam": "Q*bert-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Spring de blokjes naar één kleur."
- },
- {
   "nummer": 314,
   "id": "digger",
   "groep": "Arcade en reflex",
@@ -52,15 +43,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Stenen rollen en diamanten rapen."
- },
- {
-  "nummer": 317,
-  "id": "lode-runner",
-  "groep": "Arcade en reflex",
-  "naam": "Lode Runner",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Gaten graven om achtervolgers te vangen."
  },
  {
   "nummer": 318,

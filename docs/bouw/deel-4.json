@@ -81,15 +81,6 @@
   "uitleg": "Snel en agressief."
  },
  {
-  "nummer": 215,
-  "id": "dammen-8x8-tegen-de-computer",
-  "groep": "Kaart en bord",
-  "naam": "Dammen 8×8 tegen de computer",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "De klassieke Nederlandse versie."
- },
- {
   "nummer": 216,
   "id": "reversi-6x6",
   "groep": "Kaart en bord",
@@ -295,15 +286,6 @@
   "soort": "kaart",
   "scoreSoort": "gewonnen",
   "uitleg": "Zo snel mogelijk van je stenen af."
- },
- {
-  "nummer": 239,
-  "id": "bordspel-ganzenbord",
-  "groep": "Kaart en bord",
-  "naam": "Bordspel: ganzenbord",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "De klassieke ronde met tegenslagen."
  },
  {
   "nummer": 240,

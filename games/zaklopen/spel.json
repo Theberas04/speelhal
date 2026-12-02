@@ -1,12 +1,12 @@
 {
-  "id": "zaklopen",
-  "naam": "Zaklopen",
-  "soort": "arcade",
-  "icoon": "🏃",
-  "uitleg": "Ren in de zak naar de finish.",
-  "besturing": [
-    "tikken",
-    "spatie"
-  ],
-  "scoreSoort": "tijd"
+ "id": "zaklopen",
+ "naam": "Zaklopen",
+ "soort": "arcade",
+ "icoon": "🏃",
+ "uitleg": "Ren in de zak naar de eindstreep.",
+ "besturing": [
+  "tikken",
+  "spatie"
+ ],
+ "scoreSoort": "tijd"
 }

@@ -1,12 +1,12 @@
 {
-  "id": "tetris-sprint-2",
-  "naam": "Tetris sprint",
-  "soort": "arcade",
-  "icoon": "🏁",
-  "uitleg": "Veertig rijen zo snel mogelijk.",
-  "besturing": [
-    "pijltjestoetsen",
-    "wasd"
-  ],
-  "scoreSoort": "tijd"
+ "id": "tetris-sprint-2",
+ "naam": "Tetris sprint",
+ "soort": "arcade",
+ "icoon": "🏁",
+ "uitleg": "Veertig rijen zo snel mogelijk.",
+ "besturing": [
+  "pijltjestoetsen",
+  "wasd"
+ ],
+ "scoreSoort": "tijd"
 }

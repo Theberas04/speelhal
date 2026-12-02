@@ -63,15 +63,6 @@
   "uitleg": "Vijf sudoku's die elkaar overlappen."
  },
  {
-  "nummer": 108,
-  "id": "sudoku-met-letters",
-  "groep": "Puzzel en logica",
-  "naam": "Sudoku met letters",
-  "soort": "puzzel",
-  "scoreSoort": "tijd",
-  "uitleg": "A tot en met I in plaats van cijfers."
- },
- {
   "nummer": 109,
   "id": "sudoku-tegen-de-klok",
   "groep": "Puzzel en logica",

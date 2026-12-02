@@ -990,15 +990,6 @@
   "uitleg": "Alles valt naar beneden."
  },
  {
-  "nummer": 561,
-  "id": "patience-klondike-met-een-kaart",
-  "groep": "Kaart en bord",
-  "naam": "Patience: Klondike met één kaart",
-  "soort": "kaart",
-  "scoreSoort": "tijd",
-  "uitleg": "De makkelijkste variant."
- },
- {
   "nummer": 562,
   "id": "patience-klondike-groot",
   "groep": "Kaart en bord",
@@ -1503,15 +1494,6 @@
   "uitleg": "Het klassieke verbindingsspel."
  },
  {
-  "nummer": 618,
-  "id": "twixt-met-bruggen",
-  "groep": "Kaart en bord",
-  "naam": "Twixt met bruggen",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Bouw over de gaten heen."
- },
- {
   "nummer": 619,
   "id": "quoridor-met-muren",
   "groep": "Kaart en bord",
@@ -1528,15 +1510,6 @@
   "soort": "bord",
   "scoreSoort": "punten",
   "uitleg": "Zo groot mogelijk leggen."
- },
- {
-  "nummer": 621,
-  "id": "amazone-met-muren",
-  "groep": "Kaart en bord",
-  "naam": "Amazone met muren",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Elke zet blokkeert een vakje."
  },
  {
   "nummer": 622,
@@ -1620,15 +1593,6 @@
   "uitleg": "Vakken waar je niet mag schieten."
  },
  {
-  "nummer": 631,
-  "id": "ganzenbord-met-tegenslagen",
-  "groep": "Kaart en bord",
-  "naam": "Ganzenbord met tegenslagen",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Terug naar af."
- },
- {
   "nummer": 632,
   "id": "mens-erger-je-niet-met-drie",
   "groep": "Kaart en bord",
@@ -1672,24 +1636,6 @@
   "soort": "woord",
   "scoreSoort": "zetten",
   "uitleg": "Zeldzame woorden."
- },
- {
-  "nummer": 637,
-  "id": "wordle-met-zes-letters-2",
-  "groep": "Woord en taal",
-  "naam": "Wordle met zes letters",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Langer woord, even wennen."
- },
- {
-  "nummer": 638,
-  "id": "wordle-met-zeven-letters-2",
-  "groep": "Woord en taal",
-  "naam": "Wordle met zeven letters",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Voor de echte liefhebber."
  },
  {
   "nummer": 639,
@@ -2160,24 +2106,6 @@
   "uitleg": "Niet-bestaand of niet bestaand?"
  },
  {
-  "nummer": 691,
-  "id": "synoniemen-2",
-  "groep": "Woord en taal",
-  "naam": "Synoniemen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies het juiste synoniem."
- },
- {
-  "nummer": 692,
-  "id": "antoniemen-2",
-  "groep": "Woord en taal",
-  "naam": "Antoniemen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies het tegenovergestelde."
- },
- {
   "nummer": 693,
   "id": "spreekwoorden-maak-af",
   "groep": "Woord en taal",
@@ -2329,15 +2257,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Bij welke dag hoort het?"
- },
- {
-  "nummer": 710,
-  "id": "rijmwoorden-zoeken-2",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden zoeken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Hoeveel rijm vind je?"
  },
  {
   "nummer": 711,
@@ -2673,33 +2592,6 @@
   "uitleg": "Spring de blokjes naar één kleur."
  },
  {
-  "nummer": 748,
-  "id": "digger-2",
-  "groep": "Arcade en reflex",
-  "naam": "Digger",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Graven en stenen verplaatsen."
- },
- {
-  "nummer": 749,
-  "id": "bomberman-lite-2",
-  "groep": "Arcade en reflex",
-  "naam": "Bomberman-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Bommen leggen en muren opblazen."
- },
- {
-  "nummer": 750,
-  "id": "boulder-dash-2",
-  "groep": "Arcade en reflex",
-  "naam": "Boulder Dash",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Stenen rollen en diamanten rapen."
- },
- {
   "nummer": 751,
   "id": "lode-runner-2",
   "groep": "Arcade en reflex",
@@ -2707,15 +2599,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Gaten graven om achtervolgers te vangen."
- },
- {
-  "nummer": 752,
-  "id": "joust-2",
-  "groep": "Arcade en reflex",
-  "naam": "Joust",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Vliegen op een struisvogel."
  },
  {
   "nummer": 753,
@@ -4210,15 +4093,6 @@
   "soort": "denken",
   "scoreSoort": "punten",
   "uitleg": "Zeg de getallen na."
- },
- {
-  "nummer": 919,
-  "id": "geheugen-woorden-in-thema",
-  "groep": "Geheugen en denken",
-  "naam": "Geheugen: woorden in thema",
-  "soort": "denken",
-  "scoreSoort": "punten",
-  "uitleg": "Onthoud de dieren."
  },
  {
   "nummer": 920,

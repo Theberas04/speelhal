@@ -1,12 +1,12 @@
 {
-  "id": "gemiddelde-van-een-reeks-2",
-  "naam": "Gemiddelde van een reeks",
-  "soort": "getal",
-  "icoon": "📊",
-  "uitleg": "Met veel getallen.",
-  "besturing": [
-    "muis",
-    "toetsenbord"
-  ],
-  "scoreSoort": "punten"
+ "id": "gemiddelde-van-een-reeks-2",
+ "naam": "Gemiddelde van een reeks",
+ "soort": "getal",
+ "icoon": "📊",
+ "uitleg": "Met veel getallen.",
+ "besturing": [
+  "muis",
+  "toetsenbord"
+ ],
+ "scoreSoort": "punten"
 }

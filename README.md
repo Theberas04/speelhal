@@ -4,11 +4,11 @@ Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen on
 een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
 naar de server, en de volgende keer ga je verder waar je gebleven was.
 
-![Spellen](https://img.shields.io/badge/spellen-3.097%20stuks-2563eb)
+![Spellen](https://img.shields.io/badge/spellen-3.232%20stuks-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.1.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.2.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is

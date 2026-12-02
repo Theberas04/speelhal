@@ -81,15 +81,6 @@
   "uitleg": "Bij welke dag hoort het?"
  },
  {
-  "nummer": 710,
-  "id": "rijmwoorden-zoeken-2",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden zoeken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Hoeveel rijm vind je?"
- },
- {
   "nummer": 711,
   "id": "lettergrepen-tellen",
   "groep": "Woord en taal",
@@ -421,32 +412,5 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Spring de blokjes naar één kleur."
- },
- {
-  "nummer": 748,
-  "id": "digger-2",
-  "groep": "Arcade en reflex",
-  "naam": "Digger",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Graven en stenen verplaatsen."
- },
- {
-  "nummer": 749,
-  "id": "bomberman-lite-2",
-  "groep": "Arcade en reflex",
-  "naam": "Bomberman-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Bommen leggen en muren opblazen."
- },
- {
-  "nummer": 750,
-  "id": "boulder-dash-2",
-  "groep": "Arcade en reflex",
-  "naam": "Boulder Dash",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Stenen rollen en diamanten rapen."
  }
 ]

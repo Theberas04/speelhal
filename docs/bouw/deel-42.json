@@ -54,15 +54,6 @@
   "uitleg": "Vul de woorden uit het thema kleding in het rooster."
  },
  {
-  "nummer": 2049,
-  "id": "rekenen-met-tijd-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met tijd (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen tijd op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 2050,
   "id": "memory-groot-beroeper",
   "groep": "Geheugen en denken",
@@ -268,15 +259,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Tien meerkeuzevragen over kleding."
- },
- {
-  "nummer": 2073,
-  "id": "rekenen-met-lengte-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met lengte (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen lengte op het niveau van groep 7: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 2074,

@@ -360,24 +360,6 @@
   "uitleg": "Niet-bestaand of niet bestaand?"
  },
  {
-  "nummer": 691,
-  "id": "synoniemen-2",
-  "groep": "Woord en taal",
-  "naam": "Synoniemen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies het juiste synoniem."
- },
- {
-  "nummer": 692,
-  "id": "antoniemen-2",
-  "groep": "Woord en taal",
-  "naam": "Antoniemen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies het tegenovergestelde."
- },
- {
   "nummer": 693,
   "id": "spreekwoorden-maak-af",
   "groep": "Woord en taal",

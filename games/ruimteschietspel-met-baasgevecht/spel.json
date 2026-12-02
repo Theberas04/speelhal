@@ -1,13 +1,13 @@
 {
-  "id": "ruimteschietspel-met-baasgevecht",
-  "naam": "Ruimteschietspel met baasgevecht",
-  "soort": "arcade",
-  "icoon": "🚀",
-  "uitleg": "Elk level eindigt met een baas.",
-  "besturing": [
-    "pijltjestoetsen",
-    "spatie",
-    "muis"
-  ],
-  "scoreSoort": "punten"
+ "id": "ruimteschietspel-met-baasgevecht",
+ "naam": "Ruimteschietspel met baasgevecht",
+ "soort": "arcade",
+ "icoon": "🚀",
+ "uitleg": "Elk niveau eindigt met een baas.",
+ "besturing": [
+  "pijltjestoetsen",
+  "spatie",
+  "muis"
+ ],
+ "scoreSoort": "punten"
 }

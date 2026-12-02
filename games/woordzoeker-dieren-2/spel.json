@@ -1,11 +1,11 @@
 {
-  "id": "woordzoeker-dieren-2",
-  "naam": "Woordzoeker: dieren",
-  "soort": "woord",
-  "icoon": "🐘",
-  "uitleg": "Vijftien dieren verstoppen.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "woordzoeker-dieren-2",
+ "naam": "Woordzoeker: dieren",
+ "soort": "woord",
+ "icoon": "🐘",
+ "uitleg": "Vijftien dieren verstoppen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

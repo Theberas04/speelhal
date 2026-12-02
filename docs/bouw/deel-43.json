@@ -45,15 +45,6 @@
   "uitleg": "Zoek de woorden uit het thema huis en tuin in een letterrooster."
  },
  {
-  "nummer": 2100,
-  "id": "rekenen-met-gewicht-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met gewicht (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen gewicht op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 2101,
   "id": "wie-was-er-ook-alweer",
   "groep": "Geheugen en denken",
@@ -259,15 +250,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Tik woorden uit huis en tuin in de juiste lettergrepen."
- },
- {
-  "nummer": 2124,
-  "id": "rekenen-met-liters-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met liters (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen liters op het niveau van groep 8: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 2125,

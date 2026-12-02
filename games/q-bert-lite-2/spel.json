@@ -1,14 +1,14 @@
 {
-  "id": "q-bert-lite-2",
-  "naam": "Q*bert-lite",
-  "soort": "arcade",
-  "icoon": "🔶",
-  "uitleg": "Spring de blokjes naar één kleur. A/D omlaag, Q/E omhoog.",
-  "besturing": [
-    "a",
-    "d",
-    "q",
-    "e"
-  ],
-  "scoreSoort": "punten"
+ "id": "q-bert-lite-2",
+ "naam": "Q*bert-lite",
+ "soort": "arcade",
+ "icoon": "🔶",
+ "uitleg": "Spring de blokjes naar één kleur. A/D omlaag, Q/E omhoog.",
+ "besturing": [
+  "a",
+  "d",
+  "q",
+  "e"
+ ],
+ "scoreSoort": "punten"
 }

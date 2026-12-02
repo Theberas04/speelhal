@@ -1,13 +1,13 @@
 {
-  "id": "sudoku-met-letters-2",
-  "naam": "Sudoku met letters",
-  "soort": "puzzel",
-  "icoon": "🔠",
-  "uitleg": "A tot en met I in plaats van cijfers.",
-  "besturing": [
-    "muis",
-    "toetsenbord",
-    "pijltjes"
-  ],
-  "scoreSoort": "tijd"
+ "id": "sudoku-met-letters-2",
+ "naam": "Sudoku met letters",
+ "soort": "puzzel",
+ "icoon": "🔠",
+ "uitleg": "A tot en met I in plaats van cijfers.",
+ "besturing": [
+  "muis",
+  "toetsenbord",
+  "pijltjes"
+ ],
+ "scoreSoort": "tijd"
 }

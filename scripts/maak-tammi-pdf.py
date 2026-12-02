@@ -37,7 +37,7 @@ def blok(kop, tekst):
 def main():
     foto = beeld(os.path.join(DOCS, "tammi-foto.jpg"))
     start = beeld(os.path.join(DOCS, "tammi-start.png"))
-    spel = beeld(os.path.join(DOCS, "tammi-spel.png"))
+    spel = beeld(os.path.join(DOCS, "tammi-snuffelen.png"))
     schat = beeld(os.path.join(DOCS, "tammi-schat.png"))
 
     html = """<!DOCTYPE html>
@@ -111,16 +111,16 @@ def main():
     besturing = ("<h2>Zo speel je</h2><ul>"
                  "<li><b>Lopen</b> -- pijltjestoetsen of WASD; op een telefoon: vegen over het scherm.</li>"
                  "<li><b>Snuffelen</b> -- houd de spatiebalk (of de SNUFFEL-knop) ingedrukt; waar een schat begraven "
-                 "ligt, verschijnt een warme gloed.</li>"
+                 "ligt, verschijnt een warme gloed: hoe dichterbij, hoe warmer het licht.</li>"
                  "<li><b>Graven</b> -- sta op de gloeiende plek en druk op E (of de GRAAF-knop); een balkje laat zien "
                  "hoe ver het graven is.</li></ul>")
     regels = blok("De spelregels", "Je wint een missie als je alle schatten hebt opgegraven voordat de klok op nul staat. "
                   "Lukt dat niet, dan begint dezelfde missie opnieuw. Er is geen levensmeter: het spel is rustig en "
                   "vergevingsgezind, want het is bedoeld als ontspannen zoekspel voor jong en oud.")
     missies = ("<h2>De missies</h2><ul>"
-               "<li><b>1. Het mosbos</b> -- 5 schatten, 45 seconden.</li>"
-               "<li><b>2. De rotsenvallei</b> -- 6 schatten, 50 seconden.</li>"
-               "<li><b>3. Het oude woud</b> -- 7 schatten, 55 seconden.</li></ul>")
+               "<li><b>1. Het mosbos</b> -- 5 schatten, 75 seconden.</li>"
+               "<li><b>2. De rotsenvallei</b> -- 6 schatten, 90 seconden.</li>"
+               "<li><b>3. Het oude woud</b> -- 8 schatten, 110 seconden.</li></ul>")
     score = ("<h2>De puntentelling</h2><ul>"
              "<li>Elke opgegraven schat: <b>100 punten</b> plus de resterende tijd.</li>"
              "<li>Alle schatten binnen de tijd: <b>bonus</b> van de overgebleven seconden.</li>"
@@ -136,10 +136,11 @@ def main():
               "<li><b>Prestaties</b> -- 'eerste schat', 'alle schatten in het mosbos', 'recordscore'.</li>"
               "<li><b>Dagelijkse missie</b> -- elke dag een nieuw bos met een andere indeling.</li>"
               "<li><b>Een foto van Tammi</b> als portret op het startscherm.</li></ul>")
-    klaar = ("<h2>Wat er al klaar is</h2><p>Er staat een <b>speelbare proefversie</b> (in het bestand "
-             "<code>docs/tammi/prototype.html</code>): Tammi loopt, snuffelt, graaft en graaft echt schatten op; de HUD, "
-             "de timer en de score werken; er zijn drie missies. De beelden en de video bij dit ontwerp komen uit die "
-             "proefversie -- het is dus geen plaatje, maar het spel zelf dat je ziet.</p>")
+    klaar = ("<h2>Wat al klaar is</h2><p>Het spel is gebouwd en staat als echt spel in de Speelhal "
+             "(<code>games/tammi-op-missie/</code>), volgens hetzelfde contract als de andere spellen. Alles wat je in de "
+             "beelden ziet, gebeurt echt: Tammi loopt door een bos dat groter is dan het scherm, snuffelt naar geursporen, "
+             "graaft schatten op, de tijd loopt af en de score gaat naar de Speelhal. De video bij dit ontwerp is een "
+             "opname van het spel dat met toetsaanslagen is uitgespeeld.</p>")
     slot = ("<div class=\"let-op\"><b>Ter goedkeuring:</b> klopt het idee, de naam en de uitstraling? Dan bouw ik dit "
             "spel volgens hetzelfde contract als de rest van de Speelhal, in het Nederlands, en zet ik het in de site. "
             "Wil je iets anders -- andere schatten, een andere hond, andere missies -- dan hoor ik het graag voordat ik "

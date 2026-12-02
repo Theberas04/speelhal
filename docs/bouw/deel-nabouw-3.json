@@ -168,12 +168,6 @@
   "uitleg": "Verzamel zoveel mogelijk kaartpunten."
  },
  {
-  "id": "duits-klaverjassen",
-  "naam": "Duits klaverjassen",
-  "soort": "kaart",
-  "uitleg": "Speel een Duits kaartspel tegen de computer."
- },
- {
   "id": "bonken",
   "naam": "Bonken",
   "soort": "kaart",

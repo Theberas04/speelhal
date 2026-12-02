@@ -3627,15 +3627,6 @@
   "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen."
  },
  {
-  "nummer": 1354,
-  "id": "kaartenhuis",
-  "groep": "Kaart en bord",
-  "naam": "Kaartenhuis",
-  "soort": "kaart",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Kaartspel: kaartenhuis -- speel het uit tegen de computer."
- },
- {
   "nummer": 1355,
   "id": "woordzoeker-groot-beroepen",
   "groep": "Woord en taal",
@@ -4165,15 +4156,6 @@
   "soort": "puzzel",
   "scoreSoort": "tijd",
   "uitleg": "Een groot nonogram waarin een bloem tevoorschijn komt."
- },
- {
-  "nummer": 1414,
-  "id": "trictrac",
-  "groep": "Kaart en bord",
-  "naam": "Trictrac",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Bordspel: trictrac -- speel het uit tegen de computer."
  },
  {
   "nummer": 1415,
@@ -7119,15 +7101,6 @@
   "uitleg": "Een groot letterrooster met woorden over vervoer."
  },
  {
-  "nummer": 1742,
-  "id": "rekenen-met-keer-groep-6",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met keer (groep 6)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen keer op het niveau van groep 6: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 1743,
   "id": "memory-in-het-donker-vissen",
   "groep": "Geheugen en denken",
@@ -7488,15 +7461,6 @@
   "uitleg": "Oefen deel op het niveau van groep 6: zoveel mogelijk sommen goed."
  },
  {
-  "nummer": 1783,
-  "id": "memory-met-woorden-zeedieren",
-  "groep": "Geheugen en denken",
-  "naam": "Memory met woorden: zeedieren",
-  "soort": "denken",
-  "scoreSoort": "zetten",
-  "uitleg": "Zoek de woorden uit het thema zeedieren bij elkaar."
- },
- {
   "nummer": 1784,
   "id": "schuifpuzzel-4x4",
   "groep": "Puzzel en logica",
@@ -7522,15 +7486,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Kies de juiste spelling van woorden uit het thema vervoer."
- },
- {
-  "nummer": 1787,
-  "id": "rekenen-met-deel-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met deel (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen deel op het niveau van groep 7: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 1788,
@@ -7612,15 +7567,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Sleep de woorden uit vervoer naar de juiste groep."
- },
- {
-  "nummer": 1797,
-  "id": "sommenrace-met-deel",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met deel",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over deel."
  },
  {
   "nummer": 1798,
@@ -7731,15 +7677,6 @@
   "uitleg": "Schuif een plaatje in elkaar."
  },
  {
-  "nummer": 1810,
-  "id": "dammen-met-dubbele-slag",
-  "groep": "Kaart en bord",
-  "naam": "Dammen met dubbele slag",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel dammen met dubbele slag uit tegen de computer."
- },
- {
   "nummer": 1811,
   "id": "bingo-vervoer",
   "groep": "Woord en taal",
@@ -7776,15 +7713,6 @@
   "uitleg": "Leg de tegels volgens de aanwijzingen."
  },
  {
-  "nummer": 1815,
-  "id": "backgammon-met-blokken",
-  "groep": "Kaart en bord",
-  "naam": "Backgammon met blokken",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel backgammon met blokken uit tegen de computer."
- },
- {
   "nummer": 1816,
   "id": "letters-rapen-vervoer",
   "groep": "Woord en taal",
@@ -7819,15 +7747,6 @@
   "soort": "puzzel",
   "scoreSoort": "tijd",
   "uitleg": "Een puzzel op een rooster van driehoeken."
- },
- {
-  "nummer": 1820,
-  "id": "tric-trac-met-dobbelstenen",
-  "groep": "Kaart en bord",
-  "naam": "Tric-trac met dobbelstenen",
-  "soort": "kaart",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel tric-trac met dobbelstenen uit tegen de computer."
  },
  {
   "nummer": 1821,
@@ -8649,15 +8568,6 @@
   "uitleg": "Sleep de woorden uit planten naar de juiste groep."
  },
  {
-  "nummer": 1912,
-  "id": "rekenen-met-alle-bewerkingen-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met alle bewerkingen (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen alle bewerkingen op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 1913,
   "id": "simon-zegt-snoep",
   "groep": "Geheugen en denken",
@@ -8917,15 +8827,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Wijs het woord aan dat niet in het rijtje van planten past."
- },
- {
-  "nummer": 1942,
-  "id": "rekenen-met-breuken-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met breuken (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen breuken op het niveau van groep 7: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 1943,
@@ -9882,15 +9783,6 @@
   "uitleg": "Vul de woorden uit het thema kleding in het rooster."
  },
  {
-  "nummer": 2049,
-  "id": "rekenen-met-tijd-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met tijd (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen tijd op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 2050,
   "id": "memory-groot-beroeper",
   "groep": "Geheugen en denken",
@@ -10096,15 +9988,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Tien meerkeuzevragen over kleding."
- },
- {
-  "nummer": 2073,
-  "id": "rekenen-met-lengte-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met lengte (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen lengte op het niveau van groep 7: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 2074,
@@ -10341,15 +10224,6 @@
   "uitleg": "Zoek de woorden uit het thema huis en tuin in een letterrooster."
  },
  {
-  "nummer": 2100,
-  "id": "rekenen-met-gewicht-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met gewicht (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen gewicht op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
   "nummer": 2101,
   "id": "wie-was-er-ook-alweer",
   "groep": "Geheugen en denken",
@@ -10555,15 +10429,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Tik woorden uit huis en tuin in de juiste lettergrepen."
- },
- {
-  "nummer": 2124,
-  "id": "rekenen-met-liters-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met liters (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen liters op het niveau van groep 8: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 2125,
@@ -12895,15 +12760,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Vul de woorden uit het thema sprookjes in het rooster."
- },
- {
-  "nummer": 2384,
-  "id": "woordladder-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit sprookjes bij het andere."
  },
  {
   "nummer": 2385,
@@ -15588,15 +15444,6 @@
   "uitleg": "Vul de woorden uit het thema muziekinstrumenten in het rooster."
  },
  {
-  "nummer": 2683,
-  "id": "woordladder-muziekinstrumenten",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: muziekinstrumenten",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit muziekinstrumenten bij het andere."
- },
- {
   "nummer": 2684,
   "id": "lettergrepen-muziekinstrumenten",
   "groep": "Woord en taal",
@@ -16416,15 +16263,6 @@
   "uitleg": "Vul de woorden uit het thema balsporten in het rooster."
  },
  {
-  "nummer": 2775,
-  "id": "woordladder-balsporten",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: balsporten",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit balsporten bij het andere."
- },
- {
   "nummer": 2776,
   "id": "lettergrepen-balsporten",
   "groep": "Woord en taal",
@@ -16623,15 +16461,6 @@
   "uitleg": "Vul de woorden uit het thema feest en taart in het rooster."
  },
  {
-  "nummer": 2798,
-  "id": "woordladder-feest-en-taart",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: feest en taart",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit feest en taart bij het andere."
- },
- {
   "nummer": 2799,
   "id": "lettergrepen-feest-en-taart",
   "groep": "Woord en taal",
@@ -16828,15 +16657,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Vul de woorden uit het thema de zomer in het rooster."
- },
- {
-  "nummer": 2821,
-  "id": "woordladder-de-zomer",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: de zomer",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit de zomer bij het andere."
  },
  {
   "nummer": 2822,

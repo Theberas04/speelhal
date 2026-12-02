@@ -315,11 +315,6 @@
    "uitleg": "Met twee jokers."
   },
   {
-   "id": "patience-klondike-met-een-kaart",
-   "naam": "Patience: Klondike met één kaart",
-   "uitleg": "De makkelijkste variant."
-  },
-  {
    "id": "patience-napoleon",
    "naam": "Patience: Napoleon",
    "uitleg": "Voor de liefhebber."
@@ -360,11 +355,6 @@
    "uitleg": "Elke dag dezelfde kaarten"
   },
   {
-   "id": "tijdrace-patience",
-   "naam": "Tijdrace patience",
-   "uitleg": "Haal het binnen vijf minuten."
-  },
-  {
    "id": "torens-patience",
    "naam": "Torens-patience",
    "uitleg": "Kaartspel: torens-patience -- speel het uit tegen de computer."
@@ -377,11 +367,6 @@
  ],
  "backgammon": [
   {
-   "id": "backgammon-met-blokken",
-   "naam": "Backgammon met blokken",
-   "uitleg": "Speel backgammon met blokken uit tegen de computer."
-  },
-  {
    "id": "backgammon-met-verdubbelaar",
    "naam": "Backgammon met verdubbelaar",
    "uitleg": "Zet de inzet op het spel."
@@ -390,16 +375,6 @@
    "id": "backgammon",
    "naam": "Backgammon",
    "uitleg": "Dobbelstenen plus strategie: breng je schijven thuis."
-  },
-  {
-   "id": "tric-trac-met-dobbelstenen",
-   "naam": "Tric-trac met dobbelstenen",
-   "uitleg": "Speel tric-trac met dobbelstenen uit tegen de computer."
-  },
-  {
-   "id": "trictrac",
-   "naam": "Trictrac",
-   "uitleg": "Bordspel: trictrac -- speel het uit tegen de computer."
   }
  ],
  "abstract": [
@@ -552,11 +527,6 @@
    "id": "twaalf-molens",
    "naam": "Twaalf-molens",
    "uitleg": "Bordspel: twaalf-molens -- speel het uit tegen de computer."
-  },
-  {
-   "id": "twixt-met-bruggen",
-   "naam": "Twixt met bruggen",
-   "uitleg": "Bouw over de gaten heen."
   },
   {
    "id": "twixt",
@@ -875,11 +845,6 @@
    "uitleg": "Speel bordspel: ganzenbord met opdrachten uit tegen de computer."
   },
   {
-   "id": "bordspel-ganzenbord",
-   "naam": "Bordspel: ganzenbord",
-   "uitleg": "De klassieke ronde met tegenslagen."
-  },
-  {
    "id": "bordspel-levensweg",
    "naam": "Bordspel: levensweg",
    "uitleg": "Speel bordspel: levensweg uit tegen de computer."
@@ -913,11 +878,6 @@
    "id": "ganzenbord-met-rekensommen",
    "naam": "Ganzenbord met rekensommen",
    "uitleg": "Gooi en reken voordat je verder mag."
-  },
-  {
-   "id": "ganzenbord-met-tegenslagen",
-   "naam": "Ganzenbord met tegenslagen",
-   "uitleg": "Terug naar af."
   },
   {
    "id": "ganzenbord",
@@ -1192,11 +1152,6 @@
    "uitleg": "Vijftien beroepen."
   },
   {
-   "id": "woordzoeker-beroepen",
-   "naam": "Woordzoeker: beroepen",
-   "uitleg": "Vijftien beroepen verstoppen in het rooster."
-  },
-  {
    "id": "woordzoeker-bloemen",
    "naam": "Woordzoeker: bloemen",
    "uitleg": "Alles wat bloeit."
@@ -1205,11 +1160,6 @@
    "id": "woordzoeker-dieren-2",
    "naam": "Woordzoeker: dieren",
    "uitleg": "Vijftien dieren verstoppen."
-  },
-  {
-   "id": "woordzoeker-dieren",
-   "naam": "Woordzoeker: dieren",
-   "uitleg": "Vijftien dieren verstoppen in het rooster."
   },
   {
    "id": "woordzoeker-dorpen",
@@ -1225,11 +1175,6 @@
    "id": "woordzoeker-eten-en-drinken",
    "naam": "Woordzoeker: eten en drinken",
    "uitleg": "Zoek de woorden uit het thema eten en drinken in een letterrooster."
-  },
-  {
-   "id": "woordzoeker-eten",
-   "naam": "Woordzoeker: eten",
-   "uitleg": "Van andijvie tot zuurkool."
   },
   {
    "id": "woordzoeker-fruit",
@@ -1308,11 +1253,6 @@
   },
   {
    "id": "woordzoeker-landen-2",
-   "naam": "Woordzoeker: landen",
-   "uitleg": "Wereldwijd zoeken."
-  },
-  {
-   "id": "woordzoeker-landen",
    "naam": "Woordzoeker: landen",
    "uitleg": "Wereldwijd zoeken."
   },
@@ -1407,11 +1347,6 @@
    "uitleg": "Instrumenten en muziekwoorden."
   },
   {
-   "id": "woordzoeker-muziek",
-   "naam": "Woordzoeker: muziek",
-   "uitleg": "Instrumenten en muziekwoorden."
-  },
-  {
    "id": "woordzoeker-planten",
    "naam": "Woordzoeker: planten",
    "uitleg": "Zoek de woorden uit het thema planten in een letterrooster."
@@ -1457,19 +1392,9 @@
    "uitleg": "Zeldzame woorden."
   },
   {
-   "id": "wordle-met-zes-letters-2",
-   "naam": "Wordle met zes letters",
-   "uitleg": "Langer woord, even wennen."
-  },
-  {
    "id": "wordle-met-zes-letters",
    "naam": "Wordle met zes letters",
    "uitleg": "Langer woord: raad het in zes pogingen."
-  },
-  {
-   "id": "wordle-met-zeven-letters-2",
-   "naam": "Wordle met zeven letters",
-   "uitleg": "Voor de echte liefhebber."
   },
   {
    "id": "wordle-met-zeven-letters",

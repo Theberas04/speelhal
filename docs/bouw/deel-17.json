@@ -9,15 +9,6 @@
   "uitleg": "Gaten graven om achtervolgers te vangen."
  },
  {
-  "nummer": 752,
-  "id": "joust-2",
-  "groep": "Arcade en reflex",
-  "naam": "Joust",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Vliegen op een struisvogel."
- },
- {
   "nummer": 753,
   "id": "pingpong-met-vier-plankjes",
   "groep": "Arcade en reflex",

@@ -1,12 +1,12 @@
 {
-  "id": "bal-hooghouden-2",
-  "naam": "Bal hooghouden",
-  "soort": "arcade",
-  "icoon": "⚽",
-  "uitleg": "Zo vaak mogelijk de bal raken.",
-  "besturing": [
-    "pijltjestoetsen",
-    "muis"
-  ],
-  "scoreSoort": "punten"
+ "id": "bal-hooghouden-2",
+ "naam": "Bal hooghouden",
+ "soort": "arcade",
+ "icoon": "⚽",
+ "uitleg": "Zo vaak mogelijk de bal raken.",
+ "besturing": [
+  "pijltjestoetsen",
+  "muis"
+ ],
+ "scoreSoort": "punten"
 }

@@ -1,11 +1,11 @@
 {
-  "id": "woordzoeker-eten-2",
-  "naam": "Woordzoeker: eten",
-  "soort": "woord",
-  "icoon": "🍲",
-  "uitleg": "Van andijvie tot zuurkool.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "woordzoeker-eten-2",
+ "naam": "Woordzoeker: eten",
+ "soort": "woord",
+ "icoon": "🍲",
+ "uitleg": "Van andijvie tot zuurkool.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

@@ -72,51 +72,6 @@
   "uitleg": "Vijfentwintig letters: meer woorden"
  },
  {
-  "nummer": 249,
-  "id": "woordzoeker-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vijftien dieren verstoppen."
- },
- {
-  "nummer": 250,
-  "id": "woordzoeker-eten",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: eten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Van andijvie tot zuurkool."
- },
- {
-  "nummer": 251,
-  "id": "woordzoeker-landen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: landen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Wereldwijd zoeken."
- },
- {
-  "nummer": 252,
-  "id": "woordzoeker-beroepen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: beroepen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vijftien beroepen verstoppen."
- },
- {
-  "nummer": 253,
-  "id": "woordzoeker-muziek",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: muziek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Instrumenten en muziekwoorden."
- },
- {
   "nummer": 254,
   "id": "woordketting-met-thema",
   "groep": "Woord en taal",

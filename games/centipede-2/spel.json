@@ -1,12 +1,12 @@
 {
-  "id": "centipede-2",
-  "naam": "Centipede",
-  "soort": "arcade",
-  "icoon": "🐛",
-  "uitleg": "Duizendpoot in een paddenstoelenveld. Schiet met spatie.",
-  "besturing": [
-    "pijltjestoetsen",
-    "spatie"
-  ],
-  "scoreSoort": "punten"
+ "id": "centipede-2",
+ "naam": "Centipede",
+ "soort": "arcade",
+ "icoon": "🐛",
+ "uitleg": "Duizendpoot in een paddenstoelenveld. Schiet met spatie.",
+ "besturing": [
+  "pijltjestoetsen",
+  "spatie"
+ ],
+ "scoreSoort": "punten"
 }

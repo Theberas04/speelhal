@@ -1,14 +1,5 @@
 [
  {
-  "nummer": 381,
-  "id": "delen-met-rest",
-  "groep": "Getal en rekenen",
-  "naam": "Delen met rest",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Hoeveel blijft er over?"
- },
- {
   "nummer": 382,
   "id": "machten",
   "groep": "Getal en rekenen",
@@ -153,24 +144,6 @@
   "uitleg": "Welke getallen delen precies?"
  },
  {
-  "nummer": 398,
-  "id": "grootste-gemene-deler",
-  "groep": "Getal en rekenen",
-  "naam": "Grootste gemene deler",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Vind de GGD."
- },
- {
-  "nummer": 399,
-  "id": "kleinste-gemene-veelvoud",
-  "groep": "Getal en rekenen",
-  "naam": "Kleinste gemene veelvoud",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Vind de KGV."
- },
- {
   "nummer": 400,
   "id": "faculteiten",
   "groep": "Getal en rekenen",
@@ -241,24 +214,6 @@
   "soort": "getal",
   "scoreSoort": "punten",
   "uitleg": "Hoe laat is het over 2 uur en 45 minuten?"
- },
- {
-  "nummer": 408,
-  "id": "rekenen-met-geld",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met geld",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Teruggeven en wisselen."
- },
- {
-  "nummer": 409,
-  "id": "gemiddelde-van-een-reeks",
-  "groep": "Getal en rekenen",
-  "naam": "Gemiddelde van een reeks",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Met uitschieters erbij."
  },
  {
   "nummer": 410,

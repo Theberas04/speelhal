@@ -423,15 +423,6 @@
   "uitleg": "Een groot nonogram waarin een bloem tevoorschijn komt."
  },
  {
-  "nummer": 1414,
-  "id": "trictrac",
-  "groep": "Kaart en bord",
-  "naam": "Trictrac",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Bordspel: trictrac -- speel het uit tegen de computer."
- },
- {
   "nummer": 1415,
   "id": "dictee-beroepen",
   "groep": "Woord en taal",

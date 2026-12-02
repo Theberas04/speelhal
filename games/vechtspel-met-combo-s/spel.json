@@ -1,12 +1,12 @@
 {
-  "id": "vechtspel-met-combo-s",
-  "naam": "Vechtspel met combo's",
-  "soort": "arcade",
-  "icoon": "🥊",
-  "uitleg": "Snel achter elkaar slaan.",
-  "besturing": [
-    "spatie",
-    "muis"
-  ],
-  "scoreSoort": "punten"
+ "id": "vechtspel-met-combo-s",
+ "naam": "Vechtspel met combinaties",
+ "soort": "arcade",
+ "icoon": "🥊",
+ "uitleg": "Snel achter elkaar slaan.",
+ "besturing": [
+  "spatie",
+  "muis"
+ ],
+ "scoreSoort": "punten"
 }

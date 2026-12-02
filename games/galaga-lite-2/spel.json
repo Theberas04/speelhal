@@ -1,12 +1,12 @@
 {
-  "id": "galaga-lite-2",
-  "naam": "Galaga-lite",
-  "soort": "arcade",
-  "icoon": "👽",
-  "uitleg": "Ruimtewezens die duiken. Schiet ze uit de lucht.",
-  "besturing": [
-    "pijltjestoetsen",
-    "spatie"
-  ],
-  "scoreSoort": "punten"
+ "id": "galaga-lite-2",
+ "naam": "Galaga-lite",
+ "soort": "arcade",
+ "icoon": "👽",
+ "uitleg": "Ruimtewezens die duiken. Schiet ze uit de lucht.",
+ "besturing": [
+  "pijltjestoetsen",
+  "spatie"
+ ],
+ "scoreSoort": "punten"
 }

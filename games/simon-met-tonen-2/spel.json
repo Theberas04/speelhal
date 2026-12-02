@@ -1,12 +1,12 @@
 {
-  "id": "simon-met-tonen-2",
-  "naam": "Simon met tonen",
-  "soort": "denken",
-  "icoon": "🎶",
-  "uitleg": "Onthoud de melodie.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "punten",
-  "kleur": "#2563eb"
+ "id": "simon-met-tonen-2",
+ "naam": "Simon met tonen",
+ "soort": "denken",
+ "icoon": "🎶",
+ "uitleg": "Onthoud de melodie.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten",
+ "kleur": "#2563eb"
 }

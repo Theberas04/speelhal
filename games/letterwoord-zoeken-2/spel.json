@@ -1,13 +1,13 @@
 {
-  "id": "letterwoord-zoeken-2",
-  "naam": "Letterwoord zoeken",
-  "soort": "woord",
-  "icoon": "🔎",
-  "uitleg": "Zoek het langste woord in het rooster. Klik letters naast elkaar, dan Enter.",
-  "besturing": [
-    "muis",
-    "toetsenbord",
-    "aanraken"
-  ],
-  "scoreSoort": "tijd"
+ "id": "letterwoord-zoeken-2",
+ "naam": "Letterwoord zoeken",
+ "soort": "woord",
+ "icoon": "🔎",
+ "uitleg": "Zoek het langste woord in het rooster. Klik letters naast elkaar, dan Enter.",
+ "besturing": [
+  "muis",
+  "toetsenbord",
+  "aanraken"
+ ],
+ "scoreSoort": "tijd"
 }

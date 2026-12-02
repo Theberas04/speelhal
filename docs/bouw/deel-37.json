@@ -1,14 +1,5 @@
 [
  {
-  "nummer": 1783,
-  "id": "memory-met-woorden-zeedieren",
-  "groep": "Geheugen en denken",
-  "naam": "Memory met woorden: zeedieren",
-  "soort": "denken",
-  "scoreSoort": "zetten",
-  "uitleg": "Zoek de woorden uit het thema zeedieren bij elkaar."
- },
- {
   "nummer": 1784,
   "id": "schuifpuzzel-4x4",
   "groep": "Puzzel en logica",
@@ -34,15 +25,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Kies de juiste spelling van woorden uit het thema vervoer."
- },
- {
-  "nummer": 1787,
-  "id": "rekenen-met-deel-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met deel (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen deel op het niveau van groep 7: zoveel mogelijk sommen goed."
  },
  {
   "nummer": 1788,
@@ -124,15 +106,6 @@
   "soort": "woord",
   "scoreSoort": "tijd",
   "uitleg": "Sleep de woorden uit vervoer naar de juiste groep."
- },
- {
-  "nummer": 1797,
-  "id": "sommenrace-met-deel",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met deel",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over deel."
  },
  {
   "nummer": 1798,
@@ -243,15 +216,6 @@
   "uitleg": "Schuif een plaatje in elkaar."
  },
  {
-  "nummer": 1810,
-  "id": "dammen-met-dubbele-slag",
-  "groep": "Kaart en bord",
-  "naam": "Dammen met dubbele slag",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel dammen met dubbele slag uit tegen de computer."
- },
- {
   "nummer": 1811,
   "id": "bingo-vervoer",
   "groep": "Woord en taal",
@@ -288,15 +252,6 @@
   "uitleg": "Leg de tegels volgens de aanwijzingen."
  },
  {
-  "nummer": 1815,
-  "id": "backgammon-met-blokken",
-  "groep": "Kaart en bord",
-  "naam": "Backgammon met blokken",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel backgammon met blokken uit tegen de computer."
- },
- {
   "nummer": 1816,
   "id": "letters-rapen-vervoer",
   "groep": "Woord en taal",
@@ -331,15 +286,6 @@
   "soort": "puzzel",
   "scoreSoort": "tijd",
   "uitleg": "Een puzzel op een rooster van driehoeken."
- },
- {
-  "nummer": 1820,
-  "id": "tric-trac-met-dobbelstenen",
-  "groep": "Kaart en bord",
-  "naam": "Tric-trac met dobbelstenen",
-  "soort": "kaart",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Speel tric-trac met dobbelstenen uit tegen de computer."
  },
  {
   "nummer": 1821,

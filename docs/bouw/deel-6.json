@@ -189,15 +189,6 @@
   "uitleg": "Alle woorden uit dezelfde hoek."
  },
  {
-  "nummer": 297,
-  "id": "letterwoord-zoeken",
-  "groep": "Woord en taal",
-  "naam": "Letterwoord zoeken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek het langste woord in het rooster."
- },
- {
   "nummer": 298,
   "id": "woorden-tellen",
   "groep": "Woord en taal",
@@ -216,15 +207,6 @@
   "uitleg": "De slang van weleer."
  },
  {
-  "nummer": 300,
-  "id": "snake-met-twee-spelers",
-  "groep": "Arcade en reflex",
-  "naam": "Snake met twee spelers",
-  "soort": "arcade",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Op één toetsenbord"
- },
- {
   "nummer": 301,
   "id": "snake-met-muren",
   "groep": "Arcade en reflex",
@@ -232,15 +214,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Overal obstakels."
- },
- {
-  "nummer": 302,
-  "id": "tetris-sprint",
-  "groep": "Arcade en reflex",
-  "naam": "Tetris sprint",
-  "soort": "arcade",
-  "scoreSoort": "tijd",
-  "uitleg": "Veertig rijen zo snel mogelijk."
  },
  {
   "nummer": 303,
@@ -270,15 +243,6 @@
   "uitleg": "Elk level een andere opstelling."
  },
  {
-  "nummer": 306,
-  "id": "arkanoid-met-power-ups",
-  "groep": "Arcade en reflex",
-  "naam": "Arkanoid met power-ups",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Verbreden"
- },
- {
   "nummer": 307,
   "id": "space-invaders-met-snelle-golven",
   "groep": "Arcade en reflex",
@@ -286,24 +250,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Elke golf een tandje sneller."
- },
- {
-  "nummer": 308,
-  "id": "galaga-lite",
-  "groep": "Arcade en reflex",
-  "naam": "Galaga-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Ruimtewezens die duiken."
- },
- {
-  "nummer": 309,
-  "id": "centipede",
-  "groep": "Arcade en reflex",
-  "naam": "Centipede",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Duizendpoot in een paddenstoelenveld."
  },
  {
   "nummer": 310,

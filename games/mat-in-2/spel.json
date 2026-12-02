@@ -1,12 +1,12 @@
 {
-  "id": "mat-in-2",
-  "naam": "Mat in 2",
-  "soort": "denken",
-  "icoon": "♖",
-  "besturing": [
-    "muis",
-    "aanraken"
-  ],
-  "scoreSoort": "gewonnen",
-  "uitleg": "Dwing het mat af in twee zetten met de twee torens."
+ "id": "mat-in-2",
+ "naam": "Mat in 2",
+ "soort": "denken",
+ "icoon": "♖",
+ "besturing": [
+  "muis",
+  "aanraken"
+ ],
+ "scoreSoort": "gewonnen",
+ "uitleg": "Dwing het mat af in twee zetten met de twee torens."
 }

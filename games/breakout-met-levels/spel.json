@@ -1,12 +1,12 @@
 {
-  "id": "breakout-met-levels",
-  "naam": "Breakout met levels",
-  "soort": "arcade",
-  "icoon": "🧱",
-  "uitleg": "Elk level een andere opstelling.",
-  "besturing": [
-    "pijltjestoetsen",
-    "A en D"
-  ],
-  "scoreSoort": "punten"
+ "id": "breakout-met-levels",
+ "naam": "Breakout met niveaus",
+ "soort": "arcade",
+ "icoon": "🧱",
+ "uitleg": "Elk niveau een andere opstelling.",
+ "besturing": [
+  "pijltjestoetsen",
+  "A en D"
+ ],
+ "scoreSoort": "punten"
 }

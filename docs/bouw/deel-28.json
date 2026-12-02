@@ -351,15 +351,6 @@
   "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen."
  },
  {
-  "nummer": 1354,
-  "id": "kaartenhuis",
-  "groep": "Kaart en bord",
-  "naam": "Kaartenhuis",
-  "soort": "kaart",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Kaartspel: kaartenhuis -- speel het uit tegen de computer."
- },
- {
   "nummer": 1355,
   "id": "woordzoeker-groot-beroepen",
   "groep": "Woord en taal",

@@ -1,13 +1,13 @@
 {
-  "id": "ruimteschietspel-met-levels",
-  "naam": "Ruimteschietspel met levels",
-  "soort": "arcade",
-  "icoon": "🚀",
-  "uitleg": "Steeds meer vijanden.",
-  "besturing": [
-    "pijltjestoetsen",
-    "spatie",
-    "muis"
-  ],
-  "scoreSoort": "punten"
+ "id": "ruimteschietspel-met-levels",
+ "naam": "Ruimteschietspel met niveaus",
+ "soort": "arcade",
+ "icoon": "🚀",
+ "uitleg": "Steeds meer vijanden.",
+ "besturing": [
+  "pijltjestoetsen",
+  "spatie",
+  "muis"
+ ],
+ "scoreSoort": "punten"
 }

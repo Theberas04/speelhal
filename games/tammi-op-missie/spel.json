@@ -1,0 +1,9 @@
+{
+ "id": "tammi-op-missie",
+ "naam": "Tammi op missie",
+ "soort": "arcade",
+ "icoon": "🦴",
+ "uitleg": "Ga met Tammi het bos in, snuffel naar geursporen en graaf alle schatten op voordat de tijd om is.",
+ "besturing": ["pijltjes", "toetsenbord", "vegen"],
+ "scoreSoort": "punten"
+}

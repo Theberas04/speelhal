@@ -153,15 +153,6 @@
   "uitleg": "Het klassieke verbindingsspel."
  },
  {
-  "nummer": 618,
-  "id": "twixt-met-bruggen",
-  "groep": "Kaart en bord",
-  "naam": "Twixt met bruggen",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Bouw over de gaten heen."
- },
- {
   "nummer": 619,
   "id": "quoridor-met-muren",
   "groep": "Kaart en bord",
@@ -178,15 +169,6 @@
   "soort": "bord",
   "scoreSoort": "punten",
   "uitleg": "Zo groot mogelijk leggen."
- },
- {
-  "nummer": 621,
-  "id": "amazone-met-muren",
-  "groep": "Kaart en bord",
-  "naam": "Amazone met muren",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Elke zet blokkeert een vakje."
  },
  {
   "nummer": 622,
@@ -270,15 +252,6 @@
   "uitleg": "Vakken waar je niet mag schieten."
  },
  {
-  "nummer": 631,
-  "id": "ganzenbord-met-tegenslagen",
-  "groep": "Kaart en bord",
-  "naam": "Ganzenbord met tegenslagen",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Terug naar af."
- },
- {
   "nummer": 632,
   "id": "mens-erger-je-niet-met-drie",
   "groep": "Kaart en bord",
@@ -322,24 +295,6 @@
   "soort": "woord",
   "scoreSoort": "zetten",
   "uitleg": "Zeldzame woorden."
- },
- {
-  "nummer": 637,
-  "id": "wordle-met-zes-letters-2",
-  "groep": "Woord en taal",
-  "naam": "Wordle met zes letters",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Langer woord, even wennen."
- },
- {
-  "nummer": 638,
-  "id": "wordle-met-zeven-letters-2",
-  "groep": "Woord en taal",
-  "naam": "Wordle met zeven letters",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Voor de echte liefhebber."
  },
  {
   "nummer": 639,

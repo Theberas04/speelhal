@@ -63,15 +63,6 @@
   "uitleg": "Schuif de steen in het doel."
  },
  {
-  "nummer": 353,
-  "id": "simon-met-tonen",
-  "groep": "Arcade en reflex",
-  "naam": "Simon met tonen",
-  "soort": "denken",
-  "scoreSoort": "punten",
-  "uitleg": "Onthoud de melodie."
- },
- {
   "nummer": 354,
   "id": "ritmespel",
   "groep": "Arcade en reflex",
@@ -241,15 +232,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Vang het goud"
- },
- {
-  "nummer": 373,
-  "id": "bal-hooghouden",
-  "groep": "Arcade en reflex",
-  "naam": "Bal hooghouden",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Hoe vaak raak je de bal?"
  },
  {
   "nummer": 374,

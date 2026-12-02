@@ -63,15 +63,6 @@
   "uitleg": "Vijf sudoku's die elkaar overlappen."
  },
  {
-  "nummer": 108,
-  "id": "sudoku-met-letters",
-  "groep": "Puzzel en logica",
-  "naam": "Sudoku met letters",
-  "soort": "puzzel",
-  "scoreSoort": "tijd",
-  "uitleg": "A tot en met I in plaats van cijfers."
- },
- {
   "nummer": 109,
   "id": "sudoku-tegen-de-klok",
   "groep": "Puzzel en logica",
@@ -801,15 +792,6 @@
   "uitleg": "Elke dag dezelfde kaarten"
  },
  {
-  "nummer": 190,
-  "id": "tijdrace-patience",
-  "groep": "Kaart en bord",
-  "naam": "Tijdrace patience",
-  "soort": "kaart",
-  "scoreSoort": "tijd",
-  "uitleg": "Haal het binnen vijf minuten."
- },
- {
   "nummer": 191,
   "id": "accordion-patience",
   "groep": "Kaart en bord",
@@ -817,15 +799,6 @@
   "soort": "kaart",
   "scoreSoort": "tijd",
   "uitleg": "Alles op één stapel zien te krijgen."
- },
- {
-  "nummer": 192,
-  "id": "aces-up",
-  "groep": "Kaart en bord",
-  "naam": "Aces Up",
-  "soort": "kaart",
-  "scoreSoort": "tijd",
-  "uitleg": "Ruim de kaarten op met de azen."
  },
  {
   "nummer": 193,
@@ -1024,15 +997,6 @@
   "soort": "bord",
   "scoreSoort": "gewonnen",
   "uitleg": "Snel en agressief."
- },
- {
-  "nummer": 215,
-  "id": "dammen-8x8-tegen-de-computer",
-  "groep": "Kaart en bord",
-  "naam": "Dammen 8×8 tegen de computer",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "De klassieke Nederlandse versie."
  },
  {
   "nummer": 216,
@@ -1242,15 +1206,6 @@
   "uitleg": "Zo snel mogelijk van je stenen af."
  },
  {
-  "nummer": 239,
-  "id": "bordspel-ganzenbord",
-  "groep": "Kaart en bord",
-  "naam": "Bordspel: ganzenbord",
-  "soort": "bord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "De klassieke ronde met tegenslagen."
- },
- {
   "nummer": 240,
   "id": "bordspel-mens-erger-je-niet",
   "groep": "Kaart en bord",
@@ -1330,51 +1285,6 @@
   "soort": "woord",
   "scoreSoort": "punten",
   "uitleg": "Vijfentwintig letters: meer woorden"
- },
- {
-  "nummer": 249,
-  "id": "woordzoeker-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vijftien dieren verstoppen."
- },
- {
-  "nummer": 250,
-  "id": "woordzoeker-eten",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: eten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Van andijvie tot zuurkool."
- },
- {
-  "nummer": 251,
-  "id": "woordzoeker-landen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: landen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Wereldwijd zoeken."
- },
- {
-  "nummer": 252,
-  "id": "woordzoeker-beroepen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: beroepen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vijftien beroepen verstoppen."
- },
- {
-  "nummer": 253,
-  "id": "woordzoeker-muziek",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: muziek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Instrumenten en muziekwoorden."
  },
  {
   "nummer": 254,
@@ -1764,15 +1674,6 @@
   "uitleg": "Alle woorden uit dezelfde hoek."
  },
  {
-  "nummer": 297,
-  "id": "letterwoord-zoeken",
-  "groep": "Woord en taal",
-  "naam": "Letterwoord zoeken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek het langste woord in het rooster."
- },
- {
   "nummer": 298,
   "id": "woorden-tellen",
   "groep": "Woord en taal",
@@ -1791,15 +1692,6 @@
   "uitleg": "De slang van weleer."
  },
  {
-  "nummer": 300,
-  "id": "snake-met-twee-spelers",
-  "groep": "Arcade en reflex",
-  "naam": "Snake met twee spelers",
-  "soort": "arcade",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Op één toetsenbord"
- },
- {
   "nummer": 301,
   "id": "snake-met-muren",
   "groep": "Arcade en reflex",
@@ -1807,15 +1699,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Overal obstakels."
- },
- {
-  "nummer": 302,
-  "id": "tetris-sprint",
-  "groep": "Arcade en reflex",
-  "naam": "Tetris sprint",
-  "soort": "arcade",
-  "scoreSoort": "tijd",
-  "uitleg": "Veertig rijen zo snel mogelijk."
  },
  {
   "nummer": 303,
@@ -1845,15 +1728,6 @@
   "uitleg": "Elk level een andere opstelling."
  },
  {
-  "nummer": 306,
-  "id": "arkanoid-met-power-ups",
-  "groep": "Arcade en reflex",
-  "naam": "Arkanoid met power-ups",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Verbreden"
- },
- {
   "nummer": 307,
   "id": "space-invaders-met-snelle-golven",
   "groep": "Arcade en reflex",
@@ -1861,24 +1735,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Elke golf een tandje sneller."
- },
- {
-  "nummer": 308,
-  "id": "galaga-lite",
-  "groep": "Arcade en reflex",
-  "naam": "Galaga-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Ruimtewezens die duiken."
- },
- {
-  "nummer": 309,
-  "id": "centipede",
-  "groep": "Arcade en reflex",
-  "naam": "Centipede",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Duizendpoot in een paddenstoelenveld."
  },
  {
   "nummer": 310,
@@ -1908,15 +1764,6 @@
   "uitleg": "Sneller"
  },
  {
-  "nummer": 313,
-  "id": "q-bert-lite",
-  "groep": "Arcade en reflex",
-  "naam": "Q*bert-lite",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Spring de blokjes naar één kleur."
- },
- {
   "nummer": 314,
   "id": "digger",
   "groep": "Arcade en reflex",
@@ -1942,15 +1789,6 @@
   "soort": "arcade",
   "scoreSoort": "punten",
   "uitleg": "Stenen rollen en diamanten rapen."
- },
- {
-  "nummer": 317,
-  "id": "lode-runner",
-  "groep": "Arcade en reflex",
-  "naam": "Lode Runner",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Gaten graven om achtervolgers te vangen."
  },
  {
   "nummer": 318,
@@ -2268,15 +2106,6 @@
   "uitleg": "Schuif de steen in het doel."
  },
  {
-  "nummer": 353,
-  "id": "simon-met-tonen",
-  "groep": "Arcade en reflex",
-  "naam": "Simon met tonen",
-  "soort": "denken",
-  "scoreSoort": "punten",
-  "uitleg": "Onthoud de melodie."
- },
- {
   "nummer": 354,
   "id": "ritmespel",
   "groep": "Arcade en reflex",
@@ -2448,15 +2277,6 @@
   "uitleg": "Vang het goud"
  },
  {
-  "nummer": 373,
-  "id": "bal-hooghouden",
-  "groep": "Arcade en reflex",
-  "naam": "Bal hooghouden",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Hoe vaak raak je de bal?"
- },
- {
   "nummer": 374,
   "id": "vliegtuigjes-vouwen",
   "groep": "Arcade en reflex",
@@ -2518,15 +2338,6 @@
   "soort": "getal",
   "scoreSoort": "punten",
   "uitleg": "Tweecijferig keer tweecijferig."
- },
- {
-  "nummer": 381,
-  "id": "delen-met-rest",
-  "groep": "Getal en rekenen",
-  "naam": "Delen met rest",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Hoeveel blijft er over?"
  },
  {
   "nummer": 382,
@@ -2673,24 +2484,6 @@
   "uitleg": "Welke getallen delen precies?"
  },
  {
-  "nummer": 398,
-  "id": "grootste-gemene-deler",
-  "groep": "Getal en rekenen",
-  "naam": "Grootste gemene deler",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Vind de GGD."
- },
- {
-  "nummer": 399,
-  "id": "kleinste-gemene-veelvoud",
-  "groep": "Getal en rekenen",
-  "naam": "Kleinste gemene veelvoud",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Vind de KGV."
- },
- {
   "nummer": 400,
   "id": "faculteiten",
   "groep": "Getal en rekenen",
@@ -2761,24 +2554,6 @@
   "soort": "getal",
   "scoreSoort": "punten",
   "uitleg": "Hoe laat is het over 2 uur en 45 minuten?"
- },
- {
-  "nummer": 408,
-  "id": "rekenen-met-geld",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met geld",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Teruggeven en wisselen."
- },
- {
-  "nummer": 409,
-  "id": "gemiddelde-van-een-reeks",
-  "groep": "Getal en rekenen",
-  "naam": "Gemiddelde van een reeks",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Met uitschieters erbij."
  },
  {
   "nummer": 410,

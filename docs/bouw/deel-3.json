@@ -171,15 +171,6 @@
   "uitleg": "Elke dag dezelfde kaarten"
  },
  {
-  "nummer": 190,
-  "id": "tijdrace-patience",
-  "groep": "Kaart en bord",
-  "naam": "Tijdrace patience",
-  "soort": "kaart",
-  "scoreSoort": "tijd",
-  "uitleg": "Haal het binnen vijf minuten."
- },
- {
   "nummer": 191,
   "id": "accordion-patience",
   "groep": "Kaart en bord",
@@ -187,15 +178,6 @@
   "soort": "kaart",
   "scoreSoort": "tijd",
   "uitleg": "Alles op één stapel zien te krijgen."
- },
- {
-  "nummer": 192,
-  "id": "aces-up",
-  "groep": "Kaart en bord",
-  "naam": "Aces Up",
-  "soort": "kaart",
-  "scoreSoort": "tijd",
-  "uitleg": "Ruim de kaarten op met de azen."
  },
  {
   "nummer": 193,

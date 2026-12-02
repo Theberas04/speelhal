@@ -1,12 +1,12 @@
 {
-  "id": "snake-met-twee-spelers-2",
-  "naam": "Snake met twee spelers",
-  "soort": "arcade",
-  "icoon": "🐍",
-  "uitleg": "Op één toetsenbord. Wie het langst overleeft, wint.",
-  "besturing": [
-    "wasd",
-    "pijltjestoetsen"
-  ],
-  "scoreSoort": "gewonnen"
+ "id": "snake-met-twee-spelers-2",
+ "naam": "Snake met twee spelers",
+ "soort": "arcade",
+ "icoon": "🐍",
+ "uitleg": "Op één toetsenbord. Wie het langst overleeft, wint.",
+ "besturing": [
+  "wasd",
+  "pijltjestoetsen"
+ ],
+ "scoreSoort": "gewonnen"
 }
