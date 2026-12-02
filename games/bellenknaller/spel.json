@@ -1,0 +1,9 @@
+{
+  "id": "bellenknaller",
+  "naam": "Bellenknaller",
+  "soort": "arcade",
+  "icoon": "🫧",
+  "uitleg": "Knal de bellen die opstijgen.",
+  "besturing": ["muis", "vegen"],
+  "scoreSoort": "punten"
+}

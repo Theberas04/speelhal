@@ -1,0 +1,12 @@
+{
+  "id": "wormenloopgraaf",
+  "naam": "Wormenloopgraaf",
+  "soort": "arcade",
+  "icoon": "🪱",
+  "uitleg": "Graaf met de worm en ontwijk de bommen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

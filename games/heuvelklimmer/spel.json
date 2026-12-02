@@ -1,0 +1,12 @@
+{
+  "id": "heuvelklimmer",
+  "naam": "Heuvelklimmer",
+  "soort": "arcade",
+  "icoon": "🚗",
+  "uitleg": "Rijd de heuvels op zonder om te vallen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

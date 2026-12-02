@@ -1,0 +1,9 @@
+{
+  "id": "emoji-uitbeelden",
+  "naam": "Emoji uitbeelden",
+  "soort": "denken",
+  "icoon": "😀",
+  "uitleg": "Raad welk spreekwoord of woord de emoji's uitbeelden.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

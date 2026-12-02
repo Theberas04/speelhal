@@ -1,0 +1,9 @@
+{
+  "id": "kleurencodes",
+  "naam": "Kleurencodes",
+  "soort": "denken",
+  "icoon": "🌈",
+  "uitleg": "Kraak de kleurencode met hints.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

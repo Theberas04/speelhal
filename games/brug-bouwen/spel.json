@@ -1,0 +1,9 @@
+{
+  "id": "brug-bouwen",
+  "naam": "Brug bouwen",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Bouw een brug waar de auto overheen kan.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "toverbol",
+  "naam": "Toverbol",
+  "soort": "denken",
+  "icoon": "🎱",
+  "uitleg": "Stel een vraag en schud de toverbol.",
+  "besturing": ["toetsenbord", "muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gatenkikker",
+  "naam": "Gatenkikker",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Spring van gat naar gat en eet kleinere kikkers.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

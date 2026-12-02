@@ -1,0 +1,13 @@
+{
+  "id": "escape-room",
+  "naam": "Escape room",
+  "soort": "puzzel",
+  "icoon": "🚪",
+  "uitleg": "Vind de aanwijzingen en ontsnap uit de kamer.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

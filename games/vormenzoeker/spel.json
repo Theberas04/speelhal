@@ -1,0 +1,9 @@
+{
+  "id": "vormenzoeker",
+  "naam": "Vormenzoeker",
+  "soort": "puzzel",
+  "icoon": "🔷",
+  "uitleg": "Zoek de vorm die er niet tussen hoort.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

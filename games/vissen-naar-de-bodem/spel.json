@@ -1,0 +1,13 @@
+{
+  "id": "vissen-naar-de-bodem",
+  "naam": "Vissen naar de bodem",
+  "soort": "arcade",
+  "icoon": "🎣",
+  "uitleg": "Laat je haakje zakken en vang de vissen.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

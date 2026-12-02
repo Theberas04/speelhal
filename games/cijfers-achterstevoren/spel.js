@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var reeks = [], teTikken = [], invoer = 0, level = 0, fase = "kijk", afgelopen = false, timer = null;
+  var reeks = [], teTikken = [], invoer = 0, niveau = 0, fase = "kijk", afgelopen = false, timer = null;
 
   var scherm = document.createElement("div");
   scherm.style.cssText = "font-size:1.8rem;font-weight:700;letter-spacing:.3rem;min-height:2.4rem;text-align:center;";
@@ -29,14 +29,14 @@
   }
 
   function nieuw() {
-    reeks = []; invoer = 0; level = 0; afgelopen = false;
+    reeks = []; invoer = 0; niveau = 0; afgelopen = false;
     if (timer) { clearTimeout(timer); timer = null; }
     Speelhal.bezig(0);
     volgende();
   }
 
   function volgende() {
-    level += 1;
+    niveau += 1;
     invoer = 0;
     reeks.push(1 + Math.floor(Math.random() * 9));
     teTikken = reeks.slice().reverse();
@@ -59,9 +59,9 @@
     if (afgelopen || fase !== "doe") return;
     if (cijfer !== teTikken[invoer]) {
       afgelopen = true;
-      Speelhal.klaar({ score: Math.max(0, level - 1), tijdMs: null, gewonnen: false,
-        detail: "reeksen tot lengte " + (level - 1) + " gehaald" });
-      regel.textContent = "Mis! Je kwam tot lengte " + (level - 1) + ".";
+      Speelhal.klaar({ score: Math.max(0, niveau - 1), tijdMs: null, gewonnen: false,
+        detail: "reeksen tot lengte " + (niveau - 1) + " gehaald" });
+      regel.textContent = "Mis! Je kwam tot lengte " + (niveau - 1) + ".";
       scherm.textContent = "klaar";
       return;
     }
@@ -71,7 +71,7 @@
     Speelhal.bezig(invoer);
     if (invoer === teTikken.length) {
       fase = "kijk";
-      Speelhal.bezig(level);
+      Speelhal.bezig(niveau);
       scherm.textContent = "Goed!";
       if (timer) clearTimeout(timer);
       timer = setTimeout(volgende, 800);

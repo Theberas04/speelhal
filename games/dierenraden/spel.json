@@ -1,0 +1,9 @@
+{
+  "id": "dierenraden",
+  "naam": "Dierenraden",
+  "soort": "denken",
+  "icoon": "🦁",
+  "uitleg": "Raad het dier aan de hand van aanwijzingen.",
+  "besturing": ["toetsenbord", "muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ninjasprong",
+  "naam": "Ninjasprong",
+  "soort": "arcade",
+  "icoon": "🥷",
+  "uitleg": "Spring van muur naar muur als ninja.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

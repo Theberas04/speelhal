@@ -1,0 +1,9 @@
+{
+  "id": "kettingreactie",
+  "naam": "Kettingreactie",
+  "soort": "puzzel",
+  "icoon": "💥",
+  "uitleg": "Kies bollen en laat ze allemaal knallen.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

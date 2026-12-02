@@ -1,0 +1,12 @@
+{
+  "id": "flipperkast",
+  "naam": "Flipperkast",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Houd de bal in het spel met de flippers.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "codekraker",
+  "naam": "Codekraker",
+  "soort": "denken",
+  "icoon": "🔐",
+  "uitleg": "Kraak de geheime code met hints.",
+  "besturing": ["toetsenbord", "muis"],
+  "scoreSoort": "punten"
+}

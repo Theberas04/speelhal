@@ -1,0 +1,12 @@
+{
+  "id": "basketbal-gooien",
+  "naam": "Basketbal gooien",
+  "soort": "arcade",
+  "icoon": "🏀",
+  "uitleg": "Schiet de bal door de ring.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

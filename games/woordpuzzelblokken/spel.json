@@ -1,0 +1,9 @@
+{
+  "id": "woordpuzzelblokken",
+  "naam": "Woordpuzzelblokken",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "Schuif letters tot er woorden ontstaan.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

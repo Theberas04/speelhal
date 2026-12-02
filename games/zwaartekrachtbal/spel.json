@@ -1,0 +1,9 @@
+{
+  "id": "zwaartekrachtbal",
+  "naam": "Zwaartekrachtbal",
+  "soort": "puzzel",
+  "icoon": "⚽",
+  "uitleg": "Laat de bal rollen en bereik de uitgang.",
+  "besturing": ["pijltjes", "vegen"],
+  "scoreSoort": "punten"
+}

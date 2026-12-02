@@ -1,0 +1,12 @@
+{
+  "id": "ruimtedrijver",
+  "naam": "Ruimtedrijver",
+  "soort": "arcade",
+  "icoon": "🛸",
+  "uitleg": "Zweef door de ruimte en ontwijk de brokken.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

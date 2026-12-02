@@ -1,0 +1,12 @@
+{
+  "id": "maanlander",
+  "naam": "Maanlander",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Land de maanlander zachtjes.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

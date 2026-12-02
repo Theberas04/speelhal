@@ -1,4 +1,4 @@
-// Memory oplopend: elk level komt er een paar bij.
+// Memory oplopend: elk niveau komt er een paar bij.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
@@ -37,7 +37,7 @@
     for (var k = 0; k < kaarten.length; k++) { open.push(false); vast.push(false); }
     zetten = 0; gevonden = 0; wacht = false;
     rooster.style.gridTemplateColumns = "repeat(" + (paren <= 4 ? 4 : 5) + ", 70px)";
-    regel.textContent = "Level " + (niveau + 1) + ": " + paren + " paren.";
+    regel.textContent = "Niveau " + (niveau + 1) + ": " + paren + " paren.";
     Speelhal.bezig(totaalZetten + zetten);
     teken();
   }
@@ -79,7 +79,7 @@
         if (niveau === LEVELS.length - 1) {
           afgelopen = true;
           Speelhal.klaar({ score: totaalZetten, tijdMs: null, zetten: totaalZetten, gewonnen: true,
-            detail: "alle " + LEVELS.length + " levels in " + totaalZetten + " zetten" });
+            detail: "alle " + LEVELS.length + " niveaus in " + totaalZetten + " zetten" });
         } else {
           niveau += 1;
           setTimeout(niveauStarten, 500);

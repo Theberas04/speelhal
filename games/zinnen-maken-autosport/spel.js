@@ -18,7 +18,7 @@
   function uniek(a) { var u = []; a.forEach(function (x) { if (u.indexOf(x) < 0) u.push(x); }); return u; }
 
   function fabriek() {
-    var P = [["De __ rijdt zo snel mogelijk rondjes.", "coureur", ["bakker", "visser"]], ["In de __ gaat de auto naar binnen voor nieuwe banden.", "pitstraat", ["woonkamer", "tuin"]], ["Het __ draait rond en de auto rijdt weg.", "wiel", ["deur", "ruit"]], ["Met een __ beschermt de rijder zijn hoofd.", "helm", ["muts", "pet"]], ["In een __ moet de auto afremmen en sturen.", "bocht", ["lijn", "muur"]], ["De auto stopt met een harde __ bij de finish.", "rem", ["toeter", "ruit"]], ["Met het __ trapt de coureur op het gas.", "gaspedaal", ["stuur", "spiegel"]], ["De __ geeft aan waar de race begint.", "startlijn", ["achtertuin", "sloot"]]];
+    var P = [["De __ rijdt zo snel mogelijk rondjes.", "coureur", ["bakker", "visser"]], ["In de __ gaat de auto naar binnen voor nieuwe banden.", "pitstraat", ["woonkamer", "tuin"]], ["Het __ draait rond en de auto rijdt weg.", "wiel", ["deur", "ruit"]], ["Met een __ beschermt de rijder zijn hoofd.", "helm", ["muts", "pet"]], ["In een __ moet de auto afremmen en sturen.", "bocht", ["lijn", "muur"]], ["De auto stopt met een harde __ bij de eindstreep.", "rem", ["toeter", "ruit"]], ["Met het __ trapt de coureur op het gas.", "gaspedaal", ["stuur", "spiegel"]], ["De __ geeft aan waar de race begint.", "startlijn", ["achtertuin", "sloot"]]];
     var k = P[Math.floor(Math.random() * P.length)];
     return { vraag: k[0], juist: k[1], opties: k[2] };
   }

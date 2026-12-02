@@ -1,0 +1,13 @@
+{
+  "id": "fruit-snijden",
+  "naam": "Fruit snijden",
+  "soort": "arcade",
+  "icoon": "🍎",
+  "uitleg": "Snijd het fruit door en ontwijk de bommen.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

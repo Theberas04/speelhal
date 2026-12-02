@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var PAREN = [["race", "race"], ["pitstraat", "pitstraat"], ["band", "band"], ["motor", "motor"], ["bocht", "bocht"], ["finish", "finish"], ["coureur", "coureur"], ["snelheid", "snelheid"]];
+  var PAREN = [["race", "race"], ["pitstraat", "pitstraat"], ["band", "band"], ["motor", "motor"], ["bocht", "bocht"], ["eindstreep", "eindstreep"], ["coureur", "coureur"], ["snelheid", "snelheid"]];
   var DONKER = false;
   var kaarten, eerste, slot, zetten, klaar;
   var rooster = document.createElement("div");

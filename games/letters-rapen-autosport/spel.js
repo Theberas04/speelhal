@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var POOL = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "FINISH", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE", "TANKEN"];
+  var POOL = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "EINDSTREEP", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE", "TANKEN"];
   var score = 0, goed = 0, tijd = 60, klokLoop = null, klaar = false;
   var woord = "", tegels = [], gekozen = [];
 

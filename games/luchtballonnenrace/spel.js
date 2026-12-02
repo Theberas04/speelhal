@@ -1,4 +1,4 @@
-// Luchtballonnenrace: Zweef naar de finish.
+// Luchtballonnenrace: Zweef naar de eindstreep.
 // Beweeg met de pijltjes of WASD en blijf uit de buurt van de vallende dingen.
 (function () {
   "use strict";

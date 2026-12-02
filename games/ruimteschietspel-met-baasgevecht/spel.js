@@ -67,7 +67,7 @@
 
     spawn--;
     if (spawn <= 0) {
-      var aantal = VARIANT === "levels" ? 3 + niveau : 1;
+      var aantal = VARIANT === "niveaus" ? 3 + niveau : 1;
       for (var a = 0; a < aantal; a++) nieuweVijand();
       spawn = Math.max(30, 90 - niveau * 6) + Math.floor(Math.random() * 20);
     }

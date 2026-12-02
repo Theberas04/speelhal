@@ -1,0 +1,9 @@
+{
+  "id": "balanstrap",
+  "naam": "Balanstrap",
+  "soort": "arcade",
+  "icoon": "⚖️",
+  "uitleg": "Houd de plank in balans zo lang als je kunt.",
+  "besturing": ["pijltjes", "muis"],
+  "scoreSoort": "punten"
+}

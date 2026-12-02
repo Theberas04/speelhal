@@ -12,11 +12,11 @@
   klad.textContent = "Spatie springt, links/rechts draait een truc in de lucht, omlaag bukt.";
   vlak.appendChild(klad);
 
-  var x, y, vy, opGrond, rotatie, rotSnelheid, score, combo, klaar, raf, tik, obstakels, spawn;
+  var x, y, vy, opGrond, rotatie, rotSnelheid, score, combinatie, klaar, raf, tik, obstakels, spawn;
 
   function nieuw() {
     x = 120; y = H - 90; vy = 0; opGrond = true; rotatie = 0; rotSnelheid = 0;
-    score = 0; combo = 0; klaar = false; tik = 0; obstakels = []; spawn = 50;
+    score = 0; combinatie = 0; klaar = false; tik = 0; obstakels = []; spawn = 50;
     Speelhal.bezig(0);
     if (raf) cancelAnimationFrame(raf);
     raf = requestAnimationFrame(lus);
@@ -24,7 +24,7 @@
   var toetsen = {};
   document.addEventListener("keydown", function (e) { toetsen[e.key.toLowerCase()] = true; });
   document.addEventListener("keyup", function (e) { toetsen[e.key.toLowerCase()] = false; });
-  function spring() { if (opGrond) { vy = -10; opGrond = false; rotSnelheid = 0; combo = 0; } }
+  function spring() { if (opGrond) { vy = -10; opGrond = false; rotSnelheid = 0; combinatie = 0; } }
   c.addEventListener("click", spring);
   c.addEventListener("touchstart", function (e) { spring(); e.preventDefault(); }, { passive: false });
 
@@ -36,7 +36,7 @@
       if (toetsen["arrowleft"] || toetsen["a"]) rotSnelheid = -0.12;
       if (toetsen["arrowright"] || toetsen["d"]) rotSnelheid = 0.12;
       rotatie += rotSnelheid;
-      combo = Math.round(Math.abs(rotatie) / (Math.PI * 2) * 10);
+      combinatie = Math.round(Math.abs(rotatie) / (Math.PI * 2) * 10);
     }
     vy += 0.6; y += vy;
     if (y >= H - 90) {
@@ -47,7 +47,7 @@
         if (rest > 0.6 && rest < Math.PI * 2 - 0.6) {
           klaar = true; Speelhal.klaar({ score: score, zetten: tik, gewonnen: false, detail: "gevallen bij de landing" }); return;
         }
-        score += combo * 20 + 20; Speelhal.bezig(score);
+        score += combinatie * 20 + 20; Speelhal.bezig(score);
         rotatie = 0; rotSnelheid = 0;
       }
       opGrond = true;
@@ -70,7 +70,7 @@
     ctx.fillStyle = "#f6c453"; ctx.beginPath(); ctx.arc(-16, 8, 5, 0, Math.PI * 2); ctx.arc(16, 8, 5, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
     ctx.fillStyle = "#1b1f2a"; ctx.font = "bold 18px system-ui, sans-serif";
-    ctx.fillText("Score " + score + "   Combo " + combo + "x", 16, 30);
+    ctx.fillText("Score " + score + "   Combinatie " + combinatie + "x", 16, 30);
     raf = requestAnimationFrame(lus);
   }
   window.spelOpnieuw = nieuw;

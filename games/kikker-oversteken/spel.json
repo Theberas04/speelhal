@@ -1,0 +1,12 @@
+{
+  "id": "kikker-oversteken",
+  "naam": "Kikker oversteken",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Help de kikker over de weg en de rivier.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

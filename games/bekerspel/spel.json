@@ -1,0 +1,9 @@
+{
+  "id": "bekerspel",
+  "naam": "Bekerspel",
+  "soort": "denken",
+  "icoon": "🥤",
+  "uitleg": "Volg het bekertje met de bal eronder.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

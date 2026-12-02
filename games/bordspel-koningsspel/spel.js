@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var NAMEN = ["Start", "Toren", "Wachter", "Ridder", "Zwaard", "Schild", "Kansel", "Troon", "Page", "Koning", "Koningin", "Bode", "Hof", "Feest", "Banket", "Dans", "Burcht", "Poort", "Sleutel", "Kroon", "Scepter", "Paleis", "Tuinen", "Vijver", "Kans", "Pech", "Rust", "Wacht", "Brug", "Hofraad", "Slag", "Finish"];
+  var NAMEN = ["Start", "Toren", "Wachter", "Ridder", "Zwaard", "Schild", "Kansel", "Troon", "Page", "Koning", "Koningin", "Bode", "Hof", "Feest", "Banket", "Dans", "Burcht", "Poort", "Sleutel", "Kroon", "Scepter", "Paleis", "Tuinen", "Vijver", "Kans", "Pech", "Rust", "Wacht", "Brug", "Hofraad", "Slag", "Eindstreep"];
   var DELTA = [0, 0, 0, 0, 2, 0, 0, 0, -1, 0, 0, 3, 0, 0, 0, 0, -2, 0, 0, 0, 2, 0, 0, 0, 2, -3, 0, 0, 0, 2, 0, 0];
   var EIND = 31;
   var pos, comp, beurt, klaar, begin, zetten;

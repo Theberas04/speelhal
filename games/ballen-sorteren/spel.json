@@ -1,0 +1,12 @@
+{
+  "id": "ballen-sorteren",
+  "naam": "Ballen sorteren",
+  "soort": "puzzel",
+  "icoon": "🔵",
+  "uitleg": "Sorteer de gekleurde ballen in de juiste buizen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

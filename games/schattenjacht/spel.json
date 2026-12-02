@@ -1,0 +1,9 @@
+{
+  "id": "schattenjacht",
+  "naam": "Schattenjacht",
+  "soort": "puzzel",
+  "icoon": "🗺️",
+  "uitleg": "Zoek de schat met aanwijzingen op de kaart.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

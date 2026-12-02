@@ -1,0 +1,12 @@
+{
+  "id": "snoepjes-rijgen",
+  "naam": "Snoepjes rijgen",
+  "soort": "puzzel",
+  "icoon": "🍬",
+  "uitleg": "Wissel snoepjes en maak rijen van drie.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

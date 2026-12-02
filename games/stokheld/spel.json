@@ -1,0 +1,13 @@
+{
+  "id": "stokheld",
+  "naam": "Stokheld",
+  "soort": "arcade",
+  "icoon": "🧑",
+  "uitleg": "Laat de held met een stok over de gaten stappen.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

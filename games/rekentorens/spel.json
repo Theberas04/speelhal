@@ -1,0 +1,9 @@
+{
+  "id": "rekentorens",
+  "naam": "Rekentorens",
+  "soort": "getal",
+  "icoon": "🔟",
+  "uitleg": "Stapel de blokken met de juiste uitkomst op elkaar.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

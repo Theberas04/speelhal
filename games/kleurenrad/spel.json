@@ -1,0 +1,9 @@
+{
+  "id": "kleurenrad",
+  "naam": "Kleurenrad",
+  "soort": "arcade",
+  "icoon": "🎡",
+  "uitleg": "Stop het rad op de juiste kleur.",
+  "besturing": ["muis", "spatietoets"],
+  "scoreSoort": "punten"
+}

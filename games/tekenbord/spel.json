@@ -1,0 +1,13 @@
+{
+  "id": "tekenbord",
+  "naam": "Tekenbord",
+  "soort": "denken",
+  "icoon": "✏",
+  "uitleg": "Teken met twee knoppen en gum het bord leeg.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

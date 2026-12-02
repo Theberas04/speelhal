@@ -1,0 +1,9 @@
+{
+  "id": "vlaggen-raden",
+  "naam": "Vlaggen raden",
+  "soort": "denken",
+  "icoon": "🚩",
+  "uitleg": "Kies het land bij de vlag.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

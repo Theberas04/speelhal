@@ -1,0 +1,12 @@
+{
+  "id": "buizen-verbinden",
+  "naam": "Buizen verbinden",
+  "soort": "puzzel",
+  "icoon": "🔧",
+  "uitleg": "Draai de buizen zodat het water doorstroomt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

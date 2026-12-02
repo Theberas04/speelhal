@@ -16,8 +16,8 @@
   var KLEUR_VIJAND = "#334155";
   var TEKEN_VIJAND = "blok"; // "bliksem" of "blok"
   var SPELER_MS = 4.2;        // beweging per stap
-  var HUD = "Finish";
-  var DETAIL_WIN = "finish gehaald";
+  var HUD = "Eindstreep";
+  var DETAIL_WIN = "eindstreep gehaald";
   var DETAIL_VERLIES = "tegen een rots";
 
   var speler, vijanden, score, zetten, klaar, raf = 0, laatste = 0, startTijd = 0, teller = 0;

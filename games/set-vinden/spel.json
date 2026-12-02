@@ -1,0 +1,9 @@
+{
+  "id": "set-vinden",
+  "naam": "Set vinden",
+  "soort": "denken",
+  "icoon": "🔺",
+  "uitleg": "Zoek drie kaarten met dezelfde eigenschap.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

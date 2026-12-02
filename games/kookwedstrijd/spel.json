@@ -1,0 +1,9 @@
+{
+  "id": "kookwedstrijd",
+  "naam": "Kookwedstrijd",
+  "soort": "denken",
+  "icoon": "👨‍🍳",
+  "uitleg": "Maak het recept op tijd klaar.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "vier-op-een-rij-extra",
+  "naam": "Vier op een rij extra",
+  "soort": "bord",
+  "icoon": "🔵",
+  "uitleg": "Maak als eerste vier op een rij op een groot bord.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

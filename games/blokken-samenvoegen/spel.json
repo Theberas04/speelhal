@@ -1,0 +1,12 @@
+{
+  "id": "blokken-samenvoegen",
+  "naam": "Blokken samenvoegen",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Laat gelijke blokken samenvallen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "torenstapel",
+  "naam": "Torenstapel",
+  "soort": "arcade",
+  "icoon": "🏗",
+  "uitleg": "Stapel de blokken op het juiste moment.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

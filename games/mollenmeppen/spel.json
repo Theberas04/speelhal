@@ -1,0 +1,12 @@
+{
+  "id": "mollenmeppen",
+  "naam": "Mollenmeppen",
+  "soort": "arcade",
+  "icoon": "🐾",
+  "uitleg": "Tik de mollen die uit de gaten komen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

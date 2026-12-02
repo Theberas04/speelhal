@@ -1,0 +1,12 @@
+{
+  "id": "bubbelschieten",
+  "naam": "Bubbelschieten",
+  "soort": "arcade",
+  "icoon": "🧊",
+  "uitleg": "Schiet bubbels en knal drie of meer dezelfde weg.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

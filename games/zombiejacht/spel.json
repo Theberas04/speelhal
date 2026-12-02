@@ -1,0 +1,12 @@
+{
+  "id": "zombiejacht",
+  "naam": "Zombiejacht",
+  "soort": "arcade",
+  "icoon": "🧟",
+  "uitleg": "Houd de zombies van je af.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

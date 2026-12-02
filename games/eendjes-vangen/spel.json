@@ -1,0 +1,9 @@
+{
+  "id": "eendjes-vangen",
+  "naam": "Eendjes vangen",
+  "soort": "arcade",
+  "icoon": "🦆",
+  "uitleg": "Vang de eendjes in het water.",
+  "besturing": ["muis", "vegen"],
+  "scoreSoort": "punten"
+}

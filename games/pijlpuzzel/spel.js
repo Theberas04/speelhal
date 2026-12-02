@@ -1,4 +1,4 @@
-// Pijlpuzzel: volg de pijlen van start naar finish, stap voor stap over buurvakjes.
+// Pijlpuzzel: volg de pijlen van start naar eindstreep, stap voor stap over buurvakjes.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
@@ -86,7 +86,7 @@
     huidig = [r, c];
     Speelhal.bezig(zetten);
     teken();
-    if (r === N - 1 && c === N - 1) { klaar = true; Speelhal.klaar({ score: zetten, tijdMs: Date.now() - begintijd, zetten: zetten, gewonnen: true, detail: "Finish bereikt" }); }
+    if (r === N - 1 && c === N - 1) { klaar = true; Speelhal.klaar({ score: zetten, tijdMs: Date.now() - begintijd, zetten: zetten, gewonnen: true, detail: "Eindstreep bereikt" }); }
   }
 
   function nieuw() { maak(); huidig = null; klaar = false; zetten = 0; begintijd = Date.now(); Speelhal.bezig(0); teken(); }

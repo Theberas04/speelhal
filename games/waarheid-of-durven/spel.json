@@ -1,0 +1,9 @@
+{
+  "id": "waarheid-of-durven",
+  "naam": "Waarheid of durven",
+  "soort": "denken",
+  "icoon": "🎭",
+  "uitleg": "Kies een vraag of een opdracht.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

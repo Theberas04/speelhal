@@ -1,0 +1,9 @@
+{
+  "id": "sneeuwballengevecht",
+  "naam": "Sneeuwballengevecht",
+  "soort": "arcade",
+  "icoon": "❄️",
+  "uitleg": "Gooi sneeuwballen naar de tegenstander.",
+  "besturing": ["muis", "pijltjes"],
+  "scoreSoort": "punten"
+}

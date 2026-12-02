@@ -1,0 +1,9 @@
+{
+  "id": "doolhof-voor-de-tijd",
+  "naam": "Doolhof voor de tijd",
+  "soort": "puzzel",
+  "icoon": "🌀",
+  "uitleg": "Vind de uitgang van het doolhof voor de tijd om is.",
+  "besturing": ["pijltjes", "vegen"],
+  "scoreSoort": "punten"
+}

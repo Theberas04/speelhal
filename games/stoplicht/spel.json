@@ -1,0 +1,13 @@
+{
+  "id": "stoplicht",
+  "naam": "Stoplicht",
+  "soort": "arcade",
+  "icoon": "🚦",
+  "uitleg": "Beweeg alleen als het licht groen is.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

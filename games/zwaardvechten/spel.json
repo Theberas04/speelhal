@@ -1,0 +1,12 @@
+{
+  "id": "zwaardvechten",
+  "naam": "Zwaardvechten",
+  "soort": "arcade",
+  "icoon": "⚔",
+  "uitleg": "Vecht met je zwaard tegen de tegenstander.",
+  "besturing": [
+    "spatie",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

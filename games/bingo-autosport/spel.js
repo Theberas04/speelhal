@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var POOL = ["racen", "coureur", "circuit", "pitstop", "banden", "motor", "helm", "bocht", "finish", "rally", "start", "tanken"];
+  var POOL = ["racen", "coureur", "circuit", "pitstop", "banden", "motor", "helm", "bocht", "eindstreep", "rally", "start", "tanken"];
   var kaart = [], volgorde = [], i = 0, markeer = [], geroepen = "", klaar = false, begin = Date.now();
 
   var rooster = document.createElement("div");

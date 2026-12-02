@@ -1,0 +1,9 @@
+{
+  "id": "ijshoorntje-stapelen",
+  "naam": "IJshoorntje stapelen",
+  "soort": "puzzel",
+  "icoon": "🍦",
+  "uitleg": "Stapel de bolletjes in het hoorntje.",
+  "besturing": ["muis", "spatietoets"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-paren",
+  "naam": "Verbind de paren",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Trek lijnen tussen de paren zonder te kruisen.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

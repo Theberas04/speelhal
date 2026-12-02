@@ -9,11 +9,11 @@
   vlak.appendChild(doek);
   var stift = doek.getContext("2d");
   var PET = { x: B / 2 - 45, breed: 90, hoog: 10, y: H - 18 };
-  var ballen, stenen, powerups, kogels, baas, laser, level, levens, score, gedaan, raf = 0, laatste = 0, kleuren = ["#2563eb", "#7c3aed", "#0f9d58", "#f59e0b", "#ef4444"];
+  var ballen, stenen, powerups, kogels, baas, laser, niveau, levens, score, gedaan, raf = 0, laatste = 0, kleuren = ["#2563eb", "#7c3aed", "#0f9d58", "#f59e0b", "#ef4444"];
   var MAXLEVEL = 5;
 
   function nieuw() {
-    level = 0; levens = 3; score = 0; gedaan = false; laser = 0;
+    niveau = 0; levens = 3; score = 0; gedaan = false; laser = 0;
     zetLevel();
     Speelhal.bezig(0);
     laatste = 0;
@@ -22,19 +22,19 @@
 
   function zetLevel() {
     stenen = [];
-    var rijen = 3 + level;
+    var rijen = 3 + niveau;
     for (var r = 0; r < rijen; r++) for (var c = 0; c < 10; c++) {
       stenen.push({ x: 18 + c * 45, y: 42 + r * 17, levend: true, hard: false, hp: 1, kleur: kleuren[r % kleuren.length] });
     }
     if (ONVERWOESTBAAR) {
-      var telling = 2 + level;
+      var telling = 2 + niveau;
       for (var i = 0; i < telling; i++) {
         var s = stenen[Math.floor(Math.random() * stenen.length)];
         s.hard = true; s.kleur = "#64748b";
       }
     }
     baas = null;
-    if (BAAS && (level + 1) % 3 === 0) baas = { x: B / 2 - 40, y: 18, w: 80, h: 22, hp: 6 + level * 2, dx: 1.6 };
+    if (BAAS && (niveau + 1) % 3 === 0) baas = { x: B / 2 - 40, y: 18, w: 80, h: 22, hp: 6 + niveau * 2, dx: 1.6 };
     herzet();
   }
 
@@ -42,7 +42,7 @@
     ballen = [];
     var aantal = TWEEDE ? 2 : 1;
     for (var i = 0; i < aantal; i++) {
-      var sp = 3.4 + level * 0.3;
+      var sp = 3.4 + niveau * 0.3;
       ballen.push({ x: B / 2 + (i ? 14 : -14), y: H - 60, dx: sp * (i ? 1 : -1), dy: -sp, r: 6 });
     }
     powerups = []; kogels = [];
@@ -110,8 +110,8 @@
 
     var nog = stenen.some(function (b) { return b.levend && !b.hard; });
     if (!nog && !baas) {
-      level++;
-      if (level >= MAXLEVEL) return einde(true);
+      niveau++;
+      if (niveau >= MAXLEVEL) return einde(true);
       zetLevel(); Speelhal.bezig(score);
     }
     Speelhal.bezig(score);
@@ -119,7 +119,7 @@
 
   function einde(gewonnen) {
     gedaan = true;
-    Speelhal.klaar({ score: score, gewonnen: gewonnen, detail: gewonnen ? "alle levels uitgespeeld" : "level " + (level + 1) });
+    Speelhal.klaar({ score: score, gewonnen: gewonnen, detail: gewonnen ? "alle niveaus uitgespeeld" : "niveau " + (niveau + 1) });
   }
 
   function teken() {
@@ -131,7 +131,7 @@
     stift.fillStyle = "#e2e8f0"; stift.fillRect(PET.x, PET.y, PET.breed, PET.hoog);
     ballen.forEach(function (b) { stift.fillStyle = "#fff"; stift.beginPath(); stift.arc(b.x, b.y, b.r, 0, Math.PI * 2); stift.fill(); });
     stift.fillStyle = "#94a3b8"; stift.font = "14px system-ui, sans-serif";
-    stift.fillText("Level " + (level + 1) + "  Levens " + levens + "  Score " + score + (laser ? "  Laser " + laser : ""), 12, H - 4);
+    stift.fillText("Niveau " + (niveau + 1) + "  Levens " + levens + "  Score " + score + (laser ? "  Laser " + laser : ""), 12, H - 4);
   }
 
   var toetsen = {};

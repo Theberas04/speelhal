@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var NAMEN = ["Start", "Nederland", "België", "Frankrijk", "Spanje", "Portugal", "Marokko", "Zee", "Italië", "Griekenland", "Turkije", "Egypte", "Zee", "India", "China", "Japan", "Zee", "Australië", "Zee", "Chili", "Brazilië", "Argentinië", "Zee", "Mexico", "Verenigde Staten", "Canada", "Groenland", "Zee", "IJsland", "Ierland", "Finish"];
+  var NAMEN = ["Start", "Nederland", "België", "Frankrijk", "Spanje", "Portugal", "Marokko", "Zee", "Italië", "Griekenland", "Turkije", "Egypte", "Zee", "India", "China", "Japan", "Zee", "Australië", "Zee", "Chili", "Brazilië", "Argentinië", "Zee", "Mexico", "Verenigde Staten", "Canada", "Groenland", "Zee", "IJsland", "Ierland", "Eindstreep"];
   var DELTA = [0, 0, 0, 2, 0, 2, 0, -2, 0, 2, 0, 0, -2, 2, 0, 0, -2, 0, -2, 2, 0, 0, -2, 0, 0, 0, 0, -2, 0, 0, 0];
   var EIND = 30;
   var pos, comp, beurt, klaar, begin, zetten;

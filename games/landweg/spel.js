@@ -1,7 +1,7 @@
 // Landweg: teken één weg door alle vakjes van linksboven naar rechtsonder.
 // Je loopt stap voor stap over buurvakjes, zonder een vakje twee keer te doen.
 // Klik een buurvakje om verder te gaan, of het vorige vakje om terug te stappen.
-// De finish rechtsonder licht geel op. De pijltjestoetsen werken ook.
+// De eindstreep rechtsonder licht geel op. De pijltjestoetsen werken ook.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");

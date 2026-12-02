@@ -1,0 +1,12 @@
+{
+  "id": "minigolf",
+  "naam": "Minigolf",
+  "soort": "arcade",
+  "icoon": "⛳",
+  "uitleg": "Sla de bal met zo weinig slagen in het putje.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

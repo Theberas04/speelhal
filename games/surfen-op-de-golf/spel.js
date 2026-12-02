@@ -1,4 +1,4 @@
-// Surfen op de golf: houd je balans op het board.
+// Surfen op de golf: houd je balans op het bord.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
@@ -38,7 +38,7 @@
   }
 
   function stuur(links) { if (!klaar) kanteling += links ? -7 : 7; }
-  function eindig() { klaar = true; if (raf) cancelAnimationFrame(raf); Speelhal.klaar({ score: punten, gewonnen: punten > 0, detail: punten + " tellen op het board" }); }
+  function eindig() { klaar = true; if (raf) cancelAnimationFrame(raf); Speelhal.klaar({ score: punten, gewonnen: punten > 0, detail: punten + " tellen op het bord" }); }
   function nieuw() { if (raf) cancelAnimationFrame(raf); kanteling = 0; punten = 0; teller = 0; klaar = false; Speelhal.bezig(0); teken(); raf = requestAnimationFrame(lis); }
 
   doek.addEventListener("click", function (e) { var r = doek.getBoundingClientRect(); stuur((e.clientX - r.left) < r.width / 2); });

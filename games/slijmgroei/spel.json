@@ -1,0 +1,12 @@
+{
+  "id": "slijmgroei",
+  "naam": "Slijmgroei",
+  "soort": "arcade",
+  "icoon": "🟢",
+  "uitleg": "Eet bolletjes en groei zo groot als je kunt.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "laserdoolhof",
+  "naam": "Laserdoolhof",
+  "soort": "puzzel",
+  "icoon": "🔦",
+  "uitleg": "Leg spiegels zodat de laser het doel raakt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

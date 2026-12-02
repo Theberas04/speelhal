@@ -1,0 +1,12 @@
+{
+  "id": "strafschoppen",
+  "naam": "Strafschoppen",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Schiet de penalty's langs de keeper.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

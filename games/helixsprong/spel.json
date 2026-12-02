@@ -1,0 +1,12 @@
+{
+  "id": "helixsprong",
+  "naam": "Helixsprong",
+  "soort": "arcade",
+  "icoon": "🌀",
+  "uitleg": "Laat de bal door de draaiende torens vallen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

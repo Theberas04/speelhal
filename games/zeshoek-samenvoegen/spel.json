@@ -1,0 +1,12 @@
+{
+  "id": "zeshoek-samenvoegen",
+  "naam": "Zeshoek samenvoegen",
+  "soort": "puzzel",
+  "icoon": "⬡",
+  "uitleg": "Voeg gelijke zeshoeken samen tot grotere.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

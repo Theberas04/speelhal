@@ -1,0 +1,9 @@
+{
+  "id": "bullen-en-koeien",
+  "naam": "Bullen en koeien",
+  "soort": "denken",
+  "icoon": "🐄",
+  "uitleg": "Raad de cijfercode met juiste plek en juiste cijfer.",
+  "besturing": ["toetsenbord", "muis"],
+  "scoreSoort": "punten"
+}

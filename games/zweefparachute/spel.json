@@ -1,0 +1,9 @@
+{
+  "id": "zweefparachute",
+  "naam": "Zweefparachute",
+  "soort": "arcade",
+  "icoon": "🪂",
+  "uitleg": "Zweef naar beneden en ontwijk de vogels.",
+  "besturing": ["pijltjes", "vegen"],
+  "scoreSoort": "punten"
+}

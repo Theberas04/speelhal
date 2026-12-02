@@ -1,0 +1,12 @@
+{
+  "id": "luchthockey",
+  "naam": "Luchthockey",
+  "soort": "arcade",
+  "icoon": "🏒",
+  "uitleg": "Schuif de puck in het doel van de tegenstander.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

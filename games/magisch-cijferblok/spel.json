@@ -1,0 +1,9 @@
+{
+  "id": "magisch-cijferblok",
+  "naam": "Magisch cijferblok",
+  "soort": "puzzel",
+  "icoon": "🔮",
+  "uitleg": "Vul het blok zodat elke rij gelijk is.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

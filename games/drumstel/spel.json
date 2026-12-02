@@ -1,0 +1,12 @@
+{
+  "id": "drumstel",
+  "naam": "Drumstel",
+  "soort": "arcade",
+  "icoon": "🥁",
+  "uitleg": "Tik de trommels op het ritme.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

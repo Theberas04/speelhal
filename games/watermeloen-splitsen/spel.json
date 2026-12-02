@@ -1,0 +1,9 @@
+{
+  "id": "watermeloen-splitsen",
+  "naam": "Watermeloen splitsen",
+  "soort": "arcade",
+  "icoon": "🍉",
+  "uitleg": "Splits de watermeloenen met de muis.",
+  "besturing": ["muis", "vegen"],
+  "scoreSoort": "punten"
+}

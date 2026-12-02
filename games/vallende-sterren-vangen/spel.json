@@ -1,0 +1,9 @@
+{
+  "id": "vallende-sterren-vangen",
+  "naam": "Vallende sterren vangen",
+  "soort": "arcade",
+  "icoon": "⭐",
+  "uitleg": "Vang de vallende sterren voor ze de grond raken.",
+  "besturing": ["pijltjes", "muis"],
+  "scoreSoort": "punten"
+}

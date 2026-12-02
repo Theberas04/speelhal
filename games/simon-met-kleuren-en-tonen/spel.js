@@ -8,7 +8,7 @@
     { kleur: "#457b9d", toon: 523.25 },
     { kleur: "#e9c46a", toon: 659.25 }
   ];
-  var knoppen = [], reeks = [], invoer = 0, level = 0, speelt = false, afgelopen = false;
+  var knoppen = [], reeks = [], invoer = 0, niveau = 0, speelt = false, afgelopen = false;
   var ctx = null, timer = null;
 
   var rooster = document.createElement("div");
@@ -55,15 +55,15 @@
   }
 
   function nieuw() {
-    reeks = []; invoer = 0; level = 0; speelt = false; afgelopen = false;
+    reeks = []; invoer = 0; niveau = 0; speelt = false; afgelopen = false;
     if (timer) { clearTimeout(timer); timer = null; }
     Speelhal.bezig(0);
     volgende();
   }
 
   function volgende() {
-    level += 1;
-    Speelhal.bezig(level - 1);
+    niveau += 1;
+    Speelhal.bezig(niveau - 1);
     reeks.push(Math.floor(Math.random() * PAD.length));
     speelReeks();
   }
@@ -90,14 +90,14 @@
     knipper(i, 200);
     if (reeks[invoer] !== i) {
       afgelopen = true;
-      Speelhal.klaar({ score: level - 1, tijdMs: null, gewonnen: false,
-        detail: "reeksen tot " + (level - 1) + " gehaald" });
-      regel.textContent = "Mis! Je kwam tot reeks " + (level - 1) + ".";
+      Speelhal.klaar({ score: niveau - 1, tijdMs: null, gewonnen: false,
+        detail: "reeksen tot " + (niveau - 1) + " gehaald" });
+      regel.textContent = "Mis! Je kwam tot reeks " + (niveau - 1) + ".";
       return;
     }
     invoer += 1;
     if (invoer === reeks.length) {
-      Speelhal.bezig(level);
+      Speelhal.bezig(niveau);
       speelt = true;
       timer = setTimeout(volgende, 900);
     }

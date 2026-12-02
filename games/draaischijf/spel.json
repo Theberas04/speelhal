@@ -1,0 +1,13 @@
+{
+  "id": "draaischijf",
+  "naam": "Draaischijf",
+  "soort": "arcade",
+  "icoon": "🌀",
+  "uitleg": "Laat de spinner zo lang mogelijk draaien.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

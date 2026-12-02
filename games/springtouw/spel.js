@@ -9,9 +9,9 @@
   var stift = doek.getContext("2d");
   var klad = document.createElement("p"); klad.className = "klad"; vlak.appendChild(klad);
 
-  var fase, tempo, sprong, score, combo, levend, raf;
+  var fase, tempo, sprong, score, combinatie, levend, raf;
   function nieuw() {
-    fase = 0; tempo = 0.06; sprong = 0; score = 0; combo = 0; levend = true; Speelhal.bezig(0);
+    fase = 0; tempo = 0.06; sprong = 0; score = 0; combinatie = 0; levend = true; Speelhal.bezig(0);
     klad.textContent = "Druk op spatie of tik om te springen als het touw komt.";
     if (raf) cancelAnimationFrame(raf); raf = requestAnimationFrame(lus);
   }
@@ -20,8 +20,8 @@
     fase += tempo;
     if (sprong) { sprong += 0.09; if (sprong >= 1.9) sprong = 0; }
     if (Math.sin(fase) > 0.93) {
-      if (sprong > 0.3 && sprong < 1.6) { combo++; score += 5 + Math.min(combo, 10); Speelhal.bezig(score); tempo += 0.0008; }
-      else { combo = 0; }
+      if (sprong > 0.3 && sprong < 1.6) { combinatie++; score += 5 + Math.min(combinatie, 10); Speelhal.bezig(score); tempo += 0.0008; }
+      else { combinatie = 0; }
     }
   }
   function einde() { levend = false; Speelhal.klaar({ score: score, gewonnen: score > 0, detail: score + " punten" }); }
@@ -38,7 +38,7 @@
       stift.fillStyle = "#0f9d58"; stift.beginPath(); stift.arc(px, py - 46, 12, 0, 6.284); stift.fill();
       stift.strokeStyle = "#0f9d58"; stift.lineWidth = 5; stift.beginPath(); stift.moveTo(px, py - 34); stift.lineTo(px, py); stift.stroke();
     });
-    stift.fillStyle = "#1b1f2a"; stift.font = "700 16px system-ui"; stift.fillText("Score " + score + "   reeks " + combo, 14, 26);
+    stift.fillStyle = "#1b1f2a"; stift.font = "700 16px system-ui"; stift.fillText("Score " + score + "   reeks " + combinatie, 14, 26);
   }
   document.addEventListener("keydown", function (e) { if (e.key === " ") spring(); });
   doek.addEventListener("pointerdown", function (e) { e.preventDefault(); spring(); });

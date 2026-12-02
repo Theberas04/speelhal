@@ -1,0 +1,12 @@
+{
+  "id": "spring-omhoog",
+  "naam": "Spring omhoog",
+  "soort": "arcade",
+  "icoon": "🔼",
+  "uitleg": "Klim van platform naar platform zo hoog als je kunt.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

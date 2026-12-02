@@ -1,0 +1,13 @@
+{
+  "id": "fladderen",
+  "naam": "Fladderen",
+  "soort": "arcade",
+  "icoon": "🐦",
+  "uitleg": "Fladder tussen de buizen door.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

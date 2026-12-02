@@ -1,0 +1,12 @@
+{
+  "id": "water-sorteren",
+  "naam": "Water sorteren",
+  "soort": "puzzel",
+  "icoon": "🧪",
+  "uitleg": "Giet water over tot elke buis één kleur heeft.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

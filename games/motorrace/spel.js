@@ -47,7 +47,7 @@
     klaar = true;
     clearInterval(loop);
     Speelhal.klaar({ score: score, tijdMs: Date.now() - begin, gewonnen: gewonnen,
-      detail: gewonnen ? "de finish gehaald" : "gecrashd" });
+      detail: gewonnen ? "de eindstreep gehaald" : "gecrashd" });
   }
 
   function teken() {

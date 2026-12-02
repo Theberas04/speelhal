@@ -1,0 +1,12 @@
+{
+  "id": "eendenjacht",
+  "naam": "Eendenjacht",
+  "soort": "arcade",
+  "icoon": "🦆",
+  "uitleg": "Mik en schiet de eenden uit de lucht.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

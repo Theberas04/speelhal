@@ -3,7 +3,7 @@
   "use strict";
   var vlak = document.getElementById("vlak");
   var N = 14;
-  var WOORDEN = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "FINISH", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE"];
+  var WOORDEN = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "EINDSTREEP", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE"];
   var rooster, gevonden, klaar, eerste, beginTijd;
   var scherm = document.createElement("div");
   scherm.style.cssText = "display:flex;flex-direction:column;gap:10px;align-items:center";

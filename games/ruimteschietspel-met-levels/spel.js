@@ -12,7 +12,7 @@
   klad.textContent = "Pijltjes of A/D om te bewegen, spatie om te schieten.";
   vlak.appendChild(klad);
 
-  var VARIANT = "levels";
+  var VARIANT = "niveaus";
   var px, kogels, vijanden, bonus, niveau, score, levens, klaar, raf, tik, spawn, cd, vuurSnel, dubbel;
 
   function nieuw() {
@@ -67,7 +67,7 @@
 
     spawn--;
     if (spawn <= 0) {
-      var aantal = VARIANT === "levels" ? 3 + niveau : 1;
+      var aantal = VARIANT === "niveaus" ? 3 + niveau : 1;
       for (var a = 0; a < aantal; a++) nieuweVijand();
       spawn = Math.max(30, 90 - niveau * 6) + Math.floor(Math.random() * 20);
     }

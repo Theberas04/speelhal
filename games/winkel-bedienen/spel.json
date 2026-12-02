@@ -1,0 +1,9 @@
+{
+  "id": "winkel-bedienen",
+  "naam": "Winkel bedienen",
+  "soort": "denken",
+  "icoon": "🛒",
+  "uitleg": "Bedien de klanten zo snel als je kunt.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

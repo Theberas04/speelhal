@@ -1,0 +1,13 @@
+{
+  "id": "treinontwijker",
+  "naam": "Treinontwijker",
+  "soort": "arcade",
+  "icoon": "🚆",
+  "uitleg": "Ontwijk de treinen en verzamel munten.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

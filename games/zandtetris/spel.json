@@ -1,0 +1,12 @@
+{
+  "id": "zandtetris",
+  "naam": "Zandtetris",
+  "soort": "puzzel",
+  "icoon": "⏳",
+  "uitleg": "Laat het zand zakken en vul de rij.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

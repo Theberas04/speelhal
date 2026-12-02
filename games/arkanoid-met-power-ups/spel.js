@@ -12,10 +12,10 @@
     { rijen: 4, kleur: "#7c3aed", snelheid: 3.6 },
     { rijen: 5, kleur: "#0f9d58", snelheid: 4.2 }
   ];
-  var level, paletX, paletBreed, bal, stenen, powerups, levens, score, gedaan, raf, laatste, toetsen = {};
+  var niveau, paletX, paletBreed, bal, stenen, powerups, levens, score, gedaan, raf, laatste, toetsen = {};
 
   function nieuw() {
-    level = 0; levens = 3; score = 0; gedaan = false;
+    niveau = 0; levens = 3; score = 0; gedaan = false;
     paletBreed = 80;
     zetLevel();
     herzet();
@@ -26,7 +26,7 @@
   }
 
   function zetLevel() {
-    var L = LEVELS[level];
+    var L = LEVELS[niveau];
     stenen = [];
     for (var r = 0; r < L.rijen; r++) for (var c = 0; c < 10; c++) {
       stenen.push({ x: 12 + c * 45, y: 40 + r * 20, levend: true, kleur: L.kleur });
@@ -35,7 +35,7 @@
 
   function herzet() {
     paletX = B / 2 - paletBreed / 2;
-    var sp = LEVELS[level].snelheid;
+    var sp = LEVELS[niveau].snelheid;
     bal = { x: B / 2, y: H - 60, dx: sp * (Math.random() < 0.5 ? 1 : -1), dy: -sp };
     powerups = [];
   }
@@ -71,8 +71,8 @@
       }
     });
     if (stenen.every(function (b) { return !b.levend; })) {
-      level++;
-      if (level >= LEVELS.length) return einde(true);
+      niveau++;
+      if (niveau >= LEVELS.length) return einde(true);
       zetLevel(); herzet(); Speelhal.bezig(score);
     }
 
@@ -91,7 +91,7 @@
 
   function einde(gewonnen) {
     gedaan = true;
-    Speelhal.klaar({ score: score, gewonnen: gewonnen, detail: gewonnen ? "levels uitgespeeld" : "level " + (level + 1) });
+    Speelhal.klaar({ score: score, gewonnen: gewonnen, detail: gewonnen ? "niveaus uitgespeeld" : "niveau " + (niveau + 1) });
   }
 
   function teken() {
@@ -101,7 +101,7 @@
     stift.fillStyle = "#e2e8f0"; stift.fillRect(paletX, H - 14, paletBreed, 8);
     stift.fillStyle = "#fff"; stift.beginPath(); stift.arc(bal.x, bal.y, 6, 0, Math.PI * 2); stift.fill();
     stift.fillStyle = "#94a3b8"; stift.font = "14px system-ui, sans-serif";
-    stift.fillText("Level " + (level + 1) + "  Levens " + levens + "  Score " + score, 12, H - 20);
+    stift.fillText("Niveau " + (niveau + 1) + "  Levens " + levens + "  Score " + score, 12, H - 20);
   }
 
   document.addEventListener("keydown", function (e) { toetsen[e.key.toLowerCase()] = true; });

@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var PAREN = [["RACEN", "Zo snel mogelijk rondjes rijden."], ["COUREUR", "Iemand die een raceauto bestuurt."], ["PITSTOP", "Snel banden wisselen en tanken."], ["CIRCUIT", "De baan met bochten voor de race."], ["BOCHT", "Daar moet je sturen en afremmen."], ["HELM", "Beschermt het hoofd van de rijder."], ["GRID", "De startopstelling van de auto's."], ["FINISH", "De streep op het einde van de race."]];
+  var PAREN = [["RACEN", "Zo snel mogelijk rondjes rijden."], ["COUREUR", "Iemand die een raceauto bestuurt."], ["PITSTOP", "Snel banden wisselen en tanken."], ["CIRCUIT", "De baan met bochten voor de race."], ["BOCHT", "Daar moet je sturen en afremmen."], ["HELM", "Beschermt het hoofd van de rijder."], ["GRID", "De startopstelling van de auto's."], ["EINDSTREEP", "De streep op het einde van de race."]];
   var links, rechts, gekozen, klaar, beginTijd, zetten;
 
   var kop = document.createElement("p"); kop.className = "klad";

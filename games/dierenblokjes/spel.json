@@ -1,0 +1,9 @@
+{
+  "id": "dierenblokjes",
+  "naam": "Dierenblokjes",
+  "soort": "puzzel",
+  "icoon": "🐾",
+  "uitleg": "Sleep de blokjes zodat alle dieren passen.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

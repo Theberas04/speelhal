@@ -1,0 +1,9 @@
+{
+  "id": "meteorenjacht",
+  "naam": "Meteorenjacht",
+  "soort": "arcade",
+  "icoon": "☄️",
+  "uitleg": "Schiet de meteoren kapot voor ze inslaan.",
+  "besturing": ["muis", "pijltjes"],
+  "scoreSoort": "punten"
+}

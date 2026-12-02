@@ -1,0 +1,9 @@
+{
+  "id": "blikgooien-op-een-toren",
+  "naam": "Blikgooien op een toren",
+  "soort": "arcade",
+  "icoon": "🥫",
+  "uitleg": "Gooi de ballen en raak de blikken toren.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

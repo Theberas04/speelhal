@@ -1,0 +1,9 @@
+{
+  "id": "ringenvlucht",
+  "naam": "Ringenvlucht",
+  "soort": "arcade",
+  "icoon": "✈️",
+  "uitleg": "Vlieg met het vliegtuigje door de ringen.",
+  "besturing": ["pijltjes", "muis"],
+  "scoreSoort": "punten"
+}

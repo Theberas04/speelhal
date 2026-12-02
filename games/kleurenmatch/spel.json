@@ -1,0 +1,9 @@
+{
+  "id": "kleurenmatch",
+  "naam": "Kleurenmatch",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Verbind gelijke stippen met lijnen.",
+  "besturing": ["muis", "vegen"],
+  "scoreSoort": "punten"
+}

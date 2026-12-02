@@ -1,0 +1,9 @@
+{
+  "id": "tegelkunst",
+  "naam": "Tegelkunst",
+  "soort": "puzzel",
+  "icoon": "🖼️",
+  "uitleg": "Leg de tegels zodat de afbeelding klopt.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

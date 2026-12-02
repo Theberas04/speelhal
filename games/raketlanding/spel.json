@@ -1,0 +1,9 @@
+{
+  "id": "raketlanding",
+  "naam": "Raketlanding",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Land de raket zachtjes op het platform.",
+  "besturing": ["spatiebalk", "muis"],
+  "scoreSoort": "punten"
+}

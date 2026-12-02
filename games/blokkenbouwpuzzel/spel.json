@@ -1,0 +1,9 @@
+{
+  "id": "blokkenbouwpuzzel",
+  "naam": "Blokkenbouwpuzzel",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Trek blokken weg zonder de toren te laten vallen.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

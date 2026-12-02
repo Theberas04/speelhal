@@ -1,0 +1,9 @@
+{
+  "id": "stroomkring",
+  "naam": "Stroomkring",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Verbind de draden tot de lamp brandt.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

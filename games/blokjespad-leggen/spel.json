@@ -1,0 +1,9 @@
+{
+  "id": "blokjespad-leggen",
+  "naam": "Blokjespad leggen",
+  "soort": "puzzel",
+  "icoon": "🟫",
+  "uitleg": "Leg het pad van blokjes naar de finish.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

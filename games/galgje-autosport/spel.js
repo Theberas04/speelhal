@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var WOORDEN = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "FINISH", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE", "TANKEN"];
+  var WOORDEN = ["RACEN", "COUREUR", "CIRCUIT", "PITSTOP", "BANDEN", "MOTOR", "SPOILER", "HELM", "INHALEN", "EINDSTREEP", "BOCHT", "RALLY", "KARTING", "MONTEUR", "GARAGE", "TANKEN"];
 
   var doek = document.createElement("canvas");
   doek.width = 320; doek.height = 200;

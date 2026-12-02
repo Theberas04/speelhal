@@ -1,0 +1,9 @@
+{
+  "id": "muziekraden",
+  "naam": "Muziekraden",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Raad het liedje aan de beschrijving.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

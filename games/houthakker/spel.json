@@ -1,0 +1,12 @@
+{
+  "id": "houthakker",
+  "naam": "Houthakker",
+  "soort": "arcade",
+  "icoon": "🪓",
+  "uitleg": "Hak de boom om en mik op de takken.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

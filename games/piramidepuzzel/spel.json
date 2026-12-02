@@ -1,0 +1,9 @@
+{
+  "id": "piramidepuzzel",
+  "naam": "Piramidepuzzel",
+  "soort": "puzzel",
+  "icoon": "🃏",
+  "uitleg": "Leg de kaarten af op de piramide.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

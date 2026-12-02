@@ -1,0 +1,9 @@
+{
+  "id": "vlotten-bouwen",
+  "naam": "Vlotten bouwen",
+  "soort": "puzzel",
+  "icoon": "🛶",
+  "uitleg": "Bouw een vlot dat blijft drijven.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

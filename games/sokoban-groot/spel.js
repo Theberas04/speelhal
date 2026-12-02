@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var CFG = {"cel": 46, "level": ["##########", "#        #", "#  $  $  #", "#  .  .  #", "#   @    #", "#  $  $  #", "#  .  .  #", "#        #", "##########"]};
+  var CFG = {"cel": 46, "niveau": ["##########", "#        #", "#  $  $  #", "#  .  .  #", "#   @    #", "#  $  $  #", "#  .  .  #", "#        #", "##########"]};
   var cel = CFG.cel || 46;
   var muren, dozen, doelen, speler, B, H, afgelopen, startTijd, zetten;
 
@@ -18,11 +18,11 @@
   vlak.appendChild(meld);
 
   function laad() {
-    var level = CFG.level;
-    H = level.length; B = 0;
+    var niveau = CFG.niveau;
+    H = niveau.length; B = 0;
     muren = []; dozen = []; doelen = [];
     for (var r = 0; r < H; r++) {
-      var rij = level[r]; B = Math.max(B, rij.length);
+      var rij = niveau[r]; B = Math.max(B, rij.length);
       muren.push([]); dozen.push([]); doelen.push([]);
       for (var c = 0; c < rij.length; c++) {
         var ch = rij[c];

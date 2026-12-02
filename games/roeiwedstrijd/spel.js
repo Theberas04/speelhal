@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  // Roeiwedstrijd: houd het ritme vast en roei naar de finish.
+  // Roeiwedstrijd: houd het ritme vast en roei naar de eindstreep.
   var vlak = document.getElementById("vlak");
   var B = 640, H = 440;
   var c = document.createElement("canvas");
@@ -53,7 +53,7 @@
     ctx.fillStyle = "#f6c453"; ctx.fillRect(bx2 + bw * maat - 2, 50, 5, 44);
     ctx.fillStyle = "#1b1f2a"; ctx.font = "bold 18px system-ui, sans-serif";
     ctx.fillText("Slagen " + slagen + "   Afstand " + Math.round(afstand) + " m", 16, 120);
-    if (afstand >= L) { klaar = true; Speelhal.klaar({ score: tik * 16, tijdMs: tik * 16, zetten: slagen, gewonnen: true, detail: "gefinisht in " + (tik * 16 / 1000).toFixed(1) + " s" }); return; }
+    if (afstand >= L) { klaar = true; Speelhal.klaar({ score: tik * 16, tijdMs: tik * 16, zetten: slagen, gewonnen: true, detail: "uitgereden in " + (tik * 16 / 1000).toFixed(1) + " s" }); return; }
     raf = requestAnimationFrame(lus);
   }
   window.spelOpnieuw = nieuw;

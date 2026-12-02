@@ -1,4 +1,4 @@
-// BMX-parcours: spring over de heuvels naar de finish.
+// BMX-parcours: spring over de heuvels naar de eindstreep.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
@@ -65,7 +65,7 @@
   function einde(gewonnen) {
     klaar = true;
     cancelAnimationFrame(raf);
-    Speelhal.klaar({ score: Math.round(afstand), tijdMs: Math.round(performance.now() - startTijd), gewonnen: gewonnen, detail: gewonnen ? "finish gehaald" : "tegen een heuvel" });
+    Speelhal.klaar({ score: Math.round(afstand), tijdMs: Math.round(performance.now() - startTijd), gewonnen: gewonnen, detail: gewonnen ? "eindstreep gehaald" : "tegen een heuvel" });
   }
 
   function teken() {

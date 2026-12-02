@@ -1,0 +1,13 @@
+{
+  "id": "kleurenwissel",
+  "naam": "Kleurenwissel",
+  "soort": "arcade",
+  "icoon": "🌈",
+  "uitleg": "Wissel van kleur en ontwijk de blokken.",
+  "besturing": [
+    "muis",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

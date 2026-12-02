@@ -1,0 +1,13 @@
+{
+  "id": "grijpmachine",
+  "naam": "Grijpmachine",
+  "soort": "arcade",
+  "icoon": "🧸",
+  "uitleg": "Laat de grijper zakken en pak de knuffels.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

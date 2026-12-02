@@ -1,0 +1,12 @@
+{
+  "id": "pianotegels",
+  "naam": "Pianotegels",
+  "soort": "arcade",
+  "icoon": "🎹",
+  "uitleg": "Tik de zwarte tegels op de maat.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

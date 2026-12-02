@@ -1,0 +1,11 @@
+{
+  "id": "sneltypen",
+  "naam": "Sneltypen",
+  "soort": "denken",
+  "icoon": "⌨",
+  "uitleg": "Typ de woorden zo snel en netjes als je kunt.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

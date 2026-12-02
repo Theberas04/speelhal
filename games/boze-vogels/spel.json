@@ -1,0 +1,12 @@
+{
+  "id": "boze-vogels",
+  "naam": "Boze vogels",
+  "soort": "arcade",
+  "icoon": "🐦",
+  "uitleg": "Katapulteer vogels en laat de biggetjes omvallen.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

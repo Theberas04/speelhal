@@ -1,0 +1,9 @@
+{
+  "id": "digitaal-huisdier",
+  "naam": "Digitaal huisdier",
+  "soort": "denken",
+  "icoon": "🐣",
+  "uitleg": "Zorg voor je virtuele huisdier.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

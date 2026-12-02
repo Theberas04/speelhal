@@ -1,0 +1,9 @@
+{
+  "id": "volgordegeheugen",
+  "naam": "Volgordegeheugen",
+  "soort": "denken",
+  "icoon": "🔴",
+  "uitleg": "Onthoud de volgorde van de lichtjes.",
+  "besturing": ["muis", "vegen"],
+  "scoreSoort": "punten"
+}

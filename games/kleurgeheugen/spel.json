@@ -1,0 +1,9 @@
+{
+  "id": "kleurgeheugen",
+  "naam": "Kleurgeheugen",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Onthoud welk vakje welke kleur had.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

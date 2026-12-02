@@ -1,0 +1,12 @@
+{
+  "id": "touw-doorknippen",
+  "naam": "Touw doorknippen",
+  "soort": "puzzel",
+  "icoon": "✂",
+  "uitleg": "Knip het touw zodat het snoepje bij de kikker komt.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

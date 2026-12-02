@@ -120,7 +120,7 @@
 
   function zwart() {
     if (klaar || beurt !== 2) return;
-    // kies een pionzet die het kortst naar de finish is
+    // kies een pionzet die het kortst naar de eindstreep is
     var opties = pionZetten(st, st.p2, st.p1), kies = opties[0], beste = 1e9;
     opties.forEach(function (o) {
       var proef = { hMuren: st.hMuren, vMuren: st.vMuren, p1: st.p1, p2: o };

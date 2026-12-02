@@ -74,7 +74,7 @@
   }
 
   function herstart() {
-    // nieuw level: breekbare muurtjes terug
+    // nieuw niveau: breekbare muurtjes terug
     for (var r = 1; r < RIJ - 1; r++) for (var c = 1; c < KOL - 1; c++)
       if (grid[r][c] === L && !(r % 2 === 0 && c % 2 === 0) && Math.random() < 0.3) grid[r][c] = B;
     grid[1][1] = L; grid[1][2] = L; grid[2][1] = L;
