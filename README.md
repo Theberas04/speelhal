@@ -4,7 +4,7 @@ Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen on
 een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
 naar de server, en de volgende keer ga je verder waar je gebleven was.
 
-![Spellen](https://img.shields.io/badge/spellen-3.232%20stuks-2563eb)
+![Spellen](https://img.shields.io/badge/spellen-3.172%20stuks-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
@@ -18,6 +18,9 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
   Waar een spel een bekende regel belooft (schaken, dammen, go, patience, yahtzee, backgammon, ...)
   speelt het die regel ook echt: legale zetten, schaakmat/pat, verplicht kleur bekennen, gedwongen
   zetten, precies één sudoku-oplossing. Alles is in het Nederlands.
+- **Tammi op missie**: het eigen zoekspel met de hond van Tom. Je loopt door een bos dat groter is dan
+  het scherm, snuffelt naar geursporen en graaft schatten op voordat de tijd om is. In drie missies,
+  met eigen tekenwerk.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,
