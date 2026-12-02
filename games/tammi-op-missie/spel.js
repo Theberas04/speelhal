@@ -762,109 +762,164 @@
     s.save();
     s.translate(m.x, m.y);
     s.fillStyle = "rgba(25,45,20,0.24)";
-    s.beginPath(); s.ellipse(0, 0, 25, 8.5, 0, 0, 7); s.fill();
+    s.beginPath(); s.ellipse(0, 0, 27, 9, 0, 0, 7); s.fill();
 
     s.save();
     s.translate(Math.sin(T.tijd * 2.2) * 1.2, 0);
 
-    // benen in een spijkerbroek
-    s.fillStyle = "#2b3550";
+    // ---- benen in een spijkerbroek (duidelijk lichter dan het jasje)
+    s.fillStyle = "#41608f";
     s.beginPath();
-    s.moveTo(-13, -56); s.lineTo(0, -56);
-    s.quadraticCurveTo(1, -32, 0, -8); s.lineTo(-12, -8);
-    s.quadraticCurveTo(-14, -32, -13, -56); s.closePath(); s.fill();
-    s.beginPath();
-    s.moveTo(2, -56); s.lineTo(15, -56);
-    s.quadraticCurveTo(17, -32, 15, -8); s.lineTo(3, -8);
-    s.quadraticCurveTo(2, -32, 2, -56); s.closePath(); s.fill();
-
-    // gymschoenen
-    s.fillStyle = "#e8e0d0";
-    rond(-6, -6, 11, 5, 5); s.fill();
-    rond(9, -6, 12, 5, 5); s.fill();
-    s.fillStyle = "#cfc4ae";
-    rond(-6, -2, 11, 2.4, 3); s.fill();
-    rond(9, -2, 12, 2.4, 3); s.fill();
-
-    // donzig jasje
-    s.fillStyle = "#2a3348";
-    s.beginPath();
-    s.moveTo(-15, -54);
-    s.quadraticCurveTo(-21, -78, -13, -97);
-    s.quadraticCurveTo(0, -104, 13, -97);
-    s.quadraticCurveTo(21, -78, 15, -54);
+    s.moveTo(-13, -66);
+    s.quadraticCurveTo(-15, -40, -14, -14);
+    s.lineTo(-3, -14);
+    s.quadraticCurveTo(-4, -40, -3, -66);
     s.closePath(); s.fill();
-    s.strokeStyle = "rgba(96,110,146,0.9)"; s.lineWidth = 1.5; s.lineCap = "round";
-    for (var f = 0; f < 18; f++) {
-      var fa = f / 18 * Math.PI * 2;
-      var fx = Math.cos(fa) * 15, fy = -76 + Math.sin(fa) * 22;
-      s.beginPath(); s.moveTo(fx, fy);
-      s.lineTo(fx + Math.cos(fa) * 3.4, fy + Math.sin(fa) * 3.4); s.stroke();
+    s.beginPath();
+    s.moveTo(3, -66);
+    s.quadraticCurveTo(4, -40, 3, -14);
+    s.lineTo(14, -14);
+    s.quadraticCurveTo(15, -40, 13, -66);
+    s.closePath(); s.fill();
+    s.strokeStyle = "rgba(30,48,80,0.45)"; s.lineWidth = 1.2; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-13, -60); s.quadraticCurveTo(-14.5, -38, -13.5, -16); s.stroke();
+    s.beginPath(); s.moveTo(13, -60); s.quadraticCurveTo(14.5, -38, 13.5, -16); s.stroke();
+
+    // ---- gymschoenen
+    s.fillStyle = "#efe7d8";
+    rond(-9, -8, 12, 7, 6); s.fill();
+    rond(9, -8, 12, 7, 6); s.fill();
+    s.fillStyle = "#d3c6ae";
+    rond(-9, -2.4, 12.5, 3, 3); s.fill();
+    rond(9, -2.4, 12.5, 3, 3); s.fill();
+    s.strokeStyle = "rgba(160,148,124,0.85)"; s.lineWidth = 1;
+    s.beginPath(); s.moveTo(-14, -12); s.lineTo(-4, -12); s.stroke();
+    s.beginPath(); s.moveTo(4, -12); s.lineTo(14, -12); s.stroke();
+
+    // ---- het donkere, donzige jasje
+    var jg = s.createLinearGradient(-18, 0, 18, 0);
+    jg.addColorStop(0, "#1f2740"); jg.addColorStop(0.45, "#303a5c"); jg.addColorStop(1, "#1b223a");
+    s.fillStyle = jg;
+    s.beginPath();
+    s.moveTo(-12, -115);
+    s.quadraticCurveTo(-19, -102, -17, -73);
+    s.quadraticCurveTo(-9, -67, 0, -67);
+    s.quadraticCurveTo(9, -67, 17, -73);
+    s.quadraticCurveTo(19, -102, 12, -115);
+    s.quadraticCurveTo(0, -121, -12, -115);
+    s.closePath(); s.fill();
+    // donzige rand rond het hele jasje
+    s.strokeStyle = "#4f5d85"; s.lineWidth = 1.7; s.lineCap = "round";
+    for (var f2 = 0; f2 < 30; f2++) {
+      var fa2 = f2 / 30 * Math.PI * 2;
+      var fx2 = Math.cos(fa2) * 16, fy2 = -91 + Math.sin(fa2) * 25;
+      s.beginPath(); s.moveTo(fx2, fy2);
+      s.lineTo(fx2 * 1.16, fy2 + (Math.sin(fa2) > 0 ? 2.4 : -2.4)); s.stroke();
     }
-
-    // groen shirtje bij de hals
-    s.fillStyle = "#707d4b";
-    s.beginPath(); s.ellipse(0, -97, 6.5, 5, 0, 0, 7); s.fill();
-
-    // schoudertas
-    s.strokeStyle = "#b0803f"; s.lineWidth = 4; s.lineCap = "round";
-    s.beginPath(); s.moveTo(-8, -93); s.lineTo(10, -58); s.stroke();
-    s.fillStyle = "#8a5f2e";
-    rond(11, -54, 8, 8, 4); s.fill();
-
-    // nek en hoofd
-    s.fillStyle = "#e8c4a2";
-    rond(0, -98, 5, 5, 3); s.fill();
-    s.fillStyle = "#f3d5ba";
-    s.beginPath(); s.arc(0, -110, 11.5, 0, 7); s.fill();
-
-    // lang blond haar, links en rechts langs het gezicht
-    s.fillStyle = "#e4c377";
+    // kraag
+    s.fillStyle = "#3c4770";
     s.beginPath();
-    s.moveTo(-11, -113);
-    s.quadraticCurveTo(-23, -105, -20, -78);
-    s.quadraticCurveTo(-18, -60, -14, -54);
-    s.lineTo(-6, -56);
-    s.quadraticCurveTo(-12, -76, -11, -101);
+    s.moveTo(-11, -117); s.quadraticCurveTo(0, -108, 11, -117);
+    s.quadraticCurveTo(0, -121, -11, -117);
     s.closePath(); s.fill();
-    s.beginPath(); s.arc(0, -112, 12.6, Math.PI * 0.92, Math.PI * 2.14); s.fill();
-    s.beginPath();
-    s.moveTo(2, -122);
-    s.quadraticCurveTo(16, -116, 15, -92);
-    s.quadraticCurveTo(14, -74, 11, -60);
-    s.lineTo(5, -62);
-    s.quadraticCurveTo(11, -80, 8, -102);
-    s.closePath(); s.fill();
-    s.strokeStyle = "#f0dc9c"; s.lineWidth = 1.4;
-    for (var h2 = 0; h2 < 5; h2++) {
-      s.beginPath();
-      s.moveTo(-15 + h2 * 2.4, -100 + h2 * 5);
-      s.quadraticCurveTo(-20 + h2 * 2.6, -84 + h2 * 4.6, -15 + h2 * 2.4, -70 + h2 * 4.2);
-      s.stroke();
-    }
+    // ---- armen met handen
+    s.strokeStyle = "#252d49"; s.lineWidth = 9.5; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-12, -110); s.quadraticCurveTo(-18, -90, -16, -74); s.stroke();
+    s.beginPath(); s.moveTo(12, -110); s.quadraticCurveTo(18, -92, 15, -78); s.stroke();
+    s.fillStyle = "#f6d8bd";
+    stip(-16, -70, 6, "#f6d8bd");
+    stip(15.5, -74, 6, "#f6d8bd");
 
-    // gezicht
-    stip(-3.6, -112, 1.5, "#3a2a20");
-    stip(4.6, -112, 1.5, "#3a2a20");
-    stip(-6.5, -107, 2.5, "rgba(230,138,128,0.35)");
-    stip(7.5, -107, 2.5, "rgba(230,138,128,0.35)");
-    s.strokeStyle = "rgba(126,72,62,0.85)"; s.lineWidth = 1.4; s.lineCap = "round";
-    s.beginPath(); s.arc(0.6, -108.5, 3.6, 0.25, Math.PI - 0.25); s.stroke();
+    // ---- schoudertas over de schouder
+    s.strokeStyle = "#b5854a"; s.lineWidth = 5; s.lineCap = "round";
+    s.beginPath(); s.moveTo(10, -114); s.quadraticCurveTo(15, -96, 15, -78); s.stroke();
+    s.fillStyle = "#8f6330";
+    rond(16, -72, 10, 9, 4); s.fill();
+    s.fillStyle = "#a5743a";
+    rond(16, -75, 10, 4, 3); s.fill();
+
+    // ---- hals en hoofd
+    s.fillStyle = "#ecc9a8";
+    rond(0, -119, 5.5, 7, 4); s.fill();
+    s.fillStyle = "#f6d8bd";
+    s.beginPath(); s.arc(0, -133, 15, 0, 7); s.fill();
+
+    // ---- haar: achter het hoofd langs, tot over de schouders
+    s.fillStyle = "#dcb85f";
+    s.beginPath();
+    s.moveTo(-14, -135);
+    s.quadraticCurveTo(-25, -124, -22, -98);
+    s.quadraticCurveTo(-20, -86, -16, -80);
+    s.lineTo(-7, -84);
+    s.quadraticCurveTo(-14, -100, -12, -126);
+    s.closePath(); s.fill();
+    s.beginPath();
+    s.moveTo(14, -135);
+    s.quadraticCurveTo(25, -124, 22, -98);
+    s.quadraticCurveTo(20, -86, 16, -80);
+    s.lineTo(7, -84);
+    s.quadraticCurveTo(14, -100, 12, -126);
+    s.closePath(); s.fill();
+    // haar op het hoofd
+    s.fillStyle = "#eccb74";
+    s.beginPath();
+    s.moveTo(-15, -133);
+    s.quadraticCurveTo(-16, -150, 0, -150);
+    s.quadraticCurveTo(16, -150, 15, -133);
+    s.quadraticCurveTo(10, -142, 0, -142);
+    s.quadraticCurveTo(-10, -142, -15, -133);
+    s.closePath(); s.fill();
+    // glansband in het haar
+    s.strokeStyle = "rgba(255,236,170,0.75)"; s.lineWidth = 2.4; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-9, -144); s.quadraticCurveTo(-1, -150, 7, -145); s.stroke();
+    // lokken voor de schouders
+    s.fillStyle = "#e8c46c";
+    s.beginPath();
+    s.moveTo(-13, -134); s.quadraticCurveTo(-19, -118, -17, -100);
+    s.lineTo(-11, -101); s.quadraticCurveTo(-13, -118, -9, -132);
+    s.closePath(); s.fill();
+    s.beginPath();
+    s.moveTo(13, -134); s.quadraticCurveTo(19, -118, 17, -100);
+    s.lineTo(11, -101); s.quadraticCurveTo(13, -118, 9, -132);
+    s.closePath(); s.fill();
+
+    // ---- gezicht
+    s.fillStyle = "#3e3026";
+    s.beginPath(); s.ellipse(-5.4, -134, 2.5, 3.1, 0, 0, 7); s.fill();
+    s.beginPath(); s.ellipse(5.4, -134, 2.5, 3.1, 0, 0, 7); s.fill();
+    stip(-4.8, -135.4, 1, "rgba(255,255,255,0.92)");
+    stip(6, -135.4, 1, "rgba(255,255,255,0.92)");
+    s.strokeStyle = "#bb8f4f"; s.lineWidth = 1.4; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-8.4, -140); s.quadraticCurveTo(-5.4, -141.6, -2.8, -140.4); s.stroke();
+    s.beginPath(); s.moveTo(8.4, -140); s.quadraticCurveTo(5.4, -141.6, 2.8, -140.4); s.stroke();
+    stip(-8.6, -128.4, 2.8, "rgba(235,142,132,0.28)");
+    stip(8.6, -128.4, 2.8, "rgba(235,142,132,0.28)");
+    s.strokeStyle = "rgba(198,148,118,0.75)"; s.lineWidth = 1.2;
+    s.beginPath(); s.moveTo(0.4, -131.5); s.quadraticCurveTo(1.4, -129.6, 0.2, -129.2); s.stroke();
+    s.strokeStyle = "#a4536a"; s.lineWidth = 1.6;
+    s.beginPath(); s.arc(0.4, -128.6, 3.5, 0.25 * Math.PI, 0.75 * Math.PI); s.stroke();
+
+    // ---- de groene top, zichtbaar in de opening van het jasje
+    s.fillStyle = "#7d8b52";
+    s.beginPath();
+    s.moveTo(-8, -118); s.lineTo(8, -118); s.lineTo(0.5, -100);
+    s.closePath(); s.fill();
+    s.strokeStyle = "rgba(58,70,40,0.45)"; s.lineWidth = 1; s.stroke();
 
     s.restore();
 
-    // naamkaartje
+    // naamkaartje en praatwolkje
     s.fillStyle = "rgba(18,24,16,0.5)";
-    rond(0, -136, 30, 12, 8); s.fill();
-    tekst("Mayra", 0, -132, 13, "#fff6dc", 700, "center");
+    rond(0, -168, 31, 12, 8); s.fill();
+    tekst("Mayra", 0, -164, 13, "#fff6dc", 700, "center");
 
     if (m.praat > 0) {
       s.globalAlpha = Math.min(1, m.praat);
       s.fillStyle = "rgba(255,255,246,0.96)";
-      rond(34, -186, 96, 22, 11); s.fill();
+      rond(40, -208, 92, 22, 11); s.fill();
       s.beginPath();
-      s.moveTo(4, -170); s.lineTo(-6, -160); s.lineTo(14, -163); s.closePath(); s.fill();
-      tekst("Dag Tammi! Ik wijs je de schatten.", 34, -179, 12, "#2c3a24", 600, "center");
+      s.moveTo(6, -192); s.lineTo(-4, -182); s.lineTo(16, -185); s.closePath(); s.fill();
+      tekst("Dag Tammi! Ik wijs je de schatten.", 40, -201, 12, "#2c3a24", 600, "center");
       s.globalAlpha = 1;
     }
     s.restore();
