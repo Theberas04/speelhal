@@ -8,12 +8,13 @@
 
   // Het spel past zich aan het scherm aan: op een telefoon tekenen we op een
   // kleiner doek, zodat de teksten en knoppen groot genoeg blijven om te lezen.
-  var BESCHIKBAAR_B = Math.max(320, Math.min(1000, Math.round((window.innerWidth || 960) - 40)));
-  var DB = BESCHIKBAAR_B;
-  var DH = Math.round(DB * 0.625);
-  if (window.innerHeight && DH > window.innerHeight - 250) {
-    DH = Math.max(340, Math.round(window.innerHeight - 250));
-    DB = Math.round(DH / 0.625);
+  var DB = Math.max(320, Math.min(1000, Math.round((window.innerWidth || 960) - 40)));
+  var DH = Math.round(DB * 0.62);
+  if (window.innerHeight) {
+    // Op een telefoon krijgt het spel een hoge, smalle kijk: zo zie je meer bos
+    // en blijven de teksten op ware grootte leesbaar.
+    DH = Math.max(340, Math.min(620, window.innerHeight - 250));
+    if (DH < DB * 0.5) DH = Math.round(DB * 0.5);
   }
 
   var doek = document.createElement("canvas");
@@ -524,7 +525,7 @@
     var kijk = t.kijk || 1;
     var stap = t.vaart > 6 ? 1 : 0;
     var loopf = stap ? loop : 0;
-    var M = 1.3;                            // Tammi mag goed zichtbaar zijn
+    var M = DB < 620 ? 1.05 : 1.3;          // op een klein doek iets kleinere hond
 
     s.save();
     s.translate(t.x, t.y);
@@ -851,24 +852,26 @@
     s.fillStyle = deel > 0.35 ? "#7fd14f" : deel > 0.18 ? "#f0b429" : "#e2564a";
     rond(DB / 2, 22, (DB / 2 - 30) * deel, 7, 7); s.fill();
 
-    // linkerboven: missie + schatten
+    // twee vakken bovenin, elk de helft van de breedte, en de schatten op een rij eronder
+    var marge = 16, gat = 10;
+    var vakB = (DB - 2 * marge - gat) / 2;
+    var lx = marge, rx = marge + vakB + gat;
+    var klein = vakB < 230;
     s.fillStyle = "rgba(18,24,16,0.55)";
-    rond(168, 46, 150, 26, 12); s.fill();
-    tekst(m.naam, 26, 40, 17, "#f2f6ea", 700);
-    tekst("Schat " + T.gedaan + " / " + m.schatten, 26, 62, 13, "#cfe0bd", 500);
-    var startx = 132;
+    rond(lx + vakB / 2, 46, vakB / 2, 27, 12); s.fill();
+    rond(rx + vakB / 2, 46, vakB / 2, 27, 12); s.fill();
+    tekst(m.naam, lx + 10, 40, klein ? 14 : 17, "#f2f6ea", 700);
+    tekst("Schat " + T.gedaan + " / " + m.schatten, lx + 10, 62, 13, "#cfe0bd", 500);
+    tekst("Tijd " + Math.ceil(T.tijd) + " s", rx + 10, 40, klein ? 14 : 15, "#f2f6ea", 700);
+    tekst("Punten " + T.score, rx + 10, 62, 13, "#cfe0bd", 500);
+
+    var maat = Math.min(0.95, (DB - 64) / (m.schatten * 32));
     for (var i = 0; i < m.schatten; i++) {
       var op = i < T.gedaan;
       s.globalAlpha = op ? 1 : 0.3;
-      tekenSchatVorm(startx + i * 32, 42, i % 3, 0.95, op);
+      tekenSchatVorm(34 + i * 32 * maat, 86, i % 3, 0.9 * maat, op);
       s.globalAlpha = 1;
     }
-
-    // rechterboven: tijd en score
-    s.fillStyle = "rgba(18,24,16,0.55)";
-    rond(DB - 118, 46, 96, 26, 12); s.fill();
-    tekst("Tijd " + Math.ceil(T.tijd) + " s", DB - 200, 40, 15, "#f2f6ea", 700);
-    tekst("Punten " + T.score, DB - 200, 62, 13, "#cfe0bd", 500);
 
     // graafbalk bij het graven
     if (T.tammi.graaf > 0 && T.tammi.graaf < 1) {
