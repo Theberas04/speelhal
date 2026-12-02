@@ -1,0 +1,13 @@
+{
+  "id": "rekenen-met-negatieve-getallen",
+  "naam": "Rekenen met negatieve getallen",
+  "leden": [
+    "rekenen-met-negatieve-getallen-basis",
+    "rekenen-met-negatieve-getallen-groep-3",
+    "rekenen-met-negatieve-getallen-groep-4",
+    "rekenen-met-negatieve-getallen-groep-5",
+    "rekenen-met-negatieve-getallen-groep-6",
+    "rekenen-met-negatieve-getallen-groep-7",
+    "rekenen-met-negatieve-getallen-groep-8"
+  ]
+}

@@ -170,7 +170,7 @@
     var uit = await api("/api/overzicht");
     staat.vorderingen = uit.vorderingen;
     var namen = {};
-    staat.spellen.forEach(function (s) { namen[s.id] = s; });
+    (staat.alleSpellen || staat.spellen).forEach(function (s) { namen[s.id] = s; });
     $("cijfers").innerHTML = [
       ["Potjes gespeeld", uit.potjes],
       ["Laatste 24 uur", uit.vandaag],
@@ -318,7 +318,10 @@
   async function laadSpellen() {
     var uit = await api("/api/spellen");
     laatsteVersie = uit.versie;
-    staat.spellen = uit.spellen;
+    // Spellen die bij een verzameling horen (sudoku 10x10 bij sudoku) staan
+    // niet los in het rooster; die kies je binnen dat spel.
+    staat.alleSpellen = uit.spellen;
+    staat.spellen = uit.spellen.filter(function (spel) { return !spel.verborgen; });
     tekenSoorten();
     tekenSpellen();
   }
@@ -344,6 +347,26 @@
   $("account-wachtwoord").addEventListener("keydown", function (e) { if (e.key === "Enter") doeAccount(); });
   $("sluit-spel").addEventListener("click", sluitSpel);
   $("speel-ranglijst").addEventListener("click", function () { $("ranglijst").classList.toggle("verborgen"); });
+  // Volledig scherm: het hele speelscherm, zodat ook de knoppen en de score
+  // bovenaan blijven staan. Op een toestel zonder deze functie verdwijnt de knop.
+  var schermVak = document.getElementById("speelscherm");
+  var volledigKnop = $("speel-volledig");
+  if (!document.documentElement.requestFullscreen) volledigKnop.classList.add("verborgen");
+  volledigKnop.addEventListener("click", function () {
+    if (document.fullscreenElement) {
+      document.exitFullscreen();
+      return;
+    }
+    var belofte = schermVak.requestFullscreen ? schermVak.requestFullscreen()
+      : (schermVak.webkitRequestFullscreen ? schermVak.webkitRequestFullscreen() : null);
+    if (belofte && belofte.catch) belofte.catch(function () { /* de browser weigerde */ });
+  });
+  function volledigStand() {
+    var aan = !!(document.fullscreenElement || document.webkitFullscreenElement);
+    volledigKnop.textContent = aan ? "Klein scherm" : "Volledig scherm";
+  }
+  document.addEventListener("fullscreenchange", volledigStand);
+  document.addEventListener("webkitfullscreenchange", volledigStand);
   $("zoek").addEventListener("input", function (e) { staat.zoek = e.target.value; tekenSpellen(); });
   $("knop-bijwerken").addEventListener("click", function () {
     bevestig("De site bijwerken?", "De nieuwste versie wordt van GitHub gehaald. De server start daarna opnieuw en je blijft ingelogd.", async function () {

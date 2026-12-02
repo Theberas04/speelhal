@@ -86,3 +86,38 @@ canvas {
 .knopje.klein { aspect-ratio: auto; padding: .45rem .7rem; }
 .klaar-melding { margin: .35rem 0 0; color: #ffd27a; font-weight: 700; min-height: 1.2em; }
 .klad { color: #c9dccf; font-size: .85rem; text-align: center; }
+.verborgen { display: none !important; }
+body.volledig .kopspel .uitleg { display: none; }
+body.volledig .vlak { padding: .3rem; }
+
+/* ---------- een verzameling: eerst kiezen, dan spelen ---------- */
+.vlak.bundel-vlak { display: block; padding: 0; place-items: stretch; }
+.bundel { width: 100%; padding: clamp(.6rem, 2vw, 1.1rem); }
+.bundel-balk { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .85rem; }
+#bundel-zoek {
+  flex: 1 1 14rem; font: inherit; padding: .6rem 1rem; color: var(--tekst);
+  border: 1px solid var(--lijn); border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf7, var(--room));
+  box-shadow: inset 0 2px 5px rgba(90, 70, 30, .16);
+}
+#bundel-zoek:focus { outline: 0; border-color: var(--goud); box-shadow: inset 0 2px 5px rgba(90, 70, 30, .12), 0 0 0 3px rgba(233, 169, 60, .45); }
+.bundel-rooster { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.bundelkaart {
+  display: flex; align-items: center; gap: .6rem; text-align: left; cursor: pointer;
+  padding: .6rem .75rem; border-radius: 14px; border: 1px solid var(--lijn); color: var(--tekst);
+  font: inherit; background: linear-gradient(180deg, #fffdf8, var(--room-2));
+  box-shadow: inset 0 1px 0 #fff, 0 2px 0 #d5c2a0, 0 6px 14px rgba(0, 0, 0, .28);
+  transition: transform .06s ease, box-shadow .12s ease, filter .12s ease;
+}
+.bundelkaart:hover { filter: brightness(1.04); }
+.bundelkaart:active { transform: translateY(2px); box-shadow: inset 0 1px 0 #fff, 0 1px 0 #d5c2a0; }
+.bundelkaart .teken { font-size: 1.4rem; line-height: 1; }
+.bundelkaart strong { display: block; font-size: .95rem; }
+.bundelkaart small { display: block; color: var(--muted); font-size: .78rem; }
+.bundel-spel { display: flex; flex-direction: column; gap: .55rem; width: 100%; height: 100%; padding: clamp(.5rem, 2vw, 1rem); }
+.bundel-kop { display: flex; align-items: center; gap: .7rem; }
+.bundel-kop strong { color: #fdf6e6; text-shadow: 0 2px 5px rgba(0, 0, 0, .5); }
+#bundel-frame {
+  flex: 1; width: 100%; min-height: 55vh; border: 0; border-radius: 14px; background: #fff;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, .45);
+}

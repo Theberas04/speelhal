@@ -55,6 +55,35 @@
     }
   });
 
+  // Volledig scherm knop: het spel vult dan het hele scherm. Toestellen die dit
+  // niet kunnen (een iPhone bijvoorbeeld) krijgen de knop niet te zien.
+  var volledigVak = document.getElementById("hud-volledig");
+  function inVolledigScherm() {
+    return !!(document.fullscreenElement || document.webkitFullscreenElement);
+  }
+  function volledigStand() {
+    if (!volledigVak) return;
+    var aan = inVolledigScherm();
+    volledigVak.textContent = aan ? "Klein scherm" : "Volledig scherm";
+    document.body.classList.toggle("volledig", aan);
+  }
+  if (volledigVak) {
+    if (!document.documentElement.requestFullscreen) {
+      volledigVak.classList.add("verborgen");
+    } else {
+      volledigVak.addEventListener("click", function () {
+        if (inVolledigScherm()) {
+          (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+        } else {
+          var belofte = document.documentElement.requestFullscreen();
+          if (belofte && belofte.catch) belofte.catch(function () { /* de browser weigerde */ });
+        }
+      });
+    }
+    document.addEventListener("fullscreenchange", volledigStand);
+    document.addEventListener("webkitfullscreenchange", volledigStand);
+  }
+
   window.addEventListener("keydown", function (e) {
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].indexOf(e.key) >= 0) e.preventDefault();
   });

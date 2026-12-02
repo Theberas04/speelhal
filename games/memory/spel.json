@@ -1,0 +1,11 @@
+{
+  "id": "memory",
+  "naam": "Memory",
+  "soort": "denken",
+  "icoon": "▦",
+  "uitleg": "Alle 57 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

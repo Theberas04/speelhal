@@ -4,26 +4,33 @@ Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen on
 een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
 naar de server, en de volgende keer ga je verder waar je gebleven was.
 
-![Spellen](https://img.shields.io/badge/spellen-3.172%20stuks-2563eb)
+![Spellen](https://img.shields.io/badge/spellen-3.237%20stuks-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.5.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.6.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
 
 - **Spelen**: **ruim drieduizend spellen**, van Slangen en 2048 tot Mijnenveger, Mastermind,
-  Woordzoeker, Schaak en Rekenen. Elk spel werkt op een telefoon, met muis of met het toetsenbord.
+  Woordzoeker, Schaak en Rekenen. Elk spel werkt op een telefoon, met muis of met het toetsenbord, en
+  kan met één knop **op het hele scherm**.
   Waar een spel een bekende regel belooft (schaken, dammen, go, patience, yahtzee, backgammon, ...)
   speelt het die regel ook echt: legale zetten, schaakmat/pat, verplicht kleur bekennen, gedwongen
   zetten, precies één sudoku-oplossing. Alles is in het Nederlands.
 - **Tammi op missie**: het eigen zoekspel met de hond van Tom. Je loopt door een bos dat groter is dan
   het scherm, snuffelt naar geursporen (met de shift-toets) en graaft schatten op voordat de tijd om is.
-  **250 missies in tien hoofdstukken**, die je op het startscherm zelf kiest. Rond missie 150 kom je
-  Mayra tegen: ze wenst je succes, geeft 50 punten en 12 seconden extra tijd en wijst de schatten aan.
+  **250 missies in tien hoofdstukken**, die je op het startscherm zelf kiest. **Mayra loopt de hele
+  weg met je mee** — ze volgt het spoor dat Tammi loopt — en in de missies waarin ze meedoet wijst ze
+  je de schatten aan en krijg je 50 punten en 12 seconden extra tijd.
   Alles is in de 3D-filmpjesstijl van Toms voorbeeldfoto's: de twee personages, het hele bos, de
   schatten en de bosgrond. In het Nederlands.
+- **Verzamelingen**: spellen die elkaars variant zijn zitten bij elkaar in één spel. Sudoku heeft
+  elf maten en tekenwijzen, galgje negenenveertig thema's, rekenen tientallen sommen. Je kiest eerst
+  een variant uit het menu (met een zoekveld) en speelt die; de scores tellen bij het spel als
+  geheel. Zo staan er **64 verzamelingen** in het rooster in plaats van 1.538 losse varianten.
+  De varianten zelf blijven bestaan en blijven bereikbaar via hun eigen adres.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,
@@ -46,6 +53,10 @@ alsof je ze kunt vastpakken. Elk spel draait in een eigen kader, zodat het overa
 | Mijn voortgang | Beheerder | Op de telefoon |
 | --- | --- | --- |
 | ![Voortgang](docs/speelhal-voortgang.png) | ![Beheer](docs/speelhal-beheer.png) | ![Telefoon](docs/speelhal-telefoon.png) |
+
+Een verzameling: eerst kiezen, dan spelen.
+
+![Verzameling](docs/speelhal-verzameling.png)
 
 Een korte ronde door de site (rooster, een potje, de ranglijst, de voortgang, het beheer):
 **[docs/speelhal.mp4](docs/speelhal.mp4)**

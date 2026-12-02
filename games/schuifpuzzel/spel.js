@@ -1,77 +1,135 @@
-// De vijftienpuzzel: schuif de tegels op hun plek.
+// Schuifpuzzel -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "schuifpuzzel-basis",
+    "naam": "Schuifpuzzel",
+    "icoon": "🧩",
+    "uitleg": "Schuif de tegels tot de cijfers van 1 tot 15 op hun plek staan. Rechtsonder blijft leeg."
+  },
+  {
+    "id": "schuifpuzzel-3x3",
+    "naam": "Schuifpuzzel 3x3",
+    "icoon": "🧩",
+    "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 3 bij 3."
+  },
+  {
+    "id": "schuifpuzzel-4x4",
+    "naam": "Schuifpuzzel 4x4",
+    "icoon": "🧩",
+    "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 4 bij 4."
+  },
+  {
+    "id": "schuifpuzzel-5x5",
+    "naam": "Schuifpuzzel 5x5",
+    "icoon": "🧩",
+    "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 5 bij 5."
+  },
+  {
+    "id": "schuifpuzzel-6x6",
+    "naam": "Schuifpuzzel 6×6",
+    "icoon": "🧩",
+    "uitleg": "Zes bij zes: flink schuiven."
+  },
+  {
+    "id": "schuifpuzzel-groot",
+    "naam": "Schuifpuzzel groot",
+    "icoon": "🎲",
+    "uitleg": "Vijf bij vijf in plaats van vier."
+  },
+  {
+    "id": "schuifpuzzel-6x6-2",
+    "naam": "Schuifpuzzel 6x6",
+    "icoon": "🧩",
+    "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 6 bij 6."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var N = 4, tegels, zetten, klaar;
-  var rooster = document.createElement("div");
-  rooster.className = "grid";
-  rooster.style.gridTemplateColumns = "repeat(" + N + ", 78px)";
-  rooster.style.gap = "5px";
-  vlak.appendChild(rooster);
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  klad.textContent = "Klik een tegel naast het lege vakje.";
-  vlak.appendChild(klad);
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  function nieuw() {
-    tegels = [];
-    for (var i = 1; i < N * N; i++) tegels.push(i);
-    tegels.push(0);
-    // schudden door alleen geldige zetten te doen: dan is het altijd oplosbaar
-    var leeg = N * N - 1;
-    for (var ronde = 0; ronde < 400; ronde++) {
-      var buren = [];
-      var lx = leeg % N, ly = Math.floor(leeg / N);
-      if (lx > 0) buren.push(leeg - 1);
-      if (lx < N - 1) buren.push(leeg + 1);
-      if (ly > 0) buren.push(leeg - N);
-      if (ly < N - 1) buren.push(leeg + N);
-      var keuze = buren[Math.floor(Math.random() * buren.length)];
-      tegels[leeg] = tegels[keuze];
-      tegels[keuze] = 0;
-      leeg = keuze;
-    }
-    if (opgelost()) return nieuw();
-    zetten = 0; klaar = false;
-    Speelhal.bezig(0);
-    teken();
-  }
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function opgelost() {
-    for (var i = 0; i < N * N - 1; i++) if (tegels[i] !== i + 1) return false;
-    return true;
-  }
-
-  function schuif(i) {
-    if (klaar) return;
-    var leeg = tegels.indexOf(0);
-    var dx = Math.abs((i % N) - (leeg % N)), dy = Math.abs(Math.floor(i / N) - Math.floor(leeg / N));
-    if (dx + dy !== 1) return;
-    tegels[leeg] = tegels[i];
-    tegels[i] = 0;
-    zetten++;
-    Speelhal.bezig(zetten);
-    teken();
-    if (opgelost()) {
-      klaar = true;
-      Speelhal.klaar({ score: Math.max(1, 200 - zetten), zetten: zetten, gewonnen: true, detail: zetten + " zetten" });
-    }
-  }
-
-  function teken() {
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
     rooster.innerHTML = "";
-    tegels.forEach(function (waarde, i) {
-      var vak = document.createElement("button");
-      vak.type = "button";
-      vak.className = "knopje";
-      vak.style.cssText = "width:78px;height:78px;border-radius:12px;font-size:1.6rem;font-weight:700;" +
-        "background:" + (waarde ? "#e8efff" : "#f7f8fc") + ";color:#1b1f2a;border-color:" + (waarde ? "#c7d7ff" : "#e6e8f0");
-      vak.textContent = waarde || "";
-      (function (index) { vak.addEventListener("click", function () { schuif(index); }); })(i);
-      rooster.appendChild(vak);
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
     });
   }
 
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
+  }
+
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

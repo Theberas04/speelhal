@@ -1,0 +1,11 @@
+{
+  "id": "killer-sudoku",
+  "naam": "Killer sudoku",
+  "leden": [
+    "killer-sudoku-12x12",
+    "killer-sudoku-6x6",
+    "killer-sudoku-9x9",
+    "killer-sudoku-12x12-2",
+    "killer-sudoku-6x6-2"
+  ]
+}

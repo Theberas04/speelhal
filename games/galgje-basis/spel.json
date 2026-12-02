@@ -1,0 +1,12 @@
+{
+  "id": "galgje-basis",
+  "naam": "Galgje",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het Nederlandse woord letter voor letter. Je mag het tien keer mis hebben.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

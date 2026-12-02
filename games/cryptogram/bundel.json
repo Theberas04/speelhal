@@ -1,0 +1,10 @@
+{
+  "id": "cryptogram",
+  "naam": "Cryptogram",
+  "leden": [
+    "cryptogram-groot",
+    "cryptogram-makkelijk",
+    "cryptogram-met-hints",
+    "cryptogram-met-thema"
+  ]
+}

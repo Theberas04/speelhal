@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-gewicht",
+  "naam": "Rekenen met gewicht",
+  "soort": "getal",
+  "icoon": "⚖️",
+  "uitleg": "Alle 5 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

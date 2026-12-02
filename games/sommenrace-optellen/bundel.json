@@ -1,0 +1,10 @@
+{
+  "id": "sommenrace-optellen",
+  "naam": "Sommenrace optellen",
+  "leden": [
+    "sommenrace-optellen-tot-10",
+    "sommenrace-optellen-tot-100",
+    "sommenrace-optellen-tot-1000",
+    "sommenrace-optellen-tot-20"
+  ]
+}

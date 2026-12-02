@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-tijd-basis",
+  "naam": "Rekenen met tijd",
+  "soort": "getal",
+  "icoon": "🕒",
+  "uitleg": "Hoe laat is het straks?",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

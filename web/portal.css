@@ -292,6 +292,8 @@ main { position: relative; z-index: 1; padding: clamp(.9rem, 3vw, 2rem); max-wid
 }
 .speelkop strong { margin-right: auto; font-size: 1.05rem; text-shadow: 0 2px 5px rgba(0, 0, 0, .5); }
 .speelvlak { flex: 1; display: flex; min-height: 0; padding: clamp(.4rem, 1.5vw, 1rem); gap: .8rem; }
+.speelscherm:fullscreen { padding: 0; }
+.speelscherm:fullscreen .speelvlak { padding: .5rem; }
 #speel-frame {
   flex: 1; border: 0; width: 100%; height: 100%; border-radius: 16px; background: #fff;
   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25), 0 18px 40px rgba(0, 0, 0, .45);

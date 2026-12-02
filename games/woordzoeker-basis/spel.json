@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-basis",
+  "naam": "Woordzoeker",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "De woorden staan horizontaal, verticaal of schuin in het rooster. Klik het eerste en het laatste vakje van een woord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

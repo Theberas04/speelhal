@@ -68,6 +68,7 @@ SPELPAGINA = """<!DOCTYPE html>
     <span class="vak">Tijd <b id="hud-tijd">0:00</b></span>
     <span class="vak">Besturing <b>{besturing}</b></span>
     <button id="hud-opnieuw">Opnieuw</button>
+    <button id="hud-volledig" class="zacht">Volledig scherm</button>
   </p>
   <p id="hud-melding" class="klaar-melding"></p>
 </header>
@@ -181,6 +182,7 @@ def lees_spellen():
     nu_tijd = time.time()
     if _spellen_slot["lijst"] and nu_tijd - _spellen_slot["wanneer"] < 5:
         return _spellen_slot["lijst"]
+    verborgen = lees_bundels()
     lijst = []
     if os.path.isdir(SPELLEN):
         for naam in sorted(os.listdir(SPELLEN)):
@@ -205,6 +207,10 @@ def lees_spellen():
             if spel.get("scoreSoort") not in SCORESOORTEN:
                 spel["scoreSoort"] = "punten"
             spel["url"] = "/spel/{}/".format(naam)
+            # Een spel dat bij een verzameling hoort (sudoku 10x10 bij sudoku)
+            # staat niet los in het rooster; het zit in het menu van die
+            # verzameling. De pagina zelf blijft gewoon bereikbaar.
+            spel["verborgen"] = naam in verborgen
             lijst.append(spel)
     _spellen_slot["lijst"] = lijst
     _spellen_slot["wanneer"] = nu_tijd
@@ -213,6 +219,25 @@ def lees_spellen():
 
 def spel_bestaat(spel_id):
     return any(s["id"] == spel_id for s in lees_spellen())
+
+
+def lees_bundels():
+    """Welke spellen zitten in een verzameling? -> {spel_id: verzameling_id}"""
+    verborgen = {}
+    if not os.path.isdir(SPELLEN):
+        return verborgen
+    for naam in sorted(os.listdir(SPELLEN)):
+        bestand = os.path.join(SPELLEN, naam, "bundel.json")
+        if not os.path.isfile(bestand):
+            continue
+        try:
+            with open(bestand, encoding="utf-8") as f:
+                gegevens = json.load(f)
+        except (OSError, ValueError):
+            continue
+        for lid in gegevens.get("leden", []):
+            verborgen[lid] = gegevens.get("id", naam)
+    return verborgen
 
 
 # ---------------------------------------------------------------- prestaties

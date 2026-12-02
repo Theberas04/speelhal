@@ -1,0 +1,10 @@
+{
+  "id": "rekenen-aftrekken",
+  "naam": "Rekenen aftrekken",
+  "leden": [
+    "rekenen-aftrekken-tot-10",
+    "rekenen-aftrekken-tot-100",
+    "rekenen-aftrekken-tot-1000",
+    "rekenen-aftrekken-tot-20"
+  ]
+}

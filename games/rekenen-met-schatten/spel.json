@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-schatten",
+  "naam": "Rekenen met schatten",
+  "soort": "getal",
+  "icoon": "🎯",
+  "uitleg": "Alle 6 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

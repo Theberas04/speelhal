@@ -1,0 +1,10 @@
+{
+  "id": "kakuro",
+  "naam": "Kakuro",
+  "leden": [
+    "kakuro-12x12",
+    "kakuro-6x6",
+    "kakuro-groot",
+    "kakuro-klein"
+  ]
+}

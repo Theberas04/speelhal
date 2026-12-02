@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker",
+  "naam": "Memory in het donker",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Alle 53 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

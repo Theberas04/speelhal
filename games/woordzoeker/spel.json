@@ -3,7 +3,7 @@
   "naam": "Woordzoeker",
   "soort": "woord",
   "icoon": "🔎",
-  "uitleg": "De woorden staan horizontaal, verticaal of schuin in het rooster. Klik het eerste en het laatste vakje van een woord.",
+  "uitleg": "Alle 100 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
     "muis"
   ],

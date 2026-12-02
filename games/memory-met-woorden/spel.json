@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden",
+  "naam": "Memory met woorden",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Alle 47 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

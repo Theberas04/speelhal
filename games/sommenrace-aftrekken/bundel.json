@@ -1,0 +1,10 @@
+{
+  "id": "sommenrace-aftrekken",
+  "naam": "Sommenrace aftrekken",
+  "leden": [
+    "sommenrace-aftrekken-tot-10",
+    "sommenrace-aftrekken-tot-100",
+    "sommenrace-aftrekken-tot-1000",
+    "sommenrace-aftrekken-tot-20"
+  ]
+}

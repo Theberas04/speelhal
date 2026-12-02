@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-basis",
+  "naam": "Anagrammen",
+  "soort": "woord",
+  "icoon": "🔣",
+  "uitleg": "De letters staan door elkaar. Typ het Nederlandse woord. Zestig seconden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

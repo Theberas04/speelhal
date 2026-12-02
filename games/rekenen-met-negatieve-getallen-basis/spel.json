@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-negatieve-getallen-basis",
+  "naam": "Rekenen met negatieve getallen",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Onder nul.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "rekenen-optellen",
+  "naam": "Rekenen optellen",
+  "leden": [
+    "rekenen-optellen-tot-10",
+    "rekenen-optellen-tot-100",
+    "rekenen-optellen-tot-1000",
+    "rekenen-optellen-tot-20"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "boggle",
+  "naam": "Boggle",
+  "leden": [
+    "boggle-4x4",
+    "boggle-5x5",
+    "boggle-6x6",
+    "boggle-met-thema"
+  ]
+}

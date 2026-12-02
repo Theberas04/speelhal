@@ -1,103 +1,129 @@
-// Rekenen met tijd: Hoe laat is het straks?
+// Rekenen met tijd -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "rekenen-met-tijd-basis",
+    "naam": "Rekenen met tijd",
+    "icoon": "🕒",
+    "uitleg": "Hoe laat is het straks?"
+  },
+  {
+    "id": "rekenen-met-tijd-groep-3",
+    "naam": "Rekenen met tijd (groep 3)",
+    "icoon": "🕒",
+    "uitleg": "Oefen tijd op het niveau van groep 3: zoveel mogelijk sommen goed."
+  },
+  {
+    "id": "rekenen-met-tijd-groep-4",
+    "naam": "Rekenen met tijd (groep 4)",
+    "icoon": "🕒",
+    "uitleg": "Oefen tijd op het niveau van groep 4: zoveel mogelijk sommen goed."
+  },
+  {
+    "id": "rekenen-met-tijd-groep-5",
+    "naam": "Rekenen met tijd (groep 5)",
+    "icoon": "🕐",
+    "uitleg": "Oefen tijd op het niveau van groep 5: zoveel mogelijk sommen goed."
+  },
+  {
+    "id": "rekenen-met-tijd-groep-6",
+    "naam": "Rekenen met tijd (groep 6)",
+    "icoon": "🕐",
+    "uitleg": "Oefen tijd op het niveau van groep 6: zoveel mogelijk sommen goed."
+  },
+  {
+    "id": "rekenen-met-tijd-groep-8",
+    "naam": "Rekenen met tijd (groep 8)",
+    "icoon": "🕐",
+    "uitleg": "Oefen tijd op het niveau van groep 8: zoveel mogelijk sommen goed."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var score, goed, fout, tijd, klaar = false, vraag = "", antwoord = 0, doelGetallen, klokLoop;
-  var scherm = document.createElement("div");
-  scherm.style.cssText = "display:flex;flex-direction:column;gap:12px;align-items:center;max-width:560px";
-  vlak.appendChild(scherm);
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  vlak.appendChild(klad);
-  var invoer = document.createElement("input");
-  invoer.type = "text";
-  invoer.inputMode = "text";
-  invoer.autocomplete = "off";
-  invoer.style.cssText = "font:700 1.5rem system-ui;padding:.5rem .9rem;border:1px solid #e6e8f0;border-radius:10px;width:240px;text-align:center";
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  // De vragenmaker: elke keer een nieuwe opgave.
-  var GEN = function () {
-    function twee(x) { return (x < 10 ? "0" : "") + x; }
-    var h = Math.floor(Math.random() * 24);
-    var m = 5 * Math.floor(Math.random() * 12);
-    var dh = Math.floor(Math.random() * 5);
-    var dm = 5 * Math.floor(Math.random() * 7);
-    var totaal = h * 60 + m + dh * 60 + dm;
-    return { vraag: "Het is " + twee(h) + ":" + twee(m) + ". Hoe laat is het over " + dh + " uur en " + dm +
-      " minuten?", antwoord: twee(Math.floor(totaal / 60) % 24) + ":" + twee(totaal % 60) };
-  };
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function isGoed(ruw) {
-    var s = ruw.replace(/\s/g, "").replace(".", ":").replace(",", ":");
-    return s === antwoord;
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
 
-  function nieuweVraag() {
-    var som = GEN();
-    vraag = som.vraag;
-    antwoord = som.antwoord;
-    invoer.value = "";
-    invoer.placeholder = "typ je antwoord";
-    teken();
-    invoer.focus();
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  function nieuw() {
-    score = 0; goed = 0; fout = 0; tijd = 60; klaar = false;
-    Speelhal.bezig(0);
-    klad.textContent = "Nog " + tijd + " seconden.";
-    nieuweVraag();
-    clearInterval(klokLoop);
-    klokLoop = setInterval(function () {
-      tijd--;
-      klad.textContent = "Nog " + tijd + " seconden -- " + goed + " goed, " + fout + " fout";
-      if (tijd <= 0) einde();
-    }, 1000);
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
   }
 
-  function geefAntwoord() {
-    if (klaar) return;
-    var ruw = invoer.value.trim().replace(",", ".");
-    if (ruw === "") return;
-    if (isGoed(ruw)) {
-      goed++;
-      score += 10;
-      Speelhal.bezig(score);
-      nieuweVraag();
-    } else {
-      fout++;
-      score = Math.max(0, score - 3);
-      Speelhal.bezig(score);
-      invoer.value = "";
-      invoer.placeholder = "probeer nog";
-    }
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
   }
 
-  function einde() {
-    klaar = true;
-    clearInterval(klokLoop);
-    scherm.innerHTML = "";
-    klad.textContent = "Klaar: " + score + " punten -- " + goed + " goed, " + fout + " fout.";
-    Speelhal.klaar({ score: score, tijdMs: (60 - Math.max(0, tijd)) * 1000, zetten: goed + fout,
-      gewonnen: goed > fout, detail: goed + " goed, " + fout + " fout" });
-  }
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
 
-  function teken() {
-    scherm.innerHTML = "";
-    var vraagvak = document.createElement("div");
-    vraagvak.style.cssText = "font:700 1.9rem system-ui;text-align:center";
-    vraagvak.textContent = vraag;
-    scherm.appendChild(vraagvak);
-    scherm.appendChild(invoer);
-    var knop = document.createElement("button");
-    knop.className = "knopje klein";
-    knop.textContent = "Antwoorden";
-    knop.addEventListener("click", geefAntwoord);
-    scherm.appendChild(knop);
-  }
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
 
-  invoer.addEventListener("keydown", function (e) { if (e.key === "Enter") geefAntwoord(); });
-
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

@@ -1,0 +1,17 @@
+{
+  "id": "sudoku",
+  "naam": "Sudoku",
+  "leden": [
+    "sudoku-10x10",
+    "sudoku-18x18",
+    "sudoku-5x5",
+    "sudoku-7x7",
+    "sudoku-8x8",
+    "sudoku-12x12-2",
+    "sudoku-met-kleuren",
+    "sudoku-met-symbolen",
+    "sudoku-met-tips",
+    "sudoku-16x16-met-letters",
+    "sudoku-met-letters-2"
+  ]
+}

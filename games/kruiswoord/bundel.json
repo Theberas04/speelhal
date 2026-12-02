@@ -1,0 +1,13 @@
+{
+  "id": "kruiswoord",
+  "naam": "Kruiswoord",
+  "leden": [
+    "kruiswoord-10x10",
+    "kruiswoord-13x13",
+    "kruiswoord-15x15",
+    "kruiswoord-7x7",
+    "kruiswoord-klein",
+    "kruiswoord-met-hints",
+    "kruiswoord-met-thema"
+  ]
+}

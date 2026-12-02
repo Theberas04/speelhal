@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-tijd",
+  "naam": "Rekenen met tijd",
+  "leden": [
+    "rekenen-met-tijd-basis",
+    "rekenen-met-tijd-groep-3",
+    "rekenen-met-tijd-groep-4",
+    "rekenen-met-tijd-groep-5",
+    "rekenen-met-tijd-groep-6",
+    "rekenen-met-tijd-groep-8"
+  ]
+}

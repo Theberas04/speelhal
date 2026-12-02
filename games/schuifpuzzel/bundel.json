@@ -1,0 +1,13 @@
+{
+  "id": "schuifpuzzel",
+  "naam": "Schuifpuzzel",
+  "leden": [
+    "schuifpuzzel-basis",
+    "schuifpuzzel-3x3",
+    "schuifpuzzel-4x4",
+    "schuifpuzzel-5x5",
+    "schuifpuzzel-6x6",
+    "schuifpuzzel-groot",
+    "schuifpuzzel-6x6-2"
+  ]
+}

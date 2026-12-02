@@ -3,9 +3,9 @@
   "naam": "Anagrammen",
   "soort": "woord",
   "icoon": "🔣",
-  "uitleg": "De letters staan door elkaar. Typ het Nederlandse woord. Zestig seconden.",
+  "uitleg": "Alle 50 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "toetsenbord"
+    "muis"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "tijd"
 }

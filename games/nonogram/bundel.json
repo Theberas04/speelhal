@@ -1,0 +1,14 @@
+{
+  "id": "nonogram",
+  "naam": "Nonogram",
+  "leden": [
+    "nonogram-10x10",
+    "nonogram-12x12",
+    "nonogram-15x15",
+    "nonogram-20x20",
+    "nonogram-25x25",
+    "nonogram-5x5",
+    "nonogram-dieren",
+    "nonogram-met-letters"
+  ]
+}

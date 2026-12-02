@@ -3,9 +3,9 @@
   "naam": "Rekenen met tijd",
   "soort": "getal",
   "icoon": "🕒",
-  "uitleg": "Hoe laat is het straks?",
+  "uitleg": "Alle 7 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "toetsenbord"
+    "muis"
   ],
   "scoreSoort": "punten"
 }

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-breuken",
+  "naam": "Rekenen met breuken",
+  "leden": [
+    "rekenen-met-breuken-basis",
+    "rekenen-met-breuken-groep-3",
+    "rekenen-met-breuken-groep-4",
+    "rekenen-met-breuken-groep-5",
+    "rekenen-met-breuken-groep-6",
+    "rekenen-met-breuken-groep-8"
+  ]
+}

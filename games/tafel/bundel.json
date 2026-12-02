@@ -1,0 +1,18 @@
+{
+  "id": "tafel",
+  "naam": "Tafel",
+  "leden": [
+    "tafel-van-1",
+    "tafel-van-10",
+    "tafel-van-11",
+    "tafel-van-12",
+    "tafel-van-2",
+    "tafel-van-3",
+    "tafel-van-4",
+    "tafel-van-5",
+    "tafel-van-6",
+    "tafel-van-7",
+    "tafel-van-8",
+    "tafel-van-9"
+  ]
+}

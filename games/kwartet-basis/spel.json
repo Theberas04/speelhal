@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-basis",
+  "naam": "Kwartet",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Vraag de kaarten bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

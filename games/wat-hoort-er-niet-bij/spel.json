@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij",
+  "naam": "Wat hoort er niet bij",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Alle 47 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

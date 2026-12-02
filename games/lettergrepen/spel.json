@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen",
+  "naam": "Lettergrepen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Alle 49 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}
