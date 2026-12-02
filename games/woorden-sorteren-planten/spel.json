@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-planten",
+  "naam": "Woorden sorteren: planten",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit planten naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

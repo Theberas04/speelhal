@@ -3,7 +3,7 @@
   "naam": "Carcassonne-lite",
   "soort": "bord",
   "icoon": "🏰",
-  "uitleg": "Tegels leggen en steden bouwen.",
+  "uitleg": "Tegelranden moeten kloppen; puntentelling per afgebouwd gebied, zonder kloosters.",
   "besturing": [
     "muis"
   ],

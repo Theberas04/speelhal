@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-boerderijdieren",
+  "naam": "Woordzoeker groot: boerderijdieren",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over boerderijdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

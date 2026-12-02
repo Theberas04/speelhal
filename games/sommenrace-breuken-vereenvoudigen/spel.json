@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-breuken-vereenvoudigen",
+  "naam": "Sommenrace: breuken vereenvoudigen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over breuken vereenvoudigen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

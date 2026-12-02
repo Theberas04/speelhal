@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-provincies-en-steden",
+  "naam": "Rijmwoorden: provincies en steden",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema provincies en steden die op elkaar rijmen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

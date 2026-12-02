@@ -1,0 +1,12 @@
+{
+  "id": "zinnen-maken-kleding",
+  "naam": "Zinnen maken: kleding",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Zet de woorden in de goede volgorde tot een zin over kleding.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

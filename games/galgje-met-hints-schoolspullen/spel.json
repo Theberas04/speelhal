@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-schoolspullen",
+  "naam": "Galgje met hints: schoolspullen",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over schoolspullen, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

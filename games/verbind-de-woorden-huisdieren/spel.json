@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-huisdieren",
+  "naam": "Verbind de woorden: huisdieren",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit huisdieren met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-de-boerderij",
+  "naam": "Spelling: de boerderij",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de boerderij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaken-openingen-leren",
+  "naam": "Schaken: openingen leren",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Speel schaken: openingen leren uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

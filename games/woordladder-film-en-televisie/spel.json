@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-film-en-televisie",
+  "naam": "Woordladder: film en televisie",
+  "soort": "woord",
+  "icoon": "📶",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit film en televisie bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-boot",
+  "naam": "Nonogram 5x5: een boot",
+  "soort": "puzzel",
+  "icoon": "⛵",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boot verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

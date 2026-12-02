@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-geschiedenis",
+  "naam": "Woordentrap: geschiedenis",
+  "soort": "woord",
+  "icoon": "🪣",
+  "uitleg": "Maak woorden uit geschiedenis die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-film-en-televisie",
+  "naam": "Woordentrap: film en televisie",
+  "soort": "woord",
+  "icoon": "🪣",
+  "uitleg": "Maak woorden uit film en televisie die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

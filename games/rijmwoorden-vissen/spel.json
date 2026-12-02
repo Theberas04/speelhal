@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-vissen",
+  "naam": "Rijmwoorden: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema vissen die op elkaar rijmen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kogelstoten",
+  "naam": "Kogelstoten",
+  "soort": "arcade",
+  "icoon": "🥇",
+  "uitleg": "Duw de kogel zo ver mogelijk.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

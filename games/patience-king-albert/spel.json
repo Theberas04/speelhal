@@ -1,11 +1,11 @@
 {
-  "id": "patience-king-albert",
-  "naam": "Patience: King Albert",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Negentien stapels en één doel.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-king-albert",
+ "naam": "King Albert met reeksen",
+ "soort": "kaart",
+ "icoon": "👑",
+ "uitleg": "King Albert waarbij je reeksen mag verplaatsen als je genoeg lege kolommen hebt.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

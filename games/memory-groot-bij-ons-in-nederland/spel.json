@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-bij-ons-in-nederland",
+  "naam": "Memory groot: bij ons in Nederland",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over bij ons in Nederland met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

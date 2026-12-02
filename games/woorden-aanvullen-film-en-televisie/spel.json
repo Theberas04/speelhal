@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-film-en-televisie",
+  "naam": "Woorden aanvullen: film en televisie",
+  "soort": "woord",
+  "icoon": "✳️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

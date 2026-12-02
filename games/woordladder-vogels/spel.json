@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-vogels",
+  "naam": "Woordladder: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vogels bij het andere.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

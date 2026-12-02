@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-bij-ons-in-nederland",
+  "naam": "Woordladder: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit bij ons in Nederland bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

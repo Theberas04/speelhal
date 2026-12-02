@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-muziek",
+  "naam": "Woordzoeker met geheimen: muziek",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Woordzoeker over muziek waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-de-zomer",
+  "naam": "Anagrammen: de zomer",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema de zomer weer goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

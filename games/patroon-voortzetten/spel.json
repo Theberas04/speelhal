@@ -1,0 +1,11 @@
+{
+  "id": "patroon-voortzetten",
+  "naam": "Patroon voortzetten",
+  "soort": "puzzel",
+  "icoon": "🔁",
+  "uitleg": "Welke tegel komt er na?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

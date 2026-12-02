@@ -1,0 +1,12 @@
+{
+  "id": "dictee-beroepen",
+  "naam": "Dictee: beroepen",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over beroepen goed over dat je hoort.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

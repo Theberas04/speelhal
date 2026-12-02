@@ -1,0 +1,11 @@
+{
+  "id": "klaverjassen-met-drie",
+  "naam": "Klaverjassen met drie",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Met zijn drieën: ieder voor zich, troef naar keuze.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-provincies-en-steden",
+  "naam": "Kwartet: provincies en steden",
+  "soort": "kaart",
+  "icoon": "🗺️",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit provincies en steden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

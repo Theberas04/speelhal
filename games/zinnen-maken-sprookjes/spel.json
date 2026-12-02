@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-sprookjes",
+  "naam": "Zinnen maken: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak zinnen met de woorden uit het thema sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

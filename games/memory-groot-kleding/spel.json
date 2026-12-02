@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-kleding",
+  "naam": "Memory groot: kleding",
+  "soort": "denken",
+  "icoon": "👕",
+  "uitleg": "Memory over kleding met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

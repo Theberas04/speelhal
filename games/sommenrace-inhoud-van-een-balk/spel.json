@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-inhoud-van-een-balk",
+  "naam": "Sommenrace: inhoud van een balk",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over inhoud van een balk.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

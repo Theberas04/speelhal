@@ -1,0 +1,11 @@
+{
+  "id": "dictee-geschiedenis",
+  "naam": "Dictee: geschiedenis",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over geschiedenis goed over dat je hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

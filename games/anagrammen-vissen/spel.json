@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-vissen",
+  "naam": "Anagrammen: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema vissen weer goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

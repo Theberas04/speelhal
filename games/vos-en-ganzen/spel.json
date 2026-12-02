@@ -1,0 +1,11 @@
+{
+  "id": "vos-en-ganzen",
+  "naam": "Vos en ganzen",
+  "soort": "bord",
+  "icoon": "🦊",
+  "uitleg": "Bordspel: vos en ganzen -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

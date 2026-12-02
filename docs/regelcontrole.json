@@ -1,0 +1,1495 @@
+{
+ "schaken/check": [
+  {
+   "id": "mat-in-2",
+   "naam": "Mat in 2",
+   "uitleg": "Twee zetten vooruit denken: dwing het mat af in twee zetten."
+  },
+  {
+   "id": "pionneneindspel",
+   "naam": "Pionneneindspel",
+   "uitleg": "Leer de fijne kneepjes van het eindspel: breng je pion naar de overkant."
+  },
+  {
+   "id": "pionnenrace-op-het-schaakbord",
+   "naam": "Pionnenrace op het schaakbord",
+   "uitleg": "Wie het eerst de overkant haalt."
+  },
+  {
+   "id": "schaak-met-hulpstukken",
+   "naam": "Schaak met hulpstukken",
+   "uitleg": "Extra stukken erbij."
+  },
+  {
+   "id": "schaak-met-twee-tegenstanders",
+   "naam": "Schaak met twee tegenstanders",
+   "uitleg": "Bordspel: schaak met twee tegenstanders -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaakmat-in-een",
+   "naam": "Schaakmat in één",
+   "uitleg": "Bordspel: schaakmat in één -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaakmat-in-twee",
+   "naam": "Schaakmat in twee",
+   "uitleg": "Bordspel: schaakmat in twee -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaakmat-voorkomen",
+   "naam": "Schaakmat voorkomen",
+   "uitleg": "Vind de enige zet die de dreigende mat voorkomt."
+  },
+  {
+   "id": "schaakpuzzel-dame-eindspel",
+   "naam": "Schaakpuzzel: dame-eindspel",
+   "uitleg": "Mat in het eindspel."
+  },
+  {
+   "id": "schaakpuzzel-de-ontdekking",
+   "naam": "Schaakpuzzel: de ontdekking",
+   "uitleg": "Val aan door weg te gaan."
+  },
+  {
+   "id": "schaakpuzzel-de-penning",
+   "naam": "Schaakpuzzel: de penning",
+   "uitleg": "Zet een stuk vast."
+  },
+  {
+   "id": "schaakpuzzel-de-vork",
+   "naam": "Schaakpuzzel: de vork",
+   "uitleg": "Val twee stukken tegelijk aan."
+  },
+  {
+   "id": "schaakpuzzel-het-offer",
+   "naam": "Schaakpuzzel: het offer",
+   "uitleg": "Vind het offer dat wint."
+  },
+  {
+   "id": "schaakpuzzel-loperparen",
+   "naam": "Schaakpuzzel: loperparen",
+   "uitleg": "Twee lopers tegen een koning."
+  },
+  {
+   "id": "schaakpuzzel-mat-in-1",
+   "naam": "Schaakpuzzel: mat in 1",
+   "uitleg": "Vind de winnende zet: zet zwart in één zet mat."
+  },
+  {
+   "id": "schaakpuzzel-mat-in-3",
+   "naam": "Schaakpuzzel: mat in 3",
+   "uitleg": "Drie zetten vooruit denken."
+  },
+  {
+   "id": "schaakpuzzel-pionpromotie",
+   "naam": "Schaakpuzzel: pionpromotie",
+   "uitleg": "Haal de dame."
+  },
+  {
+   "id": "schaakpuzzel-torenmat",
+   "naam": "Schaakpuzzel: torenmat",
+   "uitleg": "Mat met toren en koning."
+  },
+  {
+   "id": "schaakpuzzel-van-de-dag",
+   "naam": "Schaakpuzzel van de dag",
+   "uitleg": "Speel schaakpuzzel van de dag uit tegen de computer."
+  },
+  {
+   "id": "schaakpuzzel-verdedigen",
+   "naam": "Schaakpuzzel: verdedigen",
+   "uitleg": "Vind de enige redding."
+  },
+  {
+   "id": "schaakpuzzels",
+   "naam": "Schaakpuzzels",
+   "uitleg": "Bordspel: schaakpuzzels -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaakvariant-doorgeefschaak",
+   "naam": "Schaakvariant: doorgeefschaak",
+   "uitleg": "Bordspel: schaakvariant: doorgeefschaak -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaken-960-fischer-random",
+   "naam": "Schaken 960 (Fischer random)",
+   "uitleg": "De stukken staan op een willekeurige achterste rij. Koning slaan wint."
+  },
+  {
+   "id": "schaken-beginner",
+   "naam": "Schaken (beginner)",
+   "uitleg": "Begin met de basisregels en een eenvoudige tegenstander."
+  },
+  {
+   "id": "schaken-eindspel-oefenen",
+   "naam": "Schaken: eindspel oefenen",
+   "uitleg": "Speel schaken: eindspel oefenen uit tegen de computer."
+  },
+  {
+   "id": "schaken-gevorderd",
+   "naam": "Schaken (gevorderd)",
+   "uitleg": "Bordspel: schaken (gevorderd) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaken-met-handicap",
+   "naam": "Schaken met handicap",
+   "uitleg": "Bordspel: schaken met handicap -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaken-met-klok",
+   "naam": "Schaken met klok",
+   "uitleg": "Bordspel: schaken met klok -- speel het uit tegen de computer."
+  },
+  {
+   "id": "schaken-openingen-leren",
+   "naam": "Schaken: openingen leren",
+   "uitleg": "Speel schaken: openingen leren uit tegen de computer."
+  },
+  {
+   "id": "schaken-pasklaar",
+   "naam": "Schaken: pasklaar",
+   "uitleg": "Speel schaken: pasklaar uit tegen de computer."
+  },
+  {
+   "id": "schaken-tegen-de-klok",
+   "naam": "Schaken tegen de klok",
+   "uitleg": "Wie het eerst door zijn tijd is, verliest. Koning slaan wint."
+  },
+  {
+   "id": "toreneindspel",
+   "naam": "Toreneindspel",
+   "uitleg": "Tegen de computer: zet de zwarte koning klem met je toren."
+  }
+ ],
+ "sudoku-variant": [
+  {
+   "id": "arrow-sudoku-9x9",
+   "naam": "Arrow sudoku 9x9",
+   "uitleg": "Sudoku-variant: de pijlsom wijst naar het vakje met de uitkomst."
+  },
+  {
+   "id": "arrow-sudoku",
+   "naam": "Arrow sudoku",
+   "uitleg": "Pijlen met een som."
+  },
+  {
+   "id": "killer-sudoku-12x12-2",
+   "naam": "Killer sudoku 12x12",
+   "uitleg": "Sudoku-variant: somvakjes op een groot rooster."
+  },
+  {
+   "id": "killer-sudoku-12x12",
+   "naam": "Killer sudoku 12×12",
+   "uitleg": "Grote killer met lange sommen."
+  },
+  {
+   "id": "killer-sudoku-6x6-2",
+   "naam": "Killer sudoku 6x6",
+   "uitleg": "Sudoku-variant: kleine somvakjes, klein rooster."
+  },
+  {
+   "id": "killer-sudoku-6x6",
+   "naam": "Killer sudoku 6×6",
+   "uitleg": "Kleine killer voor beginners."
+  },
+  {
+   "id": "killer-sudoku-9x9",
+   "naam": "Killer sudoku 9x9",
+   "uitleg": "Sudoku-variant: de klassieke somvariant op een gewoon rooster."
+  },
+  {
+   "id": "kropki-met-breuken",
+   "naam": "Kropki met breuken",
+   "uitleg": "Ook delingen en vermenigvuldigingen."
+  },
+  {
+   "id": "kropki",
+   "naam": "Kropki",
+   "uitleg": "Stippen tussen de vakjes."
+  },
+  {
+   "id": "little-killer-9x9",
+   "naam": "Little killer 9x9",
+   "uitleg": "Sudoku-variant: buiten het rooster staan diagonalen met een som."
+  },
+  {
+   "id": "little-killer",
+   "naam": "Little Killer",
+   "uitleg": "De som staat buiten het bord."
+  },
+  {
+   "id": "renban-sudoku",
+   "naam": "Renban sudoku",
+   "uitleg": "Opeenvolgende reeksen in één vakje."
+  },
+  {
+   "id": "thermo-sudoku-9x9",
+   "naam": "Thermo sudoku 9x9",
+   "uitleg": "Sudoku-variant: thermometers lopen op van bol naar punt."
+  },
+  {
+   "id": "thermo-sudoku",
+   "naam": "Thermo sudoku",
+   "uitleg": "Warmtemeters die oplopen."
+  }
+ ],
+ "patience": [
+  {
+   "id": "accordion-patience",
+   "naam": "Accordion-patience",
+   "uitleg": "Alles op één stapel zien te krijgen."
+  },
+  {
+   "id": "beecher-patience",
+   "naam": "Beecher-patience",
+   "uitleg": "Twee dekken en een eigen tempo."
+  },
+  {
+   "id": "bristol-patience",
+   "naam": "Bristol-patience",
+   "uitleg": "Alles open"
+  },
+  {
+   "id": "canfield-patience",
+   "naam": "Canfield-patience",
+   "uitleg": "Lastige patience met een hulpstapel."
+  },
+  {
+   "id": "king-albert",
+   "naam": "King Albert",
+   "uitleg": "Negentien stapels en één doel."
+  },
+  {
+   "id": "klondike-met-drie-kaarten",
+   "naam": "Klondike met drie kaarten",
+   "uitleg": "De moeilijke variant van de klassieke patience."
+  },
+  {
+   "id": "klondike",
+   "naam": "Klondike",
+   "uitleg": "Kaartspel: klondike -- speel het uit tegen de computer."
+  },
+  {
+   "id": "monte-carlo-patience",
+   "naam": "Monte Carlo-patience",
+   "uitleg": "Paren wegklikken naast elkaar."
+  },
+  {
+   "id": "patience-aces-up",
+   "naam": "Patience: Aces Up",
+   "uitleg": "Ruim op met de azen."
+  },
+  {
+   "id": "patience-beecher",
+   "naam": "Patience: Beecher",
+   "uitleg": "Twee dekken, eigen tempo."
+  },
+  {
+   "id": "patience-bristol",
+   "naam": "Patience: Bristol",
+   "uitleg": "Alles open, veel schuiven."
+  },
+  {
+   "id": "patience-canfield-met-hulpstapel",
+   "naam": "Patience: Canfield met hulpstapel",
+   "uitleg": "Een extra stapel helpt."
+  },
+  {
+   "id": "patience-duizendpoot",
+   "naam": "Patience: Duizendpoot",
+   "uitleg": "Alles op volgorde zien te krijgen."
+  },
+  {
+   "id": "patience-fortuin",
+   "naam": "Patience: Fortuin",
+   "uitleg": "Geluk en geduld."
+  },
+  {
+   "id": "patience-king-albert",
+   "naam": "Patience: King Albert",
+   "uitleg": "Negentien stapels en één doel."
+  },
+  {
+   "id": "patience-klondike-groot",
+   "naam": "Patience: Klondike groot",
+   "uitleg": "Met twee jokers."
+  },
+  {
+   "id": "patience-klondike-met-een-kaart",
+   "naam": "Patience: Klondike met één kaart",
+   "uitleg": "De makkelijkste variant."
+  },
+  {
+   "id": "patience-napoleon",
+   "naam": "Patience: Napoleon",
+   "uitleg": "Voor de liefhebber."
+  },
+  {
+   "id": "patience-oorlogspatience",
+   "naam": "Patience: Oorlogspatience",
+   "uitleg": "Twee dekken, veel stapels."
+  },
+  {
+   "id": "patience-oplopend",
+   "naam": "Patience: Oplopend",
+   "uitleg": "Van zeven naar aas."
+  },
+  {
+   "id": "patience-piramide-met-twee-kaarten",
+   "naam": "Patience: Piramide met twee kaarten",
+   "uitleg": "Tel door tot dertien."
+  },
+  {
+   "id": "patience-russisch",
+   "naam": "Patience: Russisch",
+   "uitleg": "Snel en lastig."
+  },
+  {
+   "id": "patience-solitaire",
+   "naam": "Patience (solitaire)",
+   "uitleg": "Kaartspel: patience (solitaire) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "patience-spinnenweb",
+   "naam": "Patience: Spinnenweb",
+   "uitleg": "Willekeurige beginstand."
+  },
+  {
+   "id": "patience-van-de-dag",
+   "naam": "Patience van de dag",
+   "uitleg": "Elke dag dezelfde kaarten"
+  },
+  {
+   "id": "tijdrace-patience",
+   "naam": "Tijdrace patience",
+   "uitleg": "Haal het binnen vijf minuten."
+  },
+  {
+   "id": "torens-patience",
+   "naam": "Torens-patience",
+   "uitleg": "Kaartspel: torens-patience -- speel het uit tegen de computer."
+  },
+  {
+   "id": "yukon",
+   "naam": "Yukon",
+   "uitleg": "Kaartspel: yukon -- speel het uit tegen de computer."
+  }
+ ],
+ "backgammon": [
+  {
+   "id": "backgammon-met-blokken",
+   "naam": "Backgammon met blokken",
+   "uitleg": "Speel backgammon met blokken uit tegen de computer."
+  },
+  {
+   "id": "backgammon-met-verdubbelaar",
+   "naam": "Backgammon met verdubbelaar",
+   "uitleg": "Zet de inzet op het spel."
+  },
+  {
+   "id": "backgammon",
+   "naam": "Backgammon",
+   "uitleg": "Dobbelstenen plus strategie: breng je schijven thuis."
+  },
+  {
+   "id": "tric-trac-met-dobbelstenen",
+   "naam": "Tric-trac met dobbelstenen",
+   "uitleg": "Speel tric-trac met dobbelstenen uit tegen de computer."
+  },
+  {
+   "id": "trictrac",
+   "naam": "Trictrac",
+   "uitleg": "Bordspel: trictrac -- speel het uit tegen de computer."
+  }
+ ],
+ "abstract": [
+  {
+   "id": "abalone",
+   "naam": "Abalone",
+   "uitleg": "Bordspel: abalone -- speel het uit tegen de computer."
+  },
+  {
+   "id": "awele",
+   "naam": "Awele",
+   "uitleg": "De Afrikaanse variant van mancala: verdeel en oogst."
+  },
+  {
+   "id": "blokus-lite",
+   "naam": "Blokus-lite",
+   "uitleg": "Leg zoveel mogelijk blokken aan en bedek het bord."
+  },
+  {
+   "id": "blokus-met-alle-stukken",
+   "naam": "Blokus met alle stukken",
+   "uitleg": "Zo groot mogelijk leggen."
+  },
+  {
+   "id": "blokus",
+   "naam": "Blokus",
+   "uitleg": "Bordspel: blokus -- speel het uit tegen de computer."
+  },
+  {
+   "id": "carcassonne-lite",
+   "naam": "Carcassonne-lite",
+   "uitleg": "Tegels leggen en steden bouwen."
+  },
+  {
+   "id": "carcassonne-met-kloosters",
+   "naam": "Carcassonne met kloosters",
+   "uitleg": "Tegels leggen en tellen."
+  },
+  {
+   "id": "chinese-dammen-groot",
+   "naam": "Chinese dammen groot",
+   "uitleg": "Zeshoekig bord, ver springen."
+  },
+  {
+   "id": "chinese-dammen",
+   "naam": "Chinese dammen",
+   "uitleg": "Stervormig bord: breng je stukken naar de overkant."
+  },
+  {
+   "id": "getallenmolen",
+   "naam": "Getallenmolen",
+   "uitleg": "Zoek het getal dat aan alle eisen voldoet."
+  },
+  {
+   "id": "go-op-13x13",
+   "naam": "Go op 13x13",
+   "uitleg": "Bordspel: go op 13x13 -- speel het uit tegen de computer."
+  },
+  {
+   "id": "go-op-9x9",
+   "naam": "Go op 9x9",
+   "uitleg": "Bordspel: go op 9x9 -- speel het uit tegen de computer."
+  },
+  {
+   "id": "halma-8x8",
+   "naam": "Halma 8x8",
+   "uitleg": "Zo snel mogelijk naar de overkant met zo weinig zetten."
+  },
+  {
+   "id": "halma-met-springen",
+   "naam": "Halma met springen",
+   "uitleg": "Spring over alles heen."
+  },
+  {
+   "id": "hex-11x11-2",
+   "naam": "Hex 11x11",
+   "uitleg": "Bordspel: hex 11x11 -- speel het uit tegen de computer."
+  },
+  {
+   "id": "hex-11x11",
+   "naam": "Hex 11×11",
+   "uitleg": "Het klassieke verbindingsspel."
+  },
+  {
+   "id": "hex-7x7",
+   "naam": "Hex 7x7",
+   "uitleg": "Bordspel: hex 7x7 -- speel het uit tegen de computer."
+  },
+  {
+   "id": "hex",
+   "naam": "Hex",
+   "uitleg": "Verbind de twee zijden van het bord voor de tegenstander dat doet."
+  },
+  {
+   "id": "hexadecimaal-rekenen",
+   "naam": "Hexadecimaal rekenen",
+   "uitleg": "Tot F."
+  },
+  {
+   "id": "hive-bijenspel",
+   "naam": "Hive (bijenspel)",
+   "uitleg": "Bordspel: hive (bijenspel) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "hive",
+   "naam": "Hive",
+   "uitleg": "Beestjes leggen: omsingel de koningin van de tegenstander."
+  },
+  {
+   "id": "mancala",
+   "naam": "Mancala",
+   "uitleg": "Zaadjes verdelen en buitmaken."
+  },
+  {
+   "id": "molen-nine-men-s-morris",
+   "naam": "Molen (nine men's morris)",
+   "uitleg": "Bordspel: molen (nine men's morris) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "molenspel-met-twaalf-stukken",
+   "naam": "Molenspel met twaalf stukken",
+   "uitleg": "Langer spel met meer materiaal. Maak een molen van drie op een rij."
+  },
+  {
+   "id": "molenspel-met-vliegen",
+   "naam": "Molenspel met vliegen",
+   "uitleg": "Schijven die mogen springen."
+  },
+  {
+   "id": "quarto",
+   "naam": "Quarto",
+   "uitleg": "Bordspel: quarto -- speel het uit tegen de computer."
+  },
+  {
+   "id": "quoridor-met-muren",
+   "naam": "Quoridor met muren",
+   "uitleg": "Tien muren om te verdedigen."
+  },
+  {
+   "id": "quoridor",
+   "naam": "Quoridor",
+   "uitleg": "Loop naar de overkant en zet muren neer om de ander te stuiten."
+  },
+  {
+   "id": "tantrix",
+   "naam": "Tantrix",
+   "uitleg": "Bordspel: tantrix -- speel het uit tegen de computer."
+  },
+  {
+   "id": "twaalf-molens",
+   "naam": "Twaalf-molens",
+   "uitleg": "Bordspel: twaalf-molens -- speel het uit tegen de computer."
+  },
+  {
+   "id": "twixt-met-bruggen",
+   "naam": "Twixt met bruggen",
+   "uitleg": "Bouw over de gaten heen."
+  },
+  {
+   "id": "twixt",
+   "naam": "Twixt",
+   "uitleg": "Verbind je eigen punten met bruggen over je tegenstander heen."
+  },
+  {
+   "id": "woordzoeker-molens",
+   "naam": "Woordzoeker: molens",
+   "uitleg": "Alle soorten molens."
+  }
+ ],
+ "kaartspel": [
+  {
+   "id": "baccarat",
+   "naam": "Baccarat",
+   "uitleg": "Kaartspel: baccarat -- speel het uit tegen de computer."
+  },
+  {
+   "id": "ballonnen-doorprikken",
+   "naam": "Ballonnen doorprikken",
+   "uitleg": "Knal ze allemaal voor de tijd om is."
+  },
+  {
+   "id": "ballonnen-prikken",
+   "naam": "Ballonnen prikken",
+   "uitleg": "Prik ze voordat ze wegzweven."
+  },
+  {
+   "id": "blackjack-met-splitsen",
+   "naam": "Blackjack met splitsen",
+   "uitleg": "Splits je kaarten."
+  },
+  {
+   "id": "blackjack-met-verdubbelen",
+   "naam": "Blackjack met verdubbelen",
+   "uitleg": "Verdubbel je inzet."
+  },
+  {
+   "id": "blackjack",
+   "naam": "Blackjack",
+   "uitleg": "Zo dicht mogelijk bij 21"
+  },
+  {
+   "id": "boerenbridge-met-bieden",
+   "naam": "Boerenbridge met bieden",
+   "uitleg": "Bied precies wat je haalt."
+  },
+  {
+   "id": "boerenbridge",
+   "naam": "Boerenbridge",
+   "uitleg": "Bieden hoeveel slagen je haalt."
+  },
+  {
+   "id": "bridgedrive",
+   "naam": "Bridgedrive",
+   "uitleg": "Kaartspel: bridgedrive -- speel het uit tegen de computer."
+  },
+  {
+   "id": "canasta-lite",
+   "naam": "Canasta-lite",
+   "uitleg": "Zeven kaarten op een rij."
+  },
+  {
+   "id": "dobbelpoker-met-drie-worpen",
+   "naam": "Dobbelpoker met drie worpen",
+   "uitleg": "Drie worpen per beurt."
+  },
+  {
+   "id": "dobbelpoker",
+   "naam": "Dobbelpoker",
+   "uitleg": "Vijf dobbelstenen en pokercombinaties."
+  },
+  {
+   "id": "duizendpoot",
+   "naam": "Duizendpoot",
+   "uitleg": "Kaartspel: duizendpoot -- speel het uit tegen de computer."
+  },
+  {
+   "id": "hartenjagen-met-drie-spelers",
+   "naam": "Hartenjagen met drie spelers",
+   "uitleg": "Met zijn drieën."
+  },
+  {
+   "id": "hartenjagen-met-drie",
+   "naam": "Hartenjagen met drie",
+   "uitleg": "Speel hartenjagen met drie uit tegen de computer."
+  },
+  {
+   "id": "honderdzevenen",
+   "naam": "Honderdzevenen",
+   "uitleg": "Tel tot 107."
+  },
+  {
+   "id": "jokeren-met-kaarten",
+   "naam": "Jokeren met kaarten",
+   "uitleg": "Speel jokeren met kaarten uit tegen de computer."
+  },
+  {
+   "id": "jokeren-met-stenen",
+   "naam": "Jokeren met stenen",
+   "uitleg": "Speel jokeren met stenen uit tegen de computer."
+  },
+  {
+   "id": "jokeren-met-straatjes",
+   "naam": "Jokeren met straatjes",
+   "uitleg": "Reeksen van vijf."
+  },
+  {
+   "id": "jokeren",
+   "naam": "Jokeren",
+   "uitleg": "Reeksen en sets met twee jokers."
+  },
+  {
+   "id": "klaverjassen-in-tweetallen",
+   "naam": "Klaverjassen in tweetallen",
+   "uitleg": "Speel klaverjassen in tweetallen uit tegen de computer."
+  },
+  {
+   "id": "klaverjassen-met-drie",
+   "naam": "Klaverjassen met drie",
+   "uitleg": "Kaartspel: klaverjassen met drie -- speel het uit tegen de computer."
+  },
+  {
+   "id": "klaverjassen-met-troefkeuze",
+   "naam": "Klaverjassen met troefkeuze",
+   "uitleg": "Kies je troefkleur."
+  },
+  {
+   "id": "klaverjassen-voor-beginners",
+   "naam": "Klaverjassen voor beginners",
+   "uitleg": "Speel klaverjassen voor beginners uit tegen de computer."
+  },
+  {
+   "id": "luchtballonnen-prikken",
+   "naam": "Luchtballonnen prikken",
+   "uitleg": "Knal de ballonnen met pijltjes."
+  },
+  {
+   "id": "mahjong-met-seizoenen",
+   "naam": "Mahjong met seizoenen",
+   "uitleg": "Extra steentjes die je kunt wegspelen."
+  },
+  {
+   "id": "mahjong-solitaire",
+   "naam": "Mahjong solitaire",
+   "uitleg": "Haal de steentjes in paren van het bord. Een steentje mag als er links of rechts een leeg vakje naast zit."
+  },
+  {
+   "id": "mahjong-tegen-de-klok",
+   "naam": "Mahjong tegen de klok",
+   "uitleg": "Alles binnen vijf minuten."
+  },
+  {
+   "id": "mahjong-verbinden",
+   "naam": "Mahjong verbinden",
+   "uitleg": "Verbind gelijke steentjes met een pad van hoogstens twee bochten."
+  },
+  {
+   "id": "oorlog-met-jokers",
+   "naam": "Oorlog met jokers",
+   "uitleg": "Jokers winnen alles."
+  },
+  {
+   "id": "oorlog",
+   "naam": "Oorlog",
+   "uitleg": "Snel kaartspel dat iedereen kent."
+  },
+  {
+   "id": "oorlogje",
+   "naam": "Oorlogje",
+   "uitleg": "Kaartspel: oorlogje -- speel het uit tegen de computer."
+  },
+  {
+   "id": "patience-duizendpoot",
+   "naam": "Patience: Duizendpoot",
+   "uitleg": "Alles op volgorde zien te krijgen."
+  },
+  {
+   "id": "patience-oorlogspatience",
+   "naam": "Patience: Oorlogspatience",
+   "uitleg": "Twee dekken, veel stapels."
+  },
+  {
+   "id": "pesten-met-regels",
+   "naam": "Pesten met regels",
+   "uitleg": "Speel pesten met regels uit tegen de computer."
+  },
+  {
+   "id": "pesten-met-stapels",
+   "naam": "Pesten met stapels",
+   "uitleg": "Twee spelers tegelijk."
+  },
+  {
+   "id": "pesten-zonder-regels",
+   "naam": "Pesten zonder regels",
+   "uitleg": "Speel pesten zonder regels uit tegen de computer."
+  },
+  {
+   "id": "poker-five-card-draw",
+   "naam": "Poker (five card draw)",
+   "uitleg": "Kaartspel: poker (five card draw) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "poker-met-zeven-kaarten",
+   "naam": "Poker met zeven kaarten",
+   "uitleg": "Kies de beste vijf."
+  },
+  {
+   "id": "poker-texas-hold-em",
+   "naam": "Poker (Texas hold'em)",
+   "uitleg": "Kaartspel: poker (texas hold'em) -- speel het uit tegen de computer."
+  },
+  {
+   "id": "poker-vijf-kaarten",
+   "naam": "Poker: vijf kaarten",
+   "uitleg": "Trekken"
+  },
+  {
+   "id": "rikken",
+   "naam": "Rikken",
+   "uitleg": "Twee tegen twee, met troef."
+  },
+  {
+   "id": "ruitenjagen",
+   "naam": "Ruitenjagen",
+   "uitleg": "Vermijd de ruiten."
+  },
+  {
+   "id": "rummy",
+   "naam": "Rummy",
+   "uitleg": "Leg rijtjes en setjes."
+  },
+  {
+   "id": "schoppenjagen",
+   "naam": "Schoppenjagen",
+   "uitleg": "De lastigste kaarten."
+  },
+  {
+   "id": "whist",
+   "naam": "Whist",
+   "uitleg": "Kaartspel: whist -- speel het uit tegen de computer."
+  },
+  {
+   "id": "zevenen",
+   "naam": "Zevenen",
+   "uitleg": "Alles met zevens."
+  }
+ ],
+ "dobbel": [
+  {
+   "id": "chicane",
+   "naam": "Chicane",
+   "uitleg": "Dobbelspel: chicane -- gooi en scoor."
+  },
+  {
+   "id": "dobbelpoker-met-drie-worpen",
+   "naam": "Dobbelpoker met drie worpen",
+   "uitleg": "Drie worpen per beurt."
+  },
+  {
+   "id": "dobbelpoker",
+   "naam": "Dobbelpoker",
+   "uitleg": "Vijf dobbelstenen en pokercombinaties."
+  },
+  {
+   "id": "farkle-met-risico",
+   "naam": "Farkle met risico",
+   "uitleg": "Stop op tijd."
+  },
+  {
+   "id": "farkle",
+   "naam": "Farkle",
+   "uitleg": "Durf je door of neem je de punten?"
+  },
+  {
+   "id": "generala",
+   "naam": "Generala",
+   "uitleg": "Dobbelspel: generala -- gooi en scoor."
+  },
+  {
+   "id": "honderdduizend",
+   "naam": "Honderdduizend",
+   "uitleg": "Dobbelen en strepen op weg naar honderdduizend."
+  },
+  {
+   "id": "knobbelen",
+   "naam": "Knobbelen",
+   "uitleg": "Dobbelspel: knobbelen -- gooi en scoor."
+  },
+  {
+   "id": "mexico",
+   "naam": "Mexico",
+   "uitleg": "Dobbelspel: mexico -- gooi en scoor."
+  },
+  {
+   "id": "yahtzee-met-bonus",
+   "naam": "Yahtzee met bonus",
+   "uitleg": "Streef naar 63 punten."
+  },
+  {
+   "id": "yahtzee",
+   "naam": "Yahtzee",
+   "uitleg": "Vijf dobbelstenen, drie worpen, dertien vakjes."
+  }
+ ],
+ "bordspel": [
+  {
+   "id": "bordspel-cluedo-lite",
+   "naam": "Bordspel: cluedo-lite",
+   "uitleg": "Vraag slim en vind de dader."
+  },
+  {
+   "id": "bordspel-ganzenbord-met-opdrachten",
+   "naam": "Bordspel: ganzenbord met opdrachten",
+   "uitleg": "Speel bordspel: ganzenbord met opdrachten uit tegen de computer."
+  },
+  {
+   "id": "bordspel-ganzenbord",
+   "naam": "Bordspel: ganzenbord",
+   "uitleg": "De klassieke ronde met tegenslagen."
+  },
+  {
+   "id": "bordspel-levensweg",
+   "naam": "Bordspel: levensweg",
+   "uitleg": "Speel bordspel: levensweg uit tegen de computer."
+  },
+  {
+   "id": "bordspel-mens-erger-je-niet",
+   "naam": "Bordspel: mens erger je niet",
+   "uitleg": "Tegen drie computers: breng al je pionnen thuis."
+  },
+  {
+   "id": "bordspel-monopoly-lite",
+   "naam": "Bordspel: monopoly-lite",
+   "uitleg": "Kort potje: dobbel rond en houd je kaspositie op peil."
+  },
+  {
+   "id": "bordspel-stratego-lite",
+   "naam": "Bordspel: stratego-lite",
+   "uitleg": "Radet je het leger van de ander? Vind de vlag voordat je op een bom stuit."
+  },
+  {
+   "id": "cluedo-logica",
+   "naam": "Cluedo-logica",
+   "uitleg": "Bordspel: cluedo-logica -- speel het uit tegen de computer."
+  },
+  {
+   "id": "cluedo-met-drie-verdachten",
+   "naam": "Cluedo met drie verdachten",
+   "uitleg": "Kortere potjes."
+  },
+  {
+   "id": "ganzenbord-met-rekensommen",
+   "naam": "Ganzenbord met rekensommen",
+   "uitleg": "Gooi en reken voordat je verder mag."
+  },
+  {
+   "id": "ganzenbord-met-tegenslagen",
+   "naam": "Ganzenbord met tegenslagen",
+   "uitleg": "Terug naar af."
+  },
+  {
+   "id": "ganzenbord",
+   "naam": "Ganzenbord",
+   "uitleg": "Bordspel: ganzenbord -- speel het uit tegen de computer."
+  },
+  {
+   "id": "levensweg",
+   "naam": "Levensweg",
+   "uitleg": "Wie eindigt het beste?"
+  },
+  {
+   "id": "ludo",
+   "naam": "Ludo",
+   "uitleg": "Bordspel: ludo -- speel het uit tegen de computer."
+  },
+  {
+   "id": "mens-erger-je-niet-met-drie",
+   "naam": "Mens erger je niet met drie",
+   "uitleg": "Drie computers."
+  },
+  {
+   "id": "mens-erger-je-niet",
+   "naam": "Mens erger je niet",
+   "uitleg": "Bordspel: mens erger je niet -- speel het uit tegen de computer."
+  },
+  {
+   "id": "monopoly-met-straten",
+   "naam": "Monopoly met straten",
+   "uitleg": "Handelen met de bank."
+  },
+  {
+   "id": "pim-pam-pet",
+   "naam": "Pim-pam-pet",
+   "uitleg": "Snel woorden bedenken."
+  },
+  {
+   "id": "slangen-en-ladders",
+   "naam": "Slangen en ladders",
+   "uitleg": "Bordspel: slangen en ladders -- speel het uit tegen de computer."
+  },
+  {
+   "id": "stratego-in-het-klein",
+   "naam": "Stratego in het klein",
+   "uitleg": "Speel stratego in het klein uit tegen de computer."
+  },
+  {
+   "id": "stratego",
+   "naam": "Stratego",
+   "uitleg": "Verover de vlag."
+  },
+  {
+   "id": "triviant-lite",
+   "naam": "Triviant-lite",
+   "uitleg": "Vragen uit zes vakken."
+  },
+  {
+   "id": "zeeslag-met-dobbelstenen",
+   "naam": "Zeeslag met dobbelstenen",
+   "uitleg": "Dobbelspel: zeeslag met dobbelstenen -- gooi en scoor."
+  },
+  {
+   "id": "zeeslag-met-hints",
+   "naam": "Zeeslag met hints",
+   "uitleg": "Zeeslag logisch oplossen: plaats de vloot zó dat de rijen en kolommen kloppen. Schepen raken elkaar niet, ook niet schuin."
+  },
+  {
+   "id": "zeeslag-met-kanonnen",
+   "naam": "Zeeslag met kanonnen",
+   "uitleg": "Raak en ontwijk."
+  },
+  {
+   "id": "zeeslag-met-mijnen",
+   "naam": "Zeeslag met mijnen",
+   "uitleg": "Vakken waar je niet mag schieten."
+  },
+  {
+   "id": "zeeslag-met-radar",
+   "naam": "Zeeslag met radar",
+   "uitleg": "Je ziet maar één plek per keer."
+  }
+ ],
+ "woordspel": [
+  {
+   "id": "boggle-4x4",
+   "naam": "Boggle 4×4",
+   "uitleg": "Zestien letters: vind zo veel woorden als je kunt."
+  },
+  {
+   "id": "boggle-5x5",
+   "naam": "Boggle 5×5",
+   "uitleg": "Vijfentwintig letters: meer woorden."
+  },
+  {
+   "id": "boggle-6x6",
+   "naam": "Boggle 6×6",
+   "uitleg": "Zesendertig letters."
+  },
+  {
+   "id": "boggle-met-thema",
+   "naam": "Boggle met thema",
+   "uitleg": "Alle woorden uit één hoek."
+  },
+  {
+   "id": "boggle-met-zelfstandige-naamwoorden",
+   "naam": "Boggle met zelfstandige naamwoorden",
+   "uitleg": "Alleen dingen."
+  },
+  {
+   "id": "cryptogram-groot",
+   "naam": "Cryptogram groot",
+   "uitleg": "Lange zinnen met cijfers."
+  },
+  {
+   "id": "cryptogram-makkelijk",
+   "naam": "Cryptogram makkelijk",
+   "uitleg": "Bekende gezegdes in cijfers. Elk cijfer staat voor één letter."
+  },
+  {
+   "id": "cryptogram-met-hints",
+   "naam": "Cryptogram met hints",
+   "uitleg": "Letters die je cadeau krijgt."
+  },
+  {
+   "id": "cryptogram-met-thema",
+   "naam": "Cryptogram met thema",
+   "uitleg": "Alle woorden uit dezelfde hoek."
+  },
+  {
+   "id": "doorloper-met-hints",
+   "naam": "Doorloper met hints",
+   "uitleg": "Hulp als je vastloopt."
+  },
+  {
+   "id": "doorloper",
+   "naam": "Doorloper",
+   "uitleg": "Kruiswoord waarvan de woorden doorlopen: elke letter hoort bij een horizontaal en een verticaal woord."
+  },
+  {
+   "id": "filippine-groot",
+   "naam": "Filippine groot",
+   "uitleg": "Veel letters zelf te vinden."
+  },
+  {
+   "id": "filippine-met-thema",
+   "naam": "Filippine met thema",
+   "uitleg": "Alle woorden uit één onderwerp."
+  },
+  {
+   "id": "filippine",
+   "naam": "Filippine",
+   "uitleg": "Puzzel waarbij je zelf letters moet vinden: maak woorden van de gegeven letters."
+  },
+  {
+   "id": "getallenkruiswoord-groot",
+   "naam": "Getallenkruiswoord groot",
+   "uitleg": "Lange getallen, veel kruisjes."
+  },
+  {
+   "id": "getallenkruiswoord",
+   "naam": "Getallenkruiswoord",
+   "uitleg": "Een kruiswoord van getallen."
+  },
+  {
+   "id": "kruiswoord-10x10",
+   "naam": "Kruiswoord 10×10",
+   "uitleg": "Prettig formaat voor even tussendoor: vul de letters in met behulp van de omschrijvingen."
+  },
+  {
+   "id": "kruiswoord-13x13",
+   "naam": "Kruiswoord 13×13",
+   "uitleg": "Voor de zondagochtend."
+  },
+  {
+   "id": "kruiswoord-15x15",
+   "naam": "Kruiswoord 15×15",
+   "uitleg": "Een flink kruiswoord."
+  },
+  {
+   "id": "kruiswoord-7x7",
+   "naam": "Kruiswoord 7×7",
+   "uitleg": "Klein en fijn."
+  },
+  {
+   "id": "kruiswoord-met-hints",
+   "naam": "Kruiswoord met hints",
+   "uitleg": "Hulp bij de lastige woorden."
+  },
+  {
+   "id": "kruiswoord-met-thema",
+   "naam": "Kruiswoord met thema",
+   "uitleg": "Alles uit één onderwerp."
+  },
+  {
+   "id": "kruiswoord-zelf-maken",
+   "naam": "Kruiswoord zelf maken",
+   "uitleg": "Bedenk woorden en bouw een kruiswoord."
+  },
+  {
+   "id": "kruiswoordpuzzel-beroepen",
+   "naam": "Kruiswoordpuzzel: beroepen",
+   "uitleg": "Vul de woorden uit het thema beroepen in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-dieren",
+   "naam": "Kruiswoordpuzzel: dieren",
+   "uitleg": "Vul de woorden uit het thema dieren in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-eten-en-drinken",
+   "naam": "Kruiswoordpuzzel: eten en drinken",
+   "uitleg": "Vul de woorden uit het thema eten en drinken in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-het-lichaam",
+   "naam": "Kruiswoordpuzzel: het lichaam",
+   "uitleg": "Vul de woorden uit het thema het lichaam in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-landen",
+   "naam": "Kruiswoordpuzzel: landen",
+   "uitleg": "Vul de woorden uit het thema landen in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-muziek",
+   "naam": "Kruiswoordpuzzel: muziek",
+   "uitleg": "Vul de woorden uit het thema muziek in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-sport",
+   "naam": "Kruiswoordpuzzel: sport",
+   "uitleg": "Vul de woorden uit het thema sport in het rooster."
+  },
+  {
+   "id": "kruiswoordpuzzel-vervoer",
+   "naam": "Kruiswoordpuzzel: vervoer",
+   "uitleg": "Vul de woorden uit het thema vervoer in het rooster."
+  },
+  {
+   "id": "lingo-in-twee-teams",
+   "naam": "Lingo in twee teams",
+   "uitleg": "Om de beurt raden."
+  },
+  {
+   "id": "lingo-met-hints",
+   "naam": "Lingo met hints",
+   "uitleg": "Letters bijkopen."
+  },
+  {
+   "id": "lingo-met-zes-letters",
+   "naam": "Lingo met zes letters",
+   "uitleg": "Extra letter: de eerste letter is al bekend."
+  },
+  {
+   "id": "lingo-met-zeven-letters",
+   "naam": "Lingo met zeven letters",
+   "uitleg": "Extra lang."
+  },
+  {
+   "id": "woordzoeker-20x20",
+   "naam": "Woordzoeker 20×20",
+   "uitleg": "Groot rooster, veel woorden."
+  },
+  {
+   "id": "woordzoeker-achterstevoren",
+   "naam": "Woordzoeker achterstevoren",
+   "uitleg": "Woorden staan omgekeerd."
+  },
+  {
+   "id": "woordzoeker-beroepen-2",
+   "naam": "Woordzoeker: beroepen",
+   "uitleg": "Vijftien beroepen."
+  },
+  {
+   "id": "woordzoeker-beroepen",
+   "naam": "Woordzoeker: beroepen",
+   "uitleg": "Vijftien beroepen verstoppen in het rooster."
+  },
+  {
+   "id": "woordzoeker-bloemen",
+   "naam": "Woordzoeker: bloemen",
+   "uitleg": "Alles wat bloeit."
+  },
+  {
+   "id": "woordzoeker-dieren-2",
+   "naam": "Woordzoeker: dieren",
+   "uitleg": "Vijftien dieren verstoppen."
+  },
+  {
+   "id": "woordzoeker-dieren",
+   "naam": "Woordzoeker: dieren",
+   "uitleg": "Vijftien dieren verstoppen in het rooster."
+  },
+  {
+   "id": "woordzoeker-dorpen",
+   "naam": "Woordzoeker: dorpen",
+   "uitleg": "Van Bathmen tot Zutphen."
+  },
+  {
+   "id": "woordzoeker-eten-2",
+   "naam": "Woordzoeker: eten",
+   "uitleg": "Van andijvie tot zuurkool."
+  },
+  {
+   "id": "woordzoeker-eten-en-drinken",
+   "naam": "Woordzoeker: eten en drinken",
+   "uitleg": "Zoek de woorden uit het thema eten en drinken in een letterrooster."
+  },
+  {
+   "id": "woordzoeker-eten",
+   "naam": "Woordzoeker: eten",
+   "uitleg": "Van andijvie tot zuurkool."
+  },
+  {
+   "id": "woordzoeker-fruit",
+   "naam": "Woordzoeker: fruit",
+   "uitleg": "Alles wat zoet is."
+  },
+  {
+   "id": "woordzoeker-gereedschap",
+   "naam": "Woordzoeker: gereedschap",
+   "uitleg": "Alles uit de schuur."
+  },
+  {
+   "id": "woordzoeker-groenten",
+   "naam": "Woordzoeker: groenten",
+   "uitleg": "Alles wat groen is."
+  },
+  {
+   "id": "woordzoeker-groot-beroepen",
+   "naam": "Woordzoeker groot: beroepen",
+   "uitleg": "Een groot letterrooster met woorden over beroepen."
+  },
+  {
+   "id": "woordzoeker-groot-dieren",
+   "naam": "Woordzoeker groot: dieren",
+   "uitleg": "Een groot letterrooster met woorden over dieren."
+  },
+  {
+   "id": "woordzoeker-groot-eten-en-drinken",
+   "naam": "Woordzoeker groot: eten en drinken",
+   "uitleg": "Een groot letterrooster met woorden over eten en drinken."
+  },
+  {
+   "id": "woordzoeker-groot-het-lichaam",
+   "naam": "Woordzoeker groot: het lichaam",
+   "uitleg": "Een groot letterrooster met woorden over het lichaam."
+  },
+  {
+   "id": "woordzoeker-groot-landen",
+   "naam": "Woordzoeker groot: landen",
+   "uitleg": "Een groot letterrooster met woorden over landen."
+  },
+  {
+   "id": "woordzoeker-groot-muziek",
+   "naam": "Woordzoeker groot: muziek",
+   "uitleg": "Een groot letterrooster met woorden over muziek."
+  },
+  {
+   "id": "woordzoeker-groot-planten",
+   "naam": "Woordzoeker groot: planten",
+   "uitleg": "Een groot letterrooster met woorden over planten."
+  },
+  {
+   "id": "woordzoeker-groot-sport",
+   "naam": "Woordzoeker groot: sport",
+   "uitleg": "Een groot letterrooster met woorden over sport."
+  },
+  {
+   "id": "woordzoeker-groot-vervoer",
+   "naam": "Woordzoeker groot: vervoer",
+   "uitleg": "Een groot letterrooster met woorden over vervoer."
+  },
+  {
+   "id": "woordzoeker-het-lichaam",
+   "naam": "Woordzoeker: het lichaam",
+   "uitleg": "Zoek de woorden uit het thema het lichaam in een letterrooster."
+  },
+  {
+   "id": "woordzoeker-hoofdsteden",
+   "naam": "Woordzoeker: hoofdsteden",
+   "uitleg": "Van Brussel tot Warschau."
+  },
+  {
+   "id": "woordzoeker-kleding",
+   "naam": "Woordzoeker: kleding",
+   "uitleg": "Van sok tot jas."
+  },
+  {
+   "id": "woordzoeker-landen-2",
+   "naam": "Woordzoeker: landen",
+   "uitleg": "Wereldwijd zoeken."
+  },
+  {
+   "id": "woordzoeker-landen",
+   "naam": "Woordzoeker: landen",
+   "uitleg": "Wereldwijd zoeken."
+  },
+  {
+   "id": "woordzoeker-met-diagonalen",
+   "naam": "Woordzoeker met diagonalen",
+   "uitleg": "Alles staat schuin."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-beroepen",
+   "naam": "Woordzoeker met geheimen: beroepen",
+   "uitleg": "Woordzoeker over beroepen waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-dieren",
+   "naam": "Woordzoeker met geheimen: dieren",
+   "uitleg": "Woordzoeker over dieren waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-eten-en-drinken",
+   "naam": "Woordzoeker met geheimen: eten en drinken",
+   "uitleg": "Woordzoeker over eten en drinken waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-het-lichaam",
+   "naam": "Woordzoeker met geheimen: het lichaam",
+   "uitleg": "Woordzoeker over het lichaam waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-landen",
+   "naam": "Woordzoeker met geheimen: landen",
+   "uitleg": "Woordzoeker over landen waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-muziek",
+   "naam": "Woordzoeker met geheimen: muziek",
+   "uitleg": "Woordzoeker over muziek waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-planten",
+   "naam": "Woordzoeker met geheimen: planten",
+   "uitleg": "Woordzoeker over planten waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-sport",
+   "naam": "Woordzoeker met geheimen: sport",
+   "uitleg": "Woordzoeker over sport waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-geheimen-vervoer",
+   "naam": "Woordzoeker met geheimen: vervoer",
+   "uitleg": "Woordzoeker over vervoer waarbij je na elk gevonden woord een letter verdient."
+  },
+  {
+   "id": "woordzoeker-met-kleuren",
+   "naam": "Woordzoeker met kleuren",
+   "uitleg": "Kleuren erbij zoeken."
+  },
+  {
+   "id": "woordzoeker-met-namen",
+   "naam": "Woordzoeker met namen",
+   "uitleg": "Jongens- en meisjesnamen."
+  },
+  {
+   "id": "woordzoeker-met-spreekwoorden",
+   "naam": "Woordzoeker met spreekwoorden",
+   "uitleg": "Losse woorden uit gezegdes."
+  },
+  {
+   "id": "woordzoeker-met-tien-woorden",
+   "naam": "Woordzoeker met tien woorden",
+   "uitleg": "Klein en fijn."
+  },
+  {
+   "id": "woordzoeker-met-twee-thema-s",
+   "naam": "Woordzoeker met twee thema's",
+   "uitleg": "Twee onderwerpen door elkaar."
+  },
+  {
+   "id": "woordzoeker-met-werkwoorden",
+   "naam": "Woordzoeker met werkwoorden",
+   "uitleg": "Allemaal werkwoorden."
+  },
+  {
+   "id": "woordzoeker-molens",
+   "naam": "Woordzoeker: molens",
+   "uitleg": "Alle soorten molens."
+  },
+  {
+   "id": "woordzoeker-muziek-2",
+   "naam": "Woordzoeker: muziek",
+   "uitleg": "Instrumenten en muziekwoorden."
+  },
+  {
+   "id": "woordzoeker-muziek",
+   "naam": "Woordzoeker: muziek",
+   "uitleg": "Instrumenten en muziekwoorden."
+  },
+  {
+   "id": "woordzoeker-planten",
+   "naam": "Woordzoeker: planten",
+   "uitleg": "Zoek de woorden uit het thema planten in een letterrooster."
+  },
+  {
+   "id": "woordzoeker-provincies",
+   "naam": "Woordzoeker: provincies",
+   "uitleg": "Alle twaalf."
+  },
+  {
+   "id": "woordzoeker-sport",
+   "naam": "Woordzoeker: sport",
+   "uitleg": "Alles wat je doet."
+  },
+  {
+   "id": "woordzoeker-tegen-de-klok",
+   "naam": "Woordzoeker tegen de klok",
+   "uitleg": "Alles binnen drie minuten."
+  },
+  {
+   "id": "woordzoeker-vervoer",
+   "naam": "Woordzoeker: vervoer",
+   "uitleg": "Van fiets tot vliegtuig."
+  },
+  {
+   "id": "woordzoeker-vogels",
+   "naam": "Woordzoeker: vogels",
+   "uitleg": "Alles wat vliegt."
+  },
+  {
+   "id": "woordzoeker-waternamen",
+   "naam": "Woordzoeker: waternamen",
+   "uitleg": "Rivieren en meren."
+  },
+  {
+   "id": "woordzoeker",
+   "naam": "Woordzoeker",
+   "uitleg": "De woorden staan horizontaal, verticaal of schuin in het rooster. Klik het eerste en het laatste vakje van een woord."
+  },
+  {
+   "id": "wordle-met-moeilijke-woorden",
+   "naam": "Wordle met moeilijke woorden",
+   "uitleg": "Zeldzame woorden."
+  },
+  {
+   "id": "wordle-met-zes-letters-2",
+   "naam": "Wordle met zes letters",
+   "uitleg": "Langer woord, even wennen."
+  },
+  {
+   "id": "wordle-met-zes-letters",
+   "naam": "Wordle met zes letters",
+   "uitleg": "Langer woord: raad het in zes pogingen."
+  },
+  {
+   "id": "wordle-met-zeven-letters-2",
+   "naam": "Wordle met zeven letters",
+   "uitleg": "Voor de echte liefhebber."
+  },
+  {
+   "id": "wordle-met-zeven-letters",
+   "naam": "Wordle met zeven letters",
+   "uitleg": "Voor de echte liefhebber."
+  },
+  {
+   "id": "wordle-voor-beginners",
+   "naam": "Wordle voor beginners",
+   "uitleg": "Met een letter cadeau."
+  },
+  {
+   "id": "zweedse-puzzel-groot",
+   "naam": "Zweedse puzzel groot",
+   "uitleg": "Kruiswoord met een lange woordenlijst: alle letters haken in elkaar, zonder zwarte vakjes."
+  },
+  {
+   "id": "zweedse-puzzel-met-plaatjes",
+   "naam": "Zweedse puzzel met plaatjes",
+   "uitleg": "Met afbeeldingen als aanwijzing."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-5x5-een-ster",
+  "naam": "Nonogram 5x5: een ster",
+  "soort": "puzzel",
+  "icoon": "🌟",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een ster verschijnen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

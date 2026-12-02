@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-balsporten",
+  "naam": "Woordentrap: balsporten",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit balsporten die steeds een letter langer worden.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

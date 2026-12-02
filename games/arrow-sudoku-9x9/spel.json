@@ -1,0 +1,13 @@
+{
+  "id": "arrow-sudoku-9x9",
+  "naam": "Arrow sudoku 9x9",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de pijlsom wijst naar het vakje met de uitkomst.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

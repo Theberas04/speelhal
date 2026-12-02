@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-geschiedenis",
+  "naam": "Memory groot: geschiedenis",
+  "soort": "denken",
+  "icoon": "📜",
+  "uitleg": "Memory over geschiedenis met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

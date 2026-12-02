@@ -1,0 +1,9 @@
+{
+  "id": "letters-rapen-het-lichaam",
+  "naam": "Letters rapen: het lichaam",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

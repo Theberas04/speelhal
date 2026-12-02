@@ -1,0 +1,11 @@
+{
+  "id": "bingo-vervoer",
+  "naam": "Bingo: vervoer",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema vervoer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

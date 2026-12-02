@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-feest-en-taart",
+  "naam": "Woorden sorteren: feest en taart",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit feest en taart naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

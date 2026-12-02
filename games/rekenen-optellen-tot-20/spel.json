@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-optellen-tot-20",
+  "naam": "Rekenen: optellen tot 20",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met optellen tot 20: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

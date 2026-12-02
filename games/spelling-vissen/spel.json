@@ -1,0 +1,12 @@
+{
+  "id": "spelling-vissen",
+  "naam": "Spelling: vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema vissen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

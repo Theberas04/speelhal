@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-5x5-een-kat",
+  "naam": "Nonogram 5x5: een kat",
+  "soort": "puzzel",
+  "icoon": "🐱",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kat verschijnen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

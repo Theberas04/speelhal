@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-de-boerderij",
+  "naam": "Memory met woorden: de boerderij",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema de boerderij bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

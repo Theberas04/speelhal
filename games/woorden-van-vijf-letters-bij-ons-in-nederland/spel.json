@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-bij-ons-in-nederland",
+  "naam": "Woorden van vijf letters: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🎲",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema bij ons in Nederland.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

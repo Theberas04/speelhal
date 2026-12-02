@@ -1,0 +1,12 @@
+{
+  "id": "dictee-vervoer",
+  "naam": "Dictee: vervoer",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over vervoer goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

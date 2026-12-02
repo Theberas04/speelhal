@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-feestdagen",
+  "naam": "Woorden sorteren: feestdagen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit feestdagen naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

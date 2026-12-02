@@ -1,0 +1,11 @@
+{
+  "id": "quiz-huis-en-tuin",
+  "naam": "Quiz: huis en tuin",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

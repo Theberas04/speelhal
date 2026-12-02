@@ -1,0 +1,11 @@
+{
+  "id": "dictee-boerderijdieren",
+  "naam": "Dictee: boerderijdieren",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over boerderijdieren goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

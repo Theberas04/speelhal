@@ -1,0 +1,11 @@
+{
+  "id": "rummikub",
+  "naam": "Rummikub",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Speel rummikub uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

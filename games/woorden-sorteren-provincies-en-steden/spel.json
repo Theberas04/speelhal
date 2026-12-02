@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-provincies-en-steden",
+  "naam": "Woorden sorteren: provincies en steden",
+  "soort": "woord",
+  "icoon": "📦",
+  "uitleg": "Sleep de woorden uit provincies en steden naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

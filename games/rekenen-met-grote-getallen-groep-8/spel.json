@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-grote-getallen-groep-8",
+  "naam": "Rekenen met grote getallen (groep 8)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen grote getallen op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

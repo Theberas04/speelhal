@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-schoolvakken",
+  "naam": "Wat hoort er niet bij? schoolvakken",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolvakken past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

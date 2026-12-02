@@ -1,0 +1,11 @@
+{
+  "id": "onthoud-de-boodschappenlijst",
+  "naam": "Onthoud de boodschappenlijst",
+  "soort": "denken",
+  "icoon": "🛒",
+  "uitleg": "Onthoud de lijst en tik hem na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

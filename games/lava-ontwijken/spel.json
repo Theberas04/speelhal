@@ -1,0 +1,13 @@
+{
+  "id": "lava-ontwijken",
+  "naam": "Lava ontwijken",
+  "soort": "arcade",
+  "icoon": "🌋",
+  "uitleg": "Blijf van de vloer af.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

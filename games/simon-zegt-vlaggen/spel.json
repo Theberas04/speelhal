@@ -1,0 +1,9 @@
+{
+  "id": "simon-zegt-vlaggen",
+  "naam": "Simon zegt: vlaggen",
+  "soort": "denken",
+  "icoon": "🏳️",
+  "uitleg": "Onthoud de reeks van vlaggen en herhaal hem steeds langer.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

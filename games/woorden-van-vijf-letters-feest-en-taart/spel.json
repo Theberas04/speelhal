@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-feest-en-taart",
+  "naam": "Woorden van vijf letters: feest en taart",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema feest en taart.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

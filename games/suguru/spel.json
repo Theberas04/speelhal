@@ -1,0 +1,11 @@
+{
+  "id": "suguru",
+  "naam": "Suguru",
+  "soort": "puzzel",
+  "icoon": "⬜",
+  "uitleg": "Vul het rooster met buren die verschillen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

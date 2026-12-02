@@ -1,0 +1,11 @@
+{
+  "id": "galgje-film-en-televisie",
+  "naam": "Galgje: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema film en televisie letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

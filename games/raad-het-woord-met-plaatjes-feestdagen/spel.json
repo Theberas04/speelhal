@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-feestdagen",
+  "naam": "Raad het woord met plaatjes: feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit feestdagen aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

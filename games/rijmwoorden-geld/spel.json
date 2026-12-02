@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-geld",
+  "naam": "Rijmwoorden: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema geld die op elkaar rijmen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

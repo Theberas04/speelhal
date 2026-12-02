@@ -1,0 +1,12 @@
+{
+  "id": "bingo-watersport",
+  "naam": "Bingo: watersport",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-12x12-2",
+  "naam": "Sudoku 12x12",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: twaalf vakjes breed met blokken van 3 bij 4.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

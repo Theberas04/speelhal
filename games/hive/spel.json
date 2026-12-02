@@ -3,7 +3,7 @@
   "naam": "Hive",
   "soort": "bord",
   "icoon": "🐝",
-  "uitleg": "Beestjes leggen: omsingel de koningin van de tegenstander.",
+  "uitleg": "Het echte bijenspel: eigen verplaatsregel per stuk, koningin binnen vier zetten, winst door omsingelen.",
   "besturing": [
     "muis"
   ],

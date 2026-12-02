@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-kleding",
+  "naam": "Letters rapen: kleding",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk kledingwoorden met de gegeven letters.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

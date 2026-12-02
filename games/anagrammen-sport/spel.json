@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-sport",
+  "naam": "Anagrammen: sport",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema sport weer goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

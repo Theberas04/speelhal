@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-kleding",
+  "naam": "Woorden aanvullen: kleding",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in een kledingwoord.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

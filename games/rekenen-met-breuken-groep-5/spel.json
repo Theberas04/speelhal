@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-breuken-groep-5",
+  "naam": "Rekenen met breuken (groep 5)",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Oefen breuken op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

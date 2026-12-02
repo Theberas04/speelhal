@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-dieren",
+  "naam": "Rijmwoorden: dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema dieren die op elkaar rijmen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

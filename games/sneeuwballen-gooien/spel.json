@@ -1,0 +1,11 @@
+{
+  "id": "sneeuwballen-gooien",
+  "naam": "Sneeuwballen gooien",
+  "soort": "arcade",
+  "icoon": "⛄",
+  "uitleg": "Raak de tegenstander.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

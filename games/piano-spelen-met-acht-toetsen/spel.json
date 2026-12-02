@@ -1,0 +1,12 @@
+{
+  "id": "piano-spelen-met-acht-toetsen",
+  "naam": "Piano spelen met acht toetsen",
+  "soort": "arcade",
+  "icoon": "🎹",
+  "uitleg": "Volg het liedje dat knippert.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

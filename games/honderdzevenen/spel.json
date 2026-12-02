@@ -3,7 +3,7 @@
   "naam": "Honderdzevenen",
   "soort": "kaart",
   "icoon": "💯",
-  "uitleg": "Tel tot 107.",
+  "uitleg": "Tel de kaartwaarden op naar precies 107 zonder eroverheen te gaan.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,12 @@
+{
+  "id": "astronaut-op-de-maan",
+  "naam": "Astronaut op de maan",
+  "soort": "arcade",
+  "icoon": "👨‍🚀",
+  "uitleg": "Spring over kraters.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

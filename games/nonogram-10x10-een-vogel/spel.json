@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-vogel",
+  "naam": "Nonogram 10x10: een vogel",
+  "soort": "puzzel",
+  "icoon": "🐦",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vogel verschijnen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

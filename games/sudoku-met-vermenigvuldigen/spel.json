@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-vermenigvuldigen",
+  "naam": "Sudoku met vermenigvuldigen",
+  "soort": "puzzel",
+  "icoon": "✖️",
+  "uitleg": "Sudoku-variant: de blokken moeten ook een product kloppen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

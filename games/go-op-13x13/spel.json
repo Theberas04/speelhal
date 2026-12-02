@@ -1,0 +1,11 @@
+{
+  "id": "go-op-13x13",
+  "naam": "Go op 13x13",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "De echte regels: groepen, vrijheden, slaan, de ko-regel, zelfmoordverbod en Chinese gebiedsscore.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

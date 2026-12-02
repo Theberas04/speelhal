@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-plus",
+  "naam": "Sommentoets plus",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Tien sommen over plus -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

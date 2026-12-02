@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-vervoer",
+  "naam": "Woorden sorteren: vervoer",
+  "soort": "woord",
+  "icoon": "🚗",
+  "uitleg": "Sleep de woorden uit vervoer naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

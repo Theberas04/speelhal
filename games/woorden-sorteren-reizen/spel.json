@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-reizen",
+  "naam": "Woorden sorteren: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Sleep de woorden uit reizen naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "boter-kaas-en-eieren-4-op-een-rij",
+  "naam": "Boter-kaas-en-eieren 4 op een rij",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Bordspel: boter-kaas-en-eieren 4 op een rij -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

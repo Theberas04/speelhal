@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-buitenspelen",
+  "naam": "Memory met woorden: buitenspelen",
+  "soort": "denken",
+  "icoon": "🏞️",
+  "uitleg": "Zoek de woorden uit het thema buitenspelen bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

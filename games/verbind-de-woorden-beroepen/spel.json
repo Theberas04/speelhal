@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-beroepen",
+  "naam": "Verbind de woorden: beroepen",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit beroepen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

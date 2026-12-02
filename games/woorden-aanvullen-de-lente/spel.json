@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-de-lente",
+  "naam": "Woorden aanvullen: de lente",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de lente.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

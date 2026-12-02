@@ -1,0 +1,12 @@
+{
+  "id": "asteroiden-ontwijken",
+  "naam": "Asteroiden ontwijken",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Vlieg tussen de rotsen door.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

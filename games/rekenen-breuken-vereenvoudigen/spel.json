@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-breuken-vereenvoudigen",
+  "naam": "Rekenen: breuken vereenvoudigen",
+  "soort": "getal",
+  "icoon": "🍕",
+  "uitleg": "Rekenspel met breuken vereenvoudigen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "woorden-sorteren-het-lichaam",
+  "naam": "Woorden sorteren: het lichaam",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit het lichaam naar de juiste groep.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-kasteel",
+  "naam": "Doolhof met sleutels: kasteel",
+  "soort": "puzzel",
+  "icoon": "🏰",
+  "uitleg": "Een doolhof in het thema kasteel waarin je eerst alle sleutels moet vinden en dan de uitgang.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

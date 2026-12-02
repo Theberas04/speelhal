@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-wilde-dieren",
+  "naam": "Letters rapen: wilde dieren",
+  "soort": "woord",
+  "icoon": "🎣",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit wilde dieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

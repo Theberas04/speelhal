@@ -1,0 +1,13 @@
+{
+  "id": "galgje-met-hints-vervoer",
+  "naam": "Galgje met hints: vervoer",
+  "soort": "woord",
+  "icoon": "😡",
+  "uitleg": "Galgje over vervoer, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-provincies-en-steden",
+  "naam": "Letters rapen: provincies en steden",
+  "soort": "woord",
+  "icoon": "📥",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit provincies en steden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

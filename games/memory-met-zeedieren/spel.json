@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-zeedieren",
+  "naam": "Memory met zeedieren",
+  "soort": "denken",
+  "icoon": "🐡",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over zeedieren (bijvoorbeeld vis-krab-zeester-zeehond).",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

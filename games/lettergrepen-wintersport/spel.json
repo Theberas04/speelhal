@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-wintersport",
+  "naam": "Lettergrepen: wintersport",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Tik woorden uit wintersport in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

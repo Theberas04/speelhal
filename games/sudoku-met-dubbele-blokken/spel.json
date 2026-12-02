@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-dubbele-blokken",
+  "naam": "Sudoku met dubbele blokken",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: blokken van een ongebruikelijke vorm.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

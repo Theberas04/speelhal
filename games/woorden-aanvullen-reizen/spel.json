@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-reizen",
+  "naam": "Woorden aanvullen: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

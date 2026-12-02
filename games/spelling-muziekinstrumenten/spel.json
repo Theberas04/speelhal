@@ -1,0 +1,11 @@
+{
+  "id": "spelling-muziekinstrumenten",
+  "naam": "Spelling: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

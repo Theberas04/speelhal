@@ -3,7 +3,7 @@
   "naam": "Carcassonne met kloosters",
   "soort": "bord",
   "icoon": "🏰",
-  "uitleg": "Tegels leggen en tellen.",
+  "uitleg": "Tegelranden kloppen; steden, wegen en kloosters (9 punten) tellen per afgebouwd gebied.",
   "besturing": [
     "muis"
   ],

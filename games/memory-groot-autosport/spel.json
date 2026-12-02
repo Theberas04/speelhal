@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-autosport",
+  "naam": "Memory groot: autosport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over autosport met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-de-ruimte",
+  "naam": "Doolhof met sleutels: de ruimte",
+  "soort": "puzzel",
+  "icoon": "🚀",
+  "uitleg": "Een doolhof in het thema de ruimte waarin je eerst alle sleutels moet vinden en dan de uitgang.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

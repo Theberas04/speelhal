@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-muren",
+  "naam": "Sudoku met muren",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Sudoku-variant: een muur betekent: geen gelijke cijfers aan weerszijden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

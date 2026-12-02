@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-techniek",
+  "naam": "Woordladder: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit techniek bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

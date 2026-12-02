@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-reptielen",
+  "naam": "Woordentrap: reptielen",
+  "soort": "woord",
+  "icoon": "🪶",
+  "uitleg": "Maak woorden uit reptielen die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

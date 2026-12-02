@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-klok-lezen-halve-uren",
+  "naam": "Rekenen: klok lezen halve uren",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Rekenspel met klok lezen halve uren: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

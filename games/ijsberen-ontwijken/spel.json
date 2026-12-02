@@ -1,0 +1,12 @@
+{
+  "id": "ijsberen-ontwijken",
+  "naam": "IJsberen ontwijken",
+  "soort": "arcade",
+  "icoon": "🐻‍❄️",
+  "uitleg": "Glijd over het ijs.",
+  "besturing": [
+    "vegen",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "verbind-de-woorden-planten",
+  "naam": "Verbind de woorden: planten",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit planten met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

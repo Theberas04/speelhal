@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-balsporten",
+  "naam": "Raad het woord met plaatjes: balsporten",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit balsporten aan de hand van tekeningen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

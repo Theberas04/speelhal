@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-kleding",
+  "naam": "Verbind de woorden: kleding",
+  "soort": "woord",
+  "icoon": "👕",
+  "uitleg": "Verbind elk woord uit kleding met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

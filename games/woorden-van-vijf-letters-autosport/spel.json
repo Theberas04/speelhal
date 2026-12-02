@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-autosport",
+  "naam": "Woorden van vijf letters: autosport",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

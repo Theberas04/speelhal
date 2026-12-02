@@ -1,0 +1,13 @@
+{
+  "id": "galgje-vervoer",
+  "naam": "Galgje: vervoer",
+  "soort": "woord",
+  "icoon": "😡",
+  "uitleg": "Raad het woord uit het thema vervoer letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

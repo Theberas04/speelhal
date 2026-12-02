@@ -1,107 +1,76 @@
-// Zevenen: bouw de kaarten op vanaf de zevens.
+// Zevenen (Fan Tan): bouw vanuit de zevens naar het aas en de heer.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
+  var SUIT = ["\u2665", "\u2666", "\u2663", "\u2660"];
   var KLEUR = ["harten", "ruiten", "klaveren", "schoppen"];
-  var WAARDE = ["", "aas", "2", "3", "4", "5", "6", "7", "8", "9", "10", "boer", "vrouw", "heer"];
-  var hand, AI = 2, aiHanden, stapel, laag, hoog, klaarVlag, begin, gepast;
-  var klad = document.createElement("p"); klad.className = "klad";
-  var bordje = document.createElement("div"); bordje.style.cssText = "display:flex;gap:14px;justify-content:center;flex-wrap:wrap;";
-  var handRij = document.createElement("p"); handRij.style.cssText = "display:flex;gap:6px;justify-content:center;flex-wrap:wrap;";
-  var knoppen = document.createElement("p"); knoppen.style.cssText = "display:flex;gap:8px;justify-content:center;margin:8px 0;";
-  var melding = document.createElement("p"); melding.className = "klad";
-  vlak.appendChild(klad); vlak.appendChild(bordje); vlak.appendChild(handRij); vlak.appendChild(knoppen); vlak.appendChild(melding);
-
-  function rood(c) { return c.k === 0 || c.k === 1; }
-  function naam(c) { return WAARDE[c.w] + " " + KLEUR[c.k].slice(0, 3); }
+  var RNAAM = { 1: "A", 11: "B", 12: "V", 13: "H" };
+  function lab(c) { return (RNAAM[c.r] || String(c.r)) + SUIT[c.s]; }
   function schud(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
+  var hand, aiHanden, laag, hoog, klaar, begin, gepast, beurt, dodeTeller;
+  var bordje = document.createElement("div"); bordje.style.cssText = "display:flex;gap:10px;justify-content:center;flex-wrap:wrap;";
+  var handRij = document.createElement("div"); handRij.style.cssText = "display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px 0;";
+  var knoppen = document.createElement("div"); knoppen.style.cssText = "display:flex;gap:8px;justify-content:center;";
+  var melding = document.createElement("p"); melding.className = "klad";
+  var stand = document.createElement("p"); stand.className = "klad";
+  vlak.appendChild(bordje); vlak.appendChild(handRij); vlak.appendChild(knoppen); vlak.appendChild(melding); vlak.appendChild(stand);
+
   function nieuw() {
-    var dek = [];
-    for (var k = 0; k < 4; k++) for (var w = 1; w <= 13; w++) dek.push({ k: k, w: w });
-    schud(dek);
-    hand = []; aiHanden = [[], []];
-    for (var i = 0; i < 6; i++) { hand.push(dek.pop()); aiHanden[0].push(dek.pop()); aiHanden[1].push(dek.pop()); }
-    stapel = dek;
+    var dek = []; for (var s = 0; s < 4; s++) for (var r = 1; r <= 13; r++) dek.push({ s: s, r: r });
+    dek = schud(dek);
+    hand = dek.splice(0, 13); aiHanden = [dek.splice(0, 13), dek.splice(0, 13), dek.splice(0, 13)];
     laag = [7, 7, 7, 7]; hoog = [7, 7, 7, 7];
-    klaarVlag = false; begin = Date.now(); gepast = "";
+    klaar = false; begin = Date.now(); gepast = ""; beurt = 0; dodeTeller = 0;
     Speelhal.bezig(0);
     teken();
   }
-
-  function mag(c) { return c.w === laag[c.k] - 1 || c.w === hoog[c.k] + 1; }
-
-  function plaats(c) {
-    if (c.w === laag[c.k] - 1) laag[c.k]--;
-    else if (c.w === hoog[c.k] + 1) hoog[c.k]++;
-    else return false;
-    return true;
-  }
-
-  function aiBeurt(wi) {
-    var h = aiHanden[wi], idx = -1;
-    for (var i = 0; i < h.length; i++) if (mag(h[i])) { idx = i; break; }
-    if (idx >= 0) { plaats(h.splice(idx, 1)[0]); gepast = "Tegenstander " + (wi + 1) + " speelde een kaart."; }
-    else if (stapel.length) { h.push(stapel.pop()); gepast = "Tegenstander " + (wi + 1) + " pakt een kaart."; }
-    else gepast = "Tegenstander " + (wi + 1) + " past.";
-    if (!h.length) { klaarVlag = true; Speelhal.klaar({ score: 0, tijdMs: Date.now() - begin, gewonnen: false, detail: "tegenstander was eerder leeg" }); }
-  }
+  function mag(c) { return c.r === laag[c.s] - 1 || c.r === hoog[c.s] + 1; }
+  function plaats(c) { if (c.r === laag[c.s] - 1) laag[c.s]--; else if (c.r === hoog[c.s] + 1) hoog[c.s]++; else return false; return true; }
+  function stilstaand() { dodeTeller++; if (dodeTeller >= 4 && !klaar) { klaar = true; var min = Math.min(hand.length, aiHanden[0].length, aiHanden[1].length, aiHanden[2].length); Speelhal.klaar({ score: hand.length, tijdMs: Date.now() - begin, gewonnen: hand.length === min, detail: "vastgelopen; kaarten over: " + hand.length }); return true; } return false; }
 
   function klik(i) {
-    if (klaarVlag) return;
+    if (klaar) return;
     var c = hand[i];
     if (!mag(c)) { melding.textContent = "Die kaart sluit niet aan; speel een 7 of een kaart naast de rij."; return; }
-    hand.splice(i, 1); plaats(c);
-    Speelhal.bezig(6 - hand.length);
-    if (!hand.length) { klaarVlag = true; teken(); Speelhal.klaar({ score: 6, tijdMs: Date.now() - begin, gewonnen: true, detail: "jij was eerder leeg" }); return; }
-    aiBeurt(0); if (!klaarVlag) aiBeurt(1);
+    hand.splice(i, 1); plaats(c); dodeTeller = 0;
+    Speelhal.bezig(13 - hand.length);
+    if (!hand.length) { klaar = true; teken(); return Speelhal.klaar({ score: 13, tijdMs: Date.now() - begin, zetten: 13, gewonnen: true, detail: "jij was als eerste leeg" }); }
+    for (var a = 0; a < 3 && !klaar; a++) aiZet(a);
     teken();
   }
-
-  function pas() {
-    if (klaarVlag) return;
-    if (stapel.length) hand.push(stapel.pop());
-    aiBeurt(0); if (!klaarVlag) aiBeurt(1);
-    teken();
+  function pas() { if (klaar) return; if (stilstaand()) { teken(); return; } for (var a = 0; a < 3 && !klaar; a++) aiZet(a); teken(); }
+  function aiZet(wi) {
+    var h = aiHanden[wi];
+    for (var i = 0; i < h.length; i++) if (mag(h[i])) { plaats(h.splice(i, 1)[0]); gepast = "tegenstander " + (wi + 1) + " speelde."; dodeTeller = 0; if (!h.length) { klaar = true; Speelhal.klaar({ score: 0, tijdMs: Date.now() - begin, gewonnen: false, detail: "tegenstander was eerder leeg" }); } return; }
+    gepast = "tegenstander " + (wi + 1) + " past.";
+    stilstaand();
   }
 
   function teken() {
     bordje.innerHTML = "";
-    for (var k = 0; k < 4; k++) {
-      var kol = document.createElement("div");
-      kol.style.cssText = "display:flex;flex-direction:column;gap:3px;align-items:center;min-width:70px;";
-      var titel = document.createElement("b"); titel.textContent = KLEUR[k]; titel.style.fontSize = ".8rem";
-      kol.appendChild(titel);
-      for (var w = 13; w >= 1; w--) {
-        var d = document.createElement("div");
-        var inRij = w >= laag[k] && w <= hoog[k];
-        d.style.cssText = "width:54px;height:22px;border-radius:5px;font-size:.68rem;display:flex;align-items:center;" +
-          "justify-content:center;border:1px solid #e6e8f0;background:" + (inRij ? "#dbe6ff" : "#fff") + ";color:" +
-          (inRij ? "#1b1f2a" : "#c4cde0") + ";";
-        d.textContent = inRij ? WAARDE[w] : WAARDE[w];
-        kol.appendChild(d);
-      }
+    for (var s = 0; s < 4; s++) {
+      var kol = document.createElement("div"); kol.style.cssText = "min-width:150px;text-align:center;";
+      var tit = document.createElement("b"); tit.textContent = KLEUR[s]; kol.appendChild(tit);
+      var rij = document.createElement("div"); rij.style.cssText = "font-size:.8rem;margin-top:4px;";
+      rij.textContent = laag[s] + " t/m " + hoog[s] + " (open)";
+      kol.appendChild(rij);
       bordje.appendChild(kol);
     }
     handRij.innerHTML = "";
-    for (var i = 0; i < hand.length; i++) {
-      var c = hand[i];
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "knopje klein";
-      b.style.cssText = "min-width:66px;font-size:.78rem;padding:.35rem;background:#fff;color:" + (rood(c) ? "#c0272d" : "#1b1f2a") + ";" + (mag(c) ? "" : "opacity:.55;");
-      b.textContent = naam(c);
-      (function (ii) { b.addEventListener("click", function () { klik(ii); }); })(i);
+    hand.slice().sort(function (a, b) { return a.s === b.s ? a.r - b.r : a.s - b.s; }).forEach(function (c) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "knopje klein"; b.style.cssText = "min-width:46px;font-weight:700;background:#fff;color:" + ((c.s === 0 || c.s === 1) ? "#c0272d" : "#1b1f2a") + ";" + (mag(c) ? "" : "opacity:.5;"); b.textContent = lab(c);
+      (function (cc) { b.addEventListener("click", function () { klik(hand.indexOf(cc)); }); })(c);
       handRij.appendChild(b);
-    }
+    });
     knoppen.innerHTML = "";
-    var p = document.createElement("button");
-    p.type = "button"; p.className = "knopje klein"; p.textContent = "Pak een kaart";
-    p.addEventListener("click", pas);
-    knoppen.appendChild(p);
-    klad.textContent = "Begin met de zevens en bouw per kleur naar het aas en de heer. Wie het eerst leeg is, wint.";
-    melding.textContent = gepast + " Jij: " + hand.length + " kaarten.";
+    var p = document.createElement("button"); p.type = "button"; p.className = "knopje klein"; p.textContent = "Geen zet: passen"; p.addEventListener("click", pas); knoppen.appendChild(p);
+    melding.textContent = "Begin bij de zevens en bouw per kleur naar het aas en de heer. Wie het eerst leeg is, wint.";
+    stand.textContent = gepast + " Jij: " + hand.length + " kaarten.";
   }
 
   window.spelOpnieuw = nieuw;
+  window.spelTest = { mag: mag, plaats: plaats,
+    doorspeel: function () { nieuw(); var s = 0; while (!klaar && s++ < 4000) { var k = hand.filter(mag); if (k.length) klik(hand.indexOf(k[0])); else pas(); } return { klaar: klaar, hand: hand.length }; } };
   nieuw();
 })();

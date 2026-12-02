@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-schatten",
+  "naam": "Sommenrace met schatten",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over schatten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

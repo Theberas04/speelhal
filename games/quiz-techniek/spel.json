@@ -1,0 +1,12 @@
+{
+  "id": "quiz-techniek",
+  "naam": "Quiz: techniek",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over techniek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

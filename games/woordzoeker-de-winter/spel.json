@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-de-winter",
+  "naam": "Woordzoeker: de winter",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema de winter in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

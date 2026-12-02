@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-kasteel",
+  "naam": "Doolhof: kasteel",
+  "soort": "puzzel",
+  "icoon": "🏰",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema kasteel.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

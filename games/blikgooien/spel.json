@@ -1,0 +1,11 @@
+{
+  "id": "blikgooien",
+  "naam": "Blikgooien",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Gooi de blikjes om.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

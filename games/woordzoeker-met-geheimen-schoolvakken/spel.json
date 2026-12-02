@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-schoolvakken",
+  "naam": "Woordzoeker met geheimen: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over schoolvakken waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

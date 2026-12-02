@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-de-lente",
+  "naam": "Lettergrepen: de lente",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit de lente in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

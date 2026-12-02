@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-vissen",
+  "naam": "Verbind de woorden: vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Verbind elk woord uit vissen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

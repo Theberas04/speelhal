@@ -3,7 +3,7 @@
   "naam": "Canasta-lite",
   "soort": "kaart",
   "icoon": "🃂",
-  "uitleg": "Zeven kaarten op een rij.",
+  "uitleg": "Sets van gelijke waarde met wilde jokers; leg aan en ga uit.",
   "besturing": [
     "muis"
   ],

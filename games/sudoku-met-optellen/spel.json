@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-optellen",
+  "naam": "Sudoku met optellen",
+  "soort": "puzzel",
+  "icoon": "➕",
+  "uitleg": "Sudoku-variant: de blokken moeten ook een som kloppen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-wilde-dieren",
+  "naam": "Woorden van vijf letters: wilde dieren",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema wilde dieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

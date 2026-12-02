@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-procenten",
+  "naam": "Sommenrace met procenten",
+  "soort": "getal",
+  "icoon": "％",
+  "uitleg": "Race tegen de klok met sommen over procenten.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

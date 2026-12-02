@@ -1,0 +1,11 @@
+{
+  "id": "ganzenbord",
+  "naam": "Ganzenbord",
+  "soort": "bord",
+  "icoon": "🪿",
+  "uitleg": "Het echte bord met 63 vakken: ganzen, brug, put, doolhof en dood.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

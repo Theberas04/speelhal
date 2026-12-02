@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-feest-en-taart",
+  "naam": "Galgje met hints: feest en taart",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Galgje over feest en taart, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

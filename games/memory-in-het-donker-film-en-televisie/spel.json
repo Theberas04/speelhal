@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-film-en-televisie",
+  "naam": "Memory in het donker: film en televisie",
+  "soort": "denken",
+  "icoon": "📽️",
+  "uitleg": "Memory over film en televisie waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

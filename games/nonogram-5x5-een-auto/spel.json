@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-auto",
+  "naam": "Nonogram 5x5: een auto",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een auto verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

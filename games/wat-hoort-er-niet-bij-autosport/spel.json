@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-autosport",
+  "naam": "Wat hoort er niet bij? autosport",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van autosport past.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

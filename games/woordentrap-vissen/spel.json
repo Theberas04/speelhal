@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-vissen",
+  "naam": "Woordentrap: vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Maak woorden uit vissen die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

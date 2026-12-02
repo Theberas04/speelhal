@@ -1,0 +1,11 @@
+{
+  "id": "zoek-de-tweeling",
+  "naam": "Zoek de tweeling",
+  "soort": "denken",
+  "icoon": "👁",
+  "uitleg": "Vind de twee precies gelijke plaatjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

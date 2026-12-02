@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzels",
+  "naam": "Schaakpuzzels",
+  "soort": "bord",
+  "icoon": "🧩",
+  "uitleg": "Bordspel: schaakpuzzels -- speel het uit tegen de computer.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

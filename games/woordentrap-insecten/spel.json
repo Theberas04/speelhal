@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-insecten",
+  "naam": "Woordentrap: insecten",
+  "soort": "woord",
+  "icoon": "🪶",
+  "uitleg": "Maak woorden uit insecten die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

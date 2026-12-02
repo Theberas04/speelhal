@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-de-boerderij",
+  "naam": "Woorden van vijf letters: de boerderij",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de boerderij.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-autosport",
+  "naam": "Kruiswoordpuzzel: autosport",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Vul de woorden uit het thema autosport in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

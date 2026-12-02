@@ -1,0 +1,13 @@
+{
+  "id": "karaoke-met-timing",
+  "naam": "Karaoke met timing",
+  "soort": "arcade",
+  "icoon": "🎤",
+  "uitleg": "Tik op de maat van het liedje.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

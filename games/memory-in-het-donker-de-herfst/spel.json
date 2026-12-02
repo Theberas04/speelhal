@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-de-herfst",
+  "naam": "Memory in het donker: de herfst",
+  "soort": "denken",
+  "icoon": "🌙",
+  "uitleg": "Memory over de herfst waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

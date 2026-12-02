@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-kleding",
+  "naam": "Kwartet: kleding",
+  "soort": "kaart",
+  "icoon": "👕",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit kleding.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-vissen",
+  "naam": "Galgje met hints: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over vissen, met een hint bij elke fout.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

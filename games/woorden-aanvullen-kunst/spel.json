@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-kunst",
+  "naam": "Woorden aanvullen: kunst",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit kunst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

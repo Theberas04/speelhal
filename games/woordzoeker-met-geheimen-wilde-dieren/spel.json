@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-wilde-dieren",
+  "naam": "Woordzoeker met geheimen: wilde dieren",
+  "soort": "woord",
+  "icoon": "🕵",
+  "uitleg": "Woordzoeker over wilde dieren waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-feest-en-taart",
+  "naam": "Woordzoeker groot: feest en taart",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over feest en taart.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bijtjes-naar-de-korf",
+  "naam": "Bijtjes naar de korf",
+  "soort": "arcade",
+  "icoon": "🐝",
+  "uitleg": "Breng de bijtjes thuis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

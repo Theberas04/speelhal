@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-reptielen",
+  "naam": "Kwartet: reptielen",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

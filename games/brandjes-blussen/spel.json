@@ -1,0 +1,12 @@
+{
+  "id": "brandjes-blussen",
+  "naam": "Brandjes blussen",
+  "soort": "arcade",
+  "icoon": "🚒",
+  "uitleg": "Stuur de brandweerauto en blus alles.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

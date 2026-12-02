@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-watersport",
+  "naam": "Rijmwoorden: watersport",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema watersport die op elkaar rijmen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

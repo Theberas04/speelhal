@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-even-vakjes",
+  "naam": "Sudoku met even vakjes",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een even cijfer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

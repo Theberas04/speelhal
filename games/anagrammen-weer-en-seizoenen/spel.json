@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-weer-en-seizoenen",
+  "naam": "Anagrammen: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema weer en seizoenen weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

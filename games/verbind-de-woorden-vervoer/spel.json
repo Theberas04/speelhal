@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-vervoer",
+  "naam": "Verbind de woorden: vervoer",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit vervoer met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-plus-en-min-groep-5",
+  "naam": "Rekenen met plus en min (groep 5)",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Oefen plus en min op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

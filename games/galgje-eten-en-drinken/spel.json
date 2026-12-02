@@ -1,0 +1,12 @@
+{
+  "id": "galgje-eten-en-drinken",
+  "naam": "Galgje: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍽️",
+  "uitleg": "Raad het woord uit het thema eten en drinken letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

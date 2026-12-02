@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-gevoelens",
+  "naam": "Woordzoeker groot: gevoelens",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over gevoelens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

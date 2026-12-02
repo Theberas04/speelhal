@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-in-kleur-een-letter",
+  "naam": "Nonogram in kleur: een letter",
+  "soort": "puzzel",
+  "icoon": "🟥",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een letter verschijnt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

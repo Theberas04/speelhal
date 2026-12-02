@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-eten-en-drinken",
+  "naam": "Lettergrepen: eten en drinken",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit eten en drinken in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

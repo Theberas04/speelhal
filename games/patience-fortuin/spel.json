@@ -1,11 +1,11 @@
 {
-  "id": "patience-fortuin",
-  "naam": "Patience: Fortuin",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Geluk en geduld.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-fortuin",
+ "naam": "Fortuin",
+ "soort": "kaart",
+ "icoon": "🍀",
+ "uitleg": "De vier azen liggen klaar; twaalf kolommen bouwen op in dezelfde soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

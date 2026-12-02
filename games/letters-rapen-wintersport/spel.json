@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-wintersport",
+  "naam": "Letters rapen: wintersport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit wintersport.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

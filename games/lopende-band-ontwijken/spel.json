@@ -1,0 +1,12 @@
+{
+  "id": "lopende-band-ontwijken",
+  "naam": "Lopende band ontwijken",
+  "soort": "arcade",
+  "icoon": "📦",
+  "uitleg": "Ontwijk de dozen op de lopende band.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

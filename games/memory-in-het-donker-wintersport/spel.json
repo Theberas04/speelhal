@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-wintersport",
+  "naam": "Memory in het donker: wintersport",
+  "soort": "denken",
+  "icoon": "🌙",
+  "uitleg": "Memory over wintersport waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

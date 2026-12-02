@@ -1,0 +1,11 @@
+{
+  "id": "klokkijken-met-wijzers",
+  "naam": "Klokkijken met wijzers",
+  "soort": "getal",
+  "icoon": "🕐",
+  "uitleg": "Zet de wijzers op de juiste tijd.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

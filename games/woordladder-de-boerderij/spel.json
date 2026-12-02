@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-de-boerderij",
+  "naam": "Woordladder: de boerderij",
+  "soort": "woord",
+  "icoon": "📶",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de boerderij bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

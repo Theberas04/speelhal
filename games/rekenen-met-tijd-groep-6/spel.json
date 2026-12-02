@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-tijd-groep-6",
+  "naam": "Rekenen met tijd (groep 6)",
+  "soort": "getal",
+  "icoon": "🕐",
+  "uitleg": "Oefen tijd op het niveau van groep 6: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

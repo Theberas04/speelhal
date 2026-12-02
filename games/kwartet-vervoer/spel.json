@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-vervoer",
+  "naam": "Kwartet: vervoer",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vervoer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

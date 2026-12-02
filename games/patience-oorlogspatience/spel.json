@@ -1,11 +1,11 @@
 {
-  "id": "patience-oorlogspatience",
-  "naam": "Patience: Oorlogspatience",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Twee dekken, veel stapels.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-oorlogspatience",
+ "naam": "Veertig rovers",
+ "soort": "kaart",
+ "icoon": "🏴",
+ "uitleg": "Twee dekken, tien kolommen van vier en acht fundamenten; bouw op in dezelfde soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

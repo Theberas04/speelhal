@@ -2,10 +2,10 @@
   "id": "blackjack-met-verdubbelen",
   "naam": "Blackjack met verdubbelen",
   "soort": "kaart",
-  "icoon": "🂵",
-  "uitleg": "Verdubbel je inzet.",
+  "icoon": "🃏",
+  "uitleg": "verdubbel je inzet voor precies één extra kaart.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

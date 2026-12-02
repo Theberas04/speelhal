@@ -1,0 +1,11 @@
+{
+  "id": "cijferreeksen-afmaken",
+  "naam": "Cijferreeksen afmaken",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Zet de reeks logisch voort.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

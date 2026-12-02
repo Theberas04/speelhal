@@ -1,0 +1,11 @@
+{
+  "id": "woordgeheugen-dieren",
+  "naam": "Woordgeheugen: dieren",
+  "soort": "denken",
+  "icoon": "🐾",
+  "uitleg": "Onthoud de dieren uit een rij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

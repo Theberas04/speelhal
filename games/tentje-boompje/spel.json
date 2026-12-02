@@ -1,0 +1,11 @@
+{
+  "id": "tentje-boompje",
+  "naam": "Tentje-boompje",
+  "soort": "puzzel",
+  "icoon": "🏕️",
+  "uitleg": "Zet tentjes naast de bomen, zonder dat ze elkaar raken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

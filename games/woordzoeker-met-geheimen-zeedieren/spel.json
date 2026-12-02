@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-zeedieren",
+  "naam": "Woordzoeker met geheimen: zeedieren",
+  "soort": "woord",
+  "icoon": "🕵️",
+  "uitleg": "Woordzoeker over zeedieren waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

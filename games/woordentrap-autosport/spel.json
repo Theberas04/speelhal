@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-autosport",
+  "naam": "Woordentrap: autosport",
+  "soort": "woord",
+  "icoon": "🧜",
+  "uitleg": "Maak woorden uit autosport die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

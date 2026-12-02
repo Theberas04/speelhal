@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-de-lente",
+  "naam": "Raad het woord met plaatjes: de lente",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit de lente aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

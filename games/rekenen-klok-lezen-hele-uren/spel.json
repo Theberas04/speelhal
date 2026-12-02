@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-klok-lezen-hele-uren",
+  "naam": "Rekenen: klok lezen hele uren",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Rekenspel met klok lezen hele uren: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

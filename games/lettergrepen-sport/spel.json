@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-sport",
+  "naam": "Lettergrepen: sport",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Tik woorden uit sport in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-de-boerderij",
+  "naam": "Rijmwoorden: de boerderij",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema de boerderij die op elkaar rijmen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

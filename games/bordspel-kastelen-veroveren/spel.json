@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-kastelen-veroveren",
+  "naam": "Bordspel: kastelen veroveren",
+  "soort": "bord",
+  "icoon": "🏰",
+  "uitleg": "Speel bordspel: kastelen veroveren uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

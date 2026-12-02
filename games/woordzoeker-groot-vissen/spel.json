@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-vissen",
+  "naam": "Woordzoeker groot: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over vissen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

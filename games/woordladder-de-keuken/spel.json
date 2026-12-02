@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-de-keuken",
+  "naam": "Woordladder: de keuken",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de keuken bij het andere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

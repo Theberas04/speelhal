@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-vruchten-van-de-zomer",
+  "naam": "Memory met vruchten van de zomer",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over vruchten van de zomer (bijvoorbeeld kers-aardbei-framboos-braam).",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

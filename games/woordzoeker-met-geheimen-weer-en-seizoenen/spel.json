@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-weer-en-seizoenen",
+  "naam": "Woordzoeker met geheimen: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔐",
+  "uitleg": "Woordzoeker over weer en seizoenen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

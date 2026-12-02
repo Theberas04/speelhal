@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-min",
+  "naam": "Sommenrace met min",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Race tegen de klok met sommen over min.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

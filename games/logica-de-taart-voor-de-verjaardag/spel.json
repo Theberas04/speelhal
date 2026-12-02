@@ -1,0 +1,11 @@
+{
+  "id": "logica-de-taart-voor-de-verjaardag",
+  "naam": "Logica: de taart voor de verjaardag",
+  "soort": "denken",
+  "icoon": "🎂",
+  "uitleg": "Wie heeft de taart gemaakt?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

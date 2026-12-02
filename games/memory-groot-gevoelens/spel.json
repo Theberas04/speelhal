@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-gevoelens",
+  "naam": "Memory groot: gevoelens",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over gevoelens met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-geschiedenis",
+  "naam": "Kwartet: geschiedenis",
+  "soort": "kaart",
+  "icoon": "📜",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit geschiedenis.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

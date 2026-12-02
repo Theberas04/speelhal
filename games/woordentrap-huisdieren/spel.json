@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-huisdieren",
+  "naam": "Woordentrap: huisdieren",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit huisdieren die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

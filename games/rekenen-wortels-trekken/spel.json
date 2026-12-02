@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-wortels-trekken",
+  "naam": "Rekenen: wortels trekken",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met wortels trekken: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

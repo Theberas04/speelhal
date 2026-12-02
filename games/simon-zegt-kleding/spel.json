@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-kleding",
+  "naam": "Simon zegt: kleding",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de reeks van kleding en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

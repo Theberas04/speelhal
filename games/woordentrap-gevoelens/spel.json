@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-gevoelens",
+  "naam": "Woordentrap: gevoelens",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit gevoelens die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

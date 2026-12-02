@@ -1,0 +1,11 @@
+{
+  "id": "volgorde-van-gebeurtenissen",
+  "naam": "Volgorde van gebeurtenissen",
+  "soort": "denken",
+  "icoon": "📆",
+  "uitleg": "Wat gebeurde er eerst?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

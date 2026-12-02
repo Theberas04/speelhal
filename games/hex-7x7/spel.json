@@ -1,0 +1,12 @@
+{
+  "id": "hex-7x7",
+  "naam": "Hex 7x7",
+  "soort": "bord",
+  "icoon": "⬡",
+  "uitleg": "Verbind jouw twee zijden op een klein bord van 7 bij 7.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

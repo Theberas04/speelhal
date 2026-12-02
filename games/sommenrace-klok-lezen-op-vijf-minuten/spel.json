@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-klok-lezen-op-vijf-minuten",
+  "naam": "Sommenrace: klok lezen op vijf minuten",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over klok lezen op vijf minuten.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

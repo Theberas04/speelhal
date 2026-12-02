@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-vissen",
+  "naam": "Woordladder: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vissen bij het andere.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

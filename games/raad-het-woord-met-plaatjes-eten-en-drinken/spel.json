@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-eten-en-drinken",
+  "naam": "Raad het woord met plaatjes: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍴",
+  "uitleg": "Raad het woord uit eten en drinken aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bingo-vogels",
+  "naam": "Bingo: vogels",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema vogels.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

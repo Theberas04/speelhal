@@ -1,0 +1,12 @@
+{
+  "id": "dictee-muziekinstrumenten",
+  "naam": "Dictee: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over muziekinstrumenten goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

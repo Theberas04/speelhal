@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-gewicht",
+  "naam": "Sommenrace met gewicht",
+  "soort": "getal",
+  "icoon": "⏱",
+  "uitleg": "Race tegen de klok met sommen over gewicht.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

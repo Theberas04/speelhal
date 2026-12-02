@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-gereedschap",
+  "naam": "Memory in het donker: gereedschap",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over gereedschap waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

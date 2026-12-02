@@ -3,7 +3,7 @@
   "naam": "Oorlog",
   "soort": "kaart",
   "icoon": "🎲",
-  "uitleg": "Snel kaartspel dat iedereen kent.",
+  "uitleg": "Draai de hoogste kaart en verover de stapel; bij gelijk volgt een oorlog.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-wilde-dieren",
+  "naam": "Spelling: wilde dieren",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema wilde dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

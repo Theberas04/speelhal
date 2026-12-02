@@ -1,0 +1,12 @@
+{
+  "id": "temperatuur-rekenen",
+  "naam": "Temperatuur rekenen",
+  "soort": "getal",
+  "icoon": "🌡️",
+  "uitleg": "Verschillen tussen temperaturen uitrekenen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

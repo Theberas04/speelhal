@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-schoolspullen",
+  "naam": "Wat hoort er niet bij? schoolspullen",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolspullen past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

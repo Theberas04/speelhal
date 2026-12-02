@@ -1,0 +1,13 @@
+{
+  "id": "woordentrap-planten",
+  "naam": "Woordentrap: planten",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit planten die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

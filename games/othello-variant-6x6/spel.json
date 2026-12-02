@@ -1,0 +1,12 @@
+{
+  "id": "othello-variant-6x6",
+  "naam": "Othello-variant 6x6",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Bordspel: othello-variant 6x6 -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

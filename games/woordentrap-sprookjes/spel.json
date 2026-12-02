@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-sprookjes",
+  "naam": "Woordentrap: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak woorden uit sprookjes die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

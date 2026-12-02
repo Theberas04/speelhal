@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-grot",
+  "naam": "Doolhof: grot",
+  "soort": "puzzel",
+  "icoon": "🕳️",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema grot.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

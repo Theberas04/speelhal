@@ -1,0 +1,11 @@
+{
+  "id": "luchtballonnen-prikken",
+  "naam": "Luchtballonnen prikken",
+  "soort": "arcade",
+  "icoon": "🎈",
+  "uitleg": "Knal de ballonnen met pijltjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

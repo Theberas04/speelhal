@@ -1,0 +1,12 @@
+{
+  "id": "dictee-insecten",
+  "naam": "Dictee: insecten",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over insecten goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kaartenhuis",
+  "naam": "Kaartenhuis",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Kaartspel: kaartenhuis -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

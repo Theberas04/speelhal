@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-de-zomer",
+  "naam": "Woorden sorteren: de zomer",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit de zomer naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

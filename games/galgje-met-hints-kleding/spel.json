@@ -1,0 +1,9 @@
+{
+  "id": "galgje-met-hints-kleding",
+  "naam": "Galgje met hints: kleding",
+  "soort": "woord",
+  "icoon": "👕",
+  "uitleg": "Galgje over kleding, met een hint bij elke fout.",
+  "besturing": ["muis", "toetsenbord"],
+  "scoreSoort": "gewonnen"
+}

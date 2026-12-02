@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-verhoudingen",
+  "naam": "Sommenrace: verhoudingen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over verhoudingen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-woestijn",
+  "naam": "Doolhof met sleutels: woestijn",
+  "soort": "puzzel",
+  "icoon": "🏜️",
+  "uitleg": "Een doolhof in het thema woestijn waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

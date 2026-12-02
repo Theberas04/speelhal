@@ -1,0 +1,11 @@
+{
+  "id": "quiz-beroepen",
+  "naam": "Quiz: beroepen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over beroepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

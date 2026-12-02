@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-eten-en-drinken",
+  "naam": "Anagrammen: eten en drinken",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema eten en drinken weer goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

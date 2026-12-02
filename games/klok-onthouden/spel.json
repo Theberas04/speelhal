@@ -1,0 +1,11 @@
+{
+  "id": "klok-onthouden",
+  "naam": "Klok onthouden",
+  "soort": "denken",
+  "icoon": "🕐",
+  "uitleg": "Onthoud hoe laat de klok stond.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

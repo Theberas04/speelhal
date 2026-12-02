@@ -1,0 +1,11 @@
+{
+  "id": "reactiesnelheid-testen",
+  "naam": "Reactiesnelheid testen",
+  "soort": "denken",
+  "icoon": "⚡",
+  "uitleg": "Hoe snel ben jij op de knop als het scherm groen wordt?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

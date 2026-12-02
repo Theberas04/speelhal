@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-snoep",
+  "naam": "Simon zegt: snoep",
+  "soort": "denken",
+  "icoon": "🍬",
+  "uitleg": "Onthoud de reeks van snoep en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

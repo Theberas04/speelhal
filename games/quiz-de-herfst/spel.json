@@ -1,0 +1,11 @@
+{
+  "id": "quiz-de-herfst",
+  "naam": "Quiz: de herfst",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over de herfst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

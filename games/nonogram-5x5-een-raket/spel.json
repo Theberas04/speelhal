@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-raket",
+  "naam": "Nonogram 5x5: een raket",
+  "soort": "puzzel",
+  "icoon": "🚀",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een raket verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

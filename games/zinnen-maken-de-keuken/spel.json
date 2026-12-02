@@ -1,0 +1,11 @@
+{
+ "id": "zinnen-maken-de-keuken",
+ "naam": "Zinnen maken: de keuken",
+ "soort": "woord",
+ "icoon": "💬",
+ "uitleg": "Zet de woorden in de goede volgorde en maak de zin.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

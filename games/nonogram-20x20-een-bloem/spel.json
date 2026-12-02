@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-20x20-een-bloem",
+  "naam": "Nonogram 20x20: een bloem",
+  "soort": "puzzel",
+  "icoon": "🌸",
+  "uitleg": "Een groot nonogram waarin een bloem tevoorschijn komt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

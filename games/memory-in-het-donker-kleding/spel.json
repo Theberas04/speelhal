@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-kleding",
+  "naam": "Memory in het donker: kleding",
+  "soort": "denken",
+  "icoon": "👕",
+  "uitleg": "Memory over kleding waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

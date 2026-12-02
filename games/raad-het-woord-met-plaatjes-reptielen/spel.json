@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-reptielen",
+  "naam": "Raad het woord met plaatjes: reptielen",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit reptielen aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

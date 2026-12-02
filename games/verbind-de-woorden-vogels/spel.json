@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-vogels",
+  "naam": "Verbind de woorden: vogels",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Verbind elk woord uit vogels met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

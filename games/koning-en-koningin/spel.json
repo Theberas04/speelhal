@@ -1,0 +1,12 @@
+{
+  "id": "koning-en-koningin",
+  "naam": "Koning en koningin",
+  "soort": "bord",
+  "icoon": "♛",
+  "uitleg": "Bordspel: koning en koningin -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

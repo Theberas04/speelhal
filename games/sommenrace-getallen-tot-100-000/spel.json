@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-getallen-tot-100-000",
+  "naam": "Sommenrace: getallen tot 100.000",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over getallen tot 100.000.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

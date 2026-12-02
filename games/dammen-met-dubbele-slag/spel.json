@@ -1,0 +1,11 @@
+{
+  "id": "dammen-met-dubbele-slag",
+  "naam": "Dammen met dubbele slag",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Speel dammen met dubbele slag uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

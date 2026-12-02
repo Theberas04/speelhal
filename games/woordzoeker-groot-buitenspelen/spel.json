@@ -1,0 +1,11 @@
+{
+ "id": "woordzoeker-groot-buitenspelen",
+ "naam": "Woordzoeker groot: buitenspelen",
+ "soort": "woord",
+ "icoon": "🔎",
+ "uitleg": "Een groot letterrooster met woorden over buitenspelen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

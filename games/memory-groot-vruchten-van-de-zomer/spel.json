@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-vruchten-van-de-zomer",
+  "naam": "Memory groot: vruchten van de zomer",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over vruchten van de zomer met meer kaartjes en een klok.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

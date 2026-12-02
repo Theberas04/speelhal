@@ -1,0 +1,11 @@
+{
+  "id": "snooker",
+  "naam": "Snooker",
+  "soort": "kaart",
+  "icoon": "🎱",
+  "uitleg": "Speel snooker uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

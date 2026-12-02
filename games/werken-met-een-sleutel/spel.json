@@ -1,0 +1,11 @@
+{
+  "id": "werken-met-een-sleutel",
+  "naam": "Werken met een sleutel",
+  "soort": "denken",
+  "icoon": "🔓",
+  "uitleg": "Lees de boodschap met het juiste alfabet.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

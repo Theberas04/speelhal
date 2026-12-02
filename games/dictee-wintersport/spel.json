@@ -1,0 +1,12 @@
+{
+  "id": "dictee-wintersport",
+  "naam": "Dictee: wintersport",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over wintersport goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

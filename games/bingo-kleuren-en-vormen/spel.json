@@ -1,0 +1,12 @@
+{
+  "id": "bingo-kleuren-en-vormen",
+  "naam": "Bingo: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema kleuren en vormen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

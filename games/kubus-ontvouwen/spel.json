@@ -1,0 +1,11 @@
+{
+  "id": "kubus-ontvouwen",
+  "naam": "Kubus ontvouwen",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Welke bouwplaat hoort bij de kubus?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

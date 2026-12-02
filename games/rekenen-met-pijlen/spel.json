@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-pijlen",
+  "naam": "Rekenen met pijlen",
+  "soort": "denken",
+  "icoon": "🧭",
+  "uitleg": "Volg de pijlen en kom bij het goede getal.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

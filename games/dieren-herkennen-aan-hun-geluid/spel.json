@@ -1,0 +1,11 @@
+{
+  "id": "dieren-herkennen-aan-hun-geluid",
+  "naam": "Toonhoogtes herkennen",
+  "soort": "denken",
+  "icoon": "🎶",
+  "uitleg": "Hoor je de toontjes stijgen of dalen? Kies het juiste patroon.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

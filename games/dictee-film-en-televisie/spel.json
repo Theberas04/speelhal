@@ -1,0 +1,11 @@
+{
+  "id": "dictee-film-en-televisie",
+  "naam": "Dictee: film en televisie",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over film en televisie goed over dat je hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

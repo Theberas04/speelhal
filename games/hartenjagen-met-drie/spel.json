@@ -1,0 +1,11 @@
+{
+  "id": "hartenjagen-met-drie",
+  "naam": "Hartenjagen met drie",
+  "soort": "kaart",
+  "icoon": "🌹",
+  "uitleg": "Drie spelers, 17 slagen; elke harten is 1 strafpunt, de schoppenvrouw 13.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

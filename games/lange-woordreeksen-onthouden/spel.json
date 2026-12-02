@@ -1,0 +1,11 @@
+{
+  "id": "lange-woordreeksen-onthouden",
+  "naam": "Lange woordreeksen onthouden",
+  "soort": "denken",
+  "icoon": "📜",
+  "uitleg": "Onthoud een reeks woorden en tik ze in de goede volgorde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

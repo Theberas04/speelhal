@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-muziekinstrumenten",
+  "naam": "Woordzoeker groot: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

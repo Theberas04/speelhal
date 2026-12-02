@@ -1,0 +1,11 @@
+{
+  "id": "bingo-de-herfst",
+  "naam": "Bingo: de herfst",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema de herfst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

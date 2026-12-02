@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-deel",
+  "naam": "Sommentoets deel",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Tien sommen over deel -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

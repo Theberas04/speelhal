@@ -1,0 +1,11 @@
+{
+  "id": "bingo-schoolvakken",
+  "naam": "Bingo: schoolvakken",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema schoolvakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

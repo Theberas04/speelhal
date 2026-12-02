@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-delen-zonder-rest",
+  "naam": "Sommenrace: delen zonder rest",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Race tegen de klok met sommen over delen zonder rest.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

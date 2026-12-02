@@ -1,0 +1,11 @@
+{
+  "id": "quiz-huisdieren",
+  "naam": "Quiz: huisdieren",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over huisdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

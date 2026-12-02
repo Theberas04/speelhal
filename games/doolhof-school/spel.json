@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-school",
+  "naam": "Doolhof: school",
+  "soort": "puzzel",
+  "icoon": "🏫",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema school.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

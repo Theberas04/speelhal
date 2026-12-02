@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-insecten",
+  "naam": "Kwartet: insecten",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit insecten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

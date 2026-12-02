@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-de-boerderij",
+  "naam": "Kruiswoordpuzzel: de boerderij",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema de boerderij in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

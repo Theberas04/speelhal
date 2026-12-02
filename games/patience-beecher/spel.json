@@ -1,11 +1,11 @@
 {
-  "id": "patience-beecher",
-  "naam": "Patience: Beecher",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Twee dekken, eigen tempo.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-beecher",
+ "naam": "Easthaven",
+ "soort": "kaart",
+ "icoon": "🏡",
+ "uitleg": "Zeven kolommen van drie; zit je vast, dan deel je een nieuwe rij van zeven kaarten.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

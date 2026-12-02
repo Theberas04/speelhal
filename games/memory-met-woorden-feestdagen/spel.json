@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-feestdagen",
+  "naam": "Memory met woorden: feestdagen",
+  "soort": "denken",
+  "icoon": "🎊",
+  "uitleg": "Zoek de woorden uit het thema feestdagen bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

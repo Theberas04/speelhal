@@ -1,0 +1,12 @@
+{
+  "id": "dictee-muziek",
+  "naam": "Dictee: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Schrijf het woord over muziek goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

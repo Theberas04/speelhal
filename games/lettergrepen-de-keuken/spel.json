@@ -1,0 +1,11 @@
+{
+ "id": "lettergrepen-de-keuken",
+ "naam": "Lettergrepen: de keuken",
+ "soort": "woord",
+ "icoon": "🔠",
+ "uitleg": "Tik tussen de letters om elk woord in de juiste lettergrepen te splitsen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

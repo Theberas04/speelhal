@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-film-en-televisie",
+  "naam": "Letters rapen: film en televisie",
+  "soort": "woord",
+  "icoon": "🧺",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

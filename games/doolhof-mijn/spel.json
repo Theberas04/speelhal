@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-mijn",
+  "naam": "Doolhof: mijn",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema mijn.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

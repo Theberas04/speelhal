@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-oppervlakte-groep-7",
+  "naam": "Rekenen met oppervlakte (groep 7)",
+  "soort": "getal",
+  "icoon": "🟩",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 7: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

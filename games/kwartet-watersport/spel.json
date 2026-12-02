@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-watersport",
+  "naam": "Kwartet: watersport",
+  "soort": "kaart",
+  "icoon": "🏄",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

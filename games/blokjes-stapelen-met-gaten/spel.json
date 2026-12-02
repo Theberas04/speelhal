@@ -1,0 +1,12 @@
+{
+  "id": "blokjes-stapelen-met-gaten",
+  "naam": "Blokjes stapelen met gaten",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Snel omhoog: het tempo loopt op.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-vervoer",
+  "naam": "Woordzoeker groot: vervoer",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over vervoer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

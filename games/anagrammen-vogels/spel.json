@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-vogels",
+  "naam": "Anagrammen: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema vogels weer goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

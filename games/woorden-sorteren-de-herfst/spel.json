@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-de-herfst",
+  "naam": "Woorden sorteren: de herfst",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit de herfst naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

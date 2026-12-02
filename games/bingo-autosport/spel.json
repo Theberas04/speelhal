@@ -1,0 +1,12 @@
+{
+  "id": "bingo-autosport",
+  "naam": "Bingo: autosport",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

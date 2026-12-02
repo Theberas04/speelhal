@@ -1,0 +1,11 @@
+{
+  "id": "risico-met-landenkaart",
+  "naam": "Risico met landenkaart",
+  "soort": "bord",
+  "icoon": "🏆",
+  "uitleg": "Bordspel: risico met landenkaart -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

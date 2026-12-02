@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-schoolspullen",
+  "naam": "Woordzoeker: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema schoolspullen in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "poppentheater-optreden",
+  "naam": "Poppentheater optreden",
+  "soort": "arcade",
+  "icoon": "🎭",
+  "uitleg": "Tik op de juiste pop op het juiste moment.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

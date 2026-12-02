@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-muziek",
+  "naam": "Anagrammen: muziek",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema muziek weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

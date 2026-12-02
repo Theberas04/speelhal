@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-de-boerderij",
+  "naam": "Memory in het donker: de boerderij",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over de boerderij waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

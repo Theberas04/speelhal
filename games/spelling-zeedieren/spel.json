@@ -1,0 +1,11 @@
+{
+  "id": "spelling-zeedieren",
+  "naam": "Spelling: zeedieren",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema zeedieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

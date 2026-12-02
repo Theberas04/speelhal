@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-feestdagen",
+  "naam": "Lettergrepen: feestdagen",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit feestdagen in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-drie-op-een-rij-groot",
+  "naam": "Bordspel: drie op een rij groot",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Speel bordspel: drie op een rij groot uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

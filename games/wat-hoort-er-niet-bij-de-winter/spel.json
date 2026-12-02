@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-de-winter",
+  "naam": "Wat hoort er niet bij? de winter",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de winter past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

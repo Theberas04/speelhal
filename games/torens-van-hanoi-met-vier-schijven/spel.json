@@ -1,0 +1,12 @@
+{
+  "id": "torens-van-hanoi-met-vier-schijven",
+  "naam": "Torens van Hanoi met vier schijven",
+  "soort": "puzzel",
+  "icoon": "🗼",
+  "uitleg": "Een klassieker met vier schijven.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

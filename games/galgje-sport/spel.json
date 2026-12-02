@@ -1,0 +1,12 @@
+{
+  "id": "galgje-sport",
+  "naam": "Galgje: sport",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema sport letter voor letter.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

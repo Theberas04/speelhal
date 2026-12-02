@@ -1,0 +1,11 @@
+{
+  "id": "getallenvriendjes-zoeken",
+  "naam": "Getallenvriendjes zoeken",
+  "soort": "getal",
+  "icoon": "🤝",
+  "uitleg": "Klik twee getallen aan die samen tien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

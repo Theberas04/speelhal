@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-de-lente",
+  "naam": "Kwartet: de lente",
+  "soort": "kaart",
+  "icoon": "🌷",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de lente.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

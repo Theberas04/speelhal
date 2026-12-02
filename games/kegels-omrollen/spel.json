@@ -1,0 +1,12 @@
+{
+  "id": "kegels-omrollen",
+  "naam": "Kegels omrollen",
+  "soort": "arcade",
+  "icoon": "🎳",
+  "uitleg": "Rol de bal en raak alle kegels.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

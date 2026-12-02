@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-breuken-van-pizza-s",
+  "naam": "Sommenrace: breuken van pizza's",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over breuken van pizza's.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

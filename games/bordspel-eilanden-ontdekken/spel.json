@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-eilanden-ontdekken",
+  "naam": "Bordspel: eilanden ontdekken",
+  "soort": "bord",
+  "icoon": "🏝️",
+  "uitleg": "Speel bordspel: eilanden ontdekken uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

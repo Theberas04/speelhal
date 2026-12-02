@@ -1,0 +1,11 @@
+{
+ "id": "wat-hoort-er-niet-bij-de-ruimte",
+ "naam": "Wat hoort er niet bij? de ruimte",
+ "soort": "woord",
+ "icoon": "🔍",
+ "uitleg": "Wijs het woord aan dat niet bij het thema de ruimte hoort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

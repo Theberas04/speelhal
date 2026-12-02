@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-huisdieren",
+  "naam": "Woorden van vijf letters: huisdieren",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema huisdieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

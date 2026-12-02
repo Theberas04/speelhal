@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-zeedieren",
+  "naam": "Woordzoeker groot: zeedieren",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over zeedieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

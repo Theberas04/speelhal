@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-kunst",
+  "naam": "Memory met woorden: kunst",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema kunst bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

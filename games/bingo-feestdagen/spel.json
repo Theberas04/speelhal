@@ -1,0 +1,12 @@
+{
+  "id": "bingo-feestdagen",
+  "naam": "Bingo: feestdagen",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

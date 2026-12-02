@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-de-winter",
+  "naam": "Memory met woorden: de winter",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de paren met dezelfde woorden bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

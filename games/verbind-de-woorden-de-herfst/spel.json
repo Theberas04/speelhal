@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-de-herfst",
+  "naam": "Verbind de woorden: de herfst",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit de herfst met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

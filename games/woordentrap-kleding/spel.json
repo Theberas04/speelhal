@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-kleding",
+  "naam": "Woordentrap: kleding",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak kledingwoorden die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

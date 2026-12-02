@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-weer-en-seizoenen",
+  "naam": "Woordentrap: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔜",
+  "uitleg": "Maak woorden uit weer en seizoenen die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

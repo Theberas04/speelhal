@@ -1,0 +1,11 @@
+{
+  "id": "spelling-schoolvakken",
+  "naam": "Spelling: schoolvakken",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolvakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

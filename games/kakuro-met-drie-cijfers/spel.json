@@ -1,0 +1,11 @@
+{
+  "id": "kakuro-met-drie-cijfers",
+  "naam": "Kakuro met drie cijfers",
+  "soort": "puzzel",
+  "icoon": "🧮",
+  "uitleg": "Kruiswoord met sommen, maar dan korter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

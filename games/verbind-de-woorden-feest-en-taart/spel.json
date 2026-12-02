@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-feest-en-taart",
+  "naam": "Verbind de woorden: feest en taart",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit feest en taart met de juiste omschrijving.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

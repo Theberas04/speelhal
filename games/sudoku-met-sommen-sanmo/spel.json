@@ -1,0 +1,11 @@
+{
+  "id": "sudoku-met-sommen-sanmo",
+  "naam": "Sudoku met sommen (Sanmo)",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Vul sommen in het rooster in.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

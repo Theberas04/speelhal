@@ -1,0 +1,11 @@
+{
+  "id": "twaalf-molens",
+  "naam": "Twaalf-molens",
+  "soort": "bord",
+  "icoon": "⚙️",
+  "uitleg": "Twelve men's morris: twaalf stenen, geen vliegen, een molen slaat een vrije steen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

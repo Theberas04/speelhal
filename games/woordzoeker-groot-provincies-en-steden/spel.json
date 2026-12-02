@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-provincies-en-steden",
+  "naam": "Woordzoeker groot: provincies en steden",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over provincies en steden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

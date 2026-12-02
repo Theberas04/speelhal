@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-planten",
+  "naam": "Lettergrepen: planten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit planten in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

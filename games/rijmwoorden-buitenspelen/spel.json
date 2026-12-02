@@ -1,0 +1,11 @@
+{
+ "id": "rijmwoorden-buitenspelen",
+ "naam": "Rijmwoorden: buitenspelen",
+ "soort": "woord",
+ "icoon": "🎵",
+ "uitleg": "Koppel elk woord uit het thema buitenspelen met een woord dat erop rijmt.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

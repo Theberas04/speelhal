@@ -1,0 +1,11 @@
+{
+  "id": "bingo-sprookjes",
+  "naam": "Bingo: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Speel bingo met woorden uit het thema sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

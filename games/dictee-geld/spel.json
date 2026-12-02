@@ -1,0 +1,12 @@
+{
+  "id": "dictee-geld",
+  "naam": "Dictee: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Schrijf het woord over geld goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

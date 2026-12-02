@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-verhoudingen-groep-5",
+  "naam": "Rekenen met verhoudingen (groep 5)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

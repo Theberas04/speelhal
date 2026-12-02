@@ -1,0 +1,12 @@
+{
+  "id": "boodschappen-dragen",
+  "naam": "Boodschappen dragen",
+  "soort": "arcade",
+  "icoon": "🛒",
+  "uitleg": "Balanceer de boodschappen naar huis.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

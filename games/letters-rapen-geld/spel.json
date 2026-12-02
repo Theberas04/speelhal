@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-geld",
+  "naam": "Letters rapen: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

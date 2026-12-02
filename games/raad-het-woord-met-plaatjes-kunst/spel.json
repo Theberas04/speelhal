@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-kunst",
+  "naam": "Raad het woord met plaatjes: kunst",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit kunst aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

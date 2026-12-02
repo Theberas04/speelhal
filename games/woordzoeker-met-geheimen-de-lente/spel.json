@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-de-lente",
+  "naam": "Woordzoeker met geheimen: de lente",
+  "soort": "woord",
+  "icoon": "🗝️",
+  "uitleg": "Woordzoeker over de lente waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

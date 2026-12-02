@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-bij-ons-in-nederland",
+  "naam": "Zinnen maken: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Maak zinnen met de woorden uit het thema bij ons in Nederland.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

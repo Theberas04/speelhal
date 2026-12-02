@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-reptielen",
+  "naam": "Woordzoeker met geheimen: reptielen",
+  "soort": "woord",
+  "icoon": "🕵️",
+  "uitleg": "Woordzoeker over reptielen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

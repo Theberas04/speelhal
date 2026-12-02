@@ -1,0 +1,12 @@
+{
+  "id": "kaartpuzzel",
+  "naam": "Kaartpuzzel",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Kaartspel: kaartpuzzel -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

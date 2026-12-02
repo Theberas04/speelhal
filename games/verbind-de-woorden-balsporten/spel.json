@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-balsporten",
+  "naam": "Verbind de woorden: balsporten",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit balsporten met de juiste omschrijving.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

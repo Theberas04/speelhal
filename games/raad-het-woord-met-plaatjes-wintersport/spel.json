@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-wintersport",
+  "naam": "Raad het woord met plaatjes: wintersport",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit wintersport aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

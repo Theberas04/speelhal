@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-autosport",
+  "naam": "Verbind de woorden: autosport",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit autosport met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

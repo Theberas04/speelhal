@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-film-en-televisie",
+  "naam": "Raad het woord met plaatjes: film en televisie",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit film en televisie aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

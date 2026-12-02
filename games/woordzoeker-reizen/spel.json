@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-reizen",
+  "naam": "Woordzoeker: reizen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema reizen in een letterrooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

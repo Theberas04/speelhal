@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-vruchten-van-de-zomer",
+  "naam": "Memory in het donker: vruchten van de zomer",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over vruchten van de zomer waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-stad",
+  "naam": "Doolhof: stad",
+  "soort": "puzzel",
+  "icoon": "🏙️",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema stad.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

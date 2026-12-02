@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-landen",
+  "naam": "Woorden sorteren: landen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit landen naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

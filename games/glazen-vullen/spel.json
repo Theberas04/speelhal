@@ -1,0 +1,12 @@
+{
+  "id": "glazen-vullen",
+  "naam": "Glazen vullen",
+  "soort": "arcade",
+  "icoon": "🥛",
+  "uitleg": "Vul elk glas precies tot de streep.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

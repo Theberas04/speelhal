@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-tuin",
+  "naam": "Doolhof met sleutels: tuin",
+  "soort": "puzzel",
+  "icoon": "🌷",
+  "uitleg": "Een doolhof in het thema tuin waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

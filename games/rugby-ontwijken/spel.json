@@ -1,0 +1,12 @@
+{
+  "id": "rugby-ontwijken",
+  "naam": "Rugby ontwijken",
+  "soort": "arcade",
+  "icoon": "🏉",
+  "uitleg": "Doorbreek de verdediging.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

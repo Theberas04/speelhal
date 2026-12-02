@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-feest-en-taart",
+  "naam": "Raad het woord met plaatjes: feest en taart",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit feest en taart aan de hand van tekeningen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

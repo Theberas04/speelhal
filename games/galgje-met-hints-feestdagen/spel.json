@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-feestdagen",
+  "naam": "Galgje met hints: feestdagen",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over feestdagen, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

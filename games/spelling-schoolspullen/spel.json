@@ -1,0 +1,11 @@
+{
+  "id": "spelling-schoolspullen",
+  "naam": "Spelling: schoolspullen",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolspullen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

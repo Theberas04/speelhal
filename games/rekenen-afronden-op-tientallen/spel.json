@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-afronden-op-tientallen",
+  "naam": "Rekenen: afronden op tientallen",
+  "soort": "getal",
+  "icoon": "🔟",
+  "uitleg": "Rekenspel met afronden op tientallen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

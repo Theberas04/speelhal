@@ -1,0 +1,11 @@
+{
+ "id": "woordladder-de-ruimte",
+ "naam": "Woordladder: de ruimte",
+ "soort": "woord",
+ "icoon": "🪜",
+ "uitleg": "Verander telkens een letter en kom van het ene woord bij het andere.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "zetten"
+}

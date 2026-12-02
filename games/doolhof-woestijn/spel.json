@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-woestijn",
+  "naam": "Doolhof: woestijn",
+  "soort": "puzzel",
+  "icoon": "🏜️",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema woestijn.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,11 +1,11 @@
 {
-  "id": "beecher-patience",
-  "naam": "Beecher-patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Twee dekken en een eigen tempo.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "beecher-patience",
+ "naam": "Westcliff",
+ "soort": "kaart",
+ "icoon": "🌉",
+ "uitleg": "Tien korte kolommen van drie; bouw afwisselend op kleur en verplaats reeksen als geheel.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

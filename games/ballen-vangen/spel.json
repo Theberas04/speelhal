@@ -1,0 +1,11 @@
+{
+  "id": "ballen-vangen",
+  "naam": "Ballen vangen",
+  "soort": "arcade",
+  "icoon": "🧺",
+  "uitleg": "Vang de ballen in de mand.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

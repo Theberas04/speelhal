@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-breuken",
+  "naam": "Sommentoets breuken",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Tien sommen over breuken -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

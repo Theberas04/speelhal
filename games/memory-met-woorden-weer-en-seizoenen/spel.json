@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-weer-en-seizoenen",
+  "naam": "Memory met woorden: weer en seizoenen",
+  "soort": "denken",
+  "icoon": "⛅",
+  "uitleg": "Zoek de woorden uit het thema weer en seizoenen bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

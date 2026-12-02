@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-weer-en-seizoenen",
+  "naam": "Memory groot: weer en seizoenen",
+  "soort": "denken",
+  "icoon": "⛅",
+  "uitleg": "Memory over weer en seizoenen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-provincies-en-steden",
+  "naam": "Woorden aanvullen: provincies en steden",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit provincies en steden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

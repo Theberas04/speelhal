@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-getallenlijn",
+  "naam": "Rekenen: getallenlijn",
+  "soort": "getal",
+  "icoon": "📐",
+  "uitleg": "Rekenspel met getallenlijn: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,12 +1,11 @@
 {
   "id": "farkle-met-risico",
   "naam": "Farkle met risico",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Stop op tijd.",
+  "uitleg": "Farkle met risico: banken vanaf 500 punten, maar drie farkles op rij kosten je 1000 punten.",
   "besturing": [
-    "muis",
-    "toetsenbord"
+    "muis"
   ],
   "scoreSoort": "punten"
 }

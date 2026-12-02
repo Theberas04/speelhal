@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-eten-en-drinken",
+  "naam": "Woordentrap: eten en drinken",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit eten en drinken die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

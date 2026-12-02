@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-weer-en-seizoenen",
+  "naam": "Woorden van vijf letters: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema weer en seizoenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

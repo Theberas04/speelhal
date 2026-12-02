@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-kleuren-en-vormen",
+  "naam": "Memory met woorden: kleuren en vormen",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Zoek de woorden uit het thema kleuren en vormen bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

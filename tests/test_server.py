@@ -3,6 +3,7 @@
 #
 # De namen beginnen met een volgnummer omdat unittest op naam sorteert: zo loopt
 # het inlezen van accounts in de volgorde die deze toetsen verwachten.
+import html
 import json
 import os
 import sys
@@ -84,7 +85,7 @@ class SpeelhalToets(unittest.TestCase):
         for spel in server.lees_spellen():
             status, pagina = self.klant().pagina("/spel/{}/".format(spel["id"]))
             self.assertEqual(status, 200, spel["id"])
-            for kenmerk in ("hud-score", "hud-opnieuw", "/speelhal-spel.js", "/schil.js", spel["naam"]):
+            for kenmerk in ("hud-score", "hud-opnieuw", "/speelhal-spel.js", "/schil.js", html.escape(spel["naam"])):
                 self.assertIn(kenmerk, pagina, "{} mist {}".format(spel["id"], kenmerk))
 
     def test_03_een_spel_dat_niet_bestaat(self):

@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-op-een-ruitrooster",
+  "naam": "Puzzel op een ruitrooster",
+  "soort": "puzzel",
+  "icoon": "🔶",
+  "uitleg": "Een puzzel op een ruitvormig rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-film-en-televisie",
+  "naam": "Anagrammen: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema film en televisie weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

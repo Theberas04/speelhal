@@ -1,0 +1,11 @@
+{
+  "id": "driehoekjes-tellen",
+  "naam": "Driehoekjes tellen",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Tel de driehoeken in de figuur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

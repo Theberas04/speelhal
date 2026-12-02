@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-van-4x4-voor-beginners",
+  "naam": "Sudoku van 4x4 voor beginners",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: hulpvakjes maken het instappen makkelijk.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

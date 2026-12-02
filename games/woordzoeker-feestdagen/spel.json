@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-feestdagen",
+  "naam": "Woordzoeker: feestdagen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema feestdagen in een letterrooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

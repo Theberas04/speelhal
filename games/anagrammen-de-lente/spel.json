@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-de-lente",
+  "naam": "Anagrammen: de lente",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema de lente weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

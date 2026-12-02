@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-beroepen",
+  "naam": "Woordladder: beroepen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit beroepen bij het andere.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

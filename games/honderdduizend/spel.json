@@ -1,9 +1,9 @@
 {
   "id": "honderdduizend",
-  "naam": "Honderdduizend",
-  "soort": "kaart",
+  "naam": "Tienduizend",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Dobbelen en strepen op weg naar honderdduizend.",
+  "uitleg": "De duizend-race met zes dobbelstenen: open met 500 punten en speel door tot 10.000.",
   "besturing": [
     "muis"
   ],

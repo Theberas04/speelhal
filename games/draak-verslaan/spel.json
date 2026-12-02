@@ -1,0 +1,12 @@
+{
+  "id": "draak-verslaan",
+  "naam": "Draak verslaan",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Schiet de draak met toverschoten.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

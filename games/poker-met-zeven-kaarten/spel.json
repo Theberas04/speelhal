@@ -2,10 +2,11 @@
   "id": "poker-met-zeven-kaarten",
   "naam": "Poker met zeven kaarten",
   "soort": "kaart",
-  "icoon": "🂰",
-  "uitleg": "Kies de beste vijf.",
+  "icoon": "🃏",
+  "uitleg": "Zeven kaarten; ruil er hoogstens drie en speel je beste vijf.",
   "besturing": [
-    "muis"
+    "muis",
+    "tikken"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

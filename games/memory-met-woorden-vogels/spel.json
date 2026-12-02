@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-vogels",
+  "naam": "Memory met woorden: vogels",
+  "soort": "denken",
+  "icoon": "🐦",
+  "uitleg": "Zoek de woorden uit het thema vogels bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

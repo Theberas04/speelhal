@@ -1,0 +1,12 @@
+{
+  "id": "bingo-vissen",
+  "naam": "Bingo: vissen",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema vissen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

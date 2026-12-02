@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-procenten",
+  "naam": "Sommentoets procenten",
+  "soort": "getal",
+  "icoon": "％",
+  "uitleg": "Tien sommen over procenten -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

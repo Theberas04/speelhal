@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-reptielen",
+  "naam": "Lettergrepen: reptielen",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit reptielen in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

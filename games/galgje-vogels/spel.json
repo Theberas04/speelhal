@@ -1,0 +1,12 @@
+{
+  "id": "galgje-vogels",
+  "naam": "Galgje: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema vogels letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

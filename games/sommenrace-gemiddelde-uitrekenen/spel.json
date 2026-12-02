@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-gemiddelde-uitrekenen",
+  "naam": "Sommenrace: gemiddelde uitrekenen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over gemiddelde uitrekenen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

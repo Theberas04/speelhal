@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-op-een-cirkelrooster",
+  "naam": "Puzzel op een cirkelrooster",
+  "soort": "puzzel",
+  "icoon": "⭕",
+  "uitleg": "Een puzzel op een rooster van cirkels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

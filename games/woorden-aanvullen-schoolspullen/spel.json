@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-schoolspullen",
+  "naam": "Woorden aanvullen: schoolspullen",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolspullen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

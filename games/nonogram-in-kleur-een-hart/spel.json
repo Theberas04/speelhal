@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-hart",
+  "naam": "Nonogram in kleur: een hart",
+  "soort": "puzzel",
+  "icoon": "❤️",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een hart verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

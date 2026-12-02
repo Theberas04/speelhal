@@ -1,0 +1,11 @@
+{
+ "id": "galgje-met-hints-buitenspelen",
+ "naam": "Galgje met hints: buitenspelen",
+ "soort": "woord",
+ "icoon": "💡",
+ "uitleg": "Galgje over buitenspelen, met een hint bij elke fout.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

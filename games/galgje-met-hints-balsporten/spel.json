@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-balsporten",
+  "naam": "Galgje met hints: balsporten",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Galgje over balsporten, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

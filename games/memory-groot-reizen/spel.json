@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-reizen",
+  "naam": "Memory groot: reizen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over reizen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-huisdieren",
+  "naam": "Lettergrepen: huisdieren",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit huisdieren in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

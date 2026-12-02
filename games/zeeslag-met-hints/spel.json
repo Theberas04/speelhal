@@ -1,0 +1,11 @@
+{
+  "id": "zeeslag-met-hints",
+  "naam": "Zeeslag met hints",
+  "soort": "puzzel",
+  "icoon": "🚢",
+  "uitleg": "Zeeslag logisch oplossen: plaats de vloot zó dat de rijen en kolommen kloppen. Schepen raken elkaar niet, ook niet schuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

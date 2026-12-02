@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-sport",
+  "naam": "Woordladder: sport",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit sport bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

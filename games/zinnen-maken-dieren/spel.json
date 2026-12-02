@@ -1,0 +1,12 @@
+{
+  "id": "zinnen-maken-dieren",
+  "naam": "Zinnen maken: dieren",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Maak zinnen met de woorden uit het thema dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

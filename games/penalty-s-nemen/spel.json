@@ -1,0 +1,13 @@
+{
+  "id": "penalty-s-nemen",
+  "naam": "Penalty's nemen",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Schiet de bal langs de keeper.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

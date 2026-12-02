@@ -3,7 +3,7 @@
   "naam": "Pim-pam-pet",
   "soort": "bord",
   "icoon": "✏️",
-  "uitleg": "Snel woorden bedenken.",
+  "uitleg": "Letter en categorieën: een eigen woord is 10 punten, hetzelfde 5 en leeg 0.",
   "besturing": [
     "toetsenbord"
   ],

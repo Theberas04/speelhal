@@ -1,0 +1,13 @@
+{
+  "id": "blokjes-breken-met-een-bal",
+  "naam": "Blokjes breken met een bal",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Klassiek batje-en-bal.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

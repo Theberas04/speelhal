@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-schoolspullen",
+  "naam": "Kwartet: schoolspullen",
+  "soort": "kaart",
+  "icoon": "🏫",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit schoolspullen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

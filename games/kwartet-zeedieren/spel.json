@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-zeedieren",
+  "naam": "Kwartet: zeedieren",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit zeedieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

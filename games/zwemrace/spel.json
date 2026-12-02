@@ -1,0 +1,11 @@
+{
+  "id": "zwemrace",
+  "naam": "Zwemrace",
+  "soort": "arcade",
+  "icoon": "🏊",
+  "uitleg": "Tik op het ritme en win.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-landen",
+  "naam": "Woorden van vijf letters: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema landen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

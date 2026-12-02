@@ -1,0 +1,12 @@
+{
+  "id": "spelling-beroepen",
+  "naam": "Spelling: beroepen",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema beroepen.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

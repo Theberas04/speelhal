@@ -1,9 +1,9 @@
 {
   "id": "farkle",
   "naam": "Farkle",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Durf je door of neem je de punten?",
+  "uitleg": "Zes dobbelstenen: leg puntstenen opzij en bank pas vanaf 500 punten. Een worp zonder punten kost je de hele beurt.",
   "besturing": [
     "muis"
   ],

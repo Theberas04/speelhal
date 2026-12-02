@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-landen",
+  "naam": "Kwartet: landen",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit landen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

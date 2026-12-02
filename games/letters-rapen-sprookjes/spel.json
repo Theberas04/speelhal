@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-sprookjes",
+  "naam": "Letters rapen: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-weer-en-seizoenen",
+  "naam": "Galgje met hints: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over weer en seizoenen, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

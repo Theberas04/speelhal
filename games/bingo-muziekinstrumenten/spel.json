@@ -1,0 +1,11 @@
+{
+  "id": "bingo-muziekinstrumenten",
+  "naam": "Bingo: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Speel bingo met woorden uit het thema muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

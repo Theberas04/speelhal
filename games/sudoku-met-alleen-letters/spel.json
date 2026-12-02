@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-alleen-letters",
+  "naam": "Sudoku met alleen letters",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de cijfers zijn letters geworden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

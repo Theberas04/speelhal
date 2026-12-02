@@ -1,0 +1,11 @@
+{
+  "id": "volleybal-over-het-net",
+  "naam": "Volleybal over het net",
+  "soort": "arcade",
+  "icoon": "🏐",
+  "uitleg": "Speel de bal over en houd hem omhoog.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

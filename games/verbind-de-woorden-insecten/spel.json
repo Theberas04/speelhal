@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-insecten",
+  "naam": "Verbind de woorden: insecten",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit insecten met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

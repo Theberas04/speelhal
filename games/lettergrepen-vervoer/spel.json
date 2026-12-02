@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-vervoer",
+  "naam": "Lettergrepen: vervoer",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Tik woorden uit vervoer in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

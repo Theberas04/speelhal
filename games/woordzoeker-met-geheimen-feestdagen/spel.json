@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-feestdagen",
+  "naam": "Woordzoeker met geheimen: feestdagen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over feestdagen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

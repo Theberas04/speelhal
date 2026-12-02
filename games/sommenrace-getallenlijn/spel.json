@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-getallenlijn",
+  "naam": "Sommenrace: getallenlijn",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over getallenlijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

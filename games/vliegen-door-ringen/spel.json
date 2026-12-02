@@ -1,0 +1,12 @@
+{
+  "id": "vliegen-door-ringen",
+  "naam": "Vliegen door ringen",
+  "soort": "arcade",
+  "icoon": "🛩️",
+  "uitleg": "Vlieg door ringen zonder de rand te raken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

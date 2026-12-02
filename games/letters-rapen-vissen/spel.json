@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-vissen",
+  "naam": "Letters rapen: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vissen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

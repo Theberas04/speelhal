@@ -1,0 +1,12 @@
+{
+  "id": "galgje-bij-ons-in-nederland",
+  "naam": "Galgje: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema bij ons in Nederland letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

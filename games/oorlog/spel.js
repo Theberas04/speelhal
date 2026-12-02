@@ -1,69 +1,73 @@
-
-// Oorlog: het snelste kaartspel dat iedereen kent.
+// Oorlog: het hoogste kaart wint de slag; bij gelijke waarde volgt een oorlog om de pot.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
-  var KLEUR = ["harten", "ruiten", "klaveren", "schoppen"];
-  var WAARDE = ["", "aas", "2", "3", "4", "5", "6", "7", "8", "9", "10", "boer", "vrouw", "heer"];
-  var mijn, zijn, pot, ronde, klaarVlag;
-  var klad = document.createElement("p"); klad.className = "klad";
-  var slagVak = document.createElement("p");
-  slagVak.style.cssText = "font-size:1.3rem;color:#1b1f2a;text-align:center;";
-  var knop = document.createElement("button");
-  knop.type = "button"; knop.className = "knopje klein"; knop.textContent = "Volgende slag";
-  var rij = document.createElement("p"); rij.appendChild(knop);
-  var stand = document.createElement("p"); stand.className = "klad";
-  vlak.appendChild(klad); vlak.appendChild(slagVak); vlak.appendChild(rij); vlak.appendChild(stand);
+  var CFG = {"naam":"Oorlog","jokers":false};
+  var SUIT = ["\u2660", "\u2665", "\u2666", "\u2663"];
+  var RNAAM = { 11: "B", 12: "V", 13: "H", 14: "A" };
+  function lab(k) { return (k.r === 15 ? "JOKER" : (RNAAM[k.r] || String(k.r))) + (k.r === 15 ? "" : SUIT[k.s]); }
+  var JOKER = CFG.jokers;
+  function maakDeck() { var d = []; for (var s = 0; s < 4; s++) for (var r = 2; r <= 14; r++) d.push({ s: s, r: r }); if (JOKER) { d.push({ s: -1, r: 15 }); d.push({ s: -1, r: 15 }); } return d; }
+  function schud(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
-  function naam(c) { return WAARDE[c.w] + " " + KLEUR[c.k].slice(0, 3); }
+  var mijn, zijn, pot, ronde, afgelopen, begin, laatste;
+  var kop = document.createElement("p"); kop.className = "klad"; kop.style.minHeight = "2.4em";
+  var tafel = document.createElement("div"); tafel.style.cssText = "display:flex;gap:10px;justify-content:center;align-items:center;min-height:70px;flex-wrap:wrap;";
+  var knoppen = document.createElement("div"); knoppen.style.cssText = "display:flex;gap:10px;justify-content:center;margin:8px 0;";
+  var stand = document.createElement("p"); stand.className = "klad";
+  vlak.appendChild(kop); vlak.appendChild(tafel); vlak.appendChild(knoppen); vlak.appendChild(stand);
+  function kaartEl(k, dicht) { var d = document.createElement("div"); d.style.cssText = "width:50px;height:70px;border-radius:8px;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:0.95rem;font-weight:700;background:#fff;"; if (dicht) d.style.background = "#2563eb"; else { d.textContent = lab(k); d.style.color = (k.s === 1 || k.s === 2) ? "#c0272d" : "#1f2937"; } return d; }
 
   function nieuw() {
-    var dek = [];
-    for (var k = 0; k < 4; k++) for (var w = 1; w <= 13; w++) dek.push({ k: k, w: w });
-    for (var i = dek.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = dek[i]; dek[i] = dek[j]; dek[j] = t; }
-    mijn = dek.slice(0, 26); zijn = dek.slice(26);
-    pot = []; ronde = 0; klaarVlag = false;
-    slagVak.textContent = "Druk op Volgende slag.";
-    klad.textContent = "Elke slag draait de bovenste kaart; de hoogste wint beide.";
-    Speelhal.bezig(0);
+    var d = schud(maakDeck());
+    mijn = d.slice(0, Math.floor(d.length / 2)); zijn = d.slice(Math.floor(d.length / 2));
+    pot = []; ronde = 0; afgelopen = false; begin = Date.now(); laatste = "";
+    toonKnop("Slag"); stand.textContent = "Jij: " + mijn.length + " \u2013 computer: " + zijn.length;
     teken();
   }
+  function toonKnop(txt) { knoppen.innerHTML = ""; var b = document.createElement("button"); b.type = "button"; b.className = "knopje"; b.textContent = txt; b.style.cssText = "min-height:52px;min-width:140px;font-weight:700;"; b.addEventListener("click", slag); knoppen.appendChild(b); }
+  function vergelijk(a, b) { if (a.r !== b.r) return a.r - b.r; return 0; }
 
   function slag() {
-    if (klaarVlag) return;
-    if (!mijn.length || !zijn.length) return einde();
+    if (afgelopen) return;
+    if (mijn.length < 3 || zijn.length < 3) {
+      // onvoldoende voor een volledige oorlog: gewone vergelijking met wat er is
+    }
     var a = mijn.shift(), b = zijn.shift();
     pot.push(a, b);
     ronde++;
-    var mijnWint = a.w >= b.w;
-    if (a.w === b.w) {
-      slagVak.textContent = "Gelijk: " + naam(a) + " tegen " + naam(b) + ". De pot (" + pot.length + ") blijft liggen.";
+    if (vergelijk(a, b) === 0) {
+      // oorlog: leg drie gedekt neer en draai een vierde open
+      var gedekt = [];
+      for (var i = 0; i < 3 && mijn.length && zijn.length; i++) { gedekt.push(mijn.shift()); gedekt.push(zijn.shift()); }
+      if (!mijn.length || !zijn.length) { return einde(); }
+      var a2 = mijn.shift(), b2 = zijn.shift();
+      pot = pot.concat(gedekt); pot.push(a2, b2);
+      laatste = "Oorlog! Jij " + lab(a2) + " tegen computer " + lab(b2) + ".";
+      // herhaal zolang gelijk
+      var veilig = 0;
+      while (vergelijk(a2, b2) === 0 && veilig++ < 8 && mijn.length > 3 && zijn.length > 3) {
+        var g2 = []; for (var j = 0; j < 3; j++) { g2.push(mijn.shift()); g2.push(zijn.shift()); }
+        pot = pot.concat(g2); a2 = mijn.shift(); b2 = zijn.shift(); pot.push(a2, b2);
+        laatste = "Nog een oorlog! Jij " + lab(a2) + " tegen computer " + lab(b2) + ".";
+      }
+      if (vergelijk(a2, b2) === 0) { laatste = "Blijft gelijk; de pot blijft liggen."; }
+      else { var winst = vergelijk(a2, b2) > 0; if (winst) mijn = mijn.concat(pot); else zijn = zijn.concat(pot); laatste += (winst ? " Jij wint de pot." : " Computer wint de pot."); pot = []; }
     } else {
-      slagVak.textContent = "Jij " + naam(a) + " - computer " + naam(b) + ": " + (mijnWint ? "jij wint" : "computer wint");
-      if (mijnWint) { for (var i = 0; i < pot.length; i++) mijn.push(pot[i]); }
-      else { for (var j = 0; j < pot.length; j++) zijn.push(pot[j]); }
-      pot = [];
+      var mijnWint = vergelijk(a, b) > 0;
+      laatste = "Jij " + lab(a) + " \u2013 computer " + lab(b) + ": " + (mijnWint ? "jij wint" : "computer wint");
+      if (mijnWint) mijn = mijn.concat(pot); else zijn = zijn.concat(pot); pot = [];
     }
-    Speelhal.bezig(mijn.length);
+    Speelhal.bezig(ronde);
     teken();
-    if (!mijn.length) einde();
-    else if (!zijn.length) einde();
+    if (!mijn.length || !zijn.length) einde();
+    else if (ronde >= 600) einde(); // veiligheidsgrens: wie de meeste kaarten heeft wint
   }
-
-  function einde() {
-    klaarVlag = true;
-    var gewonnen = mijn.length > zijn.length;
-    Speelhal.klaar({ score: mijn.length, zetten: ronde, gewonnen: gewonnen,
-      detail: gewonnen ? "alle kaarten veroverd" : "kaarten verloren" });
-  }
-
-  function teken() {
-    stand.textContent = "Jij: " + mijn.length + " kaarten - computer: " + zijn.length + " kaarten - pot: " + pot.length + " - slagen: " + ronde;
-  }
-
-  knop.addEventListener("click", slag);
-  document.addEventListener("keydown", function (e) { if (e.key === " ") slag(); });
+  function teken() { tafel.innerHTML = ""; if (laatste) { var p = document.createElement("p"); p.className = "klad"; p.textContent = laatste; tafel.appendChild(p); } stand.textContent = "Jij: " + mijn.length + " \u2013 computer: " + zijn.length + " \u2013 pot: " + pot.length + " \u2013 slagen: " + ronde; kop.textContent = CFG.naam; }
+  function einde() { afgelopen = true; var winst = mijn.length > zijn.length; Speelhal.klaar({ score: mijn.length, tijdMs: Date.now() - begin, zetten: ronde, gewonnen: winst, detail: winst ? "alle kaarten veroverd" : "kaarten verloren" }); }
 
   window.spelOpnieuw = nieuw;
+  window.spelTest = { vergelijk: vergelijk, jokers: JOKER, slag: slag,
+    doorspeel: function () { nieuw(); var s = 0; while (!afgelopen && s++ < 20000) slag(); return { klaar: afgelopen, mijn: mijn.length, zijn: zijn.length }; } };
   nieuw();
 })();

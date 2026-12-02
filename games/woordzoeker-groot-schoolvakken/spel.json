@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-schoolvakken",
+  "naam": "Woordzoeker groot: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over schoolvakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

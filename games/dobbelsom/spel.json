@@ -1,0 +1,11 @@
+{
+  "id": "dobbelsom",
+  "naam": "Dobbelsom",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: dobbelsom -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

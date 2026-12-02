@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-afronden-op-tientallen",
+  "naam": "Sommenrace: afronden op tientallen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over afronden op tientallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

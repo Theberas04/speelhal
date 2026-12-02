@@ -1,0 +1,11 @@
+{
+  "id": "spelling-geschiedenis",
+  "naam": "Spelling: geschiedenis",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema geschiedenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

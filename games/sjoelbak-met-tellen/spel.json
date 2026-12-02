@@ -1,0 +1,11 @@
+{
+  "id": "sjoelbak-met-tellen",
+  "naam": "Sjoelbak met tellen",
+  "soort": "kaart",
+  "icoon": "🎳",
+  "uitleg": "Speel sjoelbak met tellen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spelling-landen",
+  "naam": "Spelling: landen",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema landen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

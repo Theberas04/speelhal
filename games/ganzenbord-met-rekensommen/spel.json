@@ -1,0 +1,11 @@
+{
+  "id": "ganzenbord-met-rekensommen",
+  "naam": "Ganzenbord met rekensommen",
+  "soort": "getal",
+  "icoon": "🎲",
+  "uitleg": "Het echte bord met 63 vakken; reken eerst goed voor je mag gooien.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

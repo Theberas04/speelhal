@@ -1,0 +1,11 @@
+{
+  "id": "settlers-variant-met-dobbelstenen",
+  "naam": "Settlers-variant met dobbelstenen",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Bordspel: settlers-variant met dobbelstenen -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-reptielen",
+  "naam": "Memory in het donker: reptielen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over reptielen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

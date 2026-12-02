@@ -1,0 +1,12 @@
+{
+  "id": "tantrix",
+  "naam": "Tantrix",
+  "soort": "bord",
+  "icoon": "🔶",
+  "uitleg": "Leg gekleurde lijnen; aangrenzende randen moeten kloppen. Maak een gesloten lus van zes tegels of meer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

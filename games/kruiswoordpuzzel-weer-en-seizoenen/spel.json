@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-weer-en-seizoenen",
+  "naam": "Kruiswoordpuzzel: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema weer en seizoenen in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

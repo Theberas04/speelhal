@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-cijferen-met-drie-getallen",
+  "naam": "Sommenrace: cijferen met drie getallen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over cijferen met drie getallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

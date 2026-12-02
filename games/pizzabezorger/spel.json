@@ -1,0 +1,12 @@
+{
+  "id": "pizzabezorger",
+  "naam": "Pizzabezorger",
+  "soort": "arcade",
+  "icoon": "🍕",
+  "uitleg": "Breng de pizza's op tijd rond.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

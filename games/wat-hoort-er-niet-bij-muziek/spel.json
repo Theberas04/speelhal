@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-muziek",
+  "naam": "Wat hoort er niet bij? muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van muziek past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

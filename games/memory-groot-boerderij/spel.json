@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-boerderij",
+  "naam": "Memory groot: boerderij",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over boerderij met meer kaartjes en een klok.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

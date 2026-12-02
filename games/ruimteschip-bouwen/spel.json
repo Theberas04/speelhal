@@ -1,0 +1,12 @@
+{
+  "id": "ruimteschip-bouwen",
+  "naam": "Ruimteschip bouwen",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Verzamel onderdelen en vlieg weg.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

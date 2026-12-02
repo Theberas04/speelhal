@@ -1,0 +1,11 @@
+{
+  "id": "spelling-huis-en-tuin",
+  "naam": "Spelling: huis en tuin",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

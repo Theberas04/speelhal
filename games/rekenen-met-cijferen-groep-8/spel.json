@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-cijferen-groep-8",
+  "naam": "Rekenen met cijferen (groep 8)",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Oefen cijferen op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

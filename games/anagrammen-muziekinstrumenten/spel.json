@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-muziekinstrumenten",
+  "naam": "Anagrammen: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema muziekinstrumenten weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

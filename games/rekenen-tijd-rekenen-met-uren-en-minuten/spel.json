@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-tijd-rekenen-met-uren-en-minuten",
+  "naam": "Rekenen: tijd rekenen met uren en minuten",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Rekenspel met tijd rekenen met uren en minuten: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

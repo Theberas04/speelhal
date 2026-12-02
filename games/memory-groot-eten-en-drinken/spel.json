@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-eten-en-drinken",
+  "naam": "Memory groot: eten en drinken",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over eten en drinken met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

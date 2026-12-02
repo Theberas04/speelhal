@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-het-lichaam",
+  "naam": "Memory met woorden: het lichaam",
+  "soort": "denken",
+  "icoon": "🖐️",
+  "uitleg": "Zoek de woorden uit het thema het lichaam bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-insecten",
+  "naam": "Anagrammen: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema insecten weer goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

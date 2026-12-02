@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-reptielen",
+  "naam": "Galgje met hints: reptielen",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over reptielen, met een hint bij elke fout.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

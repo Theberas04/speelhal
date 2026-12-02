@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-de-lente",
+  "naam": "Memory met woorden: de lente",
+  "soort": "denken",
+  "icoon": "🌸",
+  "uitleg": "Zoek de woorden uit het thema de lente bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

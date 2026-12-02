@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-wintersport",
+  "naam": "Memory met woorden: wintersport",
+  "soort": "denken",
+  "icoon": "❄️",
+  "uitleg": "Zoek de woorden uit het thema wintersport bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

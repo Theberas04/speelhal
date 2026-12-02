@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-beroepen",
+  "naam": "Memory groot: beroepen",
+  "soort": "denken",
+  "icoon": "🧰",
+  "uitleg": "Memory over beroepen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

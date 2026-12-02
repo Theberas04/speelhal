@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-negatieve-getallen-groep-5",
+  "naam": "Rekenen met negatieve getallen (groep 5)",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

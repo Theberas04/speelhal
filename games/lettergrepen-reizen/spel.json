@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-reizen",
+  "naam": "Lettergrepen: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit reizen in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

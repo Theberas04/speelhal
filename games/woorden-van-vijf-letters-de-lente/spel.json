@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-de-lente",
+  "naam": "Woorden van vijf letters: de lente",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de lente.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

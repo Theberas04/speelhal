@@ -1,0 +1,11 @@
+{
+  "id": "dictee-wilde-dieren",
+  "naam": "Dictee: wilde dieren",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over wilde dieren goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

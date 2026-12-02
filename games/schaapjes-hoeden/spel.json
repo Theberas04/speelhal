@@ -1,0 +1,12 @@
+{
+  "id": "schaapjes-hoeden",
+  "naam": "Schaapjes hoeden",
+  "soort": "arcade",
+  "icoon": "🐑",
+  "uitleg": "Houd de kudde bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

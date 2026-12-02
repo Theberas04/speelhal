@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-watersport",
+  "naam": "Woordentrap: watersport",
+  "soort": "woord",
+  "icoon": "🧜",
+  "uitleg": "Maak woorden uit watersport die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-muziek",
+  "naam": "Kruiswoordpuzzel: muziek",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema muziek in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

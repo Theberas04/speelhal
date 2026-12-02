@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-boot",
+  "naam": "Nonogram in kleur: een boot",
+  "soort": "puzzel",
+  "icoon": "⛵",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een boot verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

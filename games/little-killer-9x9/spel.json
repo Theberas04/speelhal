@@ -1,0 +1,13 @@
+{
+  "id": "little-killer-9x9",
+  "naam": "Little killer 9x9",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: buiten het rooster staan diagonalen met een som.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

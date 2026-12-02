@@ -1,0 +1,11 @@
+{
+  "id": "bingo-huis-en-tuin",
+  "naam": "Bingo: huis en tuin",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

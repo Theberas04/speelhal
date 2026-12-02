@@ -3,7 +3,7 @@
   "naam": "Quoridor met muren",
   "soort": "bord",
   "icoon": "🧱",
-  "uitleg": "Tien muren om te verdedigen.",
+  "uitleg": "Tien muren elk; muren blokkeren het pad en snijden nooit iemands laatste route af.",
   "besturing": [
     "muis"
   ],

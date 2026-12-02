@@ -1,0 +1,11 @@
+{
+  "id": "basketbal-in-een-minuut",
+  "naam": "Basketbal in één minuut",
+  "soort": "arcade",
+  "icoon": "🏀",
+  "uitleg": "Zoveel mogelijk manden in een minuut.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

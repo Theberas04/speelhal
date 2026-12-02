@@ -1,0 +1,12 @@
+{
+  "id": "sjoelen-met-kaarten",
+  "naam": "Sjoelen met kaarten",
+  "soort": "kaart",
+  "icoon": "🎳",
+  "uitleg": "Kaartspel: sjoelen met kaarten -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

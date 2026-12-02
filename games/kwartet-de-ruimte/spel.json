@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-de-ruimte",
+  "naam": "Kwartet: de ruimte",
+  "soort": "kaart",
+  "icoon": "🚀",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de ruimte.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

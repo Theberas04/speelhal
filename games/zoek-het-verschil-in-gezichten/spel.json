@@ -1,0 +1,11 @@
+{
+  "id": "zoek-het-verschil-in-gezichten",
+  "naam": "Zoek het verschil in gezichten",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Twee gezichten, kleine verschillen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

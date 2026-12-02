@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-film-en-televisie",
+  "naam": "Lettergrepen: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit film en televisie in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-bloemen",
+  "naam": "Memory met bloemen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over bloemen (bijvoorbeeld roos-tulp-narcis-dahlia).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

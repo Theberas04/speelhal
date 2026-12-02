@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-bij-ons-in-nederland",
+  "naam": "Galgje met hints: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over bij ons in Nederland, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

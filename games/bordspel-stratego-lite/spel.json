@@ -3,7 +3,7 @@
   "naam": "Bordspel: stratego-lite",
   "soort": "bord",
   "icoon": "🎯",
-  "uitleg": "Radet je het leger van de ander? Vind de vlag voordat je op een bom stuit.",
+  "uitleg": "De echte stukwaarden en rangorde op een klein bord.",
   "besturing": [
     "muis"
   ],

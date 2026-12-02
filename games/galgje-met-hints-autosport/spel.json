@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-autosport",
+  "naam": "Galgje met hints: autosport",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over autosport, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

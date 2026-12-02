@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-gevoelens",
+  "naam": "Woordzoeker met geheimen: gevoelens",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Woordzoeker over gevoelens waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

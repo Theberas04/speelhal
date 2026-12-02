@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-20x20-een-kat",
+  "naam": "Nonogram 20x20: een kat",
+  "soort": "puzzel",
+  "icoon": "🐱",
+  "uitleg": "Een groot nonogram waarin een kat tevoorschijn komt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

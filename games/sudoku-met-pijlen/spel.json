@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-pijlen",
+  "naam": "Sudoku met pijlen",
+  "soort": "puzzel",
+  "icoon": "➡️",
+  "uitleg": "Sudoku-variant: een pijl geeft aan waar de som heen wijst.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

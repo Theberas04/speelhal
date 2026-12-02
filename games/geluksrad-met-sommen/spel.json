@@ -1,0 +1,11 @@
+{
+  "id": "geluksrad-met-sommen",
+  "naam": "Geluksrad met sommen",
+  "soort": "getal",
+  "icoon": "🎯",
+  "uitleg": "Draai het rad en reken uit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

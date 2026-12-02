@@ -1,0 +1,12 @@
+{
+  "id": "raket-landen",
+  "naam": "Raket landen",
+  "soort": "arcade",
+  "icoon": "🛸",
+  "uitleg": "Land zachtjes op een klein platform.",
+  "besturing": [
+    "tikken",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-maten-meters-en-centimeters",
+  "naam": "Rekenen: maten: meters en centimeters",
+  "soort": "getal",
+  "icoon": "📏",
+  "uitleg": "Rekenspel met maten: meters en centimeters: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

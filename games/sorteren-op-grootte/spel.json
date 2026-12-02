@@ -1,0 +1,11 @@
+{
+  "id": "sorteren-op-grootte",
+  "naam": "Sorteren op grootte",
+  "soort": "denken",
+  "icoon": "⚪",
+  "uitleg": "Klein naar groot, dat is de opdracht.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

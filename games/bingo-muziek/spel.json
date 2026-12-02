@@ -1,0 +1,11 @@
+{
+  "id": "bingo-muziek",
+  "naam": "Bingo: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Speel bingo met woorden uit het thema muziek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

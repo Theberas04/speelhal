@@ -1,0 +1,13 @@
+{
+  "id": "basketbal-schieten",
+  "naam": "Basketbal schieten",
+  "soort": "arcade",
+  "icoon": "🏀",
+  "uitleg": "Mik en schiet binnen de tijd.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

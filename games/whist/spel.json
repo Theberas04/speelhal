@@ -1,0 +1,11 @@
+{
+  "id": "whist",
+  "naam": "Whist",
+  "soort": "kaart",
+  "icoon": "♠",
+  "uitleg": "Vier spelers in twee teams; de omgedraaide kaart bepaalt de troef en je telt slagen boven zes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "badminton-in-de-wind",
+  "naam": "Badminton in de wind",
+  "soort": "arcade",
+  "icoon": "🏸",
+  "uitleg": "Houd het pluimpje in de lucht.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

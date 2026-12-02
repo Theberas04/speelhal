@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-bloemen",
+  "naam": "Memory in het donker: bloemen",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Memory over bloemen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

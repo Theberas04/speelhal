@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-de-herfst",
+  "naam": "Memory met woorden: de herfst",
+  "soort": "denken",
+  "icoon": "🍂",
+  "uitleg": "Zoek de woorden uit het thema de herfst bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

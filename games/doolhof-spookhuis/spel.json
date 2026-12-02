@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-spookhuis",
+  "naam": "Doolhof: spookhuis",
+  "soort": "puzzel",
+  "icoon": "👻",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema spookhuis.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

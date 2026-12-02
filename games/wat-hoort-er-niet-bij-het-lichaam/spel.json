@@ -1,0 +1,9 @@
+{
+  "id": "wat-hoort-er-niet-bij-het-lichaam",
+  "naam": "Wat hoort er niet bij? het lichaam",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van het lichaam past.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

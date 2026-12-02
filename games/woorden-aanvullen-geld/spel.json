@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-geld",
+  "naam": "Woorden aanvullen: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

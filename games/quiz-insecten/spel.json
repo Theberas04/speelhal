@@ -1,0 +1,11 @@
+{
+  "id": "quiz-insecten",
+  "naam": "Quiz: insecten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over insecten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

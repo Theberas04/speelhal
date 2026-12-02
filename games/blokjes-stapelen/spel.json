@@ -1,0 +1,12 @@
+{
+  "id": "blokjes-stapelen",
+  "naam": "Blokjes stapelen",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Laat de blokken precies op elkaar vallen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

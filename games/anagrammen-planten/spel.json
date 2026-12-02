@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-planten",
+  "naam": "Anagrammen: planten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema planten weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

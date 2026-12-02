@@ -1,0 +1,11 @@
+{
+  "id": "quiz-vervoer",
+  "naam": "Quiz: vervoer",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over vervoer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "torens-verdedigen",
+  "naam": "Torens verdedigen",
+  "soort": "arcade",
+  "icoon": "🏰",
+  "uitleg": "Zet torens neer en houd de vijand tegen.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

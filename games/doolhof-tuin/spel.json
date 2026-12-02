@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-tuin",
+  "naam": "Doolhof: tuin",
+  "soort": "puzzel",
+  "icoon": "🌷",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema tuin.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

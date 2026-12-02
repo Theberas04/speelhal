@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-insecten",
+  "naam": "Wat hoort er niet bij? insecten",
+  "soort": "woord",
+  "icoon": "🧐",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van insecten past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-wilde-dieren",
+  "naam": "Lettergrepen: wilde dieren",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Tik woorden uit wilde dieren in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

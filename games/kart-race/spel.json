@@ -1,0 +1,13 @@
+{
+  "id": "kart-race",
+  "naam": "Kart-race",
+  "soort": "arcade",
+  "icoon": "🏎️",
+  "uitleg": "Rij rondjes en verpletter je rondetijd.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

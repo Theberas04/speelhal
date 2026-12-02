@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-eten-en-drinken",
+  "naam": "Kwartet: eten en drinken",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit eten en drinken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-muziekinstrumenten",
+  "naam": "Woordzoeker met geheimen: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over muziekinstrumenten waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

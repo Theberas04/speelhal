@@ -1,0 +1,11 @@
+{
+  "id": "vliegeren",
+  "naam": "Vliegeren",
+  "soort": "arcade",
+  "icoon": "🪁",
+  "uitleg": "Houd de vlieger in de lucht.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

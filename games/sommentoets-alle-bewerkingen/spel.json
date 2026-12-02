@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-alle-bewerkingen",
+  "naam": "Sommentoets alle bewerkingen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over alle bewerkingen -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

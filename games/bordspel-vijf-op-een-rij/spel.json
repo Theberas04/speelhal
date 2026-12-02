@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-vijf-op-een-rij",
+  "naam": "Bordspel: vijf op een rij",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Speel bordspel: vijf op een rij uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-zeedieren",
+  "naam": "Galgje met hints: zeedieren",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over zeedieren, met een hint bij elke fout.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

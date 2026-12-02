@@ -1,0 +1,12 @@
+{
+  "id": "spelling-kleuren-en-vormen",
+  "naam": "Spelling: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kleuren en vormen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

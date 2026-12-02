@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-samen-oplossen",
+  "naam": "Sudoku samen oplossen",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: het rooster los je met zijn tweeën op, om de beurt een cijfer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

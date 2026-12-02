@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-feest-en-taart",
+  "naam": "Memory groot: feest en taart",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de paren met dezelfde woorden bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

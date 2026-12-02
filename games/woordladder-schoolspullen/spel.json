@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-schoolspullen",
+  "naam": "Woordladder: schoolspullen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolspullen bij het andere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

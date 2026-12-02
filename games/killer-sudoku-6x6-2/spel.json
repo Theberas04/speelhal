@@ -1,0 +1,12 @@
+{
+  "id": "killer-sudoku-6x6-2",
+  "naam": "Killer sudoku 6x6",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: kleine somvakjes, klein rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

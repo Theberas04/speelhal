@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-huis-en-tuin",
+  "naam": "Letters rapen: huis en tuin",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

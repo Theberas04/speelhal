@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-machtsverheffen",
+  "naam": "Sommenrace: machtsverheffen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over machtsverheffen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

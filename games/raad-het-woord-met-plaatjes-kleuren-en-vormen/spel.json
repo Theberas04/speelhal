@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-kleuren-en-vormen",
+  "naam": "Raad het woord met plaatjes: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit kleuren en vormen aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-wilde-dieren",
+  "naam": "Kwartet: wilde dieren",
+  "soort": "kaart",
+  "icoon": "🦁",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit wilde dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

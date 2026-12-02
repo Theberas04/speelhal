@@ -1,0 +1,11 @@
+{
+  "id": "schaakvariant-doorgeefschaak",
+  "naam": "Schaakvariant: doorgeefschaak",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Bordspel: schaakvariant: doorgeefschaak -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

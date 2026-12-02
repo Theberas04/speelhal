@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-muziek",
+  "naam": "Letters rapen: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit muziek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

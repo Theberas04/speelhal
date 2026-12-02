@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-onder-water",
+  "naam": "Doolhof: onder water",
+  "soort": "puzzel",
+  "icoon": "🌊",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema onder water.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

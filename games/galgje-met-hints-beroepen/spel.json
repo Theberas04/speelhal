@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-beroepen",
+  "naam": "Galgje met hints: beroepen",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Galgje over beroepen, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -3,7 +3,7 @@
   "naam": "Quoridor",
   "soort": "bord",
   "icoon": "🚧",
-  "uitleg": "Loop naar de overkant en zet muren neer om de ander te stuiten.",
+  "uitleg": "Muren blokkeren het pad; je mag nooit iemands laatste route afsnijden. Spring over de tegenstander.",
   "besturing": [
     "muis"
   ],

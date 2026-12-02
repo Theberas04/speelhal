@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-de-boerderij",
+  "naam": "Lettergrepen: de boerderij",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit de boerderij in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

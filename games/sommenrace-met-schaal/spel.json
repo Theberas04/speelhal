@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-schaal",
+  "naam": "Sommenrace met schaal",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over schaal.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

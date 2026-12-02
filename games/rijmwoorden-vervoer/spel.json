@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-vervoer",
+  "naam": "Rijmwoorden: vervoer",
+  "soort": "woord",
+  "icoon": "🎶",
+  "uitleg": "Koppel woorden uit het thema vervoer die op elkaar rijmen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

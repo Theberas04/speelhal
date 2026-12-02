@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-schoolvakken",
+  "naam": "Woordladder: schoolvakken",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolvakken bij het andere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

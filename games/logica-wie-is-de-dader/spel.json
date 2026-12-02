@@ -1,0 +1,11 @@
+{
+  "id": "logica-wie-is-de-dader",
+  "naam": "Logica: wie is de dader?",
+  "soort": "denken",
+  "icoon": "🕵",
+  "uitleg": "Lees de aanwijzingen en wijs de dader aan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

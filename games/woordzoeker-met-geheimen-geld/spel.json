@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-geld",
+  "naam": "Woordzoeker met geheimen: geld",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over geld waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

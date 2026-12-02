@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-breuken-van-pizza-s",
+  "naam": "Rekenen: breuken van pizza's",
+  "soort": "getal",
+  "icoon": "🍕",
+  "uitleg": "Rekenspel met breuken van pizza's: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

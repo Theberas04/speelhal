@@ -1,0 +1,11 @@
+{
+  "id": "trictrac",
+  "naam": "Backgammon-variant met blokkades",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Eenzame dam wordt geslagen; gedwongen zetten als er maar één kan. (Geen echt tric-trac.)",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "logica-de-trein-gemist",
+  "naam": "Logica: de trein gemist",
+  "soort": "denken",
+  "icoon": "🚆",
+  "uitleg": "Wie kwam te laat en waarom?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "quiz-het-lichaam",
+  "naam": "Quiz: het lichaam",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

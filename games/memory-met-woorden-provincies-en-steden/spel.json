@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-provincies-en-steden",
+  "naam": "Memory met woorden: provincies en steden",
+  "soort": "denken",
+  "icoon": "🗺️",
+  "uitleg": "Zoek de woorden uit het thema provincies en steden bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

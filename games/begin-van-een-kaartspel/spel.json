@@ -1,0 +1,12 @@
+{
+  "id": "begin-van-een-kaartspel",
+  "naam": "Begin van een kaartspel",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Kaartspel: begin van een kaartspel -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

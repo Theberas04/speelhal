@@ -1,0 +1,11 @@
+{
+  "id": "go-op-9x9",
+  "naam": "Go op 9x9",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "De echte regels: groepen, vrijheden, slaan, de ko-regel, zelfmoordverbod en Chinese gebiedsscore.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

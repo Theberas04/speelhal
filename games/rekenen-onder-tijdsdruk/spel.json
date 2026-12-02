@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-onder-tijdsdruk",
+  "naam": "Rekenen onder tijdsdruk",
+  "soort": "denken",
+  "icoon": "⏳",
+  "uitleg": "Reken de sommen uit voordat de tijd om is.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

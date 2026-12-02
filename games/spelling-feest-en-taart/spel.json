@@ -1,0 +1,11 @@
+{
+  "id": "spelling-feest-en-taart",
+  "naam": "Spelling: feest en taart",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema feest en taart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

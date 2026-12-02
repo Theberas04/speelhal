@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-beroepen",
+  "naam": "Woorden aanvullen: beroepen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit beroepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

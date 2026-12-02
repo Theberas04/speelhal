@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-techniek",
+  "naam": "Kwartet: techniek",
+  "soort": "kaart",
+  "icoon": "🔧",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit techniek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

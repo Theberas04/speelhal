@@ -1,0 +1,12 @@
+{
+  "id": "hogere-kaart-trekken",
+  "naam": "Hogere kaart trekken",
+  "soort": "kaart",
+  "icoon": "🃎",
+  "uitleg": "Kaartspel: hogere kaart trekken -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

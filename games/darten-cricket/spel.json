@@ -1,0 +1,11 @@
+{
+  "id": "darten-cricket",
+  "naam": "Darten: cricket",
+  "soort": "kaart",
+  "icoon": "🎯",
+  "uitleg": "Speel darten: cricket uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-geld",
+  "naam": "Woordzoeker: geld",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema geld in een letterrooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "onderwater-bubbels",
+  "naam": "Onderwater-bubbels",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Duik en haal lucht.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

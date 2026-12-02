@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-buitenspelen",
+  "naam": "Woorden aanvullen: buitenspelen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit buitenspelen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

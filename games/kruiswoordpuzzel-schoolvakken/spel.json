@@ -1,0 +1,11 @@
+{
+  "id": "kruiswoordpuzzel-schoolvakken",
+  "naam": "Kruiswoordpuzzel: schoolvakken",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema schoolvakken in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

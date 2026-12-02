@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-geld",
+  "naam": "Woordladder: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit geld bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-muziekinstrumenten",
+  "naam": "Raad het woord met plaatjes: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit muziekinstrumenten aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

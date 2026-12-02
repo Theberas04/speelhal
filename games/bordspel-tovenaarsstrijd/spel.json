@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-tovenaarsstrijd",
+  "naam": "Bordspel: tovenaarsstrijd",
+  "soort": "bord",
+  "icoon": "🧙",
+  "uitleg": "Speel bordspel: tovenaarsstrijd uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-vervoer",
+  "naam": "Woordladder: vervoer",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vervoer bij het andere.",
+  "besturing": [
+    "toetsenbord",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

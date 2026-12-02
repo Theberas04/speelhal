@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-vogels",
+  "naam": "Woordzoeker groot: vogels",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over vogels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

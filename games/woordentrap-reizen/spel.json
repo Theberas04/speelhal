@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-reizen",
+  "naam": "Woordentrap: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak woorden uit reizen die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

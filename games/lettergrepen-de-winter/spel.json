@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-de-winter",
+  "naam": "Lettergrepen: de winter",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Tik woorden uit de winter in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

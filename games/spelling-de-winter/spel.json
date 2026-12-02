@@ -1,0 +1,11 @@
+{
+  "id": "spelling-de-winter",
+  "naam": "Spelling: de winter",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de winter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

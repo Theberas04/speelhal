@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-letter",
+  "naam": "Nonogram 10x10: een letter",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een letter verschijnen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

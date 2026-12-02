@@ -1,9 +1,9 @@
 {
   "id": "dobbelpoker",
   "naam": "Dobbelpoker",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Vijf dobbelstenen en pokercombinaties.",
+  "uitleg": "Vijf dobbelstenen en één worp per beurt: de sterkste pokerhand scoort.",
   "besturing": [
     "muis"
   ],

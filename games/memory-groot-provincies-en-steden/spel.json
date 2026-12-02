@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-provincies-en-steden",
+  "naam": "Memory groot: provincies en steden",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over provincies en steden met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

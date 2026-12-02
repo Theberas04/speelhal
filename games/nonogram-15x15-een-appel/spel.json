@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-appel",
+  "naam": "Nonogram 15x15: een appel",
+  "soort": "puzzel",
+  "icoon": "🍎",
+  "uitleg": "Een groot nonogram waarin een appel tevoorschijn komt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

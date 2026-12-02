@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-winter",
+  "naam": "Memory met winter",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over winter (bijvoorbeeld sneeuw-schaats-want-muts).",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

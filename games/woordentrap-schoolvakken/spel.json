@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-schoolvakken",
+  "naam": "Woordentrap: schoolvakken",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit schoolvakken die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

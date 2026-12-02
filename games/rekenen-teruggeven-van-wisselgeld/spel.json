@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-teruggeven-van-wisselgeld",
+  "naam": "Rekenen: teruggeven van wisselgeld",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Rekenspel met teruggeven van wisselgeld: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

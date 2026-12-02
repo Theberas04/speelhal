@@ -1,0 +1,11 @@
+{
+  "id": "galgje-huis-en-tuin",
+  "naam": "Galgje: huis en tuin",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema huis en tuin letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

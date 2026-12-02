@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-geld",
+  "naam": "Kwartet: geld",
+  "soort": "kaart",
+  "icoon": "💶",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit geld.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

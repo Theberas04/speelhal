@@ -1,0 +1,12 @@
+{
+  "id": "quiz-kleuren-en-vormen",
+  "naam": "Quiz: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over kleuren en vormen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

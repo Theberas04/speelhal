@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-tafels-van-6-tot-10",
+  "naam": "Rekenen: tafels van 6 tot 10",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met tafels van 6 tot 10: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

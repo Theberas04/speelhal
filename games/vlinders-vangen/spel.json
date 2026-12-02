@@ -1,0 +1,13 @@
+{
+  "id": "vlinders-vangen",
+  "naam": "Vlinders vangen",
+  "soort": "arcade",
+  "icoon": "🦋",
+  "uitleg": "Netje, vlinders en een zomerweide.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

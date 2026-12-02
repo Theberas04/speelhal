@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-provincies-en-steden",
+  "naam": "Wat hoort er niet bij? provincies en steden",
+  "soort": "woord",
+  "icoon": "❗",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van provincies en steden past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

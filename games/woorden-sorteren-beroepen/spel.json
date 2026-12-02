@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-beroepen",
+  "naam": "Woorden sorteren: beroepen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit beroepen naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

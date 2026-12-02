@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-zeedieren",
+  "naam": "Lettergrepen: zeedieren",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit zeedieren in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

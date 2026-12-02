@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-reizen",
+  "naam": "Kwartet: reizen",
+  "soort": "kaart",
+  "icoon": "✈️",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

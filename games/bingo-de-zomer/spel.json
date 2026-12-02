@@ -1,0 +1,11 @@
+{
+  "id": "bingo-de-zomer",
+  "naam": "Bingo: de zomer",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema de zomer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

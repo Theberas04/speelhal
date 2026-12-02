@@ -1,0 +1,13 @@
+{
+  "id": "woordzoeker-met-geheimen-het-lichaam",
+  "naam": "Woordzoeker met geheimen: het lichaam",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Woordzoeker over het lichaam waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

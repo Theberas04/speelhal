@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-schatten-groep-5",
+  "naam": "Rekenen met schatten (groep 5)",
+  "soort": "getal",
+  "icoon": "🎯",
+  "uitleg": "Oefen schatten op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

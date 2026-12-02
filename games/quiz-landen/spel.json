@@ -1,0 +1,12 @@
+{
+  "id": "quiz-landen",
+  "naam": "Quiz: landen",
+  "soort": "woord",
+  "icoon": "🗺️",
+  "uitleg": "Tien meerkeuzevragen over landen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

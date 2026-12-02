@@ -1,0 +1,11 @@
+{
+  "id": "spelling-reizen",
+  "naam": "Spelling: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

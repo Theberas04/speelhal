@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-kleding",
+  "naam": "Kruiswoordpuzzel: kleding",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Vul de kledingwoorden in het rooster met behulp van de omschrijvingen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

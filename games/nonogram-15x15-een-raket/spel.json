@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-raket",
+  "naam": "Nonogram 15x15: een raket",
+  "soort": "puzzel",
+  "icoon": "🚀",
+  "uitleg": "Een groot nonogram waarin een raket tevoorschijn komt.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

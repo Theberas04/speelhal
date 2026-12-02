@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-reizen",
+  "naam": "Anagrammen: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema reizen weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

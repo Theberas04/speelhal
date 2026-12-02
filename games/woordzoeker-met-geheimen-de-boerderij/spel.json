@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-de-boerderij",
+  "naam": "Woordzoeker met geheimen: de boerderij",
+  "soort": "woord",
+  "icoon": "🕵️",
+  "uitleg": "Woordzoeker over de boerderij waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-provincies-en-steden",
+  "naam": "Kruiswoordpuzzel: provincies en steden",
+  "soort": "woord",
+  "icoon": "➕",
+  "uitleg": "Vul de woorden uit het thema provincies en steden in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

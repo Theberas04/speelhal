@@ -1,0 +1,13 @@
+{
+  "id": "pinball",
+  "naam": "Pinball",
+  "soort": "arcade",
+  "icoon": "🎰",
+  "uitleg": "Flipperen met twee batjes.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

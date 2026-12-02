@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-geld",
+  "naam": "Lettergrepen: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit geld in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

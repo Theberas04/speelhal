@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-huis-en-tuin",
+  "naam": "Galgje met hints: huis en tuin",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over huis en tuin, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

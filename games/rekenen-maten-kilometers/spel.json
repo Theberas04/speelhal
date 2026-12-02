@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-maten-kilometers",
+  "naam": "Rekenen: maten: kilometers",
+  "soort": "getal",
+  "icoon": "🛣️",
+  "uitleg": "Rekenspel met maten: kilometers: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

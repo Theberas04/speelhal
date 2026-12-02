@@ -1,0 +1,11 @@
+{
+  "id": "geld-sorteren",
+  "naam": "Geld sorteren",
+  "soort": "getal",
+  "icoon": "💰",
+  "uitleg": "Herken munten en briefjes en kies de juiste waarde.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

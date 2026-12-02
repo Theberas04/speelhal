@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-reizen",
+  "naam": "Rijmwoorden: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema reizen die op elkaar rijmen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

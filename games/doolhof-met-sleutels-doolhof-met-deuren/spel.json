@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-met-sleutels-doolhof-met-deuren",
+  "naam": "Doolhof met sleutels: doolhof met deuren",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Een doolhof in het thema doolhof met deuren waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

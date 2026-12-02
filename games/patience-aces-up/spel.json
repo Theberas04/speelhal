@@ -1,11 +1,11 @@
 {
-  "id": "patience-aces-up",
-  "naam": "Patience: Aces Up",
-  "soort": "kaart",
-  "icoon": "🂡",
-  "uitleg": "Ruim op met de azen.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-aces-up",
+ "naam": "Aces Up",
+ "soort": "kaart",
+ "icoon": "🂡",
+ "uitleg": "Gooi een bovenste kaart weg als een hogere kaart van dezelfde soort op een andere stapel ligt; de azen blijven over.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-feest-en-taart",
+  "naam": "Woorden aanvullen: feest en taart",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit feest en taart.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

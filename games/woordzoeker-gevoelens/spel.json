@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-gevoelens",
+  "naam": "Woordzoeker: gevoelens",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema gevoelens in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

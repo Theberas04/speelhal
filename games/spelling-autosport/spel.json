@@ -1,0 +1,12 @@
+{
+  "id": "spelling-autosport",
+  "naam": "Spelling: autosport",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema autosport.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

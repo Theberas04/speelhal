@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-tussenpozen",
+  "naam": "Sudoku met tussenpozen",
+  "soort": "puzzel",
+  "icoon": "📏",
+  "uitleg": "Sudoku-variant: tussen twee aangrenzende cijfers zit een vast verschil.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

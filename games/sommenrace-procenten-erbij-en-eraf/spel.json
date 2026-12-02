@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-procenten-erbij-en-eraf",
+  "naam": "Sommenrace: procenten erbij en eraf",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over procenten erbij en eraf.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

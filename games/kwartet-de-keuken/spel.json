@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-de-keuken",
+  "naam": "Kwartet: de keuken",
+  "soort": "kaart",
+  "icoon": "🍳",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de keuken.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

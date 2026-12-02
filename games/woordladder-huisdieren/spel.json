@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-huisdieren",
+  "naam": "Woordladder: huisdieren",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit huisdieren bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

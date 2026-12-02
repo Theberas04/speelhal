@@ -1,0 +1,12 @@
+{
+  "id": "vakjes-tellen",
+  "naam": "Vakjes tellen",
+  "soort": "puzzel",
+  "icoon": "🟦",
+  "uitleg": "Hoeveel vierkanten van elke maat zie je?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

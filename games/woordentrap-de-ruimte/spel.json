@@ -1,0 +1,12 @@
+{
+ "id": "woordentrap-de-ruimte",
+ "naam": "Woordentrap: de ruimte",
+ "soort": "woord",
+ "icoon": "🪜",
+ "uitleg": "Maak woorden uit het thema die steeds een letter langer worden.",
+ "besturing": [
+  "muis",
+  "toetsenbord"
+ ],
+ "scoreSoort": "punten"
+}

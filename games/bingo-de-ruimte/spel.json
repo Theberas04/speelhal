@@ -1,0 +1,11 @@
+{
+ "id": "bingo-de-ruimte",
+ "naam": "Bingo: de ruimte",
+ "soort": "woord",
+ "icoon": "🎫",
+ "uitleg": "Roep woorden en streep ze af op je kaart. Een volle rij is bingo.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

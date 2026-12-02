@@ -1,9 +1,9 @@
 {
   "id": "dobbelpoker-met-drie-worpen",
   "naam": "Dobbelpoker met drie worpen",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎯",
-  "uitleg": "Drie worpen per beurt.",
+  "uitleg": "Dobbelpoker met vasthouden: drie worpen per beurt om de sterkste pokerhand te bouwen.",
   "besturing": [
     "muis"
   ],

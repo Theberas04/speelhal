@@ -1,0 +1,11 @@
+{
+  "id": "luizenleven-met-dobbelstenen",
+  "naam": "Luizenleven met dobbelstenen",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: luizenleven met dobbelstenen -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

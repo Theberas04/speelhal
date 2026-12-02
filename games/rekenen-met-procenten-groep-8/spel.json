@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-procenten-groep-8",
+  "naam": "Rekenen met procenten (groep 8)",
+  "soort": "getal",
+  "icoon": "％",
+  "uitleg": "Oefen procenten op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

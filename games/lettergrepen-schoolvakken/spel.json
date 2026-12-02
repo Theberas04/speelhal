@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-schoolvakken",
+  "naam": "Lettergrepen: schoolvakken",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Tik woorden uit schoolvakken in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

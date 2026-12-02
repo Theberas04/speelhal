@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-insecten",
+  "naam": "Raad het woord met plaatjes: insecten",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit insecten aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

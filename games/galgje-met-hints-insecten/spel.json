@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-insecten",
+  "naam": "Galgje met hints: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over insecten, met een hint bij elke fout.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

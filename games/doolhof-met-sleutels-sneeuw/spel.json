@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-sneeuw",
+  "naam": "Doolhof met sleutels: sneeuw",
+  "soort": "puzzel",
+  "icoon": "❄️",
+  "uitleg": "Een doolhof in het thema sneeuw waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-eten-en-drinken",
+  "naam": "Kruiswoordpuzzel: eten en drinken",
+  "soort": "woord",
+  "icoon": "⬛",
+  "uitleg": "Vul de woorden uit het thema eten en drinken in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

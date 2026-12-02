@@ -1,0 +1,11 @@
+{
+  "id": "duizend-worden",
+  "naam": "Duizend worden",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: duizend worden -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

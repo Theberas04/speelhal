@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-vervoer",
+  "naam": "Memory groot: vervoer",
+  "soort": "denken",
+  "icoon": "🚌",
+  "uitleg": "Memory over vervoer met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

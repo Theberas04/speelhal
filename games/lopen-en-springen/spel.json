@@ -1,0 +1,12 @@
+{
+  "id": "lopen-en-springen",
+  "naam": "Lopen en springen",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Een eindeloze renner over daken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

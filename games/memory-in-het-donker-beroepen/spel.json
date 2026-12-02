@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-beroepen",
+  "naam": "Memory in het donker: beroepen",
+  "soort": "denken",
+  "icoon": "🕶️",
+  "uitleg": "Memory over beroepen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,11 +1,11 @@
 {
-  "id": "patience-spinnenweb",
-  "naam": "Patience: Spinnenweb",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Willekeurige beginstand.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-spinnenweb",
+ "naam": "Spider",
+ "soort": "kaart",
+ "icoon": "🕷",
+ "uitleg": "Twee dekken, tien kolommen; maak acht reeksen van heer tot aas in één soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

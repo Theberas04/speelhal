@@ -1,0 +1,12 @@
+{
+  "id": "dictee-zeedieren",
+  "naam": "Dictee: zeedieren",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over zeedieren goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

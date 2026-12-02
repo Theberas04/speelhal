@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-het-lichaam",
+  "naam": "Kwartet: het lichaam",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit het lichaam.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

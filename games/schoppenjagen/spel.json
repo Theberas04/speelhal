@@ -2,8 +2,8 @@
   "id": "schoppenjagen",
   "naam": "Schoppenjagen",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "De lastigste kaarten.",
+  "icoon": "🃋",
+  "uitleg": "Elke schoppen is 1 strafpunt, de schoppenvrouw 13; verplicht kleur bekennen.",
   "besturing": [
     "muis"
   ],

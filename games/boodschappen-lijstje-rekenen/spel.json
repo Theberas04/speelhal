@@ -1,0 +1,11 @@
+{
+  "id": "boodschappen-lijstje-rekenen",
+  "naam": "Boodschappen lijstje rekenen",
+  "soort": "getal",
+  "icoon": "🛒",
+  "uitleg": "Wat kost dit mandje bij elkaar?",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

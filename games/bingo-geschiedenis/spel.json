@@ -1,0 +1,11 @@
+{
+  "id": "bingo-geschiedenis",
+  "naam": "Bingo: geschiedenis",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Speel bingo met woorden uit het thema geschiedenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

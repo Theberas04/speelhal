@@ -1,0 +1,11 @@
+{
+  "id": "quiz-film-en-televisie",
+  "naam": "Quiz: film en televisie",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

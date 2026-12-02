@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-geld",
+  "naam": "Galgje met hints: geld",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over geld, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

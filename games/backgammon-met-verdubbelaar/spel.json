@@ -3,7 +3,7 @@
   "naam": "Backgammon met verdubbelaar",
   "soort": "bord",
   "icoon": "🎲",
-  "uitleg": "Zet de inzet op het spel.",
+  "uitleg": "Backgammon met verdubbelaar: bied de kubus aan; wie past verliest de inzet.",
   "besturing": [
     "muis"
   ],

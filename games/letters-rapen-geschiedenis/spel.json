@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-geschiedenis",
+  "naam": "Letters rapen: geschiedenis",
+  "soort": "woord",
+  "icoon": "🧺",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit geschiedenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

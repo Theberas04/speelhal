@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-vogels",
+  "naam": "Woorden sorteren: vogels",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit vogels naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

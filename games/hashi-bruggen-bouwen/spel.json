@@ -1,0 +1,11 @@
+{
+  "id": "hashi-bruggen-bouwen",
+  "naam": "Hashi (bruggen bouwen)",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Verbind de eilandjes met bruggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-keersommen-en-deelsommen-mix",
+  "naam": "Rekenen: keersommen en deelsommen mix",
+  "soort": "getal",
+  "icoon": "✖",
+  "uitleg": "Rekenspel met keersommen en deelsommen mix: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

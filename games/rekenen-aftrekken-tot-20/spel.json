@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-aftrekken-tot-20",
+  "naam": "Rekenen: aftrekken tot 20",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met aftrekken tot 20: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

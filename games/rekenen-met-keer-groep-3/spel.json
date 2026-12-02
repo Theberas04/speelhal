@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-keer-groep-3",
+  "naam": "Rekenen met keer (groep 3)",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Oefen keer op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

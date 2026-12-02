@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-inhoud-liters-en-milliliters",
+  "naam": "Sommenrace: inhoud: liters en milliliters",
+  "soort": "getal",
+  "icoon": "🧴",
+  "uitleg": "Race tegen de klok met sommen over inhoud: liters en milliliters.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

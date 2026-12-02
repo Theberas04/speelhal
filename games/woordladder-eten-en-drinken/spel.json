@@ -1,0 +1,13 @@
+{
+  "id": "woordladder-eten-en-drinken",
+  "naam": "Woordladder: eten en drinken",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit eten en drinken bij het andere.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

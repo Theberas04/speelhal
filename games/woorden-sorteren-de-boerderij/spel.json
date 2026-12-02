@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-de-boerderij",
+  "naam": "Woorden sorteren: de boerderij",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit de boerderij naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

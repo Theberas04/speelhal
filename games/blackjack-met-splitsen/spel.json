@@ -2,10 +2,10 @@
   "id": "blackjack-met-splitsen",
   "naam": "Blackjack met splitsen",
   "soort": "kaart",
-  "icoon": "🂴",
-  "uitleg": "Splits je kaarten.",
+  "icoon": "🃏",
+  "uitleg": "kom bij 21 en splits een paar in twee handen.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

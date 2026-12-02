@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-planten",
+  "naam": "Kruiswoordpuzzel: planten",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema planten in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

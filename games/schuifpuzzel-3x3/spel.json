@@ -1,0 +1,12 @@
+{
+  "id": "schuifpuzzel-3x3",
+  "naam": "Schuifpuzzel 3x3",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 3 bij 3.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

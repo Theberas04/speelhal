@@ -1,0 +1,12 @@
+{
+  "id": "spelling-eten-en-drinken",
+  "naam": "Spelling: eten en drinken",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema eten en drinken.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

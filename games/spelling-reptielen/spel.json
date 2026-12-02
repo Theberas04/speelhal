@@ -1,0 +1,11 @@
+{
+  "id": "spelling-reptielen",
+  "naam": "Spelling: reptielen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sommentoets-keer",
+  "naam": "Sommentoets keer",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over keer -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-de-zomer",
+  "naam": "Galgje: de zomer",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema de zomer letter voor letter.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

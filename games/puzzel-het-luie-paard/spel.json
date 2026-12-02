@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-het-luie-paard",
+  "naam": "Puzzel: het luie paard",
+  "soort": "puzzel",
+  "icoon": "🐴",
+  "uitleg": "Los de sprongen op het schaakbord op.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

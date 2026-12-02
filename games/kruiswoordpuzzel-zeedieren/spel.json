@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-zeedieren",
+  "naam": "Kruiswoordpuzzel: zeedieren",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema zeedieren in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

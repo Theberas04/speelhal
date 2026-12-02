@@ -1,0 +1,13 @@
+{
+  "id": "kippen-vangen",
+  "naam": "Kippen vangen",
+  "soort": "arcade",
+  "icoon": "🐔",
+  "uitleg": "Vang de kippen voordat ze ontsnappen.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

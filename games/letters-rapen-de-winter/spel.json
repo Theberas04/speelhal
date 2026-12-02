@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-de-winter",
+  "naam": "Letters rapen: de winter",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de winter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

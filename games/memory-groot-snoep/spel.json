@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-snoep",
+  "naam": "Memory groot: snoep",
+  "soort": "denken",
+  "icoon": "🍭",
+  "uitleg": "Memory over snoep met meer kaartjes en een klok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

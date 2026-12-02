@@ -1,0 +1,11 @@
+{
+ "id": "zinnen-maken-de-ruimte",
+ "naam": "Zinnen maken: de ruimte",
+ "soort": "woord",
+ "icoon": "💬",
+ "uitleg": "Zet de woorden in de goede volgorde en maak de zin.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

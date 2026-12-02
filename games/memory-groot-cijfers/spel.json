@@ -1,0 +1,9 @@
+{
+  "id": "memory-groot-cijfers",
+  "naam": "Memory groot: cijfers",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Memory over cijfers met meer kaartjes en een klok.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

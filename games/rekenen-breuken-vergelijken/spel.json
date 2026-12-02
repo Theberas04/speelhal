@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-breuken-vergelijken",
+  "naam": "Rekenen: breuken vergelijken",
+  "soort": "getal",
+  "icoon": "🍕",
+  "uitleg": "Rekenspel met breuken vergelijken: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

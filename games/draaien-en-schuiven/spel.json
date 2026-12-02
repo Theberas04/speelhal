@@ -1,0 +1,12 @@
+{
+  "id": "draaien-en-schuiven",
+  "naam": "Draaien en schuiven",
+  "soort": "puzzel",
+  "icoon": "🔄",
+  "uitleg": "Welke figuur is alleen gedraaid?",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

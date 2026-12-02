@@ -1,0 +1,12 @@
+{
+  "id": "dictee-de-winter",
+  "naam": "Dictee: de winter",
+  "soort": "woord",
+  "icoon": "🔊",
+  "uitleg": "Schrijf het woord over de winter goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

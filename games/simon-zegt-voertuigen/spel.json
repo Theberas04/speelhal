@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-voertuigen",
+  "naam": "Simon zegt: voertuigen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de reeks van voertuigen en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

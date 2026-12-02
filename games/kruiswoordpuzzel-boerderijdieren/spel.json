@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-boerderijdieren",
+  "naam": "Kruiswoordpuzzel: boerderijdieren",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema boerderijdieren in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-machtsverheffen",
+  "naam": "Rekenen: machtsverheffen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met machtsverheffen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

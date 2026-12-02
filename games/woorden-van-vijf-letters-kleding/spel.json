@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-kleding",
+  "naam": "Woorden van vijf letters: kleding",
+  "soort": "woord",
+  "icoon": "🖐️",
+  "uitleg": "Maak zoveel mogelijk kledingwoorden van vijf letters.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

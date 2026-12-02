@@ -1,0 +1,12 @@
+{
+  "id": "dictee-huisdieren",
+  "naam": "Dictee: huisdieren",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over huisdieren goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

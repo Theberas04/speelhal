@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-huisdieren",
+  "naam": "Letters rapen: huisdieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit huisdieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

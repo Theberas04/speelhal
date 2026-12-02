@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-de-herfst",
+  "naam": "Kwartet: de herfst",
+  "soort": "kaart",
+  "icoon": "🍂",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de herfst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

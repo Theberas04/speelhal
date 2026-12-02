@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-de-keuken",
+  "naam": "Galgje met hints: de keuken",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over de keuken, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

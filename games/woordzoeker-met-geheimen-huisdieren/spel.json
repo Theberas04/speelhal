@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-huisdieren",
+  "naam": "Woordzoeker met geheimen: huisdieren",
+  "soort": "woord",
+  "icoon": "🗝️",
+  "uitleg": "Woordzoeker over huisdieren waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -2,10 +2,10 @@
   "id": "klaverjassen-met-troefkeuze",
   "naam": "Klaverjassen met troefkeuze",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "Kies je troefkleur.",
+  "icoon": "🃋",
+  "uitleg": "Kies je eigen troef; verplicht kleur bekennen, roem telt mee.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "punten"
 }

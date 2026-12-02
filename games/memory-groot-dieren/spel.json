@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-dieren",
+  "naam": "Memory groot: dieren",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over dieren met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

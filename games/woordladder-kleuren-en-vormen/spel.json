@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-kleuren-en-vormen",
+  "naam": "Woordladder: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit kleuren en vormen bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dictee-de-boerderij",
+  "naam": "Dictee: de boerderij",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over de boerderij goed over dat je hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-vervoer",
+  "naam": "Woorden van vijf letters: vervoer",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vervoer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

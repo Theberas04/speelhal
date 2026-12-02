@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-dieren",
+  "naam": "Lettergrepen: dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit dieren in de juiste lettergrepen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

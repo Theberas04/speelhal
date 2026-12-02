@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-balsporten",
+  "naam": "Wat hoort er niet bij? balsporten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van balsporten past.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

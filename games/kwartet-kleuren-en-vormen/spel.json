@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-kleuren-en-vormen",
+  "naam": "Kwartet: kleuren en vormen",
+  "soort": "kaart",
+  "icoon": "🔷",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit kleuren en vormen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

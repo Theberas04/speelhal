@@ -1,0 +1,11 @@
+{
+  "id": "spelling-boerderijdieren",
+  "naam": "Spelling: boerderijdieren",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema boerderijdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

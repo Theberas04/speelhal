@@ -1,0 +1,12 @@
+{
+  "id": "dobbelsteen-netten",
+  "naam": "Dobbelsteen-netten",
+  "soort": "puzzel",
+  "icoon": "🎲",
+  "uitleg": "Welk netje vouwt tot een kubus?",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

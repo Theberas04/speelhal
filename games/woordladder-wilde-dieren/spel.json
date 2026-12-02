@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-wilde-dieren",
+  "naam": "Woordladder: wilde dieren",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit wilde dieren bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spelling-feestdagen",
+  "naam": "Spelling: feestdagen",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

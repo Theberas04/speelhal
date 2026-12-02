@@ -1,0 +1,13 @@
+{
+  "id": "bijtjes-vangen",
+  "naam": "Bijtjes vangen",
+  "soort": "arcade",
+  "icoon": "🐝",
+  "uitleg": "Vul het potje met honing.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

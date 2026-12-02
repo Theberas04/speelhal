@@ -1,0 +1,12 @@
+{
+  "id": "simon-zegt-beroeper",
+  "naam": "Simon zegt: beroeper",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de reeks van beroeper en herhaal hem steeds langer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

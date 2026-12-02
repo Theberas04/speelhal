@@ -1,0 +1,12 @@
+{
+  "id": "galgje-zeedieren",
+  "naam": "Galgje: zeedieren",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema zeedieren letter voor letter.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

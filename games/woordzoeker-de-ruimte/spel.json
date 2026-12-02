@@ -1,0 +1,11 @@
+{
+ "id": "woordzoeker-de-ruimte",
+ "naam": "Woordzoeker: de ruimte",
+ "soort": "woord",
+ "icoon": "🔎",
+ "uitleg": "Zoek de woorden over de ruimte in het letterrooster.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

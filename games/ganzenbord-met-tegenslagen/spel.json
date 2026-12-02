@@ -3,7 +3,7 @@
   "naam": "Ganzenbord met tegenslagen",
   "soort": "bord",
   "icoon": "🪿",
-  "uitleg": "Terug naar af.",
+  "uitleg": "Het echte bord; put, gevangenis, doolhof en dood sturen je terug.",
   "besturing": [
     "muis"
   ],

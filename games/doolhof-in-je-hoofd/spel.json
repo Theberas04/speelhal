@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-in-je-hoofd",
+  "naam": "Doolhof in je hoofd",
+  "soort": "denken",
+  "icoon": "🧭",
+  "uitleg": "Teken de route uit je geheugen na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

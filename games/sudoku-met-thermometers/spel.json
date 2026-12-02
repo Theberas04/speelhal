@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-thermometers",
+  "naam": "Sudoku met thermometers",
+  "soort": "puzzel",
+  "icoon": "🌡️",
+  "uitleg": "Sudoku-variant: langs een thermometer loopt het cijfer op.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

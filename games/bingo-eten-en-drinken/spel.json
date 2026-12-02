@@ -1,0 +1,12 @@
+{
+  "id": "bingo-eten-en-drinken",
+  "naam": "Bingo: eten en drinken",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dictee-eten-en-drinken",
+  "naam": "Dictee: eten en drinken",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over eten en drinken goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "rijmwoorden-de-ruimte",
+ "naam": "Rijmwoorden: de ruimte",
+ "soort": "woord",
+ "icoon": "🎵",
+ "uitleg": "Koppel elk woord uit het thema de ruimte met een woord dat erop rijmt.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

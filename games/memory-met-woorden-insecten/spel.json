@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-insecten",
+  "naam": "Memory met woorden: insecten",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema insecten bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

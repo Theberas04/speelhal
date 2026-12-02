@@ -1,0 +1,11 @@
+{
+  "id": "pesten-met-regels",
+  "naam": "Pesten met regels",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Speel je hand leeg; de pestkaarten zitten erin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

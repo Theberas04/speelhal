@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-buitenspelen",
+  "naam": "Kwartet: buitenspelen",
+  "soort": "kaart",
+  "icoon": "⚽",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit buitenspelen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaken-eindspel-oefenen",
+  "naam": "Schaken: eindspel oefenen",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Speel schaken: eindspel oefenen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

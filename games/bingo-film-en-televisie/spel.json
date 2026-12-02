@@ -1,0 +1,11 @@
+{
+  "id": "bingo-film-en-televisie",
+  "naam": "Bingo: film en televisie",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Speel bingo met woorden uit het thema film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

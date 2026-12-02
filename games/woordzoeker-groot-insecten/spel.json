@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-insecten",
+  "naam": "Woordzoeker groot: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over insecten.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

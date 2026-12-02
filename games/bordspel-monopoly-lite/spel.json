@@ -1,9 +1,9 @@
 {
   "id": "bordspel-monopoly-lite",
-  "naam": "Bordspel: monopoly-lite",
+  "naam": "Vastgoedspel (kort)",
   "soort": "bord",
-  "icoon": "🎲",
-  "uitleg": "Kort potje: dobbel rond en houd je kaspositie op peil.",
+  "icoon": "🏘️",
+  "uitleg": "De echte regels op een korte baan: straten kopen, huur innen, huizen bouwen, kanskaarten en de gevangenis. Failliet is af.",
   "besturing": [
     "muis"
   ],

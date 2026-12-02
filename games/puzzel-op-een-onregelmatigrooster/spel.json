@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-op-een-onregelmatigrooster",
+  "naam": "Puzzel op een onregelmatigrooster",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Een puzzel op een rooster met ongelijke vakjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

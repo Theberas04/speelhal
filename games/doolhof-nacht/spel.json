@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-nacht",
+  "naam": "Doolhof: nacht",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema nacht.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

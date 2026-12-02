@@ -1,0 +1,11 @@
+{
+  "id": "quiz-muziekinstrumenten",
+  "naam": "Quiz: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

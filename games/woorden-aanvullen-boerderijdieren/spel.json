@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-boerderijdieren",
+  "naam": "Woorden aanvullen: boerderijdieren",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit boerderijdieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

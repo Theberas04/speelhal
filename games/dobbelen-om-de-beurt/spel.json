@@ -1,0 +1,12 @@
+{
+  "id": "dobbelen-om-de-beurt",
+  "naam": "Dobbelen om de beurt",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: dobbelen om de beurt -- gooi en scoor.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

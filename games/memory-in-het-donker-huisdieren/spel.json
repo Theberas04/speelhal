@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-huisdieren",
+  "naam": "Memory in het donker: huisdieren",
+  "soort": "denken",
+  "icoon": "🐾",
+  "uitleg": "Memory over huisdieren waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

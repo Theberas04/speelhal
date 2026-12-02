@@ -3,7 +3,7 @@
   "naam": "Stratego",
   "soort": "bord",
   "icoon": "🚩",
-  "uitleg": "Verover de vlag.",
+  "uitleg": "Echte stukwaarden en rangorde: maarschalk, generaal, spion, mineur, bommen en de vlag.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,11 @@
+{
+ "id": "wat-hoort-er-niet-bij-de-keuken",
+ "naam": "Wat hoort er niet bij? de keuken",
+ "soort": "woord",
+ "icoon": "🔍",
+ "uitleg": "Wijs het woord aan dat niet bij het thema de keuken hoort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

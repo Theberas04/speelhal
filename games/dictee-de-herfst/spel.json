@@ -1,0 +1,12 @@
+{
+  "id": "dictee-de-herfst",
+  "naam": "Dictee: de herfst",
+  "soort": "woord",
+  "icoon": "🔊",
+  "uitleg": "Schrijf het woord over de herfst goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

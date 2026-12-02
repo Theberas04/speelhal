@@ -1,0 +1,12 @@
+{
+  "id": "dictee-autosport",
+  "naam": "Dictee: autosport",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over autosport goed over dat je hoort.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

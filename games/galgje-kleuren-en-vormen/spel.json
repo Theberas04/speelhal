@@ -1,0 +1,12 @@
+{
+  "id": "galgje-kleuren-en-vormen",
+  "naam": "Galgje: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema kleuren en vormen letter voor letter.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

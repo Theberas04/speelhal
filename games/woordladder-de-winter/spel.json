@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-de-winter",
+  "naam": "Woordladder: de winter",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de winter bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

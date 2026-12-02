@@ -1,0 +1,11 @@
+{
+  "id": "pool",
+  "naam": "Pool",
+  "soort": "kaart",
+  "icoon": "🎱",
+  "uitleg": "Speel pool uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

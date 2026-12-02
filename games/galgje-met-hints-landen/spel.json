@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-landen",
+  "naam": "Galgje met hints: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over landen, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-deeltafels-door-elkaar",
+  "naam": "Rekenen: deeltafels door elkaar",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Rekenspel met deeltafels door elkaar: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

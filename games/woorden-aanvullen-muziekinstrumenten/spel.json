@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-muziekinstrumenten",
+  "naam": "Woorden aanvullen: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

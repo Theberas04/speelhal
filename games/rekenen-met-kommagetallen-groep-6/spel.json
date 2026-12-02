@@ -1,0 +1,9 @@
+{
+  "id": "rekenen-met-kommagetallen-groep-6",
+  "naam": "Rekenen met kommagetallen (groep 6)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 6: zoveel mogelijk sommen goed.",
+  "besturing": ["muis", "toetsenbord"],
+  "scoreSoort": "punten"
+}

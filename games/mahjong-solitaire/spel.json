@@ -3,7 +3,7 @@
   "naam": "Mahjong solitaire",
   "soort": "kaart",
   "icoon": "🀄",
-  "uitleg": "Haal de steentjes in paren van het bord. Een steentje mag als er links of rechts een leeg vakje naast zit.",
+  "uitleg": "Alleen vrije stenen (links of rechts open én niet bedekt) mogen weg.",
   "besturing": [
     "muis"
   ],

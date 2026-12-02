@@ -1,0 +1,9 @@
+{
+  "id": "simon-zegt-letters",
+  "naam": "Simon zegt: letters",
+  "soort": "denken",
+  "icoon": "🔤",
+  "uitleg": "Onthoud de reeks van letters en herhaal hem steeds langer.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

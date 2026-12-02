@@ -1,0 +1,12 @@
+{
+  "id": "galgje-de-herfst",
+  "naam": "Galgje: de herfst",
+  "soort": "woord",
+  "icoon": "🧵",
+  "uitleg": "Raad het woord uit het thema de herfst letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

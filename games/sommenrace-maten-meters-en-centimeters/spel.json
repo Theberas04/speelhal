@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-maten-meters-en-centimeters",
+  "naam": "Sommenrace: maten: meters en centimeters",
+  "soort": "getal",
+  "icoon": "📐",
+  "uitleg": "Race tegen de klok met sommen over maten: meters en centimeters.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

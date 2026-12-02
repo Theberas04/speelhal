@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-kunst",
+  "naam": "Wat hoort er niet bij? kunst",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kunst past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

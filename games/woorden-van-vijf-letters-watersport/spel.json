@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-watersport",
+  "naam": "Woorden van vijf letters: watersport",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

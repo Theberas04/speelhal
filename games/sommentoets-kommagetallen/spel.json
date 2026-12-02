@@ -1,0 +1,9 @@
+{
+  "id": "sommentoets-kommagetallen",
+  "naam": "Sommentoets kommagetallen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over kommagetallen -- hoe hoog scoor jij?",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

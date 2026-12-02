@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-dieren",
+  "naam": "Kruiswoordpuzzel: dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema dieren in het rooster.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

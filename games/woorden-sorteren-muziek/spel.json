@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-muziek",
+  "naam": "Woorden sorteren: muziek",
+  "soort": "woord",
+  "icoon": "🎼",
+  "uitleg": "Sleep de woorden uit muziek naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

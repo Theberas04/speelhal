@@ -1,0 +1,12 @@
+{
+  "id": "schaken-beginner",
+  "naam": "Schaken (beginner)",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Begin met de basisregels en een eenvoudige tegenstander.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

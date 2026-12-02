@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-sport",
+  "naam": "Woordzoeker met geheimen: sport",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over sport waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

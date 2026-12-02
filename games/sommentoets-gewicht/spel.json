@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-gewicht",
+  "naam": "Sommentoets gewicht",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over gewicht -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-van-de-dag",
+  "naam": "Schaakpuzzel van de dag",
+  "soort": "bord",
+  "icoon": "♞",
+  "uitleg": "Speel schaakpuzzel van de dag uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-de-keuken",
+  "naam": "Memory met woorden: de keuken",
+  "soort": "denken",
+  "icoon": "🍳",
+  "uitleg": "Zoek de woorden uit het thema de keuken bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

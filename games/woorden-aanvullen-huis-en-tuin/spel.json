@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-huis-en-tuin",
+  "naam": "Woorden aanvullen: huis en tuin",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

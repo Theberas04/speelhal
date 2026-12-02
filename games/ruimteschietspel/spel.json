@@ -1,0 +1,12 @@
+{
+  "id": "ruimteschietspel",
+  "naam": "Ruimteschietspel",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Schiet de aanvallers uit de lucht.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

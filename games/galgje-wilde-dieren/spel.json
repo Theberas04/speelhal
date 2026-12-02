@@ -1,0 +1,12 @@
+{
+  "id": "galgje-wilde-dieren",
+  "naam": "Galgje: wilde dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema wilde dieren letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-wintersport",
+  "naam": "Woordzoeker met geheimen: wintersport",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over wintersport waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

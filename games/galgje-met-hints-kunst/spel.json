@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-kunst",
+  "naam": "Galgje met hints: kunst",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over kunst, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-de-boerderij",
+  "naam": "Woordzoeker: de boerderij",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema de boerderij in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

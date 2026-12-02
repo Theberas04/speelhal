@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-kunst",
+  "naam": "Woorden van vijf letters: kunst",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kunst.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-beroepen",
+  "naam": "Woordentrap: beroepen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit beroepen die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

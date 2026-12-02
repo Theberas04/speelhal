@@ -1,0 +1,11 @@
+{
+  "id": "bingo-kunst",
+  "naam": "Bingo: kunst",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema kunst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

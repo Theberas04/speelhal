@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-vervoer",
+  "naam": "Woordzoeker met geheimen: vervoer",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Woordzoeker over vervoer waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-de-lente",
+  "naam": "Woordzoeker: de lente",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema de lente in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

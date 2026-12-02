@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-landen",
+  "naam": "Anagrammen: landen",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Hussel de letters van woorden uit het thema landen weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "rekenen-met-geld-groep-8",
+  "naam": "Rekenen met geld (groep 8)",
+  "soort": "getal",
+  "icoon": "💶",
+  "uitleg": "Oefen geld op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-feestdagen",
+  "naam": "Galgje: feestdagen",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema feestdagen letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

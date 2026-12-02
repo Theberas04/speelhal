@@ -1,0 +1,12 @@
+{
+  "id": "bingo-landen",
+  "naam": "Bingo: landen",
+  "soort": "woord",
+  "icoon": "🎫",
+  "uitleg": "Speel bingo met woorden uit het thema landen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

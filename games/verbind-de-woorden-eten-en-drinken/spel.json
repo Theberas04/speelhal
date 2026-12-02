@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-eten-en-drinken",
+  "naam": "Verbind de woorden: eten en drinken",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit eten en drinken met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

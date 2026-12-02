@@ -1,0 +1,12 @@
+{
+  "id": "fabrieksband",
+  "naam": "Fabrieksband",
+  "soort": "arcade",
+  "icoon": "🏭",
+  "uitleg": "Sorteer de pakketten zo snel je kunt.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

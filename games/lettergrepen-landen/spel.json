@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-landen",
+  "naam": "Lettergrepen: landen",
+  "soort": "woord",
+  "icoon": "🗣️",
+  "uitleg": "Tik woorden uit landen in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

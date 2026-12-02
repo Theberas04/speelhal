@@ -1,0 +1,12 @@
+{
+  "id": "onthoud-de-getallenrij",
+  "naam": "Onthoud de getallenrij",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Kijk goed naar de getallen en tik ze in dezelfde volgorde na.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

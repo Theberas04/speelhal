@@ -1,0 +1,12 @@
+{
+  "id": "vissen-uit-de-kom",
+  "naam": "Vissen uit de kom",
+  "soort": "arcade",
+  "icoon": "🐟",
+  "uitleg": "Schep de visjes eruit.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

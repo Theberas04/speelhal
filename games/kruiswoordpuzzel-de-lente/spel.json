@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-de-lente",
+  "naam": "Kruiswoordpuzzel: de lente",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema de lente in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

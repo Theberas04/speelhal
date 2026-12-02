@@ -1,0 +1,11 @@
+{
+ "id": "woorden-van-vijf-letters-de-keuken",
+ "naam": "Woorden van vijf letters: de keuken",
+ "soort": "woord",
+ "icoon": "5",
+ "uitleg": "Maak vijfletterwoorden uit het thema de keuken.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "duizendpoot",
+  "naam": "Duizendpoot",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Leg lange rijen en sets, bouw aan bestaande tafels en ga uit met je laatste kaart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

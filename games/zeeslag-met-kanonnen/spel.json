@@ -1,0 +1,12 @@
+{
+  "id": "zeeslag-met-kanonnen",
+  "naam": "Zeeslag met kanonnen",
+  "soort": "bord",
+  "icoon": "🎮",
+  "uitleg": "Echte zeeslag met een beperkt aantal kogels.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "spelling-buitenspelen",
+ "naam": "Spelling: buitenspelen",
+ "soort": "woord",
+ "icoon": "📝",
+ "uitleg": "Kies de juiste schrijfwijze van woorden uit het thema buitenspelen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

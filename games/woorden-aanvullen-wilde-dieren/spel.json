@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-wilde-dieren",
+  "naam": "Woorden aanvullen: wilde dieren",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit wilde dieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "baccarat",
+  "naam": "Baccarat",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Tien, boer, vrouw en heer tellen als nul; wie het dichtst bij negen komt wint.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

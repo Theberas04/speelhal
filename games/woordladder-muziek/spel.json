@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-muziek",
+  "naam": "Woordladder: muziek",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit muziek bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-de-zomer",
+  "naam": "Spelling: de zomer",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de zomer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

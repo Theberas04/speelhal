@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-vervoer",
+  "naam": "Anagrammen: vervoer",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema vervoer weer goed.",
+  "besturing": [
+    "toetsenbord",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

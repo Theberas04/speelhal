@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-beroepen",
+  "naam": "Kruiswoordpuzzel: beroepen",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Vul de woorden uit het thema beroepen in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

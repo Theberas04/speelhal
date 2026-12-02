@@ -1,0 +1,11 @@
+{
+  "id": "dictee-schoolspullen",
+  "naam": "Dictee: schoolspullen",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over schoolspullen goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

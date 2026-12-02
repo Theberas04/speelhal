@@ -1,0 +1,11 @@
+{
+  "id": "bingo-reptielen",
+  "naam": "Bingo: reptielen",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

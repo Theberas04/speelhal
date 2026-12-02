@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-de-lente",
+  "naam": "Woorden sorteren: de lente",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit de lente naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

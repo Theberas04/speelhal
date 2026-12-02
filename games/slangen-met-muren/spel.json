@@ -1,0 +1,12 @@
+{
+  "id": "slangen-met-muren",
+  "naam": "Slangen met muren",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Dezelfde slang, maar met een doolhof eromheen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

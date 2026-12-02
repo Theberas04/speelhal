@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-reizen",
+  "naam": "Raad het woord met plaatjes: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit reizen aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

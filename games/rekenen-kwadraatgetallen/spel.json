@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-kwadraatgetallen",
+  "naam": "Rekenen: kwadraatgetallen",
+  "soort": "getal",
+  "icoon": "🔲",
+  "uitleg": "Rekenspel met kwadraatgetallen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

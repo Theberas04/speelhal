@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-landen",
+  "naam": "Raad het woord met plaatjes: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit landen aan de hand van tekeningen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

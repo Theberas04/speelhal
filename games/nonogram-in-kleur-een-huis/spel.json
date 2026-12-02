@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-huis",
+  "naam": "Nonogram in kleur: een huis",
+  "soort": "puzzel",
+  "icoon": "🏠",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een huis verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

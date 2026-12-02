@@ -1,0 +1,9 @@
+{
+  "id": "memory-in-het-donker-vlaggen",
+  "naam": "Memory in het donker: vlaggen",
+  "soort": "denken",
+  "icoon": "🏳️",
+  "uitleg": "Memory over vlaggen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

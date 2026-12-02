@@ -1,0 +1,11 @@
+{
+  "id": "calcudoku-makkelijk",
+  "naam": "Calcudoku makkelijk",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Blokjes met een som en een teken.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -81,6 +81,7 @@
     }
   }
 
+  window.__regels = { N: N, verbonden: verbonden, wint: wint, witWint: witWint, zwartWint: zwartWint, leeg: function () { return new Array(N * N).fill(0); } };
   window.spelOpnieuw = nieuw;
   nieuw();
 })();

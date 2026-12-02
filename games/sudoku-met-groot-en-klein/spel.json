@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-met-groot-en-klein",
+  "naam": "Sudoku met groot en klein",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: in elk blok staan de cijfers in oplopende volgorde.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

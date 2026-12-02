@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-wilde-dieren",
+  "naam": "Wat hoort er niet bij? wilde dieren",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van wilde dieren past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

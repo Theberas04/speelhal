@@ -1,0 +1,11 @@
+{
+  "id": "vind-de-indringer",
+  "naam": "Vind de indringer",
+  "soort": "denken",
+  "icoon": "❓",
+  "uitleg": "Eén plaatje hoort er niet bij: wijs het aan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

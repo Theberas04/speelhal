@@ -1,0 +1,11 @@
+{
+  "id": "sudoku-van-cijfers-onthouden",
+  "naam": "Sudoku van cijfers onthouden",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Onthoud een rooster en vul het na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

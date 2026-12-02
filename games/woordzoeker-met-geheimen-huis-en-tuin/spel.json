@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-huis-en-tuin",
+  "naam": "Woordzoeker met geheimen: huis en tuin",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over huis en tuin waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

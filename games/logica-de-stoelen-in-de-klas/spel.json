@@ -1,0 +1,11 @@
+{
+  "id": "logica-de-stoelen-in-de-klas",
+  "naam": "Logica: de stoelen in de klas",
+  "soort": "denken",
+  "icoon": "🪑",
+  "uitleg": "Wie zit waar?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

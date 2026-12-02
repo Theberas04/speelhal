@@ -1,11 +1,11 @@
 {
-  "id": "patience-napoleon",
-  "naam": "Patience: Napoleon",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Voor de liefhebber.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-napoleon",
+ "naam": "Napoleon",
+ "soort": "kaart",
+ "icoon": "🎖",
+ "uitleg": "De eerste funderingskaart bepaalt de basisrang; de kolommen bouwen op of af in dezelfde soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

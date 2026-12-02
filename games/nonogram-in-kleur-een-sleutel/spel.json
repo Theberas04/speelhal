@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-in-kleur-een-sleutel",
+  "naam": "Nonogram in kleur: een sleutel",
+  "soort": "puzzel",
+  "icoon": "🟥",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een sleutel verschijnt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

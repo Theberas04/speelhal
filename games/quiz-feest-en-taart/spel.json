@@ -1,0 +1,11 @@
+{
+  "id": "quiz-feest-en-taart",
+  "naam": "Quiz: feest en taart",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over feest en taart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

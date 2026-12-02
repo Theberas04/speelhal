@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-sprookjes",
+  "naam": "Memory met woorden: sprookjes",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema sprookjes bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

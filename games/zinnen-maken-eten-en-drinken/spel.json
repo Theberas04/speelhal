@@ -1,0 +1,12 @@
+{
+  "id": "zinnen-maken-eten-en-drinken",
+  "naam": "Zinnen maken: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍽️",
+  "uitleg": "Maak zinnen met de woorden uit het thema eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

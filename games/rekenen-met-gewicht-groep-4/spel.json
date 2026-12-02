@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-gewicht-groep-4",
+  "naam": "Rekenen met gewicht (groep 4)",
+  "soort": "getal",
+  "icoon": "⚖️",
+  "uitleg": "Oefen gewicht op het niveau van groep 4: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-schoolvakken",
+  "naam": "Kwartet: schoolvakken",
+  "soort": "kaart",
+  "icoon": "🎒",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit schoolvakken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

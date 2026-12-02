@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-wilde-dieren",
+  "naam": "Memory met woorden: wilde dieren",
+  "soort": "denken",
+  "icoon": "🦁",
+  "uitleg": "Zoek de woorden uit het thema wilde dieren bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-techniek",
+  "naam": "Woorden sorteren: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Sleep de woorden uit techniek naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

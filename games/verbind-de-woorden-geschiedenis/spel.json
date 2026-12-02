@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-geschiedenis",
+  "naam": "Verbind de woorden: geschiedenis",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit geschiedenis met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

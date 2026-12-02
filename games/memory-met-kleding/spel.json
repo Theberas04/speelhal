@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-kleding",
+  "naam": "Memory met kleding",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kleding (bijvoorbeeld sok-schoen-muts-jas).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

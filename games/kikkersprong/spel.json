@@ -1,0 +1,12 @@
+{
+  "id": "kikkersprong",
+  "naam": "Kikkersprong",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Spring precies op de leliebladeren.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

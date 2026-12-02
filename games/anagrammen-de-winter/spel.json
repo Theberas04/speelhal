@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-de-winter",
+  "naam": "Anagrammen: de winter",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema de winter weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

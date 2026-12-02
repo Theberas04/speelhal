@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-beroepen",
+  "naam": "Rijmwoorden: beroepen",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema beroepen die op elkaar rijmen.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "galgje-vissen",
+  "naam": "Galgje: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema vissen letter voor letter.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

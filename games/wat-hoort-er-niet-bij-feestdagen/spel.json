@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-feestdagen",
+  "naam": "Wat hoort er niet bij? feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van feestdagen past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

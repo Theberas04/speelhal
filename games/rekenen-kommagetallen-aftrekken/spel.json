@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-kommagetallen-aftrekken",
+  "naam": "Rekenen: kommagetallen aftrekken",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Rekenspel met kommagetallen aftrekken: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

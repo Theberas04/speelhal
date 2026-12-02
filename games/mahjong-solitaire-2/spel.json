@@ -1,0 +1,12 @@
+{
+  "id": "mahjong-solitaire-2",
+  "naam": "Mahjong-solitaire",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Speel mahjong-solitaire uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

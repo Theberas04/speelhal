@@ -1,0 +1,12 @@
+{
+  "id": "kleuren-zonder-buren",
+  "naam": "Kleuren zonder buren",
+  "soort": "puzzel",
+  "icoon": "🎨",
+  "uitleg": "Kleur de kaart met zo min mogelijk kleuren.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

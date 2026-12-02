@@ -1,0 +1,12 @@
+{
+  "id": "dictee-kleuren-en-vormen",
+  "naam": "Dictee: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over kleuren en vormen goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

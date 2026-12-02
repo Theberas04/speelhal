@@ -1,0 +1,9 @@
+{
+  "id": "woorden-aanvullen-het-lichaam",
+  "naam": "Woorden aanvullen: het lichaam",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

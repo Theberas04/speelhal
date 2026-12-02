@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-breuken-groep-7",
+  "naam": "Rekenen met breuken (groep 7)",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Oefen breuken op het niveau van groep 7: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-zeedieren",
+  "naam": "Letters rapen: zeedieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit zeedieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

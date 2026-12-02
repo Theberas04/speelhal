@@ -1,0 +1,12 @@
+{
+  "id": "gemiddelde-van-je-cijfers",
+  "naam": "Gemiddelde van je cijfers",
+  "soort": "getal",
+  "icoon": "📊",
+  "uitleg": "Reken je gemiddelde rapportcijfer uit.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

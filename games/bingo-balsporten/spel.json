@@ -1,0 +1,11 @@
+{
+  "id": "bingo-balsporten",
+  "naam": "Bingo: balsporten",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema balsporten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

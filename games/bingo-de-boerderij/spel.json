@@ -1,0 +1,11 @@
+{
+  "id": "bingo-de-boerderij",
+  "naam": "Bingo: de boerderij",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema de boerderij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

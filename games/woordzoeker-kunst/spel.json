@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-kunst",
+  "naam": "Woordzoeker: kunst",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema kunst in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

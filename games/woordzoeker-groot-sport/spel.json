@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-sport",
+  "naam": "Woordzoeker groot: sport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over sport.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

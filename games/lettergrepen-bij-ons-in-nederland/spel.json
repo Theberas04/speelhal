@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-bij-ons-in-nederland",
+  "naam": "Lettergrepen: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Tik woorden uit bij ons in Nederland in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-muziekinstrumenten",
+  "naam": "Woorden van vijf letters: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🖐️",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

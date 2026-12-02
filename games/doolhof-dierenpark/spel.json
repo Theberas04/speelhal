@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-dierenpark",
+  "naam": "Doolhof: dierenpark",
+  "soort": "puzzel",
+  "icoon": "🦒",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema dierenpark.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

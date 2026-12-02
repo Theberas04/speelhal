@@ -1,0 +1,11 @@
+{
+  "id": "bingo-reizen",
+  "naam": "Bingo: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Speel bingo met woorden uit het thema reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-weer-en-seizoenen",
+  "naam": "Verbind de woorden: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit weer en seizoenen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

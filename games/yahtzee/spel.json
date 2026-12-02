@@ -1,9 +1,9 @@
 {
   "id": "yahtzee",
   "naam": "Yahtzee",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Vijf dobbelstenen, drie worpen, dertien vakjes.",
+  "uitleg": "Vijf dobbelstenen, drie worpen, dertien vakjes en 35 bonuspunten bij 63 in het bovenste blok.",
   "besturing": [
     "muis"
   ],

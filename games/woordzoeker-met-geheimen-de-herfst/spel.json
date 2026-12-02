@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-de-herfst",
+  "naam": "Woordzoeker met geheimen: de herfst",
+  "soort": "woord",
+  "icoon": "🗝️",
+  "uitleg": "Woordzoeker over de herfst waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

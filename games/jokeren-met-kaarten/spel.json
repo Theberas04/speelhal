@@ -1,0 +1,11 @@
+{
+  "id": "jokeren-met-kaarten",
+  "naam": "Jokeren met kaarten",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Jokeren met kaarten: sets en rijen met wilde jokers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

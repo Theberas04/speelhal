@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-de-boerderij",
+  "naam": "Woordzoeker groot: de boerderij",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over de boerderij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

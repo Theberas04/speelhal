@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-planten",
+  "naam": "Memory met woorden: planten",
+  "soort": "denken",
+  "icoon": "🌱",
+  "uitleg": "Zoek de woorden uit het thema planten bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

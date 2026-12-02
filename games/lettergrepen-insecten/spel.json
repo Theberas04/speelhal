@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-insecten",
+  "naam": "Lettergrepen: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit insecten in de juiste lettergrepen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

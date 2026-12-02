@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-wintersport",
+  "naam": "Woordzoeker: wintersport",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema wintersport in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

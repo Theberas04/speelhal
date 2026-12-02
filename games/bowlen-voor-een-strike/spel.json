@@ -1,0 +1,13 @@
+{
+  "id": "bowlen-voor-een-strike",
+  "naam": "Bowlen voor een strike",
+  "soort": "arcade",
+  "icoon": "🎳",
+  "uitleg": "Rol de bal en haal de kegels om.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-kleuren-en-vormen",
+  "naam": "Woordzoeker met geheimen: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over kleuren en vormen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

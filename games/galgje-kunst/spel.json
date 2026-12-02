@@ -1,0 +1,12 @@
+{
+  "id": "galgje-kunst",
+  "naam": "Galgje: kunst",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema kunst letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

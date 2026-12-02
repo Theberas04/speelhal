@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-dieren",
+  "naam": "Letters rapen: dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

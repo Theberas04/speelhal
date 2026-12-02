@@ -1,0 +1,11 @@
+{
+  "id": "catan-met-een-computer-tegenstander",
+  "naam": "Catan met een computer-tegenstander",
+  "soort": "bord",
+  "icoon": "🏆",
+  "uitleg": "Bordspel: catan met een computer-tegenstander -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

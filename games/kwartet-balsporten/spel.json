@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-balsporten",
+  "naam": "Kwartet: balsporten",
+  "soort": "kaart",
+  "icoon": "🏀",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit balsporten.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

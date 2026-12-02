@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-muziekinstrumenten",
+  "naam": "Lettergrepen: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Tik woorden uit muziekinstrumenten in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

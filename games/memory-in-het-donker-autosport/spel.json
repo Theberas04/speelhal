@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-autosport",
+  "naam": "Memory in het donker: autosport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over autosport waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "galgje-met-hints-eten-en-drinken",
+  "naam": "Galgje met hints: eten en drinken",
+  "soort": "woord",
+  "icoon": "🔖",
+  "uitleg": "Galgje over eten en drinken, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

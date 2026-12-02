@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-feestdagen",
+  "naam": "Memory in het donker: feestdagen",
+  "soort": "denken",
+  "icoon": "🎆",
+  "uitleg": "Memory over feestdagen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

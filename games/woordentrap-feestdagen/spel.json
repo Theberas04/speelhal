@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-feestdagen",
+  "naam": "Woordentrap: feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak woorden uit feestdagen die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

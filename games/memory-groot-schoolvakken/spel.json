@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-schoolvakken",
+  "naam": "Memory groot: schoolvakken",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over schoolvakken met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

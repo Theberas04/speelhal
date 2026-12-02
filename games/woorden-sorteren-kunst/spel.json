@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-kunst",
+  "naam": "Woorden sorteren: kunst",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit kunst naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

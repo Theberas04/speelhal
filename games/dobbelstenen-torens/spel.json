@@ -1,0 +1,11 @@
+{
+  "id": "dobbelstenen-torens",
+  "naam": "Dobbelstenen-torens",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: dobbelstenen-torens -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

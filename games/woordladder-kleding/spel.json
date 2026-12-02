@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-kleding",
+  "naam": "Woordladder: kleding",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van DAS bij SOK.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

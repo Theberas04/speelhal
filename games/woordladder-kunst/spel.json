@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-kunst",
+  "naam": "Woordladder: kunst",
+  "soort": "woord",
+  "icoon": "🧺",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit kunst bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

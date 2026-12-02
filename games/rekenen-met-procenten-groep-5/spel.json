@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-procenten-groep-5",
+  "naam": "Rekenen met procenten (groep 5)",
+  "soort": "getal",
+  "icoon": "％",
+  "uitleg": "Oefen procenten op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

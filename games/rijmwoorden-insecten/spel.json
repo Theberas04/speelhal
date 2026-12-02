@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-insecten",
+  "naam": "Rijmwoorden: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema insecten die op elkaar rijmen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

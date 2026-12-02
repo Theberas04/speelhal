@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-de-winter",
+  "naam": "Verbind de woorden: de winter",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit de winter met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

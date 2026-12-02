@@ -1,0 +1,13 @@
+{
+  "id": "tankslag",
+  "naam": "Tankslag",
+  "soort": "arcade",
+  "icoon": "🛡️",
+  "uitleg": "Verdedig je basis tegen golf na golf.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

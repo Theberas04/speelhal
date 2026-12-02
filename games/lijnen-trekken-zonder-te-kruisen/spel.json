@@ -1,0 +1,11 @@
+{
+  "id": "lijnen-trekken-zonder-te-kruisen",
+  "naam": "Lijnen trekken zonder te kruisen",
+  "soort": "puzzel",
+  "icoon": "➰",
+  "uitleg": "Verbind alle punten zonder lijnen te kruisen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

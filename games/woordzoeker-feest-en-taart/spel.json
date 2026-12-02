@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-feest-en-taart",
+  "naam": "Woordzoeker: feest en taart",
+  "soort": "woord",
+  "icoon": "⚽",
+  "uitleg": "Zoek de woorden uit het thema feest en taart in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

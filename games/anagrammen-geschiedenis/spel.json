@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-geschiedenis",
+  "naam": "Anagrammen: geschiedenis",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema geschiedenis weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

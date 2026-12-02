@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-estafette-2",
+  "naam": "Sudoku estafette",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: na elk goed cijfer gaat de beurt naar de ander.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

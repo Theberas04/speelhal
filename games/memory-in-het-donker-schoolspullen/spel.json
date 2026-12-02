@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-schoolspullen",
+  "naam": "Memory in het donker: schoolspullen",
+  "soort": "denken",
+  "icoon": "🎒",
+  "uitleg": "Memory over schoolspullen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

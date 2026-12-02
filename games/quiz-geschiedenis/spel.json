@@ -1,0 +1,11 @@
+{
+  "id": "quiz-geschiedenis",
+  "naam": "Quiz: geschiedenis",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over geschiedenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

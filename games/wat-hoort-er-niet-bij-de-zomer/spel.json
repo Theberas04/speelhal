@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-de-zomer",
+  "naam": "Wat hoort er niet bij? de zomer",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de zomer past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

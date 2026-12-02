@@ -1,0 +1,11 @@
+{
+  "id": "pesten-zonder-regels",
+  "naam": "Pesten zonder regels",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Pest de basisversie: alleen kleur of getal.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

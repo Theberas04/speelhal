@@ -1,0 +1,11 @@
+{
+  "id": "battleships-puzzel",
+  "naam": "Battleships (puzzel)",
+  "soort": "puzzel",
+  "icoon": "🚢",
+  "uitleg": "Vind de vloot met alleen de randgetallen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

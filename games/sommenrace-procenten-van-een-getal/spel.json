@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-procenten-van-een-getal",
+  "naam": "Sommenrace: procenten van een getal",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over procenten van een getal.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

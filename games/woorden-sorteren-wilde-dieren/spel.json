@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-wilde-dieren",
+  "naam": "Woorden sorteren: wilde dieren",
+  "soort": "woord",
+  "icoon": "🗂",
+  "uitleg": "Sleep de woorden uit wilde dieren naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

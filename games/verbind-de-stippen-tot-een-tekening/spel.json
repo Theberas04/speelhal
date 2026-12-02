@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-stippen-tot-een-tekening",
+  "naam": "Verbind de stippen tot een tekening",
+  "soort": "puzzel",
+  "icoon": "🧵",
+  "uitleg": "Trek lijnen tussen de genummerde stippen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

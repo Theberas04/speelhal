@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-landen",
+  "naam": "Wat hoort er niet bij? landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van landen past.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

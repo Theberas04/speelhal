@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-de-winter",
+  "naam": "Woorden van vijf letters: de winter",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de winter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bingo-geld",
+  "naam": "Bingo: geld",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

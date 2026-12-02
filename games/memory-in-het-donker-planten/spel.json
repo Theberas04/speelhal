@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-planten",
+  "naam": "Memory in het donker: planten",
+  "soort": "denken",
+  "icoon": "🌱",
+  "uitleg": "Memory over planten waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

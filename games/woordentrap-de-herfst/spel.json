@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-de-herfst",
+  "naam": "Woordentrap: de herfst",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit de herfst die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

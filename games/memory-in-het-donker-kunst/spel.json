@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-kunst",
+  "naam": "Memory in het donker: kunst",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over kunst waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

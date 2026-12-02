@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-wilde-dieren",
+  "naam": "Woordzoeker groot: wilde dieren",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over wilde dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

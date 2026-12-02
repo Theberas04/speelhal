@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-autosport",
+  "naam": "Kwartet: autosport",
+  "soort": "kaart",
+  "icoon": "🏎",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

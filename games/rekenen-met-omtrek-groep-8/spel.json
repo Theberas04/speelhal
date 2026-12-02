@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-omtrek-groep-8",
+  "naam": "Rekenen met omtrek (groep 8)",
+  "soort": "getal",
+  "icoon": "📐",
+  "uitleg": "Oefen omtrek op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

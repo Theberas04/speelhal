@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-groter-dan-tekens",
+  "naam": "Sudoku met 'groter dan'-tekens",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de tekens zeggen welk vakje groter is.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

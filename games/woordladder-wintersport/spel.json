@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-wintersport",
+  "naam": "Woordladder: wintersport",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit wintersport bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

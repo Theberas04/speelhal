@@ -1,0 +1,11 @@
+{
+  "id": "rekenpiramide",
+  "naam": "Rekenpiramide",
+  "soort": "getal",
+  "icoon": "🔺",
+  "uitleg": "Elk getal is de som van de twee eronder.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

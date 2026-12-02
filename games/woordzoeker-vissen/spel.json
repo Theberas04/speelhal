@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-vissen",
+  "naam": "Woordzoeker: vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Zoek de woorden uit het thema vissen in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

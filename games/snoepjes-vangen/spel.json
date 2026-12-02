@@ -1,0 +1,11 @@
+{
+  "id": "snoepjes-vangen",
+  "naam": "Snoepjes vangen",
+  "soort": "arcade",
+  "icoon": "🍬",
+  "uitleg": "Vang de snoepjes, mis de bommen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-autosport",
+  "naam": "Rijmwoorden: autosport",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema autosport die op elkaar rijmen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

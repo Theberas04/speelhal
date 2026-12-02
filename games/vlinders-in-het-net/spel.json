@@ -1,0 +1,12 @@
+{
+  "id": "vlinders-in-het-net",
+  "naam": "Vlinders in het net",
+  "soort": "arcade",
+  "icoon": "🦋",
+  "uitleg": "Vang de vlinders in het net.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

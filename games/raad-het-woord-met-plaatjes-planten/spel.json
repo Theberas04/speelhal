@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-planten",
+  "naam": "Raad het woord met plaatjes: planten",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit planten aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

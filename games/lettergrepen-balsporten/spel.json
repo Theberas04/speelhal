@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-balsporten",
+  "naam": "Lettergrepen: balsporten",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Tik woorden uit balsporten in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

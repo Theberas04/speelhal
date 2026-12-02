@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-balsporten",
+  "naam": "Woorden aanvullen: balsporten",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit balsporten.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

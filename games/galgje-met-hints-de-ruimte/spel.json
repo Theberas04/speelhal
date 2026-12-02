@@ -1,0 +1,11 @@
+{
+ "id": "galgje-met-hints-de-ruimte",
+ "naam": "Galgje met hints: de ruimte",
+ "soort": "woord",
+ "icoon": "💡",
+ "uitleg": "Galgje over de ruimte, met een hint bij elke fout.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "codes-kraken",
+  "naam": "Codes kraken",
+  "soort": "denken",
+  "icoon": "🔐",
+  "uitleg": "Kraak de code met hints.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

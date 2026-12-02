@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-kunst",
+  "naam": "Memory groot: kunst",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over kunst met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

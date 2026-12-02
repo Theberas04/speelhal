@@ -1,0 +1,13 @@
+{
+  "id": "woordladder-het-lichaam",
+  "naam": "Woordladder: het lichaam",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit het lichaam bij het andere.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

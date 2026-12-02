@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-grote-vermenigvuldigingen",
+  "naam": "Sommenrace: grote vermenigvuldigingen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Race tegen de klok met sommen over grote vermenigvuldigingen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

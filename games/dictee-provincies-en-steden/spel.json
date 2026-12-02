@@ -1,0 +1,11 @@
+{
+  "id": "dictee-provincies-en-steden",
+  "naam": "Dictee: provincies en steden",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over provincies en steden goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

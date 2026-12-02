@@ -1,0 +1,12 @@
+{
+  "id": "bordspel-molens",
+  "naam": "Bordspel: molens",
+  "soort": "bord",
+  "icoon": "⬜",
+  "uitleg": "Speel bordspel: molens uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

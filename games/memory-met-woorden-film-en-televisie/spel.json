@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-film-en-televisie",
+  "naam": "Memory met woorden: film en televisie",
+  "soort": "denken",
+  "icoon": "🎬",
+  "uitleg": "Zoek de woorden uit het thema film en televisie bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-gevoelens",
+  "naam": "Woorden aanvullen: gevoelens",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit gevoelens.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

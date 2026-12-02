@@ -1,0 +1,11 @@
+{
+ "id": "quiz-de-ruimte",
+ "naam": "Quiz: de ruimte",
+ "soort": "woord",
+ "icoon": "❓",
+ "uitleg": "Tien meerkeuzevragen over het thema de ruimte.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

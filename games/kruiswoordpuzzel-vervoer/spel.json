@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-vervoer",
+  "naam": "Kruiswoordpuzzel: vervoer",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema vervoer in het rooster.",
+  "besturing": [
+    "toetsenbord",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

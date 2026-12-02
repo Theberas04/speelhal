@@ -1,0 +1,12 @@
+{
+  "id": "solitair-met-klok",
+  "naam": "Solitair met klok",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Speel solitair met klok uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

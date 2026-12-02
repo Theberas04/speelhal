@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-vogels",
+  "naam": "Woordentrap: vogels",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Maak woorden uit vogels die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

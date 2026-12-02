@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-10x10-een-ster",
+  "naam": "Nonogram 10x10: een ster",
+  "soort": "puzzel",
+  "icoon": "⭐",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een ster verschijnen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

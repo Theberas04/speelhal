@@ -1,0 +1,11 @@
+{
+  "id": "quiz-kunst",
+  "naam": "Quiz: kunst",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over kunst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

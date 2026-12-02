@@ -1,0 +1,12 @@
+{
+  "id": "zandstorm-ontwijken",
+  "naam": "Zandstorm ontwijken",
+  "soort": "arcade",
+  "icoon": "🌪️",
+  "uitleg": "Blijf in beweging in een storm.",
+  "besturing": [
+    "vegen",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

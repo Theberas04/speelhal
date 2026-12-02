@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-weer-en-seizoenen",
+  "naam": "Woordzoeker: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema weer en seizoenen in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

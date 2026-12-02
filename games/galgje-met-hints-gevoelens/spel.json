@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-gevoelens",
+  "naam": "Galgje met hints: gevoelens",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over gevoelens, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

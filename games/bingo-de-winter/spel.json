@@ -1,0 +1,11 @@
+{
+  "id": "bingo-de-winter",
+  "naam": "Bingo: de winter",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema de winter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

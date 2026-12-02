@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-tijd-rekenen-met-uren-en-minuten",
+  "naam": "Sommenrace: tijd rekenen met uren en minuten",
+  "soort": "getal",
+  "icoon": "⏰",
+  "uitleg": "Race tegen de klok met sommen over tijd rekenen met uren en minuten.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

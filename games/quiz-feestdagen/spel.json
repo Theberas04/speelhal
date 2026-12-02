@@ -1,0 +1,12 @@
+{
+  "id": "quiz-feestdagen",
+  "naam": "Quiz: feestdagen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

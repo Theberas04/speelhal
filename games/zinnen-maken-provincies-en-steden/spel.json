@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-provincies-en-steden",
+  "naam": "Zinnen maken: provincies en steden",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Maak zinnen met de woorden uit het thema provincies en steden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

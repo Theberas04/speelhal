@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-schaal-groep-5",
+  "naam": "Rekenen met schaal (groep 5)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen schaal op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

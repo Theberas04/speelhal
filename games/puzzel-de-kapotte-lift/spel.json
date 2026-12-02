@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-de-kapotte-lift",
+  "naam": "Puzzel: de kapotte lift",
+  "soort": "puzzel",
+  "icoon": "🛗",
+  "uitleg": "Vind de juiste verdiepingen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

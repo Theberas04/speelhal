@@ -1,0 +1,11 @@
+{
+  "id": "logica-wegen-en-bruggen",
+  "naam": "Logica: wegen en bruggen",
+  "soort": "denken",
+  "icoon": "🛣️",
+  "uitleg": "Bedenk via de wegen welke huizen je vanaf A kunt bereiken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

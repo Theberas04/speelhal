@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-alle-tafels-door-elkaar",
+  "naam": "Rekenen: alle tafels door elkaar",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met alle tafels door elkaar: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

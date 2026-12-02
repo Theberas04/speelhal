@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-kleding",
+  "naam": "Rijmwoorden: kleding",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel elk kledingwoord aan een woord dat erop rijmt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dictee-de-zomer",
+  "naam": "Dictee: de zomer",
+  "soort": "woord",
+  "icoon": "🔊",
+  "uitleg": "Schrijf het woord over de zomer goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

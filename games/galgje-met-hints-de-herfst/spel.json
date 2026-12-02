@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-de-herfst",
+  "naam": "Galgje met hints: de herfst",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over de herfst, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-met-een-eigen-regeltje",
+  "naam": "Sudoku met een eigen regeltje",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de variant waarin je zelf een extra regel kiest.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

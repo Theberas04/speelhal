@@ -1,0 +1,12 @@
+{
+  "id": "roulette-met-kaarten",
+  "naam": "Roulette met kaarten",
+  "soort": "kaart",
+  "icoon": "🎯",
+  "uitleg": "Kaartspel: roulette met kaarten -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

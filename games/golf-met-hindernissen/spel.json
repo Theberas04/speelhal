@@ -1,0 +1,13 @@
+{
+  "id": "golf-met-hindernissen",
+  "naam": "Golf met hindernissen",
+  "soort": "arcade",
+  "icoon": "⛳",
+  "uitleg": "Sla de bal naar de hole.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "woorden-sorteren-buitenspelen",
+ "naam": "Woorden sorteren: buitenspelen",
+ "soort": "woord",
+ "icoon": "🗂",
+ "uitleg": "Tik een woord en dan de groep waar het bij hoort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

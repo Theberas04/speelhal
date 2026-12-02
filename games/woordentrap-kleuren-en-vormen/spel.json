@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-kleuren-en-vormen",
+  "naam": "Woordentrap: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit kleuren en vormen die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-sport",
+  "naam": "Letters rapen: sport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit sport.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

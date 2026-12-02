@@ -1,0 +1,12 @@
+{
+  "id": "quiz-kleding",
+  "naam": "Quiz: kleding",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over kleding.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

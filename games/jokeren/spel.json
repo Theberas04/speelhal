@@ -3,7 +3,7 @@
   "naam": "Jokeren",
   "soort": "kaart",
   "icoon": "🎲",
-  "uitleg": "Reeksen en sets met twee jokers.",
+  "uitleg": "Leg sets en rijen neer; de joker is wild.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,13 @@
+{
+  "id": "rekenen-met-deel-groep-3",
+  "naam": "Rekenen met deel (groep 3)",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Oefen deel op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

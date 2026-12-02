@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-het-lichaam",
+  "naam": "Memory in het donker: het lichaam",
+  "soort": "denken",
+  "icoon": "🖐️",
+  "uitleg": "Memory over het lichaam waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

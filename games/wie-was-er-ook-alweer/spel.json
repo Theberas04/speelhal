@@ -1,0 +1,11 @@
+{
+  "id": "wie-was-er-ook-alweer",
+  "naam": "Wie was er ook alweer?",
+  "soort": "denken",
+  "icoon": "👤",
+  "uitleg": "Onthoud gezichten en namen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quiz-geld",
+  "naam": "Quiz: geld",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

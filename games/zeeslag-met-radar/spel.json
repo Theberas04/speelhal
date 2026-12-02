@@ -3,7 +3,7 @@
   "naam": "Zeeslag met radar",
   "soort": "bord",
   "icoon": "📡",
-  "uitleg": "Je ziet maar één plek per keer.",
+  "uitleg": "Echte zeeslag: schepen van verschillende lengte; de radar licht plekken op.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-wintersport",
+  "naam": "Galgje met hints: wintersport",
+  "soort": "woord",
+  "icoon": "🪝",
+  "uitleg": "Galgje over wintersport, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

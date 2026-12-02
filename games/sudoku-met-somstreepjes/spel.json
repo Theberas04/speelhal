@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-somstreepjes",
+  "naam": "Sudoku met somstreepjes",
+  "soort": "puzzel",
+  "icoon": "➗",
+  "uitleg": "Sudoku-variant: zoals sudoku met verschil, maar dan met grotere stappen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

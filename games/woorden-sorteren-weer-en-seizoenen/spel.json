@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-weer-en-seizoenen",
+  "naam": "Woorden sorteren: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit weer en seizoenen naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

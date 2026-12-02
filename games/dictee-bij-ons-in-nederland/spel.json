@@ -1,0 +1,11 @@
+{
+  "id": "dictee-bij-ons-in-nederland",
+  "naam": "Dictee: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over bij ons in Nederland goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

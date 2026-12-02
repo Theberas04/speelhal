@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-wilde-dieren",
+  "naam": "Kruiswoordpuzzel: wilde dieren",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema wilde dieren in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sommenrace-met-keer",
+  "naam": "Sommenrace met keer",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over keer.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

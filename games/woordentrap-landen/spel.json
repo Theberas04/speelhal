@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-landen",
+  "naam": "Woordentrap: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak woorden uit landen die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

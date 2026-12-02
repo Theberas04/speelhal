@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-insecten",
+  "naam": "Kruiswoordpuzzel: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema insecten in het rooster.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

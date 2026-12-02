@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-boerderijdieren",
+  "naam": "Wat hoort er niet bij? boerderijdieren",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van boerderijdieren past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

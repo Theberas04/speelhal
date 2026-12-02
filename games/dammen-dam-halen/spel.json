@@ -1,0 +1,11 @@
+{
+  "id": "dammen-dam-halen",
+  "naam": "Dammen: dam halen",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "Speel dammen: dam halen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

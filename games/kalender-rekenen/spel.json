@@ -1,0 +1,11 @@
+{
+  "id": "kalender-rekenen",
+  "naam": "Kalender-rekenen",
+  "soort": "getal",
+  "icoon": "📅",
+  "uitleg": "Hoeveel dagen tot die datum?",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-kleuren-en-vormen",
+  "naam": "Woorden sorteren: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit kleuren en vormen naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

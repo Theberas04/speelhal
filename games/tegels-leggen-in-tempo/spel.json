@@ -1,0 +1,11 @@
+{
+  "id": "tegels-leggen-in-tempo",
+  "naam": "Tegels leggen in tempo",
+  "soort": "arcade",
+  "icoon": "🧩",
+  "uitleg": "Leg het patroon voor de tijd om is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

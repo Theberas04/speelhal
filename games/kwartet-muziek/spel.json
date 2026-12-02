@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-muziek",
+  "naam": "Kwartet: muziek",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit muziek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

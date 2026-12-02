@@ -1,0 +1,11 @@
+{
+  "id": "spelling-wintersport",
+  "naam": "Spelling: wintersport",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema wintersport.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "logica-de-verdwenen-sleutel",
+  "naam": "Logica: de verdwenen sleutel",
+  "soort": "denken",
+  "icoon": "🔑",
+  "uitleg": "Zoek uit wie de sleutel heeft.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

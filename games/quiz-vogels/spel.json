@@ -1,0 +1,12 @@
+{
+  "id": "quiz-vogels",
+  "naam": "Quiz: vogels",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over vogels.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

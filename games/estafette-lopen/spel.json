@@ -1,0 +1,11 @@
+{
+  "id": "estafette-lopen",
+  "naam": "Estafette lopen",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Geef het stokje op tijd door.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

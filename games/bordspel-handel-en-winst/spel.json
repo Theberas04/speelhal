@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-handel-en-winst",
+  "naam": "Bordspel: handel en winst",
+  "soort": "bord",
+  "icoon": "💰",
+  "uitleg": "Speel bordspel: handel en winst uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

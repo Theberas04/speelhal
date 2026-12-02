@@ -1,11 +1,11 @@
 {
-  "id": "patience-oplopend",
-  "naam": "Patience: Oplopend",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Van zeven naar aas.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-oplopend",
+ "naam": "Golf",
+ "soort": "kaart",
+ "icoon": "⛳",
+ "uitleg": "Bouw op of af met één op de aflegstapel; alle kolommen leeg is gewonnen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-met-sleutels-wolken",
+  "naam": "Doolhof met sleutels: wolken",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Een doolhof in het thema wolken waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

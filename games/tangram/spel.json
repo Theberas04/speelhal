@@ -1,0 +1,11 @@
+{
+  "id": "tangram",
+  "naam": "Tangram",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Zeven stukken moeten samen het vierkant vullen. Klik een stuk, draai het en leg het neer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

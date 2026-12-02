@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-schoolspullen",
+  "naam": "Anagrammen: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔣",
+  "uitleg": "Hussel de letters van woorden uit het thema schoolspullen weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

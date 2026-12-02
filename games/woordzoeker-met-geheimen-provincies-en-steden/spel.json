@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-provincies-en-steden",
+  "naam": "Woordzoeker met geheimen: provincies en steden",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over provincies en steden waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

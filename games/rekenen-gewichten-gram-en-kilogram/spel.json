@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-gewichten-gram-en-kilogram",
+  "naam": "Rekenen: gewichten: gram en kilogram",
+  "soort": "getal",
+  "icoon": "⚖️",
+  "uitleg": "Rekenspel met gewichten: gram en kilogram: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

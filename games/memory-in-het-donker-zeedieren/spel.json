@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-zeedieren",
+  "naam": "Memory in het donker: zeedieren",
+  "soort": "denken",
+  "icoon": "🌊",
+  "uitleg": "Memory over zeedieren waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

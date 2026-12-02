@@ -1,0 +1,12 @@
+{
+  "id": "galgje-de-winter",
+  "naam": "Galgje: de winter",
+  "soort": "woord",
+  "icoon": "🧵",
+  "uitleg": "Raad het woord uit het thema de winter letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

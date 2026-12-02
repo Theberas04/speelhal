@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-provincies-en-steden",
+  "naam": "Galgje met hints: provincies en steden",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over provincies en steden, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

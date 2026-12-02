@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-gereedschap",
+  "naam": "Memory met gereedschap",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over gereedschap (bijvoorbeeld hamer-zaag-tang-beitel).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

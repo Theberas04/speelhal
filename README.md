@@ -125,11 +125,10 @@ pdf-boek met getekende impressies per spel:
   **[docs/speelhal-3000-spellen.pdf](docs/speelhal-3000-spellen.pdf)**, ook als
   [spreadsheet](docs/spellen-3082.csv)
 
-Samen zijn dat 3.000 spellen: 18 gebouwd, 350 en 500 in de bouw en 2.132 in de vierde reeks. Elk spel
-heeft een eigen map met `spel.json` en `spel.js`; nieuwe spellen komen in tranches bij, elk met
-dezelfde twee bestanden en dezelfde controle. Wat er nu staat: Slangen, 2048, Mijnenveger,
-Geheugen, Simon zegt, Boter-kaas-en-eieren, Vier op een rij, Schuifpuzzel, Lichten uit, Mastermind,
-Galgje, Woordzoeker, Reakentest, Botsbal, Pingpong, Mollen slaan, Anagrammen en Rekenen.
+Samen zijn dat 3.000 spellen. Daarvan zijn er nu **868 gebouwd en stuk voor stuk in een echte
+browser gecontroleerd**: 18 + 350 + 500. De vierde reeks (2.132) wordt in golven gebouwd, met
+dezelfde twee bestanden en dezelfde controle per golf. Elk spel heeft een eigen map met `spel.json`
+en `spel.js`.
 
 ## Bestanden
 

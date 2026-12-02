@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-vis",
+  "naam": "Nonogram 5x5: een vis",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

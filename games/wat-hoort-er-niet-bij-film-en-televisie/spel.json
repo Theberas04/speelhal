@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-film-en-televisie",
+  "naam": "Wat hoort er niet bij? film en televisie",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van film en televisie past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

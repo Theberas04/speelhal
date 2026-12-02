@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-procenten-van-een-getal",
+  "naam": "Rekenen: procenten van een getal",
+  "soort": "getal",
+  "icoon": "💯",
+  "uitleg": "Rekenspel met procenten van een getal: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

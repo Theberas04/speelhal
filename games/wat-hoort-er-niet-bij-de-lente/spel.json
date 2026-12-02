@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-de-lente",
+  "naam": "Wat hoort er niet bij? de lente",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de lente past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

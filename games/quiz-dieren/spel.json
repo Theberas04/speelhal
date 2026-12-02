@@ -1,0 +1,12 @@
+{
+  "id": "quiz-dieren",
+  "naam": "Quiz: dieren",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

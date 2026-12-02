@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-de-boerderij",
+  "naam": "Kwartet: de boerderij",
+  "soort": "kaart",
+  "icoon": "🚜",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de boerderij.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

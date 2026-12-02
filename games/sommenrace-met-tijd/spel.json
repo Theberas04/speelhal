@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-tijd",
+  "naam": "Sommenrace met tijd",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-techniek",
+  "naam": "Lettergrepen: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit techniek in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

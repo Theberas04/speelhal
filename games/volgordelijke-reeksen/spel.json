@@ -1,0 +1,11 @@
+{
+  "id": "volgordelijke-reeksen",
+  "naam": "Volgordelijke reeksen",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Zet kaartjes met getallen van klein naar groot.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

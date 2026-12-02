@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-insecten",
+  "naam": "Memory groot: insecten",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over insecten met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "renvoku-9x9",
+  "naam": "Renvoku 9x9",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: binnen een gekleurd vak mogen geen twee gelijke cijfers staan.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

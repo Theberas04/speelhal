@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-de-winter",
+  "naam": "Kwartet: de winter",
+  "soort": "kaart",
+  "icoon": "❄️",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de winter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

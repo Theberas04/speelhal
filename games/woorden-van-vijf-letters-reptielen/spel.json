@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-reptielen",
+  "naam": "Woorden van vijf letters: reptielen",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema reptielen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

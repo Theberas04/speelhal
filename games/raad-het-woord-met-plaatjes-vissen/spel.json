@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-vissen",
+  "naam": "Raad het woord met plaatjes: vissen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Raad het woord uit vissen aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

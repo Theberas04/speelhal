@@ -1,0 +1,12 @@
+{
+  "id": "slingeren-aan-touwen",
+  "naam": "Slingeren aan touwen",
+  "soort": "arcade",
+  "icoon": "🧶",
+  "uitleg": "Zwaai van touw naar touw.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

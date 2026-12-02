@@ -1,0 +1,12 @@
+{
+  "id": "galgje-de-lente",
+  "naam": "Galgje: de lente",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema de lente letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-gereedschap",
+  "naam": "Simon zegt: gereedschap",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de reeks van gereedschap en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

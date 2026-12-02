@@ -1,0 +1,11 @@
+{
+  "id": "schaak-met-twee-tegenstanders",
+  "naam": "Schaak met twee tegenstanders",
+  "soort": "bord",
+  "icoon": "👑",
+  "uitleg": "Bordspel: schaak met twee tegenstanders -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

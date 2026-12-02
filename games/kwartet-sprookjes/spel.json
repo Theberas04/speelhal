@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-sprookjes",
+  "naam": "Kwartet: sprookjes",
+  "soort": "kaart",
+  "icoon": "🧚",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

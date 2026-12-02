@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-de-zomer",
+  "naam": "Woorden van vijf letters: de zomer",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de zomer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

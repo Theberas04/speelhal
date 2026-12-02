@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-sport",
+  "naam": "Wat hoort er niet bij? sport",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van sport past.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

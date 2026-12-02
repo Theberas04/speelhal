@@ -1,0 +1,12 @@
+{
+  "id": "spelling-kunst",
+  "naam": "Spelling: kunst",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kunst.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

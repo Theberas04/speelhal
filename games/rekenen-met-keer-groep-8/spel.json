@@ -1,0 +1,13 @@
+{
+  "id": "rekenen-met-keer-groep-8",
+  "naam": "Rekenen met keer (groep 8)",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Oefen keer op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

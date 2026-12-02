@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-schaal-groep-7",
+  "naam": "Rekenen met schaal (groep 7)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen schaal op het niveau van groep 7: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

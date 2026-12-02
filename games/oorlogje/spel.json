@@ -1,0 +1,11 @@
+{
+  "id": "oorlogje",
+  "naam": "Oorlogje",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Het klassieke oorlogje: hoogste kaart wint de slag.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

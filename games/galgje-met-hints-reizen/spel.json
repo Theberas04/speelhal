@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-reizen",
+  "naam": "Galgje met hints: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over reizen, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

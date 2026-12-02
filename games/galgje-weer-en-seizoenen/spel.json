@@ -1,0 +1,12 @@
+{
+  "id": "galgje-weer-en-seizoenen",
+  "naam": "Galgje: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🧢",
+  "uitleg": "Raad het woord uit het thema weer en seizoenen letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

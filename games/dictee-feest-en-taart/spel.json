@@ -1,0 +1,12 @@
+{
+  "id": "dictee-feest-en-taart",
+  "naam": "Dictee: feest en taart",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over feest en taart goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

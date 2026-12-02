@@ -1,0 +1,12 @@
+{
+  "id": "vos-en-konijn",
+  "naam": "Vos en konijn",
+  "soort": "arcade",
+  "icoon": "🦊",
+  "uitleg": "Vang het konijn in een veld.",
+  "besturing": [
+    "vegen",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

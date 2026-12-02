@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-schoolspullen",
+  "naam": "Woordentrap: schoolspullen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit schoolspullen die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

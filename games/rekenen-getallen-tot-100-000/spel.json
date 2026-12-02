@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-getallen-tot-100-000",
+  "naam": "Rekenen: getallen tot 100.000",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met getallen tot 100.000: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

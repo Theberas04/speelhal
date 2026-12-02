@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-balsporten",
+  "naam": "Woordzoeker met geheimen: balsporten",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over balsporten waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

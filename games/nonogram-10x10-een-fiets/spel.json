@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-fiets",
+  "naam": "Nonogram 10x10: een fiets",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een fiets verschijnen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

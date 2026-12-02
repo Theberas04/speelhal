@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-boerderijdieren",
+  "naam": "Kwartet: boerderijdieren",
+  "soort": "kaart",
+  "icoon": "🐄",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit boerderijdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-sleutel",
+  "naam": "Nonogram 10x10: een sleutel",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een sleutel verschijnen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

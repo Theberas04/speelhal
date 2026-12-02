@@ -1,0 +1,12 @@
+{
+  "id": "quiz-schoolspullen",
+  "naam": "Quiz: schoolspullen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over schoolspullen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

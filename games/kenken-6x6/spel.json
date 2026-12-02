@@ -1,0 +1,11 @@
+{
+  "id": "kenken-6x6",
+  "naam": "Kenken 6x6",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "De sommenvariant op een groter rooster.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,11 +1,11 @@
 {
-  "id": "patience-russisch",
-  "naam": "Patience: Russisch",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Snel en lastig.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-russisch",
+ "naam": "Russisch patience",
+ "soort": "kaart",
+ "icoon": "❄",
+ "uitleg": "Zoals Yukon, maar de kolommen bouwen op in dezelfde soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

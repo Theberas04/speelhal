@@ -1,0 +1,9 @@
+{
+  "id": "woordentrap-het-lichaam",
+  "naam": "Woordentrap: het lichaam",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit het lichaam die steeds een letter langer worden.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

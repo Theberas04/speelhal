@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-de-lente",
+  "naam": "Letters rapen: de lente",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de lente.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

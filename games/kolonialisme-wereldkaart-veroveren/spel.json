@@ -1,0 +1,11 @@
+{
+  "id": "kolonialisme-wereldkaart-veroveren",
+  "naam": "Kolonialisme: wereldkaart veroveren",
+  "soort": "bord",
+  "icoon": "🏆",
+  "uitleg": "Bordspel: kolonialisme: wereldkaart veroveren -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

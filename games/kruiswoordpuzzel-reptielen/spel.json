@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-reptielen",
+  "naam": "Kruiswoordpuzzel: reptielen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema reptielen in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

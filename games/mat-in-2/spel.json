@@ -1,0 +1,11 @@
+{
+  "id": "mat-in-2",
+  "naam": "Mat in 2",
+  "soort": "denken",
+  "icoon": "⚔",
+  "uitleg": "Twee zetten vooruit denken: dwing het mat af in twee zetten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

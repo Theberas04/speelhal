@@ -1,0 +1,12 @@
+{
+  "id": "dictee-feestdagen",
+  "naam": "Dictee: feestdagen",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over feestdagen goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

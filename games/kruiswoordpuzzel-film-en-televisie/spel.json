@@ -1,0 +1,11 @@
+{
+  "id": "kruiswoordpuzzel-film-en-televisie",
+  "naam": "Kruiswoordpuzzel: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema film en televisie in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

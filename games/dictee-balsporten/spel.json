@@ -1,0 +1,12 @@
+{
+  "id": "dictee-balsporten",
+  "naam": "Dictee: balsporten",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over balsporten goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

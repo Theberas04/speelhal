@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-boerderijdieren",
+  "naam": "Woorden sorteren: boerderijdieren",
+  "soort": "woord",
+  "icoon": "🗂",
+  "uitleg": "Sleep de woorden uit boerderijdieren naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

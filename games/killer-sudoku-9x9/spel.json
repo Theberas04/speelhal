@@ -1,0 +1,12 @@
+{
+  "id": "killer-sudoku-9x9",
+  "naam": "Killer sudoku 9x9",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de klassieke somvariant op een gewoon rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

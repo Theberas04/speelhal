@@ -1,0 +1,13 @@
+{
+  "id": "orkest-dirigeren",
+  "naam": "Orkest dirigeren",
+  "soort": "arcade",
+  "icoon": "🎻",
+  "uitleg": "Tik op het ritme en houd het orkest bijeen.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-de-zomer",
+  "naam": "Verbind de woorden: de zomer",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit de zomer met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

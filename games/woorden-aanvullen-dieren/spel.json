@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-dieren",
+  "naam": "Woorden aanvullen: dieren",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

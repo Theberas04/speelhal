@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-vogels",
+  "naam": "Letters rapen: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vogels.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-de-herfst",
+  "naam": "Kruiswoordpuzzel: de herfst",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema de herfst in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

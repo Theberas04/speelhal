@@ -2,8 +2,8 @@
   "id": "rikken",
   "naam": "Rikken",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "Twee tegen twee, met troef.",
+  "icoon": "🃋",
+  "uitleg": "Twee tegen twee: kies troef, rik je en haal met je maat acht van de dertien slagen.",
   "besturing": [
     "muis"
   ],

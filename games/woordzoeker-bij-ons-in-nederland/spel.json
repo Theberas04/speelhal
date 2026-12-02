@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-bij-ons-in-nederland",
+  "naam": "Woordzoeker: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema bij ons in Nederland in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

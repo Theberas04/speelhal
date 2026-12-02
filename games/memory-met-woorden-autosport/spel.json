@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-autosport",
+  "naam": "Memory met woorden: autosport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema autosport bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

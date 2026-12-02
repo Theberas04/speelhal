@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-onder-water",
+  "naam": "Doolhof met sleutels: onder water",
+  "soort": "puzzel",
+  "icoon": "🌊",
+  "uitleg": "Een doolhof in het thema onder water waarin je eerst alle sleutels moet vinden en dan de uitgang.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-huisdieren",
+  "naam": "Woorden aanvullen: huisdieren",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit huisdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

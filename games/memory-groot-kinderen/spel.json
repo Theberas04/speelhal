@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-kinderen",
+  "naam": "Memory groot: kinderen",
+  "soort": "denken",
+  "icoon": "👦",
+  "uitleg": "Memory over kinderen met meer kaartjes en een klok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

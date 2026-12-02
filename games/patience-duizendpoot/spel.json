@@ -1,11 +1,11 @@
 {
-  "id": "patience-duizendpoot",
-  "naam": "Patience: Duizendpoot",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Alles op volgorde zien te krijgen.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-duizendpoot",
+ "naam": "Schorpioen",
+ "soort": "kaart",
+ "icoon": "🦂",
+ "uitleg": "Zeven kolommen van zeven; bouw op in dezelfde soort en maak vier complete reeksen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

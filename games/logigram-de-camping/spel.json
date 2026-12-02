@@ -1,0 +1,11 @@
+{
+  "id": "logigram-de-camping",
+  "naam": "Logigram: de camping",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de camping.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

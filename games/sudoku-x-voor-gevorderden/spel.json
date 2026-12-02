@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-x-voor-gevorderden",
+  "naam": "Sudoku X voor gevorderden",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: beide diagonalen tellen mee.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dictee-gevoelens",
+  "naam": "Dictee: gevoelens",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over gevoelens goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

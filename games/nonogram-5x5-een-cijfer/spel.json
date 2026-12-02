@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-cijfer",
+  "naam": "Nonogram 5x5: een cijfer",
+  "soort": "puzzel",
+  "icoon": "7️⃣",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een cijfer verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

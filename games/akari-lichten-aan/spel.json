@@ -1,0 +1,11 @@
+{
+  "id": "akari-lichten-aan",
+  "naam": "Akari (lichten aan)",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Zet lampen zodat elk vakje verlicht is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,185 +1,153 @@
-// Patience: ruim alle kaarten op naar de fundamenten.
+// Golf -- dit spel volgt zijn eigen echte regels.
 (function () {
   "use strict";
-  var vlak = document.getElementById("vlak");
-  var KLEUR = ["harten", "ruiten", "klaveren", "schoppen"];
-  var WAARDE = ["", "aas", "2", "3", "4", "5", "6", "7", "8", "9", "10", "boer", "vrouw", "heer"];
-  var P = {"kolommen": 7, "per": [7, 7, 7, 7, 8, 8, 8], "open": [7, 7, 7, 7, 8, 8, 8], "bouw": "kleur", "rij": true, "leegAlleenHeer": false, "trek": 1, "hergebruik": -1, "dekken": 1, "naam": "Patience: Oplopend"};
-  var kolommen, fund, voorraad, afleg, klaarVlag, zetten, begin, hergebruik, totaal;
 
-  var klad = document.createElement("p"); klad.className = "klad";
-  var bord = document.createElement("div");
-  bord.style.cssText = "display:flex;flex-direction:column;gap:10px;align-items:center;";
-  var melding = document.createElement("p"); melding.className = "klad";
-  vlak.appendChild(klad); vlak.appendChild(bord); vlak.appendChild(melding);
-
-  function rood(c) { return c.k === 0 || c.k === 1; }
-  function naam(c) { return c.j ? "joker" : WAARDE[c.w] + " " + KLEUR[c.k].slice(0, 3); }
-
-  function schud(dek) { for (var i = dek.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = dek[i]; dek[i] = dek[j]; dek[j] = t; } return dek; }
-
-  function maakDek() {
-    var dek = [];
-    var d, k, w, j;
-    for (d = 0; d < (P.dekken || 1); d++) for (k = 0; k < 4; k++) for (w = 1; w <= 13; w++) dek.push({ k: k, w: w, open: false });
-    for (j = 0; j < (P.jokers || 0); j++) dek.push({ j: true, open: true });
-    return schud(dek);
+var RANG = ["", "A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "B", "D", "H"];
+var KLEUREN = ["harten", "ruiten", "klaveren", "schoppen"];
+var TEEKEN = ["\u2665", "\u2666", "\u2663", "\u2660"];
+function rood(s) { return s === 0 || s === 1; }
+function maakDeck(dekken, jokers) {
+  var dek = [], d, s, w, j;
+  for (d = 0; d < (dekken || 1); d++) for (s = 0; s < 4; s++) for (w = 1; w <= 13; w++) dek.push({ s: s, w: w });
+  for (j = 0; j < (jokers || 0); j++) dek.push({ s: -1, w: 0, joker: true });
+  return dek;
+}
+// Mulberry32: een klein, eerlijk en herhaalbaar zaadje-generator.
+function rng(zaad) {
+  var a = zaad >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// Fisher-Yates. Zonder zaadje: Math.random; met zaadje: herhaalbaar voor de test.
+function schud(dek, zaad) {
+  var r = (zaad === undefined || zaad === null) ? Math.random : rng(zaad);
+  for (var i = dek.length - 1; i > 0; i--) {
+    var j = Math.floor(r() * (i + 1));
+    var t = dek[i]; dek[i] = dek[j]; dek[j] = t;
   }
+  return dek;
+}
+function kaartNaam(c) { return c.joker ? "joker" : RANG[c.w] + TEEKEN[c.s]; }
+function kopie(c) { return { s: c.s, w: c.w, joker: c.joker }; }
+function diepKopie(S) { return JSON.parse(JSON.stringify(S)); }
 
-  function nieuw() {
-    var dek = maakDek();
-    totaal = dek.length;
-    kolommen = [];
-    var c;
-    for (c = 0; c < P.kolommen; c++) kolommen.push([]);
-    for (c = 0; c < P.kolommen; c++) {
-      var n = P.per[c] || 0;
-      for (var r = 0; r < n && dek.length; r++) {
-        var kaart = dek.pop();
-        kaart.open = r >= n - (P.open[c] || 0);
-        kolommen[c].push(kaart);
-      }
-    }
-    voorraad = dek; afleg = []; fund = [0, 0, 0, 0];
-    hergebruik = (P.hergebruik === undefined) ? -1 : P.hergebruik;
-    zetten = 0; klaarVlag = false; begin = Date.now();
-    Speelhal.bezig(0);
-    teken();
+
+function div(css) { var e = document.createElement("div"); if (css) e.style.cssText = css; return e; }
+function knop(txt, css) {
+  var b = document.createElement("button"); b.type = "button"; b.className = "knopje klein";
+  if (txt != null) b.textContent = txt; if (css) b.style.cssText = css; return b;
+}
+function kaartEl(c, cb, opties) {
+  opties = opties || {};
+  var b = document.createElement("button"); b.type = "button";
+  var w = opties.b || 46, h = opties.h || 62;
+  b.style.cssText = "width:" + w + "px;height:" + h + "px;border-radius:7px;border:1px solid #64748b;" +
+    "font-weight:700;font-size:.72rem;text-align:left;padding:3px;box-sizing:border-box;line-height:1.05;";
+  if (c && c.joker) { b.style.background = "#f5f3ff"; b.style.color = "#7c3aed"; b.textContent = "joker"; }
+  else if (c && opties.open !== false) {
+    b.style.background = "#fff"; b.style.color = rood(c.s) ? "#c0272d" : "#1b1f2a";
+    b.textContent = RANG[c.w] + TEEKEN[c.s];
+  } else {
+    b.style.background = "repeating-linear-gradient(45deg,#4f46e5,#4f46e5 5px,#6366f1 5px,#6366f1 10px)";
+    b.style.color = "transparent"; b.textContent = ".";
   }
+  if (opties.sel) b.style.outline = "3px solid #facc15";
+  if (cb) b.addEventListener("click", cb);
+  return b;
+}
+function legeEl(cb, label, w, h) {
+  var d = document.createElement("div");
+  d.style.cssText = "width:" + (w || 46) + "px;height:" + (h || 62) + "px;border:2px dashed #94a3b8;" +
+    "border-radius:7px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;" +
+    "font-size:.7rem;color:#64748b;text-align:center;";
+  if (label) d.textContent = label;
+  if (cb) d.addEventListener("click", cb);
+  return d;
+}
+function plaatsGelijk(a, b) {
+  if (!a || !b) return false;
+  if (a.t !== b.t) return false;
+  if (a.t === "kol" || a.t === "res") return a.c === b.c && a.i === b.i;
+  if (a.t === "fund" || a.t === "cel") return a.k === b.k;
+  return true;
+}
 
-  function fundSum() { return fund[0] + fund[1] + fund[2] + fund[3]; }
 
-  function naarFundament(kaart) {
-    if (kaart.j) {
-      for (var k = 0; k < 4; k++) if (fund[k] < (P.dekken || 1) * 13) { fund[k]++; return true; }
-      return false;
-    }
-    var volgend = (fund[kaart.k] % 13) + 1;
-    if (kaart.w === volgend) { fund[kaart.k]++; return true; }
-    return false;
+var SPEL = (function () {
+  function top(a) { return a && a.length ? a[a.length - 1] : null; }
+  function nieuw(z) {
+    var dek = schud(maakDeck(1, 0), z), c, k;
+    var S = { kolommen: [], afleg: [], stock: [], zetten: 0, klaar: false };
+    for (c = 0; c < 7; c++) { S.kolommen[c] = []; for (k = 0; k < 5; k++) { var v = dek.pop(); v.open = true; S.kolommen[c].push(v); } }
+    var w = dek.pop(); w.open = true; S.afleg.push(w);
+    S.stock = dek; for (c = 0; c < S.stock.length; c++) S.stock[c].open = false;
+    return S;
   }
-
-  function pastOpKaart(onder, boven) {
-    if (onder.j || boven.j) return false;
-    if (onder.w !== boven.w - 1) return false;
-    if (P.bouw === "kleur") return rood(onder) !== rood(boven);
-    if (P.bouw === "soort") return onder.k === boven.k;
+  function magOp(S, kaart) { var t = top(S.afleg); if (!t) return false; return Math.abs(kaart.w - t.w) === 1; }
+  function kolomLeeg(S) { for (var c = 0; c < 7; c++) if (S.kolommen[c].length) return false; return true; }
+  function bronbaar(S, plaats) { return !S.klaar && plaats.t === "kol" && plaats.i === S.kolommen[plaats.c].length - 1 && magOp(S, top(S.kolommen[plaats.c])); }
+  function zet(S, van, naar) {
+    if (S.klaar || van.t !== "kol" || naar.t !== "afleg") return false;
+    if (van.i !== S.kolommen[van.c].length - 1) return false;
+    var k = top(S.kolommen[van.c]);
+    if (!magOp(S, k)) return false;
+    S.kolommen[van.c].pop(); S.afleg.push(k); S.zetten++;
+    if (kolomLeeg(S)) S.klaar = true;
     return true;
   }
-
-  function pastOpKolom(kaart, j) {
-    var kol = kolommen[j];
-    if (!kol.length) return !P.leegAlleenHeer || (kaart.w === 13 && !kaart.j);
-    return pastOpKaart(kaart, kol[kol.length - 1]);
+  function actie(S, plaats) {
+    if (plaats.t === "stock" && S.stock.length) { var k = S.stock.pop(); k.open = true; S.afleg.push(k); S.zetten++; }
   }
-
-  function klikKaart(ci, kj) {
-    if (klaarVlag) return;
-    var kol = kolommen[ci];
-    var kaart = kol[kj];
-    if (!kaart) return;
-    if (!kaart.open) { if (kj === kol.length - 1) { kaart.open = true; zetten++; Speelhal.bezig(zetten); teken(); } return; }
-    var run = kol.slice(kj);
-    if (!P.rij && run.length > 1) return;
-    var i;
-    if (P.rij) for (i = 0; i + 1 < run.length; i++) if (!pastOpKaart(run[i + 1], run[i])) return;
-    if (run.length === 1 && naarFundament(kaart)) { kol.pop(); naZet(); return; }
-    for (var j = 0; j < P.kolommen; j++) {
-      if (j === ci) continue;
-      if (pastOpKolom(run[0], j)) { kol.splice(kj); for (var t = 0; t < run.length; t++) kolommen[j].push(run[t]); naZet(); return; }
-    }
+  function zetten(S) {
+    var M = [];
+    for (var c = 0; c < 7; c++) { if (S.kolommen[c].length && magOp(S, top(S.kolommen[c]))) M.push({ van: { t: "kol", c: c, i: S.kolommen[c].length - 1 }, naar: { t: "afleg" } }); }
+    if (S.stock.length) M.push({ van: { t: "stock" }, naar: null });
+    return M;
   }
+  function klaar(S) { return kolomLeeg(S); }
+  function tekst(S) { return "Stapel: " + S.stock.length + " - zetten: " + S.zetten; }
+  return { nieuw: nieuw, bronbaar: bronbaar, zet: zet, actie: actie, zetten: zetten, klaar: klaar, tekst: tekst, zaad: function () { return null; } };
+})();
 
-  function klikVoorraad() {
-    if (klaarVlag) return;
-    if (voorraad.length) { for (var i = 0; i < (P.trek || 1) && voorraad.length; i++) { var c = voorraad.pop(); c.open = true; afleg.push(c); } }
-    else if (afleg.length && hergebruik !== 0) {
-      voorraad = afleg.reverse(); afleg = [];
-      if (hergebruik > 0) hergebruik--;
-    }
-    zetten++; Speelhal.bezig(zetten); teken();
+  if (typeof module !== "undefined" && module.exports) module.exports = SPEL;
+  if (typeof document === "undefined") return;
+
+
+var vlak = document.getElementById("vlak");
+var bord = div("display:flex;flex-direction:column;gap:10px;align-items:center;");
+var voet = document.createElement("p"); voet.className = "klein";
+vlak.appendChild(bord); vlak.appendChild(voet);
+var S = null;
+function teken() {
+  bord.innerHTML = "";
+  var rij = div("display:flex;gap:8px;align-items:flex-start;justify-content:center;");
+  for (var c = 0; c < 7; c++) {
+    (function (cc) {
+      var kol = div("position:relative;width:48px;height:" + (Math.max(1, S.kolommen[cc].length) * 22 + 58) + "px;");
+      S.kolommen[cc].forEach(function (k, idx) {
+        var isTop = idx === S.kolommen[cc].length - 1;
+        var b = kaartEl(k, isTop ? function () { SPEL.zet(S, { t: "kol", c: cc, i: idx }, { t: "afleg" }); teken(); } : null, { open: true, b: 46, h: 58 });
+        b.style.position = "absolute"; b.style.left = "0"; b.style.top = (idx * 22) + "px"; b.style.zIndex = idx;
+        kol.appendChild(b);
+      });
+      rij.appendChild(kol);
+    })(c);
   }
+  bord.appendChild(rij);
+  var fase = div("display:flex;gap:10px;align-items:center;");
+  var st = knop("Stapel (" + S.stock.length + ")", "min-width:84px;background:#4f46e5;color:#fff;");
+  st.addEventListener("click", function () { SPEL.actie(S, { t: "stock" }); teken(); });
+  fase.appendChild(st);
+  if (S.afleg.length) fase.appendChild(kaartEl(S.afleg[S.afleg.length - 1], null, { open: true, b: 48, h: 60 }));
+  bord.appendChild(fase);
+  voet.textContent = SPEL.tekst(S);
+  if (SPEL.klaar(S) && !S.klaar) { S.klaar = true; Speelhal.klaar({ score: S.zetten, zetten: S.zetten, tijdMs: Date.now() - S.begin, gewonnen: true, detail: "alle kolommen leeg" }); }
+}
+function nieuw() { S = SPEL.nieuw(null); S.begin = Date.now(); Speelhal.bezig(0); teken(); }
+window.spelOpnieuw = nieuw; nieuw();
 
-  function klikAfleg() {
-    if (klaarVlag || !afleg.length) return;
-    var kaart = afleg[afleg.length - 1];
-    if (naarFundament(kaart)) { afleg.pop(); naZet(); return; }
-    for (var j = 0; j < P.kolommen; j++) {
-      if (pastOpKolom(kaart, j)) { afleg.pop(); kolommen[j].push(kaart); naZet(); return; }
-    }
-  }
-
-  function naZet() {
-    for (var c = 0; c < P.kolommen; c++) { var kol = kolommen[c]; if (kol.length && !kol[kol.length - 1].open) kol[kol.length - 1].open = true; }
-    zetten++; Speelhal.bezig(zetten); teken();
-    if (fundSum() === totaal) { klaarVlag = true; Speelhal.klaar({ score: zetten, tijdMs: Date.now() - begin, zetten: zetten, gewonnen: true, detail: "alle kaarten op het fundament" }); }
-  }
-
-  function kaartKnop(c, cb) {
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "knopje klein";
-    b.style.cssText = "min-width:70px;font-size:.8rem;padding:.25rem .35rem;background:#fff;color:" +
-      (c.j ? "#7c3aed" : (rood(c) ? "#c0272d" : "#1b1f2a")) + ";";
-    b.textContent = naam(c);
-    if (cb) b.addEventListener("click", cb);
-    return b;
-  }
-
-  function teken() {
-    bord.innerHTML = "";
-    var fundRij = document.createElement("div");
-    fundRij.style.cssText = "display:flex;gap:8px;justify-content:center;";
-    for (var k = 0; k < 4; k++) {
-      var f = document.createElement("div");
-      f.style.cssText = "width:74px;height:44px;border:2px dashed #c4cde0;border-radius:8px;display:flex;" +
-        "align-items:center;justify-content:center;font-size:.78rem;color:#5b6478;";
-      var top = fund[k] % 13; if (top === 0 && fund[k] > 0) top = 13;
-      f.textContent = fund[k] ? WAARDE[top] + " " + KLEUR[k].slice(0, 3) : "-";
-      fundRij.appendChild(f);
-    }
-    bord.appendChild(fundRij);
-
-    var fase = document.createElement("div");
-    fase.style.cssText = "display:flex;gap:8px;justify-content:center;align-items:center;";
-    var st = document.createElement("button");
-    st.type = "button"; st.className = "knopje klein";
-    st.textContent = voorraad.length ? "Stapel (" + voorraad.length + ")" : (hergebruik === 0 ? "Stapel leeg" : "Hergebruik");
-    st.addEventListener("click", klikVoorraad);
-    fase.appendChild(st);
-    if (afleg.length) fase.appendChild(kaartKnop(afleg[afleg.length - 1], klikAfleg));
-    bord.appendChild(fase);
-
-    var veld = document.createElement("div");
-    veld.style.cssText = "display:flex;gap:8px;justify-content:center;align-items:flex-start;flex-wrap:wrap;";
-    for (var ci = 0; ci < P.kolommen; ci++) {
-      var kol = document.createElement("div");
-      kol.style.cssText = "display:flex;flex-direction:column;gap:4px;min-height:56px;min-width:74px;";
-      if (!kolommen[ci].length) {
-        var leeg = document.createElement("div");
-        leeg.style.cssText = "width:74px;height:40px;border:2px dashed #c4cde0;border-radius:8px;";
-        kol.appendChild(leeg);
-      }
-      (function (cc) {
-        for (var t = 0; t < kolommen[cc].length; t++) {
-          var kaart = kolommen[cc][t];
-          if (!kaart.open) {
-            var rug = document.createElement("div");
-            rug.style.cssText = "width:74px;height:34px;border-radius:8px;background:repeating-linear-gradient(45deg,#94a3b8,#94a3b8 4px,#c4cde0 4px,#c4cde0 8px);cursor:pointer;";
-            (function (idx, kk) { rug.addEventListener("click", function () { klikKaart(idx, kk); }); })(cc, t);
-            kol.appendChild(rug);
-          } else {
-            var cb = (function (idx, kk) { return function () { klikKaart(idx, kk); }; })(cc, t);
-            kol.appendChild(kaartKnop(kaart, cb));
-          }
-        }
-      })(ci);
-      veld.appendChild(kol);
-    }
-    bord.appendChild(veld);
-    klad.textContent = "Klik een kaart naar het fundament of op een kaart één hoger. Stapel: klik om te draaien. Zetten: " + zetten;
-    melding.textContent = P.naam + " - kaarten op de fundamenten: " + fundSum() + " van " + totaal;
-  }
-
-  window.spelOpnieuw = nieuw;
-  nieuw();
 })();

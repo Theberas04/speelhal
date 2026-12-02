@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-eten-en-drinken",
+  "naam": "Woordzoeker groot: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍎",
+  "uitleg": "Een groot letterrooster met woorden over eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

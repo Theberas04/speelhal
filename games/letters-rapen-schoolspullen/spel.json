@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-schoolspullen",
+  "naam": "Letters rapen: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolspullen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

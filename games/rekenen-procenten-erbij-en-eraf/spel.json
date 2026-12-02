@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-procenten-erbij-en-eraf",
+  "naam": "Rekenen: procenten erbij en eraf",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Rekenspel met procenten erbij en eraf: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

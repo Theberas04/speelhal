@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-tijd",
+  "naam": "Sommentoets tijd",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over tijd -- hoe hoog scoor jij?",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

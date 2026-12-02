@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-insecten",
+  "naam": "Memory in het donker: insecten",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over insecten waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dictee-huis-en-tuin",
+  "naam": "Dictee: huis en tuin",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over huis en tuin goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

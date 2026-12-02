@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-insecten",
+  "naam": "Woordzoeker: insecten",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Zoek de woorden uit het thema insecten in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

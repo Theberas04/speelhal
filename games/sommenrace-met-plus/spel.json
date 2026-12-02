@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-plus",
+  "naam": "Sommenrace met plus",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over plus.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

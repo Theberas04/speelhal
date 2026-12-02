@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-landen",
+  "naam": "Woorden aanvullen: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit landen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

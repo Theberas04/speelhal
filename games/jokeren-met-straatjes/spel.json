@@ -2,8 +2,8 @@
   "id": "jokeren-met-straatjes",
   "naam": "Jokeren met straatjes",
   "soort": "kaart",
-  "icoon": "🃑",
-  "uitleg": "Reeksen van vijf.",
+  "icoon": "🃋",
+  "uitleg": "Leg straatjes (rijen) en sets, met jokers als wild.",
   "besturing": [
     "muis"
   ],

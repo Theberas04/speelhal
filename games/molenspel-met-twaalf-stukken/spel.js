@@ -30,6 +30,8 @@
   function plek(i) { return { x: (punten[i].x + 4) * 40 + 20, y: (punten[i].y + 4) * 40 + 20 }; }
   function molen(i, p) { return lijnen.some(function (l) { return l.indexOf(i) >= 0 && bord[l[0]] === p && bord[l[1]] === p && bord[l[2]] === p; }); }
   function stukken(p) { var n = 0, i; for (i = 0; i < bord.length; i++) if (bord[i] === p) n++; return n; }
+  function alleInMolens(kleur) { var s = []; for (var i = 0; i < bord.length; i++) if (bord[i] === kleur) s.push(i); return s.length > 0 && s.every(function (p) { return molen(p, kleur); }); }
+  function magSla(doel) { if (bord[doel] !== 1 && bord[doel] !== 2) return false; if (!molen(doel, bord[doel])) return true; return alleInMolens(bord[doel]); }
   function loopZetten(p) {
     var u = [];
     for (var i = 0; i < bord.length; i++) if (bord[i] === p) buur[i].forEach(function (n) { if (!bord[n]) u.push({ van: i, naar: n }); });
@@ -62,11 +64,11 @@
   function klik(i) {
     if (klaar || beurt !== 1) return;
     if (slaS) {
-      if (bord[i] === 2) {
+      if (bord[i] === 2 && magSla(i)) {
         bord[i] = 0; slaS = 0;
-        if (stukken(2) === 0 && fase === "leg") slaS = 0;
         teken(); naBeurt();
-      } else if (stukken(2) === 0) { slaS = 0; naBeurt(); }
+      } else if (bord[i] === 2) { klad.textContent = "Die steen staat in een molen; kies een vrije steen."; }
+      else if (stukken(2) === 0) { slaS = 0; naBeurt(); }
       return;
     }
     if (fase === "leg") {
@@ -90,7 +92,7 @@
     var i;
     if (slaS) {
       var wit = [];
-      for (i = 0; i < bord.length; i++) if (bord[i] === 1) wit.push(i);
+      for (i = 0; i < bord.length; i++) if (bord[i] === 1 && magSla(i)) wit.push(i);
       if (wit.length) bord[wit[Math.floor(Math.random() * wit.length)]] = 0;
       slaS = 0; naBeurt(); return;
     }
@@ -137,6 +139,8 @@
     if (bd < 22) klik(beste);
   });
 
+  window.__regels = { zetBord: function (b) { bord = b.slice(); }, molen: molen, magSla: magSla, alleInMolens: alleInMolens,
+    loopZetten: loopZetten, stukken: stukken, AANTAL: AANTAL, bord: function () { return bord; }, grootte: punten.length };
   window.spelOpnieuw = nieuw;
   nieuw();
 })();

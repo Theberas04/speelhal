@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-schaal-rekenen",
+  "naam": "Rekenen: schaal rekenen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met schaal rekenen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

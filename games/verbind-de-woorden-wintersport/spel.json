@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-wintersport",
+  "naam": "Verbind de woorden: wintersport",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit wintersport met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

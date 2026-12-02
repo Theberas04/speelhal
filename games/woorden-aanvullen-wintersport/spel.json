@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-wintersport",
+  "naam": "Woorden aanvullen: wintersport",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit wintersport.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "woordzoeker-met-geheimen-kleding",
+  "naam": "Woordzoeker met geheimen: kleding",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over kleding waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-sneeuw",
+  "naam": "Doolhof: sneeuw",
+  "soort": "puzzel",
+  "icoon": "❄️",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema sneeuw.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

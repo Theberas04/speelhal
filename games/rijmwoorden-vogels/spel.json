@@ -1,0 +1,12 @@
+{
+  "id": "rijmwoorden-vogels",
+  "naam": "Rijmwoorden: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Koppel woorden uit het thema vogels die op elkaar rijmen.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

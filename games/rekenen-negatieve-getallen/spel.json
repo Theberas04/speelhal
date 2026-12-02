@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-negatieve-getallen",
+  "naam": "Rekenen: negatieve getallen",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Rekenspel met negatieve getallen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

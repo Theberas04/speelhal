@@ -1,0 +1,11 @@
+{
+  "id": "logigram-de-familie",
+  "naam": "Logigram: de familie",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de familie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-film-en-televisie",
+  "naam": "Memory groot: film en televisie",
+  "soort": "denken",
+  "icoon": "📺",
+  "uitleg": "Memory over film en televisie met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

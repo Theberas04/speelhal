@@ -1,0 +1,11 @@
+{
+  "id": "dictee-reizen",
+  "naam": "Dictee: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Schrijf het woord over reizen goed over dat je hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

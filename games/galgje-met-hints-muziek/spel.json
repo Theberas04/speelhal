@@ -1,0 +1,13 @@
+{
+  "id": "galgje-met-hints-muziek",
+  "naam": "Galgje met hints: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Galgje over muziek, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

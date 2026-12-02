@@ -1,0 +1,12 @@
+{
+  "id": "pakketjes-sorteren",
+  "naam": "Pakketjes sorteren",
+  "soort": "arcade",
+  "icoon": "📮",
+  "uitleg": "Gooi elk pakket in de juiste bak.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

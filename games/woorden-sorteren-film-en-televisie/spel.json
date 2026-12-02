@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-film-en-televisie",
+  "naam": "Woorden sorteren: film en televisie",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit film en televisie naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

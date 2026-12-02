@@ -1,0 +1,11 @@
+{
+ "id": "letters-rapen-de-keuken",
+ "naam": "Letters rapen: de keuken",
+ "soort": "woord",
+ "icoon": "🔤",
+ "uitleg": "Maak zoveel mogelijk woorden uit het thema met de letters die je ziet.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

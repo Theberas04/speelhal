@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-feestdagen",
+  "naam": "Memory groot: feestdagen",
+  "soort": "denken",
+  "icoon": "🎇",
+  "uitleg": "Memory over feestdagen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-wintersport",
+  "naam": "Kwartet: wintersport",
+  "soort": "kaart",
+  "icoon": "⛷",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit wintersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

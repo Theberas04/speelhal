@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-provincies-en-steden",
+  "naam": "Anagrammen: provincies en steden",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema provincies en steden weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

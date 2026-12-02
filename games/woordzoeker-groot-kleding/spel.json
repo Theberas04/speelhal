@@ -1,0 +1,9 @@
+{
+  "id": "woordzoeker-groot-kleding",
+  "naam": "Woordzoeker groot: kleding",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over kleding.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

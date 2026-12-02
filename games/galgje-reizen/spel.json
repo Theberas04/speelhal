@@ -1,0 +1,11 @@
+{
+  "id": "galgje-reizen",
+  "naam": "Galgje: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Raad het woord uit het thema reizen letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

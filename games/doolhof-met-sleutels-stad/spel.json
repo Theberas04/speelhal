@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-stad",
+  "naam": "Doolhof met sleutels: stad",
+  "soort": "puzzel",
+  "icoon": "🏙️",
+  "uitleg": "Een doolhof in het thema stad waarin je eerst alle sleutels moet vinden en dan de uitgang.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

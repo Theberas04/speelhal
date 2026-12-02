@@ -1,0 +1,11 @@
+{
+  "id": "quiz-gevoelens",
+  "naam": "Quiz: gevoelens",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over gevoelens.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

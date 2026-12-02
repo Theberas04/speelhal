@@ -1,0 +1,11 @@
+{
+  "id": "kaarten-tellen",
+  "naam": "Kaarten tellen",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Onthoud hoeveel kaarten er liggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

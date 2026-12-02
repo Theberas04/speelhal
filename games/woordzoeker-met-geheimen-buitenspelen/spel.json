@@ -1,0 +1,11 @@
+{
+ "id": "woordzoeker-met-geheimen-buitenspelen",
+ "naam": "Woordzoeker met geheimen: buitenspelen",
+ "soort": "woord",
+ "icoon": "🔑",
+ "uitleg": "Zoek de woorden; elk gevonden woord onthult een letter van een geheim woord.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

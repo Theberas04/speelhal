@@ -1,0 +1,12 @@
+{
+  "id": "zwaartekracht-torens",
+  "naam": "Zwaartekracht-torens",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Stapel zo hoog als de zwaartekracht toelaat.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

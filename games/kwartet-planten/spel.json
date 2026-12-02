@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-planten",
+  "naam": "Kwartet: planten",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

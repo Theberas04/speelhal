@@ -1,0 +1,13 @@
+{
+  "id": "vissenkom-ontwijken",
+  "naam": "Vissenkom ontwijken",
+  "soort": "arcade",
+  "icoon": "🐟",
+  "uitleg": "Blijf in beweging in een kleine ruimte.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

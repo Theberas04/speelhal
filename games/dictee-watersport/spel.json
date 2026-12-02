@@ -1,0 +1,12 @@
+{
+  "id": "dictee-watersport",
+  "naam": "Dictee: watersport",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over watersport goed over dat je hoort.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

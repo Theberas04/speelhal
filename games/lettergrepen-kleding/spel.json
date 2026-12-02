@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-kleding",
+  "naam": "Lettergrepen: kleding",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Tik de lettergrepen van kledingwoorden in de juiste volgorde.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

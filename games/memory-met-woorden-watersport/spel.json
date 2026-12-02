@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-watersport",
+  "naam": "Memory met woorden: watersport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema watersport bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

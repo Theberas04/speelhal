@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-huis-en-tuin",
+  "naam": "Memory in het donker: huis en tuin",
+  "soort": "denken",
+  "icoon": "🏡",
+  "uitleg": "Memory over huis en tuin waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

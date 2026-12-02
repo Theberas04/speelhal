@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-bloemen",
+  "naam": "Simon zegt: bloemen",
+  "soort": "denken",
+  "icoon": "🌷",
+  "uitleg": "Onthoud de reeks van bloemen en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

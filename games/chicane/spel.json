@@ -1,0 +1,11 @@
+{
+  "id": "chicane",
+  "naam": "Schip, kapitein en bemanning",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Vijf dobbelstenen en drie worpen: eerst een 6 (schip), dan een 5 (kapitein), dan een 4 (bemanning); de twee overgebleven stenen zijn je lading.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

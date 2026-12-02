@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-planten",
+  "naam": "Letters rapen: planten",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

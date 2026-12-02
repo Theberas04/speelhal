@@ -2,10 +2,10 @@
   "id": "boerenbridge-met-bieden",
   "naam": "Boerenbridge met bieden",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "Bied precies wat je haalt.",
+  "icoon": "🃋",
+  "uitleg": "Bied exact je slagen per ronde (handen 1 t/m 7), verplicht kleur bekennen.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "punten"
 }

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-delen-met-rest",
+  "naam": "Rekenen: delen met rest",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met delen met rest: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

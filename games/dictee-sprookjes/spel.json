@@ -1,0 +1,11 @@
+{
+  "id": "dictee-sprookjes",
+  "naam": "Dictee: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Schrijf het woord over sprookjes goed over dat je hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

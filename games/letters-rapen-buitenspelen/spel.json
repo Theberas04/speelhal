@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-buitenspelen",
+  "naam": "Letters rapen: buitenspelen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit buitenspelen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

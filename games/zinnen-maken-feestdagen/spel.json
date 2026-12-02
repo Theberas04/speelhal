@@ -1,0 +1,12 @@
+{
+  "id": "zinnen-maken-feestdagen",
+  "naam": "Zinnen maken: feestdagen",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Maak zinnen met de woorden uit het thema feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

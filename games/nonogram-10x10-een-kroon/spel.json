@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-kroon",
+  "naam": "Nonogram 10x10: een kroon",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kroon verschijnen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

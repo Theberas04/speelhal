@@ -1,11 +1,11 @@
 {
-  "id": "monte-carlo-patience",
-  "naam": "Monte Carlo-patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Paren wegklikken naast elkaar.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "monte-carlo-patience",
+ "naam": "Monte Carlo",
+ "soort": "kaart",
+ "icoon": "🎲",
+ "uitleg": "Klik paren van dezelfde waarde weg die naast elkaar liggen; het bord schuift samen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

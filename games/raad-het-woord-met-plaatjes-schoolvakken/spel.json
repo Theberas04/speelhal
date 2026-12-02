@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-schoolvakken",
+  "naam": "Raad het woord met plaatjes: schoolvakken",
+  "soort": "woord",
+  "icoon": "🖼",
+  "uitleg": "Raad het woord uit schoolvakken aan de hand van tekeningen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

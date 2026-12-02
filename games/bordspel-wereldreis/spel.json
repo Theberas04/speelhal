@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-wereldreis",
+  "naam": "Bordspel: wereldreis",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Speel bordspel: wereldreis uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

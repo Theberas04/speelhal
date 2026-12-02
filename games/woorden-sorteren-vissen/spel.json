@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-vissen",
+  "naam": "Woorden sorteren: vissen",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit vissen naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

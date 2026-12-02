@@ -1,0 +1,11 @@
+{
+  "id": "schaken-met-klok",
+  "naam": "Schaken met klok",
+  "soort": "bord",
+  "icoon": "⏳",
+  "uitleg": "Bordspel: schaken met klok -- speel het uit tegen de computer.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

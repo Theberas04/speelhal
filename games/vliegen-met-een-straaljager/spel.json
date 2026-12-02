@@ -1,0 +1,13 @@
+{
+  "id": "vliegen-met-een-straaljager",
+  "naam": "Vliegen met een straaljager",
+  "soort": "arcade",
+  "icoon": "✈️",
+  "uitleg": "Schiet en ontwijk tegelijk.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

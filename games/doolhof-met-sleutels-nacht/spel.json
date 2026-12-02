@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-met-sleutels-nacht",
+  "naam": "Doolhof met sleutels: nacht",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Een doolhof in het thema nacht waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

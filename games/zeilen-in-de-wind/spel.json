@@ -1,0 +1,12 @@
+{
+  "id": "zeilen-in-de-wind",
+  "naam": "Zeilen in de wind",
+  "soort": "arcade",
+  "icoon": "⛵",
+  "uitleg": "Stuur de boot door de boeien.",
+  "besturing": [
+    "tikken",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "logigram-de-dieren",
+  "naam": "Logigram: de dieren",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

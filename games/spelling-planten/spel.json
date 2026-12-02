@@ -1,0 +1,11 @@
+{
+  "id": "spelling-planten",
+  "naam": "Spelling: planten",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

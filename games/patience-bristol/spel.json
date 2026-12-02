@@ -1,11 +1,11 @@
 {
-  "id": "patience-bristol",
-  "naam": "Patience: Bristol",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Alles open, veel schuiven.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-bristol",
+ "naam": "Bristol (streng)",
+ "soort": "kaart",
+ "icoon": "🚢",
+ "uitleg": "Bristol waarbij een lege waaier leeg blijft.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

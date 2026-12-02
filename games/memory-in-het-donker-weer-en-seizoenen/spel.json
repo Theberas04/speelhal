@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-weer-en-seizoenen",
+  "naam": "Memory in het donker: weer en seizoenen",
+  "soort": "denken",
+  "icoon": "🌦️",
+  "uitleg": "Memory over weer en seizoenen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

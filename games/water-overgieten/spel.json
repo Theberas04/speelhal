@@ -1,0 +1,12 @@
+{
+  "id": "water-overgieten",
+  "naam": "Water overgieten",
+  "soort": "arcade",
+  "icoon": "🚰",
+  "uitleg": "Giet het water zonder te morsen.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

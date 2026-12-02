@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-kleuren-en-vormen",
+  "naam": "Woordzoeker: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema kleuren en vormen in een letterrooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

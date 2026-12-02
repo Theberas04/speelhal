@@ -1,0 +1,12 @@
+{
+  "id": "bordspel-dammen-met-drie",
+  "naam": "Bordspel: dammen met drie",
+  "soort": "bord",
+  "icoon": "⛏️",
+  "uitleg": "Speel bordspel: dammen met drie uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

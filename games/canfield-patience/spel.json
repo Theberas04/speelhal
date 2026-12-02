@@ -1,11 +1,11 @@
 {
-  "id": "canfield-patience",
-  "naam": "Canfield-patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Lastige patience met een hulpstapel.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "canfield-patience",
+ "naam": "Canfield",
+ "soort": "kaart",
+ "icoon": "🎩",
+ "uitleg": "Dertien kaarten in de hulpstapel; de eerste funderingskaart bepaalt de basisrang en de reeks loopt rond.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

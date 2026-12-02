@@ -1,0 +1,13 @@
+{
+  "id": "woordzoeker-groot-het-lichaam",
+  "naam": "Woordzoeker groot: het lichaam",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over het lichaam.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

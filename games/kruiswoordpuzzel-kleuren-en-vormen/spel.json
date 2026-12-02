@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-kleuren-en-vormen",
+  "naam": "Kruiswoordpuzzel: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema kleuren en vormen in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

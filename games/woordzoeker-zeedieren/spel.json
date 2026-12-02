@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-zeedieren",
+  "naam": "Woordzoeker: zeedieren",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema zeedieren in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

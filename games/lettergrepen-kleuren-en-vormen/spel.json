@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-kleuren-en-vormen",
+  "naam": "Lettergrepen: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit kleuren en vormen in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "blokus",
+  "naam": "Blokus",
+  "soort": "bord",
+  "icoon": "🏆",
+  "uitleg": "Leg polyomino's; elk stuk raakt met een hoek een eigen stuk. Jij tegen de computer (14x14).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

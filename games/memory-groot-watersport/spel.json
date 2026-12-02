@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-watersport",
+  "naam": "Memory groot: watersport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over watersport met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

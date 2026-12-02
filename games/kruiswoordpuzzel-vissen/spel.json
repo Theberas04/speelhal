@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-vissen",
+  "naam": "Kruiswoordpuzzel: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema vissen in het rooster.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

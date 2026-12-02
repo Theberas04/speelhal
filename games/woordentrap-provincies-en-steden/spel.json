@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-provincies-en-steden",
+  "naam": "Woordentrap: provincies en steden",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit provincies en steden die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-reizen",
+  "naam": "Wat hoort er niet bij? reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van reizen past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

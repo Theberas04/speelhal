@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-reizen",
+  "naam": "Verbind de woorden: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verbind elk woord uit reizen met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

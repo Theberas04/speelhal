@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-sprookjes",
+  "naam": "Woordzoeker: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Zoek de woorden uit het thema sprookjes in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

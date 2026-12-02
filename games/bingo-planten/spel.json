@@ -1,0 +1,11 @@
+{
+  "id": "bingo-planten",
+  "naam": "Bingo: planten",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

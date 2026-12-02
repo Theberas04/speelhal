@@ -1,0 +1,11 @@
+{
+ "id": "patience-solitaire",
+ "naam": "Solitaire (één pas)",
+ "soort": "kaart",
+ "icoon": "🃏",
+ "uitleg": "Klondike die je maar één keer door de stapel laat gaan: geen hergebruik.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

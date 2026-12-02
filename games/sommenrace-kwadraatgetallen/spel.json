@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-kwadraatgetallen",
+  "naam": "Sommenrace: kwadraatgetallen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over kwadraatgetallen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

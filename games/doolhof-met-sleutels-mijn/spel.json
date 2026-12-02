@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-met-sleutels-mijn",
+  "naam": "Doolhof met sleutels: mijn",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Een doolhof in het thema mijn waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

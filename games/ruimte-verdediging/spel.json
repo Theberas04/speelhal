@@ -1,0 +1,13 @@
+{
+  "id": "ruimte-verdediging",
+  "naam": "Ruimte-verdediging",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Houd de laatste basis tegen de aanval.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "torens-bouwen-onder-tijdsdruk",
+  "naam": "Torens bouwen onder tijdsdruk",
+  "soort": "arcade",
+  "icoon": "🏗️",
+  "uitleg": "Bouw hoger dan de tegenstander.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-delen-zonder-rest",
+  "naam": "Rekenen: delen zonder rest",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met delen zonder rest: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

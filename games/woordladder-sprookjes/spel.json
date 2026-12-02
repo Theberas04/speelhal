@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-sprookjes",
+  "naam": "Woordladder: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit sprookjes bij het andere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

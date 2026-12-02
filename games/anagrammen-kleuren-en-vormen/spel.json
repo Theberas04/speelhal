@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-kleuren-en-vormen",
+  "naam": "Anagrammen: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema kleuren en vormen weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

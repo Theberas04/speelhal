@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-boerderijdieren",
+  "naam": "Woorden van vijf letters: boerderijdieren",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema boerderijdieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

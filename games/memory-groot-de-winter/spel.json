@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-de-winter",
+  "naam": "Memory groot: de winter",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over de winter met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

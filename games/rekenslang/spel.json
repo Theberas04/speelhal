@@ -1,0 +1,11 @@
+{
+  "id": "rekenslang",
+  "naam": "Rekenslang",
+  "soort": "denken",
+  "icoon": "➕",
+  "uitleg": "Volg de reeks en vind het ontbrekende getal.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

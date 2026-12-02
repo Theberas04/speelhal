@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-omtrek-groep-6",
+  "naam": "Rekenen met omtrek (groep 6)",
+  "soort": "getal",
+  "icoon": "📐",
+  "uitleg": "Oefen omtrek op het niveau van groep 6: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-techniek",
+  "naam": "Woordzoeker groot: techniek",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over techniek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

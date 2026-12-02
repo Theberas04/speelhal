@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-kunst",
+  "naam": "Woordzoeker groot: kunst",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over kunst.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

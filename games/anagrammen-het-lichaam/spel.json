@@ -1,0 +1,13 @@
+{
+  "id": "anagrammen-het-lichaam",
+  "naam": "Anagrammen: het lichaam",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema het lichaam weer goed.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

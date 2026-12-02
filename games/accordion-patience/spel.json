@@ -1,11 +1,11 @@
 {
-  "id": "accordion-patience",
-  "naam": "Accordion-patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Alles op één stapel zien te krijgen.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "accordion-patience",
+ "naam": "Accordion",
+ "soort": "kaart",
+ "icoon": "🪗",
+ "uitleg": "Schuif een kaart één of drie stapels naar links als de soort of de waarde klopt; alles op één stapel.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

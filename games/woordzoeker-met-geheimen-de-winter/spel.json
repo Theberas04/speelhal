@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-de-winter",
+  "naam": "Woordzoeker met geheimen: de winter",
+  "soort": "woord",
+  "icoon": "🗝️",
+  "uitleg": "Woordzoeker over de winter waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

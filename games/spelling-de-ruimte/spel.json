@@ -1,0 +1,11 @@
+{
+ "id": "spelling-de-ruimte",
+ "naam": "Spelling: de ruimte",
+ "soort": "woord",
+ "icoon": "📝",
+ "uitleg": "Kies de juiste schrijfwijze van woorden uit het thema de ruimte.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

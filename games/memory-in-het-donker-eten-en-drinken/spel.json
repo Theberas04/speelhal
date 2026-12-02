@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-eten-en-drinken",
+  "naam": "Memory in het donker: eten en drinken",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over eten en drinken waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

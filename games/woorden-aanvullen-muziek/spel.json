@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-muziek",
+  "naam": "Woorden aanvullen: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit muziek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-de-zomer",
+  "naam": "Kwartet: de zomer",
+  "soort": "kaart",
+  "icoon": "☀️",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de zomer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

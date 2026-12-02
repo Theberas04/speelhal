@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-techniek",
+  "naam": "Woordzoeker met geheimen: techniek",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over techniek waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

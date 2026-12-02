@@ -1,0 +1,12 @@
+{
+  "id": "mahjong-in-drie-lagen",
+  "naam": "Mahjong in drie lagen",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Speel mahjong in drie lagen uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

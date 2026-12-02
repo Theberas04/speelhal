@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-vervoer",
+  "naam": "Woorden aanvullen: vervoer",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vervoer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

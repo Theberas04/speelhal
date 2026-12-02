@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-autosport",
+  "naam": "Anagrammen: autosport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema autosport weer goed.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

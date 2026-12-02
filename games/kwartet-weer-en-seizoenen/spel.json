@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-weer-en-seizoenen",
+  "naam": "Kwartet: weer en seizoenen",
+  "soort": "kaart",
+  "icoon": "🌦️",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit weer en seizoenen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

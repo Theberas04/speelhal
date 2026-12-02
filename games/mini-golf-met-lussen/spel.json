@@ -1,0 +1,13 @@
+{
+  "id": "mini-golf-met-lussen",
+  "naam": "Mini-golf met lussen",
+  "soort": "arcade",
+  "icoon": "🌀",
+  "uitleg": "Een baan vol bochten.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

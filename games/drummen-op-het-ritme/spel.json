@@ -1,0 +1,13 @@
+{
+  "id": "drummen-op-het-ritme",
+  "naam": "Drummen op het ritme",
+  "soort": "arcade",
+  "icoon": "🥁",
+  "uitleg": "Sla precies op de tel.",
+  "besturing": [
+    "muis",
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

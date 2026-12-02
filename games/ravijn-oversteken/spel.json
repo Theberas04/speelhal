@@ -1,0 +1,13 @@
+{
+  "id": "ravijn-oversteken",
+  "naam": "Ravijn oversteken",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Spring over gaten in een brug.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

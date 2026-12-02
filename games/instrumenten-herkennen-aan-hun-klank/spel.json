@@ -1,0 +1,11 @@
+{
+  "id": "instrumenten-herkennen-aan-hun-klank",
+  "naam": "Instrumenten herkennen aan hun klank",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Kies welk instrument je hoort aan de klankkleur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

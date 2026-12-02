@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-alquerque",
+  "naam": "Bordspel: alquerque",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Speel bordspel: alquerque uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-kinderen",
+  "naam": "Simon zegt: kinderen",
+  "soort": "denken",
+  "icoon": "🎈",
+  "uitleg": "Onthoud de reeks van kinderen en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

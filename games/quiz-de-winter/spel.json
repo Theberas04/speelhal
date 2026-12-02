@@ -1,0 +1,11 @@
+{
+  "id": "quiz-de-winter",
+  "naam": "Quiz: de winter",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over de winter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

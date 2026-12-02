@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-breuken-optellen-met-dezelfde-noemer",
+  "naam": "Sommenrace: breuken optellen met dezelfde noemer",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over breuken optellen met dezelfde noemer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

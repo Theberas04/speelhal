@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-sprookjes",
+  "naam": "Woorden aanvullen: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

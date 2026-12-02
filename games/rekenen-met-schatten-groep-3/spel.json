@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-schatten-groep-3",
+  "naam": "Rekenen met schatten (groep 3)",
+  "soort": "getal",
+  "icoon": "🎯",
+  "uitleg": "Oefen schatten op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-autosport",
+  "naam": "Woordladder: autosport",
+  "soort": "woord",
+  "icoon": "🧜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit autosport bij het andere.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

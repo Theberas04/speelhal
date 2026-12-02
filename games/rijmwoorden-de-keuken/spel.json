@@ -1,0 +1,11 @@
+{
+ "id": "rijmwoorden-de-keuken",
+ "naam": "Rijmwoorden: de keuken",
+ "soort": "woord",
+ "icoon": "🎵",
+ "uitleg": "Koppel elk woord uit het thema de keuken met een woord dat erop rijmt.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

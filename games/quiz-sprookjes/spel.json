@@ -1,0 +1,11 @@
+{
+  "id": "quiz-sprookjes",
+  "naam": "Quiz: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tien meerkeuzevragen over sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

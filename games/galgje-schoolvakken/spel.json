@@ -1,0 +1,11 @@
+{
+  "id": "galgje-schoolvakken",
+  "naam": "Galgje: schoolvakken",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema schoolvakken letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

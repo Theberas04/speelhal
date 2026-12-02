@@ -1,0 +1,12 @@
+{
+  "id": "raket-bouwen",
+  "naam": "Raket bouwen",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Verzamel onderdelen voor de lancering.",
+  "besturing": [
+    "tikken",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

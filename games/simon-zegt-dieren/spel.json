@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-dieren",
+  "naam": "Simon zegt: dieren",
+  "soort": "denken",
+  "icoon": "🐾",
+  "uitleg": "Onthoud de reeks van dieren en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dansen-op-de-maat",
+  "naam": "Dansen op de maat",
+  "soort": "arcade",
+  "icoon": "🕺",
+  "uitleg": "Volg de pijlen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

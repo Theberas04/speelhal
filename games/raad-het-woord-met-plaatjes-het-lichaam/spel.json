@@ -1,0 +1,9 @@
+{
+  "id": "raad-het-woord-met-plaatjes-het-lichaam",
+  "naam": "Raad het woord met plaatjes: het lichaam",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit het lichaam aan de hand van tekeningen.",
+  "besturing": ["muis"],
+  "scoreSoort": "gewonnen"
+}

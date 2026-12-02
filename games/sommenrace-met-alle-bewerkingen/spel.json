@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-alle-bewerkingen",
+  "naam": "Sommenrace met alle bewerkingen",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over alle bewerkingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

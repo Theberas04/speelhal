@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-deeltafels-door-elkaar",
+  "naam": "Sommenrace: deeltafels door elkaar",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Race tegen de klok met sommen over deeltafels door elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tennisrally",
+  "naam": "Tennisrally",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "Houd de rally zo lang mogelijk vol.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

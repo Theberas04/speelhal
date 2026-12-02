@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-verhoudingen",
+  "naam": "Rekenen: verhoudingen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met verhoudingen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

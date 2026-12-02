@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-reizen",
+  "naam": "Woordzoeker groot: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

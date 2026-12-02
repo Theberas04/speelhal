@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-gevoelens",
+  "naam": "Letters rapen: gevoelens",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit gevoelens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

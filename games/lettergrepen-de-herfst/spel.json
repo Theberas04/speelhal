@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-de-herfst",
+  "naam": "Lettergrepen: de herfst",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Tik woorden uit de herfst in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

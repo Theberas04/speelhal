@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-geld",
+  "naam": "Wat hoort er niet bij? geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van geld past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

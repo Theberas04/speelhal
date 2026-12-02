@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-sport",
+  "naam": "Kruiswoordpuzzel: sport",
+  "soort": "woord",
+  "icoon": "📋",
+  "uitleg": "Vul de woorden uit het thema sport in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spelling-gevoelens",
+  "naam": "Spelling: gevoelens",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema gevoelens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

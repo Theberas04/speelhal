@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-beroepen",
+  "naam": "Wat hoort er niet bij? beroepen",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van beroepen past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

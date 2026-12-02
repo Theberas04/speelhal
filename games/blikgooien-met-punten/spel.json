@@ -1,0 +1,12 @@
+{
+  "id": "blikgooien-met-punten",
+  "naam": "Blikgooien met punten",
+  "soort": "arcade",
+  "icoon": "🎳",
+  "uitleg": "Sla zoveel mogelijk blikken om.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

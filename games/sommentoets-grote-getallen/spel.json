@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-grote-getallen",
+  "naam": "Sommentoets grote getallen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over grote getallen -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

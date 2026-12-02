@@ -1,0 +1,9 @@
+{
+  "id": "memory-met-emoticons",
+  "naam": "Memory met emoticons",
+  "soort": "denken",
+  "icoon": "😊",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over emoticons (bijvoorbeeld blij-verdrietig-boos-verrast).",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

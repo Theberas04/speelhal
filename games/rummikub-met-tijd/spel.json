@@ -1,0 +1,11 @@
+{
+  "id": "rummikub-met-tijd",
+  "naam": "Rummikub met tijd",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Speel rummikub met tijd uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

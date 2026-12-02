@@ -1,0 +1,12 @@
+{
+  "id": "kaartenpaar-zoeken",
+  "naam": "Kaartenpaar zoeken",
+  "soort": "kaart",
+  "icoon": "🂴",
+  "uitleg": "Kaartspel: kaartenpaar zoeken -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

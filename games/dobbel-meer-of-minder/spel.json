@@ -1,0 +1,11 @@
+{
+  "id": "dobbel-meer-of-minder",
+  "naam": "Dobbel-meer-of-minder",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: dobbel-meer-of-minder -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

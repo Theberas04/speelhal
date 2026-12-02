@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-vogels",
+  "naam": "Woordzoeker met geheimen: vogels",
+  "soort": "woord",
+  "icoon": "🕵",
+  "uitleg": "Woordzoeker over vogels waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

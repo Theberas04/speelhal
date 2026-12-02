@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-eten-en-drinken",
+  "naam": "Woorden van vijf letters: eten en drinken",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-omtrek-en-oppervlakte",
+  "naam": "Sommenrace: omtrek en oppervlakte",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over omtrek en oppervlakte.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

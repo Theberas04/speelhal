@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-film-en-televisie",
+  "naam": "Kwartet: film en televisie",
+  "soort": "kaart",
+  "icoon": "🎬",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit film en televisie.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

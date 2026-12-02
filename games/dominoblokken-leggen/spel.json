@@ -1,0 +1,12 @@
+{
+  "id": "dominoblokken-leggen",
+  "naam": "Dominoblokken leggen",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Speel dominoblokken leggen uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

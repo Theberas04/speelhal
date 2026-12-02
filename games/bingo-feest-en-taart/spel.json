@@ -1,0 +1,11 @@
+{
+  "id": "bingo-feest-en-taart",
+  "naam": "Bingo: feest en taart",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema feest en taart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

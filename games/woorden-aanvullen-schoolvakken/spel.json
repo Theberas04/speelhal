@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-schoolvakken",
+  "naam": "Woorden aanvullen: schoolvakken",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolvakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-vogels",
+  "naam": "Memory groot: vogels",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over vogels met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

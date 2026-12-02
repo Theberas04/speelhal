@@ -1,0 +1,11 @@
+{
+  "id": "spelling-sprookjes",
+  "naam": "Spelling: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema sprookjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

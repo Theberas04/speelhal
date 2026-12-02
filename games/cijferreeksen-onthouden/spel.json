@@ -1,0 +1,11 @@
+{
+  "id": "cijferreeksen-onthouden",
+  "naam": "Cijferreeksen onthouden",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Hoeveel cijfers kun jij onthouden?",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

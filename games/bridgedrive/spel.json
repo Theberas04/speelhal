@@ -1,0 +1,11 @@
+{
+  "id": "bridgedrive",
+  "naam": "Bridgedrive",
+  "soort": "kaart",
+  "icoon": "♠",
+  "uitleg": "Bied een contract (7-13 slagen) met een troefkleur; haal je bod met verplicht kleur bekennen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

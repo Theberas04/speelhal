@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-snoep",
+  "naam": "Memory met snoep",
+  "soort": "denken",
+  "icoon": "🍬",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over snoep (bijvoorbeeld lolly-drop-toffee-bonbon).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

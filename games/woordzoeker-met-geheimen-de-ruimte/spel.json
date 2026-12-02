@@ -1,0 +1,11 @@
+{
+ "id": "woordzoeker-met-geheimen-de-ruimte",
+ "naam": "Woordzoeker met geheimen: de ruimte",
+ "soort": "woord",
+ "icoon": "🔑",
+ "uitleg": "Zoek de woorden; elk gevonden woord onthult een letter van een geheim woord.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

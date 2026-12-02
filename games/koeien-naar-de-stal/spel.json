@@ -1,0 +1,12 @@
+{
+  "id": "koeien-naar-de-stal",
+  "naam": "Koeien naar de stal",
+  "soort": "arcade",
+  "icoon": "🐄",
+  "uitleg": "Drijf de koeien naar binnen.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

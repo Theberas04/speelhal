@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-min",
+  "naam": "Sommentoets min",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Tien sommen over min -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

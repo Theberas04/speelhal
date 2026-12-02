@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-watersport",
+  "naam": "Letters rapen: watersport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

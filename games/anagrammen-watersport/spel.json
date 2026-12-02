@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-watersport",
+  "naam": "Anagrammen: watersport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema watersport weer goed.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

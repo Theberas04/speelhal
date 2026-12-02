@@ -1,0 +1,11 @@
+{
+  "id": "galgje-wintersport",
+  "naam": "Galgje: wintersport",
+  "soort": "woord",
+  "icoon": "🪝",
+  "uitleg": "Raad het woord uit het thema wintersport letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

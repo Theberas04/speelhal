@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-film-en-televisie",
+  "naam": "Verbind de woorden: film en televisie",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit film en televisie met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

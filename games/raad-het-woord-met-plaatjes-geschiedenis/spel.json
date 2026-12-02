@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-geschiedenis",
+  "naam": "Raad het woord met plaatjes: geschiedenis",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit geschiedenis aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

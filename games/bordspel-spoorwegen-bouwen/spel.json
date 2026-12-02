@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-spoorwegen-bouwen",
+  "naam": "Bordspel: spoorwegen bouwen",
+  "soort": "bord",
+  "icoon": "🛤️",
+  "uitleg": "Speel bordspel: spoorwegen bouwen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

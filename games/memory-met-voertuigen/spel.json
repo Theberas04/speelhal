@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-voertuigen",
+  "naam": "Memory met voertuigen",
+  "soort": "denken",
+  "icoon": "🚗",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over voertuigen (bijvoorbeeld auto-bus-trein-fiets).",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

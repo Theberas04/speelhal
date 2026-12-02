@@ -1,0 +1,9 @@
+{
+  "id": "memory-groot-vlaggen",
+  "naam": "Memory groot: vlaggen",
+  "soort": "denken",
+  "icoon": "🏳️",
+  "uitleg": "Memory over vlaggen met meer kaartjes en een klok.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

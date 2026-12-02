@@ -1,0 +1,12 @@
+{
+  "id": "galgje-feest-en-taart",
+  "naam": "Galgje: feest en taart",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema feest en taart letter voor letter.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

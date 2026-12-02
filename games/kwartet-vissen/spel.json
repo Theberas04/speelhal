@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-vissen",
+  "naam": "Kwartet: vissen",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vissen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-kommagetallen-optellen",
+  "naam": "Rekenen: kommagetallen optellen",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Rekenspel met kommagetallen optellen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

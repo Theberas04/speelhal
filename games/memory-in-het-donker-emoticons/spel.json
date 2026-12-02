@@ -1,0 +1,9 @@
+{
+  "id": "memory-in-het-donker-emoticons",
+  "naam": "Memory in het donker: emoticons",
+  "soort": "denken",
+  "icoon": "😊",
+  "uitleg": "Memory over emoticons waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

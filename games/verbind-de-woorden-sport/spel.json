@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-sport",
+  "naam": "Verbind de woorden: sport",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit sport met de juiste omschrijving.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

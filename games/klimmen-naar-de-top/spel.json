@@ -1,0 +1,13 @@
+{
+  "id": "klimmen-naar-de-top",
+  "naam": "Klimmen naar de top",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Spring van richel naar richel.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

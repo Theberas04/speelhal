@@ -1,0 +1,11 @@
+{
+ "id": "woorden-sorteren-de-ruimte",
+ "naam": "Woorden sorteren: de ruimte",
+ "soort": "woord",
+ "icoon": "🗂",
+ "uitleg": "Tik een woord en dan de groep waar het bij hoort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

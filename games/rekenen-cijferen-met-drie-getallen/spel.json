@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-cijferen-met-drie-getallen",
+  "naam": "Rekenen: cijferen met drie getallen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met cijferen met drie getallen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

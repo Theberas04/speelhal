@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-techniek",
+  "naam": "Galgje met hints: techniek",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over techniek, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

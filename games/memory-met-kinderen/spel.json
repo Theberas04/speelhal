@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-kinderen",
+  "naam": "Memory met kinderen",
+  "soort": "denken",
+  "icoon": "🧒",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kinderen (bijvoorbeeld jongen-meisje-baby-kleuter).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

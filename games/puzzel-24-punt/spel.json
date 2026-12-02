@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-24-punt",
+  "naam": "Puzzel: 24-punt",
+  "soort": "puzzel",
+  "icoon": "🔷",
+  "uitleg": "Verbind negen stippen met vier lijnen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

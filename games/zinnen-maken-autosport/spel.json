@@ -1,0 +1,12 @@
+{
+  "id": "zinnen-maken-autosport",
+  "naam": "Zinnen maken: autosport",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Maak zinnen met de woorden uit het thema autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

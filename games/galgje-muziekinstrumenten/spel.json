@@ -1,0 +1,11 @@
+{
+  "id": "galgje-muziekinstrumenten",
+  "naam": "Galgje: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🪝",
+  "uitleg": "Raad het woord uit het thema muziekinstrumenten letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

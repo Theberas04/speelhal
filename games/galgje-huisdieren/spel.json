@@ -1,0 +1,12 @@
+{
+  "id": "galgje-huisdieren",
+  "naam": "Galgje: huisdieren",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema huisdieren letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

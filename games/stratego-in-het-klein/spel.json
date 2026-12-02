@@ -1,0 +1,11 @@
+{
+  "id": "stratego-in-het-klein",
+  "naam": "Stratego in het klein",
+  "soort": "bord",
+  "icoon": "🚩",
+  "uitleg": "Het echte rangordesysteem op een kleiner bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

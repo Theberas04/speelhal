@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-de-zomer",
+  "naam": "Woorden aanvullen: de zomer",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de zomer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

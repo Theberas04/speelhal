@@ -1,0 +1,12 @@
+{
+  "id": "spelling-kleding",
+  "naam": "Spelling: kleding",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kleding.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

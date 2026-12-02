@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-geld",
+  "naam": "Woorden van vijf letters: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

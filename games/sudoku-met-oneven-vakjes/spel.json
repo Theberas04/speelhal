@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-oneven-vakjes",
+  "naam": "Sudoku met oneven vakjes",
+  "soort": "puzzel",
+  "icoon": "⬛",
+  "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een oneven cijfer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "simon-zegt-weer",
+  "naam": "Simon zegt: weer",
+  "soort": "denken",
+  "icoon": "🌦️",
+  "uitleg": "Onthoud de reeks van weer en herhaal hem steeds langer.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

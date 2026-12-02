@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-muziek",
+  "naam": "Memory groot: muziek",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Memory over muziek met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

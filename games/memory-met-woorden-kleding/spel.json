@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-kleding",
+  "naam": "Memory met woorden: kleding",
+  "soort": "denken",
+  "icoon": "👕",
+  "uitleg": "Zoek de woorden uit het thema kleding bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

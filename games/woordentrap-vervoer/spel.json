@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-vervoer",
+  "naam": "Woordentrap: vervoer",
+  "soort": "woord",
+  "icoon": "🚌",
+  "uitleg": "Maak woorden uit vervoer die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

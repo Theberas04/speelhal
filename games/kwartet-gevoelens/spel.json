@@ -1,0 +1,12 @@
+{
+  "id": "kwartet-gevoelens",
+  "naam": "Kwartet: gevoelens",
+  "soort": "kaart",
+  "icoon": "😊",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit gevoelens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

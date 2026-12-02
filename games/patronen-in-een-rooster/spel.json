@@ -1,0 +1,11 @@
+{
+  "id": "patronen-in-een-rooster",
+  "naam": "Patronen in een rooster",
+  "soort": "denken",
+  "icoon": "🧮",
+  "uitleg": "Welk vakje hoort er te staan?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

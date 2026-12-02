@@ -1,0 +1,11 @@
+{
+  "id": "schaken-gevorderd",
+  "naam": "Schaken (gevorderd)",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Bordspel: schaken (gevorderd) -- speel het uit tegen de computer.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

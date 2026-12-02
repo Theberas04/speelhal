@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-de-zomer",
+  "naam": "Zinnen maken: de zomer",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Maak zinnen met de woorden uit het thema de zomer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-schoolspullen",
+  "naam": "Woordzoeker groot: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over schoolspullen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

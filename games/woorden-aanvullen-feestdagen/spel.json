@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-feestdagen",
+  "naam": "Woorden aanvullen: feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

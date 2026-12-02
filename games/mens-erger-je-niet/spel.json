@@ -1,0 +1,11 @@
+{
+  "id": "mens-erger-je-niet",
+  "naam": "Mens erger je niet",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Gooi een 6 om te starten, sla terug naar huis en kom precies thuis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

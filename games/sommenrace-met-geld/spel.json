@@ -1,0 +1,9 @@
+{
+  "id": "sommenrace-met-geld",
+  "naam": "Sommenrace met geld",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over geld.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

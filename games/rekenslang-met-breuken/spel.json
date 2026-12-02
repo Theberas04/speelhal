@@ -1,0 +1,11 @@
+{
+  "id": "rekenslang-met-breuken",
+  "naam": "Rekenslang met breuken",
+  "soort": "denken",
+  "icoon": "🧵",
+  "uitleg": "Volg de reeks breuken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

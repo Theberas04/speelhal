@@ -1,0 +1,12 @@
+{
+  "id": "zeeslag-met-dobbelstenen",
+  "naam": "Zeeslag met dobbelstenen",
+  "soort": "bord",
+  "icoon": "🎯",
+  "uitleg": "Echte zeeslag: schepen van verschillende lengte. Gooi een dobbelsteen voor je schoten.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

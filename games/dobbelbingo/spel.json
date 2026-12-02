@@ -1,0 +1,11 @@
+{
+  "id": "dobbelbingo",
+  "naam": "Dobbelbingo",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Dobbelspel: dobbelbingo -- gooi en scoor.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

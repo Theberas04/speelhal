@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-liters",
+  "naam": "Sommenrace met liters",
+  "soort": "getal",
+  "icoon": "⏱",
+  "uitleg": "Race tegen de klok met sommen over liters.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

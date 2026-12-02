@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-bij-ons-in-nederland",
+  "naam": "Woordentrap: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit bij ons in Nederland die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

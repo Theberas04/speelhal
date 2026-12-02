@@ -1,0 +1,11 @@
+{
+  "id": "penalty-s-met-effect",
+  "naam": "Penalty's met effect",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Schiet langs de keeper met effect.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

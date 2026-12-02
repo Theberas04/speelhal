@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-landen",
+  "naam": "Woordzoeker met geheimen: landen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over landen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

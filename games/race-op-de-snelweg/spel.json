@@ -1,0 +1,12 @@
+{
+  "id": "race-op-de-snelweg",
+  "naam": "Race op de snelweg",
+  "soort": "arcade",
+  "icoon": "🚗",
+  "uitleg": "Ontwijk het verkeer zo lang mogelijk.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

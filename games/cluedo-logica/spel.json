@@ -1,0 +1,11 @@
+{
+  "id": "cluedo-logica",
+  "naam": "Cluedo-logica",
+  "soort": "bord",
+  "icoon": "🔍",
+  "uitleg": "Verdachten, wapens en kamers; drie kaarten in de envelop. Sluit logisch uit door vragen te stellen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

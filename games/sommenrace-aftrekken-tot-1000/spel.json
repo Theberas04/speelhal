@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-aftrekken-tot-1000",
+  "naam": "Sommenrace: aftrekken tot 1000",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over aftrekken tot 1000.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

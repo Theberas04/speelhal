@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-de-boerderij",
+  "naam": "Woordentrap: de boerderij",
+  "soort": "woord",
+  "icoon": "🧺",
+  "uitleg": "Maak woorden uit de boerderij die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

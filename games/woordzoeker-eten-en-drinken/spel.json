@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-eten-en-drinken",
+  "naam": "Woordzoeker: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍎",
+  "uitleg": "Zoek de woorden uit het thema eten en drinken in een letterrooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

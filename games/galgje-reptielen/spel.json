@@ -1,0 +1,12 @@
+{
+  "id": "galgje-reptielen",
+  "naam": "Galgje: reptielen",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema reptielen letter voor letter.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

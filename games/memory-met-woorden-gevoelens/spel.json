@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-gevoelens",
+  "naam": "Memory met woorden: gevoelens",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema gevoelens bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-weer-en-seizoenen",
+  "naam": "Spelling: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "✏",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema weer en seizoenen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

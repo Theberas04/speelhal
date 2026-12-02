@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-feestdagen",
+  "naam": "Verbind de woorden: feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verbind elk woord uit feestdagen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

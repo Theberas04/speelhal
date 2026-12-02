@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-beroeper",
+  "naam": "Memory met beroeper",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over beroeper (bijvoorbeeld bakker-timmerman-arts-piloot).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

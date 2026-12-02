@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-geschiedenis",
+  "naam": "Kruiswoordpuzzel: geschiedenis",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema geschiedenis in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-watersport",
+  "naam": "Kruiswoordpuzzel: watersport",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Vul de woorden uit het thema watersport in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

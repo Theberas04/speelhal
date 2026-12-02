@@ -1,0 +1,11 @@
+{
+  "id": "glas-in-lood-in-elkaar-zetten",
+  "naam": "Glas-in-lood in elkaar zetten",
+  "soort": "arcade",
+  "icoon": "🪟",
+  "uitleg": "Schuif de stukjes op hun plek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

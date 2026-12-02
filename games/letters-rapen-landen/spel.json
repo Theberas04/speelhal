@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-landen",
+  "naam": "Letters rapen: landen",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Verzamel letters en maak de woorden uit landen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

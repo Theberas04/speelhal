@@ -3,7 +3,7 @@
   "naam": "Mahjong verbinden",
   "soort": "kaart",
   "icoon": "🀄",
-  "uitleg": "Verbind gelijke steentjes met een pad van hoogstens twee bochten.",
+  "uitleg": "Verbind gelijke stenen met een pad van hoogstens twee bochten door lege vakjes.",
   "besturing": [
     "muis"
   ],

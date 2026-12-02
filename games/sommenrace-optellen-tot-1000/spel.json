@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-optellen-tot-1000",
+  "naam": "Sommenrace: optellen tot 1000",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Race tegen de klok met sommen over optellen tot 1000.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

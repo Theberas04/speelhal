@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-kleding",
+  "naam": "Anagrammen: kleding",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van kledingwoorden weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

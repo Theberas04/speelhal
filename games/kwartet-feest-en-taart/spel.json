@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-feest-en-taart",
+  "naam": "Kwartet: feest en taart",
+  "soort": "kaart",
+  "icoon": "🎉",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit feest en taart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

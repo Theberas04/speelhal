@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-hart",
+  "naam": "Nonogram 15x15: een hart",
+  "soort": "puzzel",
+  "icoon": "❤️",
+  "uitleg": "Een groot nonogram waarin een hart tevoorschijn komt.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

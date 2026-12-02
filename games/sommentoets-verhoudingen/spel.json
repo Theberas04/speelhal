@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-verhoudingen",
+  "naam": "Sommentoets verhoudingen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over verhoudingen -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spelling-huisdieren",
+  "naam": "Spelling: huisdieren",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema huisdieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

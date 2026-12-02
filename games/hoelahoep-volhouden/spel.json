@@ -1,0 +1,12 @@
+{
+  "id": "hoelahoep-volhouden",
+  "naam": "Hoelahoep volhouden",
+  "soort": "arcade",
+  "icoon": "⭕",
+  "uitleg": "Houd de hoepel draaiend.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

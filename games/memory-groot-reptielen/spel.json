@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-reptielen",
+  "naam": "Memory groot: reptielen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over reptielen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

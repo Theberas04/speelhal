@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-letter",
+  "naam": "Nonogram 5x5: een letter",
+  "soort": "puzzel",
+  "icoon": "🔡",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een letter verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

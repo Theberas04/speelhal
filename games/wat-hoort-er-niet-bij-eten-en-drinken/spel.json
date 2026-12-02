@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-eten-en-drinken",
+  "naam": "Wat hoort er niet bij? eten en drinken",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van eten en drinken past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

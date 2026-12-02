@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-dieren",
+  "naam": "Raad het woord met plaatjes: dieren",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Raad het woord uit dieren aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

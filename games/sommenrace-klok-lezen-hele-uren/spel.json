@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-klok-lezen-hele-uren",
+  "naam": "Sommenrace: klok lezen hele uren",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over klok lezen hele uren.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spelling-film-en-televisie",
+  "naam": "Spelling: film en televisie",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spelling-de-lente",
+  "naam": "Spelling: de lente",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de lente.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

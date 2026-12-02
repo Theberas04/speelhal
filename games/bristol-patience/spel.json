@@ -1,11 +1,11 @@
 {
-  "id": "bristol-patience",
-  "naam": "Bristol-patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Alles open",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "bristol-patience",
+ "naam": "Bristol",
+ "soort": "kaart",
+ "icoon": "🚢",
+ "uitleg": "Acht waaiers van drie plus drie reserve-stapels; de kolommen bouwen aflopend op in elke soort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

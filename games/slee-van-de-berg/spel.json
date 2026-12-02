@@ -1,0 +1,13 @@
+{
+  "id": "slee-van-de-berg",
+  "naam": "Slee van de berg",
+  "soort": "arcade",
+  "icoon": "🛷",
+  "uitleg": "Glij naar beneden en ontwijk de bomen.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

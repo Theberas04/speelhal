@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-de-zomer",
+  "naam": "Woordzoeker: de zomer",
+  "soort": "woord",
+  "icoon": "⚽",
+  "uitleg": "Zoek de woorden uit het thema de zomer in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vijftienpuzzel-met-plaatje",
+  "naam": "Vijftienpuzzel met plaatje",
+  "soort": "puzzel",
+  "icoon": "🖼️",
+  "uitleg": "Schuif een plaatje in elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

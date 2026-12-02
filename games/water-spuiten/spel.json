@@ -1,0 +1,11 @@
+{
+  "id": "water-spuiten",
+  "naam": "Water spuiten",
+  "soort": "arcade",
+  "icoon": "💦",
+  "uitleg": "Blus de brandjes voordat ze uitbreiden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

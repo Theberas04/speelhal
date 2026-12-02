@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-inhoud-liters-en-milliliters",
+  "naam": "Rekenen: inhoud: liters en milliliters",
+  "soort": "getal",
+  "icoon": "🧴",
+  "uitleg": "Rekenspel met inhoud: liters en milliliters: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

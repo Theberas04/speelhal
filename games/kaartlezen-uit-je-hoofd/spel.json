@@ -1,0 +1,11 @@
+{
+  "id": "kaartlezen-uit-je-hoofd",
+  "naam": "Kaartlezen uit je hoofd",
+  "soort": "denken",
+  "icoon": "🧭",
+  "uitleg": "Waar ligt welke provincie?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

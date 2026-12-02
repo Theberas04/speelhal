@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-bij-ons-in-nederland",
+  "naam": "Verbind de woorden: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit bij ons in Nederland met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

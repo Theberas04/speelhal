@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-sprookjes",
+  "naam": "Woordzoeker met geheimen: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Woordzoeker over sprookjes waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

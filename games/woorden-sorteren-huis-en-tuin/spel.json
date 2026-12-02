@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-huis-en-tuin",
+  "naam": "Woorden sorteren: huis en tuin",
+  "soort": "woord",
+  "icoon": "🗃",
+  "uitleg": "Sleep de woorden uit huis en tuin naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

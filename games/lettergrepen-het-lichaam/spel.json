@@ -1,0 +1,13 @@
+{
+  "id": "lettergrepen-het-lichaam",
+  "naam": "Lettergrepen: het lichaam",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit het lichaam in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-winter",
+  "naam": "Memory in het donker: winter",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over winter waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

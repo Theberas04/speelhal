@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-huis-en-tuin",
+  "naam": "Verbind de woorden: huis en tuin",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit huis en tuin met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-16x16-met-letters",
+  "naam": "Sudoku 16x16 met letters",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: een groot rooster met hexadecimale letters.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

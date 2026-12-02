@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-muziekinstrumenten",
+  "naam": "Letters rapen: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

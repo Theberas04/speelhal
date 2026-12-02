@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-eten-en-drinken",
+  "naam": "Woorden sorteren: eten en drinken",
+  "soort": "woord",
+  "icoon": "🗂",
+  "uitleg": "Sleep de woorden uit eten en drinken naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

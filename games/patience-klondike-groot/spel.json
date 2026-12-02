@@ -1,11 +1,11 @@
 {
-  "id": "patience-klondike-groot",
-  "naam": "Patience: Klondike groot",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Met twee jokers.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-klondike-groot",
+ "naam": "Freecell",
+ "soort": "kaart",
+ "icoon": "📂",
+ "uitleg": "Vier vrije vakjes en acht open kolommen; bouw op kleur en krijg alle kaarten naar de vier fundamenten.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

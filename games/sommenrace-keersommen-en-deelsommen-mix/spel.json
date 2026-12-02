@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-keersommen-en-deelsommen-mix",
+  "naam": "Sommenrace: keersommen en deelsommen mix",
+  "soort": "getal",
+  "icoon": "✖",
+  "uitleg": "Race tegen de klok met sommen over keersommen en deelsommen mix.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

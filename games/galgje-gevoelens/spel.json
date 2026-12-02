@@ -1,0 +1,12 @@
+{
+  "id": "galgje-gevoelens",
+  "naam": "Galgje: gevoelens",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema gevoelens letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

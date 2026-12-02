@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-weer-en-seizoenen",
+  "naam": "Letters rapen: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit weer en seizoenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

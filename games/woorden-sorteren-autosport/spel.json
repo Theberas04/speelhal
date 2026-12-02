@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-autosport",
+  "naam": "Woorden sorteren: autosport",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit autosport naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

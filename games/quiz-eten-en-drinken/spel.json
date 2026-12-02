@@ -1,0 +1,12 @@
+{
+  "id": "quiz-eten-en-drinken",
+  "naam": "Quiz: eten en drinken",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

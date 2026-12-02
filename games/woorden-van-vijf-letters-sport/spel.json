@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-sport",
+  "naam": "Woorden van vijf letters: sport",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema sport.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

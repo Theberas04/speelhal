@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-negen-op-een-rij",
+  "naam": "Bordspel: negen op een rij",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Speel bordspel: negen op een rij uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

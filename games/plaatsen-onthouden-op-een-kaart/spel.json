@@ -1,0 +1,11 @@
+{
+  "id": "plaatsen-onthouden-op-een-kaart",
+  "naam": "Plaatsen onthouden op een kaart",
+  "soort": "denken",
+  "icoon": "🗺",
+  "uitleg": "Onthoud waar de steden liggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

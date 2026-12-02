@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-geld",
+  "naam": "Woorden sorteren: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Sleep de woorden uit geld naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

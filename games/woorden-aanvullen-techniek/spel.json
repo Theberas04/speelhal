@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-techniek",
+  "naam": "Woorden aanvullen: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit techniek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

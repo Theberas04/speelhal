@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-de-brug-over",
+  "naam": "Puzzel: de brug over",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Steek over binnen de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

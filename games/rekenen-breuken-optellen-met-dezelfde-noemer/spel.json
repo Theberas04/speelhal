@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-breuken-optellen-met-dezelfde-noemer",
+  "naam": "Rekenen: breuken optellen met dezelfde noemer",
+  "soort": "getal",
+  "icoon": "🍕",
+  "uitleg": "Rekenspel met breuken optellen met dezelfde noemer: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

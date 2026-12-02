@@ -2,10 +2,11 @@
   "id": "poker-vijf-kaarten",
   "naam": "Poker: vijf kaarten",
   "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Trekken",
+  "icoon": "🃏",
+  "uitleg": "Vijf kaarten; houd vast wat bevalt en trek de rest opnieuw.",
   "besturing": [
-    "muis"
+    "muis",
+    "tikken"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

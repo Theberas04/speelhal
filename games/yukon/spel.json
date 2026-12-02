@@ -1,0 +1,11 @@
+{
+ "id": "yukon",
+ "naam": "Yukon",
+ "soort": "kaart",
+ "icoon": "🏔",
+ "uitleg": "Zeven open kolommen; elke kaart mag samen met alles wat erboven ligt vrij verplaatst worden.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

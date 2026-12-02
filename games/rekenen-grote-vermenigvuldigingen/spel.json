@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-grote-vermenigvuldigingen",
+  "naam": "Rekenen: grote vermenigvuldigingen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met grote vermenigvuldigingen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

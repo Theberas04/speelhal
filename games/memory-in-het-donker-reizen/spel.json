@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-reizen",
+  "naam": "Memory in het donker: reizen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over reizen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

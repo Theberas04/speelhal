@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-10x10-een-lamp",
+  "naam": "Nonogram 10x10: een lamp",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een lamp verschijnen.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-ridders-en-draken",
+  "naam": "Bordspel: ridders en draken",
+  "soort": "bord",
+  "icoon": "🐉",
+  "uitleg": "Speel bordspel: ridders en draken uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

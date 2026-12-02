@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-vogels",
+  "naam": "Wat hoort er niet bij? vogels",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vogels past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

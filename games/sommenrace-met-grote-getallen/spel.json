@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-grote-getallen",
+  "naam": "Sommenrace met grote getallen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over grote getallen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

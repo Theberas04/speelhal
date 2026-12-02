@@ -1,0 +1,11 @@
+{
+  "id": "vlaggen-herkennen",
+  "naam": "Vlaggen herkennen",
+  "soort": "denken",
+  "icoon": "🚩",
+  "uitleg": "Welke vlag hoort bij welk land?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

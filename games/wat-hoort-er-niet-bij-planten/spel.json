@@ -1,0 +1,13 @@
+{
+  "id": "wat-hoort-er-niet-bij-planten",
+  "naam": "Wat hoort er niet bij? planten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van planten past.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

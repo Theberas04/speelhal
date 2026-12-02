@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-kleuren-en-vormen",
+  "naam": "Letters rapen: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kleuren en vormen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

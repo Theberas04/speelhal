@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-feest-en-taart",
+  "naam": "Kruiswoordpuzzel: feest en taart",
+  "soort": "woord",
+  "icoon": "📋",
+  "uitleg": "Vul de woorden uit het thema feest en taart in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

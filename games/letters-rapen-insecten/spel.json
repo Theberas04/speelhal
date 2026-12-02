@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-insecten",
+  "naam": "Letters rapen: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit insecten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

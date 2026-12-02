@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-gevoelens",
+  "naam": "Woorden van vijf letters: gevoelens",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema gevoelens.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

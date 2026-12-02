@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-gewichten-gram-en-kilogram",
+  "naam": "Sommenrace: gewichten: gram en kilogram",
+  "soort": "getal",
+  "icoon": "⚖️",
+  "uitleg": "Race tegen de klok met sommen over gewichten: gram en kilogram.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

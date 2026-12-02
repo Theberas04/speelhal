@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-weer-en-seizoenen",
+  "naam": "Lettergrepen: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Tik woorden uit weer en seizoenen in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

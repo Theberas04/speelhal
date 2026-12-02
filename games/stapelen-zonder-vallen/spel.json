@@ -1,0 +1,12 @@
+{
+  "id": "stapelen-zonder-vallen",
+  "naam": "Stapelen zonder vallen",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Stapel de blokken zo hoog je kunt.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

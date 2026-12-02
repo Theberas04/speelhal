@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-eten-en-drinken",
+  "naam": "Letters rapen: eten en drinken",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

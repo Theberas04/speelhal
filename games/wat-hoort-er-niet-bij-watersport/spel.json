@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-watersport",
+  "naam": "Wat hoort er niet bij? watersport",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van watersport past.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

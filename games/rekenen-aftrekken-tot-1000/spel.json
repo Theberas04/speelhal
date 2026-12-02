@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-aftrekken-tot-1000",
+  "naam": "Rekenen: aftrekken tot 1000",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met aftrekken tot 1000: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

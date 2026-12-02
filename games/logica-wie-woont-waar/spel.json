@@ -1,0 +1,11 @@
+{
+  "id": "logica-wie-woont-waar",
+  "naam": "Logica: wie woont waar?",
+  "soort": "denken",
+  "icoon": "🏠",
+  "uitleg": "Los met de aanwijzingen op wie welk huis en welk huisdier heeft.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

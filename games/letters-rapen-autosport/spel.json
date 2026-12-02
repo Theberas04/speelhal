@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-autosport",
+  "naam": "Letters rapen: autosport",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

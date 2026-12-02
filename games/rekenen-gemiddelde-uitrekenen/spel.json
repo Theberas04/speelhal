@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-gemiddelde-uitrekenen",
+  "naam": "Rekenen: gemiddelde uitrekenen",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Rekenspel met gemiddelde uitrekenen: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

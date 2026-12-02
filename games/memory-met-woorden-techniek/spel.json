@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-techniek",
+  "naam": "Memory met woorden: techniek",
+  "soort": "denken",
+  "icoon": "🔧",
+  "uitleg": "Zoek de woorden uit het thema techniek bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

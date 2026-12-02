@@ -1,0 +1,13 @@
+{
+  "id": "kruiswoordpuzzel-het-lichaam",
+  "naam": "Kruiswoordpuzzel: het lichaam",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema het lichaam in het rooster.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

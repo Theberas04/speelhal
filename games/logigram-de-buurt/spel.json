@@ -1,0 +1,11 @@
+{
+  "id": "logigram-de-buurt",
+  "naam": "Logigram: de buurt",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de buurt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

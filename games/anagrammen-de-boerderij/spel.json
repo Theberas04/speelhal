@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-de-boerderij",
+  "naam": "Anagrammen: de boerderij",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema de boerderij weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

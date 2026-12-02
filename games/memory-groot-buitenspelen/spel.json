@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-buitenspelen",
+  "naam": "Memory groot: buitenspelen",
+  "soort": "denken",
+  "icoon": "🎯",
+  "uitleg": "Memory over buitenspelen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

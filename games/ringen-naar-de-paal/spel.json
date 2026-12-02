@@ -1,0 +1,12 @@
+{
+  "id": "ringen-naar-de-paal",
+  "naam": "Ringen naar de paal",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Gooi de ringen om de paal.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

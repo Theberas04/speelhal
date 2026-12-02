@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-geld-rekenen-tot-10-euro",
+  "naam": "Sommenrace: geld rekenen tot 10 euro",
+  "soort": "getal",
+  "icoon": "💵",
+  "uitleg": "Race tegen de klok met sommen over geld rekenen tot 10 euro.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

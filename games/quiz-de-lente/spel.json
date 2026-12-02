@@ -1,0 +1,11 @@
+{
+  "id": "quiz-de-lente",
+  "naam": "Quiz: de lente",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over de lente.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

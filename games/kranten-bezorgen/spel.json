@@ -1,0 +1,12 @@
+{
+  "id": "kranten-bezorgen",
+  "naam": "Kranten bezorgen",
+  "soort": "arcade",
+  "icoon": "📰",
+  "uitleg": "Gooi de krant in de juiste bus.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

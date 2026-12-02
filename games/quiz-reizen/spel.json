@@ -1,0 +1,11 @@
+{
+  "id": "quiz-reizen",
+  "naam": "Quiz: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tien meerkeuzevragen over reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

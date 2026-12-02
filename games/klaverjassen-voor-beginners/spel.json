@@ -1,0 +1,11 @@
+{
+  "id": "klaverjassen-voor-beginners",
+  "naam": "Klaverjassen voor beginners",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Klaverjassen met hulp: je kiest troef en ziet alle punten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

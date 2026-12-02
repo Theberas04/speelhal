@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-boerderijdieren",
+  "naam": "Woordentrap: boerderijdieren",
+  "soort": "woord",
+  "icoon": "📶",
+  "uitleg": "Maak woorden uit boerderijdieren die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

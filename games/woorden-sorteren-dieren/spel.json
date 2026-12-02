@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-dieren",
+  "naam": "Woorden sorteren: dieren",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit dieren naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

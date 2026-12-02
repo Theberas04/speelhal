@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-de-herfst",
+  "naam": "Woordzoeker groot: de herfst",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over de herfst.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

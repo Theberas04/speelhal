@@ -1,0 +1,12 @@
+{
+  "id": "mexican-train",
+  "naam": "Mexican train",
+  "soort": "kaart",
+  "icoon": "🚆",
+  "uitleg": "Speel mexican train uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

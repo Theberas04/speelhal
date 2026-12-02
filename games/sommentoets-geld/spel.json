@@ -1,0 +1,9 @@
+{
+  "id": "sommentoets-geld",
+  "naam": "Sommentoets geld",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over geld -- hoe hoog scoor jij?",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

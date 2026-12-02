@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-bos",
+  "naam": "Doolhof met sleutels: bos",
+  "soort": "puzzel",
+  "icoon": "🌲",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema bos.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

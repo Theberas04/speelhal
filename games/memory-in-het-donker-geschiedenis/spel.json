@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-geschiedenis",
+  "naam": "Memory in het donker: geschiedenis",
+  "soort": "denken",
+  "icoon": "🕯️",
+  "uitleg": "Memory over geschiedenis waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

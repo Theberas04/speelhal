@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-de-kan-met-water",
+  "naam": "Puzzel: de kan met water",
+  "soort": "puzzel",
+  "icoon": "🫗",
+  "uitleg": "Meet precies vier liter af.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

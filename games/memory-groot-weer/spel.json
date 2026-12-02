@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-weer",
+  "naam": "Memory groot: weer",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over weer met meer kaartjes en een klok.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

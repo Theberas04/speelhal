@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-schaal",
+  "naam": "Sommentoets schaal",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over schaal -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-5x5-een-boom",
+  "naam": "Nonogram 5x5: een boom",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boom verschijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

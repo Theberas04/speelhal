@@ -1,0 +1,12 @@
+{
+  "id": "melkflessen-vangen",
+  "naam": "Melkflessen vangen",
+  "soort": "arcade",
+  "icoon": "🥛",
+  "uitleg": "Vang de flessen uit de melkwagen.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

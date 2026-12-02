@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-spookhuis",
+  "naam": "Doolhof met sleutels: spookhuis",
+  "soort": "puzzel",
+  "icoon": "👻",
+  "uitleg": "Een doolhof in het thema spookhuis waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "quiz-balsporten",
+  "naam": "Quiz: balsporten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over balsporten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

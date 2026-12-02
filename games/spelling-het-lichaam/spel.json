@@ -1,0 +1,9 @@
+{
+  "id": "spelling-het-lichaam",
+  "naam": "Spelling: het lichaam",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

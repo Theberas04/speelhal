@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-watersport",
+  "naam": "Verbind de woorden: watersport",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit watersport met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

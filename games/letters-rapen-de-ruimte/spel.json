@@ -1,0 +1,11 @@
+{
+ "id": "letters-rapen-de-ruimte",
+ "naam": "Letters rapen: de ruimte",
+ "soort": "woord",
+ "icoon": "🔤",
+ "uitleg": "Maak zoveel mogelijk woorden uit het thema met de letters die je ziet.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

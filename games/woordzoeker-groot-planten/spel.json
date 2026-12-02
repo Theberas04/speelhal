@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-planten",
+  "naam": "Woordzoeker groot: planten",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

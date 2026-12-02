@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-sport",
+  "naam": "Woorden aanvullen: sport",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit sport.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

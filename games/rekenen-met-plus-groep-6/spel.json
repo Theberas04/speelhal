@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-plus-groep-6",
+  "naam": "Rekenen met plus (groep 6)",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Oefen plus op het niveau van groep 6: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

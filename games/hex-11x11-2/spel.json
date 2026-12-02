@@ -1,0 +1,12 @@
+{
+  "id": "hex-11x11-2",
+  "naam": "Hex 11x11",
+  "soort": "bord",
+  "icoon": "⬡",
+  "uitleg": "Verbind jouw twee zijden op een bord van 11 bij 11 voor de computer dat doet.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

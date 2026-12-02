@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-muziek",
+  "naam": "Lettergrepen: muziek",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit muziek in de juiste lettergrepen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

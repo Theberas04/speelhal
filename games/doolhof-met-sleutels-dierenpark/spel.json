@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-met-sleutels-dierenpark",
+  "naam": "Doolhof met sleutels: dierenpark",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Een doolhof in het thema dierenpark waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

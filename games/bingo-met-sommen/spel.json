@@ -1,0 +1,11 @@
+{
+  "id": "bingo-met-sommen",
+  "naam": "Bingo met sommen",
+  "soort": "getal",
+  "icoon": "🎫",
+  "uitleg": "Reken goed en maak een rij vol.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

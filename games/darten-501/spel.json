@@ -1,0 +1,11 @@
+{
+  "id": "darten-501",
+  "naam": "Darten: 501",
+  "soort": "kaart",
+  "icoon": "🎯",
+  "uitleg": "Speel darten: 501 uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

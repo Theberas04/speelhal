@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-kat",
+  "naam": "Nonogram in kleur: een kat",
+  "soort": "puzzel",
+  "icoon": "🐱",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een kat verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

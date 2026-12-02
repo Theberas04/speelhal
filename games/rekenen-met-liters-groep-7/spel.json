@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-liters-groep-7",
+  "naam": "Rekenen met liters (groep 7)",
+  "soort": "getal",
+  "icoon": "🧪",
+  "uitleg": "Oefen liters op het niveau van groep 7: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-vissen",
+  "naam": "Woordzoeker met geheimen: vissen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Woordzoeker over vissen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "onthoud-de-route",
+  "naam": "Onthoud de route",
+  "soort": "denken",
+  "icoon": "🛣",
+  "uitleg": "Volg de weg uit je geheugen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

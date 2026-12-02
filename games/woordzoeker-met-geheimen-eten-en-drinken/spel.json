@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-eten-en-drinken",
+  "naam": "Woordzoeker met geheimen: eten en drinken",
+  "soort": "woord",
+  "icoon": "🍎",
+  "uitleg": "Woordzoeker over eten en drinken waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

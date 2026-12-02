@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-feest-en-taart",
+  "naam": "Anagrammen: feest en taart",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema feest en taart weer goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

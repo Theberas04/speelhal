@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-vogel",
+  "naam": "Nonogram in kleur: een vogel",
+  "soort": "puzzel",
+  "icoon": "🐦",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een vogel verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

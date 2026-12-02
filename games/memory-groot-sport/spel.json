@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-sport",
+  "naam": "Memory groot: sport",
+  "soort": "denken",
+  "icoon": "🏅",
+  "uitleg": "Memory over sport met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

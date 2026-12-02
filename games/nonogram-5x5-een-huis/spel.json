@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-5x5-een-huis",
+  "naam": "Nonogram 5x5: een huis",
+  "soort": "puzzel",
+  "icoon": "🏠",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een huis verschijnen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

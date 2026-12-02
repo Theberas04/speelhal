@@ -1,0 +1,12 @@
+{
+  "id": "slangen-in-het-donker",
+  "naam": "Slangen in het donker",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Je ziet alleen de omgeving om je heen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "helikopter-in-de-grot",
+  "naam": "Helikopter in de grot",
+  "soort": "arcade",
+  "icoon": "🚁",
+  "uitleg": "Stuur door een smalle grot.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

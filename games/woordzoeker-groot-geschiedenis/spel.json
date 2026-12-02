@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-geschiedenis",
+  "naam": "Woordzoeker groot: geschiedenis",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over geschiedenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-techniek",
+  "naam": "Woordentrap: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Maak woorden uit techniek die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

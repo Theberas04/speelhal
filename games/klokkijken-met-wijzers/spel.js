@@ -1,0 +1,72 @@
+// Klokkijken: zet de wijzers op de juiste tijd.
+(function () {
+  "use strict";
+  var vlak = document.getElementById("vlak");
+  var AANTAL = 6, n = 0, goed = 0, uur = 12, minuut = 0, doel = null;
+  var doek = document.createElement("canvas");
+  doek.width = 220; doek.height = 220;
+  doek.style.cssText = "background:#fff;border-radius:50%;border:2px solid #e6e8f0;";
+  vlak.appendChild(doek);
+  var ctx = doek.getContext("2d");
+  var klad = document.createElement("p");
+  klad.className = "klad";
+  vlak.appendChild(klad);
+  var knoppen = document.createElement("div");
+  knoppen.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;justify-content:center;";
+  vlak.appendChild(knoppen);
+
+  function tekenWijzer(hoek, lengte, dik, kleur) {
+    var cx = 110, cy = 110;
+    var x = cx + Math.sin(hoek) * lengte, y = cy - Math.cos(hoek) * lengte;
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(x, y); ctx.lineWidth = dik; ctx.strokeStyle = kleur; ctx.lineCap = "round"; ctx.stroke();
+  }
+
+  function teken() {
+    ctx.clearRect(0, 0, 220, 220);
+    ctx.beginPath(); ctx.arc(110, 110, 100, 0, Math.PI * 2); ctx.strokeStyle = "#cbd5e1"; ctx.lineWidth = 3; ctx.stroke();
+    for (var i = 0; i < 12; i++) {
+      var a = i * Math.PI / 6;
+      ctx.beginPath();
+      ctx.moveTo(110 + Math.sin(a) * 86, 110 - Math.cos(a) * 86);
+      ctx.lineTo(110 + Math.sin(a) * 96, 110 - Math.cos(a) * 96);
+      ctx.lineWidth = 2; ctx.strokeStyle = "#94a3b8"; ctx.stroke();
+    }
+    var ua = ((uur % 12) + minuut / 60) * Math.PI / 6;
+    tekenWijzer(ua, 52, 6, "#1f2937");
+    tekenWijzer(minuut * Math.PI / 30, 78, 3, "#2563eb");
+    ctx.beginPath(); ctx.arc(110, 110, 5, 0, Math.PI * 2); ctx.fillStyle = "#1f2937"; ctx.fill();
+    klad.textContent = "Vraag " + (n + 1) + " van " + AANTAL + ": zet de wijzers op " + doel.tekst + ".";
+  }
+
+  function knop(tekst, fn) { var b = document.createElement("button"); b.type = "button"; b.className = "knopje"; b.textContent = tekst; b.style.height = "44px"; b.addEventListener("click", fn); return b; }
+
+  function nieuwKnoppen() {
+    knoppen.innerHTML = "";
+    knoppen.appendChild(knop("uur +", function () { uur = uur % 12 + 1; teken(); }));
+    knoppen.appendChild(knop("uur -", function () { uur = (uur + 10) % 12 + 1; teken(); }));
+    knoppen.appendChild(knop("kwartier +", function () { minuut = (minuut + 15) % 60; teken(); }));
+    knoppen.appendChild(knop("kwartier -", function () { minuut = (minuut + 45) % 60; teken(); }));
+    knoppen.appendChild(knop("Klaar", proef));
+  }
+
+  function nieuweDoel() {
+    var h = 1 + Math.floor(Math.random() * 12), m = [0, 15, 30, 45][Math.floor(Math.random() * 4)];
+    var tekst = String(h) + ":" + (m < 10 ? "0" : "") + m;
+    return { h: h, m: m, tekst: tekst };
+  }
+
+  function nieuw() { n = 0; goed = 0; uur = 12; minuut = 0; doel = nieuweDoel(); nieuwKnoppen(); Speelhal.bezig(0); teken(); }
+
+  function proef() {
+    if (uur % 12 === doel.h % 12 && minuut === doel.m) { goed++; Speelhal.bezig(goed * 100); }
+    n++;
+    if (n >= AANTAL) {
+      Speelhal.klaar({ score: goed * 100, gewonnen: goed === AANTAL, detail: goed + " van " + AANTAL + " klokken goed" });
+      return;
+    }
+    uur = 12; minuut = 0; doel = nieuweDoel(); nieuwKnoppen(); teken();
+  }
+
+  window.spelOpnieuw = nieuw;
+  nieuw();
+})();

@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-deel-groep-8",
+  "naam": "Rekenen met deel (groep 8)",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Oefen deel op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

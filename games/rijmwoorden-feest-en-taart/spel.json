@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-feest-en-taart",
+  "naam": "Rijmwoorden: feest en taart",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema feest en taart die op elkaar rijmen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-de-keuken",
+  "naam": "Woordzoeker groot: de keuken",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over de keuken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

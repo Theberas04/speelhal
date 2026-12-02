@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-feest-en-taart",
+  "naam": "Lettergrepen: feest en taart",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Tik woorden uit feest en taart in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

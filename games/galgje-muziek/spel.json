@@ -1,0 +1,13 @@
+{
+  "id": "galgje-muziek",
+  "naam": "Galgje: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Raad het woord uit het thema muziek letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

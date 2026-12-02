@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-muziek",
+  "naam": "Memory met woorden: muziek",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Zoek de woorden uit het thema muziek bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

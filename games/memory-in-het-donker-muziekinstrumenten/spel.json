@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-muziekinstrumenten",
+  "naam": "Memory in het donker: muziekinstrumenten",
+  "soort": "denken",
+  "icoon": "🌙",
+  "uitleg": "Memory over muziekinstrumenten waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

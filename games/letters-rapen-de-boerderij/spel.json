@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-de-boerderij",
+  "naam": "Letters rapen: de boerderij",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de boerderij.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

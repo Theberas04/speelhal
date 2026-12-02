@@ -1,0 +1,12 @@
+{
+  "id": "woordentrap-de-lente",
+  "naam": "Woordentrap: de lente",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit de lente die steeds een letter langer worden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

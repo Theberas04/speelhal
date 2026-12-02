@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-wilde-dieren",
+  "naam": "Galgje met hints: wilde dieren",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over wilde dieren, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

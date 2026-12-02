@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-negatieve-getallen",
+  "naam": "Sommentoets negatieve getallen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over negatieve getallen -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

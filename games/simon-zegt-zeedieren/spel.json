@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-zeedieren",
+  "naam": "Simon zegt: zeedieren",
+  "soort": "denken",
+  "icoon": "🐬",
+  "uitleg": "Onthoud de reeks van zeedieren en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-watersport",
+  "naam": "Woordzoeker met geheimen: watersport",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over watersport waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

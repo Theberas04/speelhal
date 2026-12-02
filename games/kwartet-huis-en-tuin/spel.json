@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-huis-en-tuin",
+  "naam": "Kwartet: huis en tuin",
+  "soort": "kaart",
+  "icoon": "🏡",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

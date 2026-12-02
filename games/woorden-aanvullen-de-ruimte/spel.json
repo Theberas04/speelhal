@@ -1,0 +1,12 @@
+{
+ "id": "woorden-aanvullen-de-ruimte",
+ "naam": "Woorden aanvullen: de ruimte",
+ "soort": "woord",
+ "icoon": "✏",
+ "uitleg": "Vul de ontbrekende letters aan en typ het hele woord.",
+ "besturing": [
+  "muis",
+  "toetsenbord"
+ ],
+ "scoreSoort": "tijd"
+}

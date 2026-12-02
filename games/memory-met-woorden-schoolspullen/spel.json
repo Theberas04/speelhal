@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-schoolspullen",
+  "naam": "Memory met woorden: schoolspullen",
+  "soort": "denken",
+  "icoon": "🎒",
+  "uitleg": "Zoek de woorden uit het thema schoolspullen bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

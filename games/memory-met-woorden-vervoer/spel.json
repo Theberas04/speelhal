@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-vervoer",
+  "naam": "Memory met woorden: vervoer",
+  "soort": "denken",
+  "icoon": "🚌",
+  "uitleg": "Zoek de woorden uit het thema vervoer bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

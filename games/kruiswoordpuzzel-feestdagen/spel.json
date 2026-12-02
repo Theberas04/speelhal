@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-feestdagen",
+  "naam": "Kruiswoordpuzzel: feestdagen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema feestdagen in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

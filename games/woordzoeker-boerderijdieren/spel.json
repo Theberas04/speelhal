@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-boerderijdieren",
+  "naam": "Woordzoeker: boerderijdieren",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Zoek de woorden uit het thema boerderijdieren in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

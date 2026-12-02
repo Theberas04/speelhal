@@ -1,0 +1,11 @@
+{
+  "id": "quiz-muziek",
+  "naam": "Quiz: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Tien meerkeuzevragen over muziek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

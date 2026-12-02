@@ -1,0 +1,11 @@
+{
+  "id": "slangen-en-ladders",
+  "naam": "Slangen en ladders",
+  "soort": "bord",
+  "icoon": "🪜",
+  "uitleg": "De echte slangen en ladders op honderd vakken; precies op 100 wint.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

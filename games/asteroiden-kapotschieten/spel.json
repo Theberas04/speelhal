@@ -1,0 +1,12 @@
+{
+  "id": "asteroiden-kapotschieten",
+  "naam": "Asteroïden kapotschieten",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Splits rotsen tot ze klein zijn.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dictee-vogels",
+  "naam": "Dictee: vogels",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over vogels goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

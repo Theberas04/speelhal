@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-symbolen",
+  "naam": "Sudoku met symbolen",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: in plaats van cijfers staan er vormen in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

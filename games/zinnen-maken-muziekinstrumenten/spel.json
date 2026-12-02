@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-muziekinstrumenten",
+  "naam": "Zinnen maken: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Maak zinnen met de woorden uit het thema muziekinstrumenten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

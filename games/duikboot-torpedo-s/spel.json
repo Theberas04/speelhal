@@ -1,0 +1,12 @@
+{
+  "id": "duikboot-torpedo-s",
+  "naam": "Duikboot-torpedo's",
+  "soort": "arcade",
+  "icoon": "🚤",
+  "uitleg": "Schiet en ontwijk in het water.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

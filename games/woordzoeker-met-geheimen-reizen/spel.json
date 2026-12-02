@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-reizen",
+  "naam": "Woordzoeker met geheimen: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Woordzoeker over reizen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

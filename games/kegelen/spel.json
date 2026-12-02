@@ -1,0 +1,11 @@
+{
+  "id": "kegelen",
+  "naam": "Kegelen",
+  "soort": "kaart",
+  "icoon": "🎳",
+  "uitleg": "Speel kegelen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

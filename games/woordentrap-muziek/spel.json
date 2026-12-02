@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-muziek",
+  "naam": "Woordentrap: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Maak woorden uit muziek die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

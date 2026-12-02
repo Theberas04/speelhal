@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-autosport",
+  "naam": "Woordzoeker: autosport",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema autosport in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

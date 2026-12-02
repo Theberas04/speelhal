@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-beroeper",
+  "naam": "Memory groot: beroeper",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Memory over beroeper met meer kaartjes en een klok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

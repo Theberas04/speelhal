@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-gemiddelden",
+  "naam": "Sommentoets gemiddelden",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over gemiddelden -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

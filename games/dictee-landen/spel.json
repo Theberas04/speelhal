@@ -1,0 +1,12 @@
+{
+  "id": "dictee-landen",
+  "naam": "Dictee: landen",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over landen goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-extra-diagonaal",
+  "naam": "Sudoku met extra diagonaal",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: naast rijen en kolommen telt ook een diagonaal mee.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

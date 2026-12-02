@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-gevoelens",
+  "naam": "Kruiswoordpuzzel: gevoelens",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema gevoelens in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

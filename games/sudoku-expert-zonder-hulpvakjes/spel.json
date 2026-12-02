@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-expert-zonder-hulpvakjes",
+  "naam": "Sudoku-expert zonder hulpvakjes",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: een rooster met zo weinig aanwijzingen als mogelijk.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

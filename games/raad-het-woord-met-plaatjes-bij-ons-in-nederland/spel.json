@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-bij-ons-in-nederland",
+  "naam": "Raad het woord met plaatjes: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🖼",
+  "uitleg": "Raad het woord uit bij ons in Nederland aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

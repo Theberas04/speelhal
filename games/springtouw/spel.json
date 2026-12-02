@@ -1,0 +1,12 @@
+{
+  "id": "springtouw",
+  "naam": "Springtouw",
+  "soort": "arcade",
+  "icoon": "🪢",
+  "uitleg": "Tik op het juiste moment.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

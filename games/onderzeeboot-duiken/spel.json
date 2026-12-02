@@ -1,0 +1,12 @@
+{
+  "id": "onderzeeboot-duiken",
+  "naam": "Onderzeeboot duiken",
+  "soort": "arcade",
+  "icoon": "🤿",
+  "uitleg": "Ontwijk de mijnen en verzamel zuurstof.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

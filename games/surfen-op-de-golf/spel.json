@@ -1,0 +1,12 @@
+{
+  "id": "surfen-op-de-golf",
+  "naam": "Surfen op de golf",
+  "soort": "arcade",
+  "icoon": "🏄",
+  "uitleg": "Blijf op het board.",
+  "besturing": [
+    "tikken",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-gevoelens",
+  "naam": "Wat hoort er niet bij? gevoelens",
+  "soort": "woord",
+  "icoon": "❗",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van gevoelens past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

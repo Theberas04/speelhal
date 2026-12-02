@@ -3,7 +3,7 @@
   "naam": "Blokus met alle stukken",
   "soort": "bord",
   "icoon": "🟥",
-  "uitleg": "Zo groot mogelijk leggen.",
+  "uitleg": "Alle 21 polyomino's op een groot bord; elk stuk raakt met een hoek.",
   "besturing": [
     "muis"
   ],

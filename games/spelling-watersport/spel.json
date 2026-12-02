@@ -1,0 +1,12 @@
+{
+  "id": "spelling-watersport",
+  "naam": "Spelling: watersport",
+  "soort": "woord",
+  "icoon": "✅",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema watersport.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

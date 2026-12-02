@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-autosport",
+  "naam": "Woordzoeker met geheimen: autosport",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over autosport waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

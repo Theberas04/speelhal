@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-maten-kilometers",
+  "naam": "Sommenrace: maten: kilometers",
+  "soort": "getal",
+  "icoon": "🛣️",
+  "uitleg": "Race tegen de klok met sommen over maten: kilometers.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-schoolvakken",
+  "naam": "Verbind de woorden: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit schoolvakken met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

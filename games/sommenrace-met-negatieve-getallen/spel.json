@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-negatieve-getallen",
+  "naam": "Sommenrace met negatieve getallen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over negatieve getallen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

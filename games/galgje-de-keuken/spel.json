@@ -1,0 +1,11 @@
+{
+  "id": "galgje-de-keuken",
+  "naam": "Galgje: de keuken",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema de keuken letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

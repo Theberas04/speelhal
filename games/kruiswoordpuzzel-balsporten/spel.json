@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-balsporten",
+  "naam": "Kruiswoordpuzzel: balsporten",
+  "soort": "woord",
+  "icoon": "📋",
+  "uitleg": "Vul de woorden uit het thema balsporten in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

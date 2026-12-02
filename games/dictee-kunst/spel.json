@@ -1,0 +1,12 @@
+{
+  "id": "dictee-kunst",
+  "naam": "Dictee: kunst",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over kunst goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

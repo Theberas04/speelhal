@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-de-winter",
+  "naam": "Woordentrap: de winter",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit de winter die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

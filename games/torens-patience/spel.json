@@ -1,0 +1,11 @@
+{
+ "id": "torens-patience",
+ "naam": "Belegerde burcht",
+ "soort": "kaart",
+ "icoon": "🏰",
+ "uitleg": "De vier azen in het midden; acht rijen van zes kaarten bouwen eromheen af.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

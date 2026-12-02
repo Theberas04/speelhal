@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-beroepen",
+  "naam": "Memory met woorden: beroepen",
+  "soort": "denken",
+  "icoon": "👷",
+  "uitleg": "Zoek de woorden uit het thema beroepen bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

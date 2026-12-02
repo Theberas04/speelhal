@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-schoolvakken",
+  "naam": "Memory met woorden: schoolvakken",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema schoolvakken bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

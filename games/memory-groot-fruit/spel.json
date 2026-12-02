@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-fruit",
+  "naam": "Memory groot: fruit",
+  "soort": "denken",
+  "icoon": "🍎",
+  "uitleg": "Memory over fruit met meer kaartjes en een klok.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

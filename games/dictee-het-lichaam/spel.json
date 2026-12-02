@@ -1,0 +1,9 @@
+{
+  "id": "dictee-het-lichaam",
+  "naam": "Dictee: het lichaam",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over het lichaam goed over dat je hoort.",
+  "besturing": ["muis", "toetsenbord"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-reptielen",
+  "naam": "Wat hoort er niet bij? reptielen",
+  "soort": "woord",
+  "icoon": "🧐",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van reptielen past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

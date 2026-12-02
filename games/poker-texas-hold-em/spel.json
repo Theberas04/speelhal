@@ -1,0 +1,12 @@
+{
+  "id": "poker-texas-hold-em",
+  "naam": "Poker (Texas hold'em)",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Twee eigen kaarten en vijf op tafel; zet in en win de pot met de beste hand.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

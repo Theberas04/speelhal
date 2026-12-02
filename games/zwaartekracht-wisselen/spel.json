@@ -1,0 +1,13 @@
+{
+  "id": "zwaartekracht-wisselen",
+  "naam": "Zwaartekracht wisselen",
+  "soort": "arcade",
+  "icoon": "🔄",
+  "uitleg": "Draai de zwaartekracht om en loop op het plafond.",
+  "besturing": [
+    "pijltjes",
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

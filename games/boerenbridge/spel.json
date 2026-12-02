@@ -2,10 +2,10 @@
   "id": "boerenbridge",
   "naam": "Boerenbridge",
   "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Bieden hoeveel slagen je haalt.",
+  "icoon": "🃋",
+  "uitleg": "Elke ronde voorspel je je slagen; de handen groeien (1 t/m 5) en krimpen weer, troef per ronde.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "punten"
 }

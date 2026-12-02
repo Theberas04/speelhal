@@ -1,0 +1,11 @@
+{
+  "id": "reactiespel-kleuren",
+  "naam": "Reactiespel: kleuren",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Klik alleen op de cirkel met de genoemde kleur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

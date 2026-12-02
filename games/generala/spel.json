@@ -1,0 +1,11 @@
+{
+  "id": "generala",
+  "naam": "Generala",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Generala: vijf dobbelstenen, drie worpen, dertien vakjes en de bonus van 35 bij 63 of meer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

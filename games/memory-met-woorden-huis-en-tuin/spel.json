@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-huis-en-tuin",
+  "naam": "Memory met woorden: huis en tuin",
+  "soort": "denken",
+  "icoon": "🏡",
+  "uitleg": "Zoek de woorden uit het thema huis en tuin bij elkaar.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

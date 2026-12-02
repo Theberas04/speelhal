@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-kleuren-en-vormen",
+  "naam": "Verbind de woorden: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit kleuren en vormen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

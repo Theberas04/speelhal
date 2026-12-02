@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-vogels",
+  "naam": "Kwartet: vogels",
+  "soort": "kaart",
+  "icoon": "🐦",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vogels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

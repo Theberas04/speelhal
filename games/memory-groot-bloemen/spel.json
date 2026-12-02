@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-bloemen",
+  "naam": "Memory groot: bloemen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over bloemen met meer kaartjes en een klok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

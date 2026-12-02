@@ -1,0 +1,12 @@
+{
+  "id": "dictee-weer-en-seizoenen",
+  "naam": "Dictee: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Schrijf het woord over weer en seizoenen goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "simon-zegt-boerderij",
+  "naam": "Simon zegt: boerderij",
+  "soort": "denken",
+  "icoon": "🐮",
+  "uitleg": "Onthoud de reeks van boerderij en herhaal hem steeds langer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

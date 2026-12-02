@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-geschiedenis",
+  "naam": "Woordladder: geschiedenis",
+  "soort": "woord",
+  "icoon": "📶",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit geschiedenis bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

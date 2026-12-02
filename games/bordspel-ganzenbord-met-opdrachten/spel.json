@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-ganzenbord-met-opdrachten",
+  "naam": "Bordspel: ganzenbord met opdrachten",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Het echte bord met 63 vakken en een opdracht op de speciale vakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

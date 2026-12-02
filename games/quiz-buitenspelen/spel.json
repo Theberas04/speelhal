@@ -1,0 +1,11 @@
+{
+  "id": "quiz-buitenspelen",
+  "naam": "Quiz: buitenspelen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over buitenspelen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

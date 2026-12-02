@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-feestdagen",
+  "naam": "Woorden van vijf letters: feestdagen",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

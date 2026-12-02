@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-feestdagen",
+  "naam": "Kwartet: feestdagen",
+  "soort": "kaart",
+  "icoon": "🎉",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit feestdagen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-kunst",
+  "naam": "Lettergrepen: kunst",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit kunst in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

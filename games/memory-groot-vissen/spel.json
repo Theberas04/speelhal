@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-vissen",
+  "naam": "Memory groot: vissen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over vissen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

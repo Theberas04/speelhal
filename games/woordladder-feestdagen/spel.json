@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-feestdagen",
+  "naam": "Woordladder: feestdagen",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit feestdagen bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

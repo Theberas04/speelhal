@@ -1,0 +1,11 @@
+{
+ "id": "galgje-de-ruimte",
+ "naam": "Galgje: de ruimte",
+ "soort": "woord",
+ "icoon": "🎯",
+ "uitleg": "Raad het woord uit het thema de ruimte letter voor letter.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

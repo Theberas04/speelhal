@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-sprookjes",
+  "naam": "Memory groot: sprookjes",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Memory over sprookjes met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

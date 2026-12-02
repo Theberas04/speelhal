@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-wintersport",
+  "naam": "Kruiswoordpuzzel: wintersport",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema wintersport in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-sprookjes",
+  "naam": "Lettergrepen: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit sprookjes in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

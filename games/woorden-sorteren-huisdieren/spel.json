@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-huisdieren",
+  "naam": "Woorden sorteren: huisdieren",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit huisdieren naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

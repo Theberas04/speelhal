@@ -1,0 +1,13 @@
+{
+  "id": "kikkers-laten-springen",
+  "naam": "Kikkers laten springen",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Spring van blad naar blad.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

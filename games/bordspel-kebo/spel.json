@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-kebo",
+  "naam": "Bordspel: kebo",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Speel bordspel: kebo uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

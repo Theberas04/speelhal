@@ -1,0 +1,12 @@
+{
+  "id": "bingo-weer-en-seizoenen",
+  "naam": "Bingo: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema weer en seizoenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

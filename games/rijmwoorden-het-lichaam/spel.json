@@ -1,0 +1,9 @@
+{
+  "id": "rijmwoorden-het-lichaam",
+  "naam": "Rijmwoorden: het lichaam",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Koppel woorden uit het thema het lichaam die op elkaar rijmen.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

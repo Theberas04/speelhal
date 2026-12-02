@@ -1,0 +1,9 @@
+{
+  "id": "galgje-kleding",
+  "naam": "Galgje: kleding",
+  "soort": "woord",
+  "icoon": "👕",
+  "uitleg": "Raad het woord uit het thema kleding letter voor letter.",
+  "besturing": ["muis", "toetsenbord"],
+  "scoreSoort": "gewonnen"
+}

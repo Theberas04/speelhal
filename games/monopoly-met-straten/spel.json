@@ -3,7 +3,7 @@
   "naam": "Monopoly met straten",
   "soort": "bord",
   "icoon": "🏦",
-  "uitleg": "Handelen met de bank.",
+  "uitleg": "De echte regels: straten kopen, huur per eigendom, huizen bouwen, kanskaarten, de gevangenis en faillissement.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,11 @@
+{
+  "id": "klaverjassen-in-tweetallen",
+  "naam": "Klaverjassen in tweetallen",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Vier spelers in twee paren; de vrager bepaalt de troef.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

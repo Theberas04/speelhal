@@ -1,0 +1,9 @@
+{
+  "id": "simon-zegt-vormen",
+  "naam": "Simon zegt: vormen",
+  "soort": "denken",
+  "icoon": "🔷",
+  "uitleg": "Onthoud de reeks van vormen en herhaal hem steeds langer.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "springen-over-hindernissen",
+  "naam": "Springen over hindernissen",
+  "soort": "arcade",
+  "icoon": "🚧",
+  "uitleg": "Tim je sprongen precies.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

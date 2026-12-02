@@ -1,0 +1,11 @@
+{
+  "id": "zinnen-maken-planten",
+  "naam": "Zinnen maken: planten",
+  "soort": "woord",
+  "icoon": "💬",
+  "uitleg": "Maak zinnen met de woorden uit het thema planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

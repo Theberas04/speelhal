@@ -1,0 +1,12 @@
+{
+  "id": "muurklimmen",
+  "naam": "Muurklimmen",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Klim omhoog zonder te vallen.",
+  "besturing": [
+    "pijltjes",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-bij-ons-in-nederland",
+  "naam": "Kruiswoordpuzzel: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "➕",
+  "uitleg": "Vul de woorden uit het thema bij ons in Nederland in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

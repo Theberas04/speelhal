@@ -1,9 +1,9 @@
 {
   "id": "yahtzee-met-bonus",
   "naam": "Yahtzee met bonus",
-  "soort": "kaart",
+  "soort": "denken",
   "icoon": "🎲",
-  "uitleg": "Streef naar 63 punten.",
+  "uitleg": "Yahtzee met de bonus van 35 punten als het bovenste blok 63 of meer haalt.",
   "besturing": [
     "muis"
   ],

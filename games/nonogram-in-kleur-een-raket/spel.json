@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-raket",
+  "naam": "Nonogram in kleur: een raket",
+  "soort": "puzzel",
+  "icoon": "🚀",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een raket verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

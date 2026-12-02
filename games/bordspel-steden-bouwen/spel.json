@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-steden-bouwen",
+  "naam": "Bordspel: steden bouwen",
+  "soort": "bord",
+  "icoon": "🏙️",
+  "uitleg": "Speel bordspel: steden bouwen uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

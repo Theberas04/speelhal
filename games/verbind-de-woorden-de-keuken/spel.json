@@ -1,0 +1,11 @@
+{
+ "id": "verbind-de-woorden-de-keuken",
+ "naam": "Verbind de woorden: de keuken",
+ "soort": "woord",
+ "icoon": "🔗",
+ "uitleg": "Koppel elk woord aan de juiste omschrijving.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

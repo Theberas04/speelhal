@@ -1,0 +1,11 @@
+{
+  "id": "quiz-planten",
+  "naam": "Quiz: planten",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

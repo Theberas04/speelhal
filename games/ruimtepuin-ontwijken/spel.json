@@ -1,0 +1,13 @@
+{
+  "id": "ruimtepuin-ontwijken",
+  "naam": "Ruimtepuin ontwijken",
+  "soort": "arcade",
+  "icoon": "☄️",
+  "uitleg": "Blijf in baan om de aarde.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "knoppen"
+  ],
+  "scoreSoort": "punten"
+}

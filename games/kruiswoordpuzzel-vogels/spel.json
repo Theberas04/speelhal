@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-vogels",
+  "naam": "Kruiswoordpuzzel: vogels",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema vogels in het rooster.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,11 +1,11 @@
 {
-  "id": "patience-piramide-met-twee-kaarten",
-  "naam": "Patience: Piramide met twee kaarten",
-  "soort": "kaart",
-  "icoon": "🔺",
-  "uitleg": "Tel door tot dertien.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-piramide-met-twee-kaarten",
+ "naam": "Piramide",
+ "soort": "kaart",
+ "icoon": "🔺",
+ "uitleg": "Haal kaarten weg die samen dertien zijn; een heer mag alleen weg.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

@@ -1,11 +1,11 @@
 {
-  "id": "patience-canfield-met-hulpstapel",
-  "naam": "Patience: Canfield met hulpstapel",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Een extra stapel helpt.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-canfield-met-hulpstapel",
+ "naam": "Canfield met hulpstapel",
+ "soort": "kaart",
+ "icoon": "🎩",
+ "uitleg": "Canfield waarbij je één kaart per keer draait, met de dertien-kaart hulpstapel.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

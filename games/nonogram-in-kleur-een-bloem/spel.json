@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-in-kleur-een-bloem",
+  "naam": "Nonogram in kleur: een bloem",
+  "soort": "puzzel",
+  "icoon": "🌼",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een bloem verschijnt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

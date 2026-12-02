@@ -1,11 +1,11 @@
 {
-  "id": "king-albert",
-  "naam": "King Albert",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Negentien stapels en één doel.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "king-albert",
+ "naam": "King Albert",
+ "soort": "kaart",
+ "icoon": "👑",
+ "uitleg": "Negen kolommen en zeven vrije reservekaarten; je verplaatst één kaart per keer.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

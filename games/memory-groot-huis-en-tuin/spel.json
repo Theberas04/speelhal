@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-huis-en-tuin",
+  "naam": "Memory groot: huis en tuin",
+  "soort": "denken",
+  "icoon": "🏡",
+  "uitleg": "Memory over huis en tuin met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

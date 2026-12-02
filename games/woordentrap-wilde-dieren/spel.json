@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-wilde-dieren",
+  "naam": "Woordentrap: wilde dieren",
+  "soort": "woord",
+  "icoon": "📶",
+  "uitleg": "Maak woorden uit wilde dieren die steeds een letter langer worden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

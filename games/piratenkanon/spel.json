@@ -1,0 +1,12 @@
+{
+  "id": "piratenkanon",
+  "naam": "Piratenkanon",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Schiet op de andere schepen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

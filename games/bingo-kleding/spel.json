@@ -1,0 +1,11 @@
+{
+  "id": "bingo-kleding",
+  "naam": "Bingo: kleding",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met kledingwoorden; maak een rij vol.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

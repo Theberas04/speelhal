@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-piratenjacht",
+  "naam": "Bordspel: piratenjacht",
+  "soort": "bord",
+  "icoon": "🏴‍☠️",
+  "uitleg": "Speel bordspel: piratenjacht uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

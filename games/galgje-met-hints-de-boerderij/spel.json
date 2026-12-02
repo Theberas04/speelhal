@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-de-boerderij",
+  "naam": "Galgje met hints: de boerderij",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over de boerderij, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

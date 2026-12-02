@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-bij-ons-in-nederland",
+  "naam": "Letters rapen: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "📥",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit bij ons in Nederland.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

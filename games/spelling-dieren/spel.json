@@ -1,0 +1,12 @@
+{
+  "id": "spelling-dieren",
+  "naam": "Spelling: dieren",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

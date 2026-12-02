@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-schat-zoeken",
+  "naam": "Bordspel: schat zoeken",
+  "soort": "bord",
+  "icoon": "🗺️",
+  "uitleg": "Speel bordspel: schat zoeken uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

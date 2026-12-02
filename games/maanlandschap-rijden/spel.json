@@ -1,0 +1,12 @@
+{
+  "id": "maanlandschap-rijden",
+  "naam": "Maanlandschap rijden",
+  "soort": "arcade",
+  "icoon": "🌙",
+  "uitleg": "Een maanwagen over heuvels.",
+  "besturing": [
+    "tikken",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

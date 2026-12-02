@@ -1,0 +1,11 @@
+{
+  "id": "bingo-insecten",
+  "naam": "Bingo: insecten",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema insecten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

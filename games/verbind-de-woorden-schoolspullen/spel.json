@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-schoolspullen",
+  "naam": "Verbind de woorden: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit schoolspullen met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

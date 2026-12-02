@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-huis-en-tuin",
+  "naam": "Wat hoort er niet bij? huis en tuin",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van huis en tuin past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

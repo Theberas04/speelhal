@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-balsporten",
+  "naam": "Woordzoeker groot: balsporten",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over balsporten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-mat-in-1",
+  "naam": "Schaakpuzzel: mat in 1",
+  "soort": "denken",
+  "icoon": "⚔",
+  "uitleg": "Vind de winnende zet: zet zwart in één zet mat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

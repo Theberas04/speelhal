@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-watersport",
+  "naam": "Lettergrepen: watersport",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit watersport in de juiste lettergrepen.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

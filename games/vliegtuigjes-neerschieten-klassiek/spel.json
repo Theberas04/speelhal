@@ -1,0 +1,12 @@
+{
+  "id": "vliegtuigjes-neerschieten-klassiek",
+  "naam": "Vliegtuigjes neerschieten (klassiek)",
+  "soort": "arcade",
+  "icoon": "✈️",
+  "uitleg": "Golf na golf aanvallers.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

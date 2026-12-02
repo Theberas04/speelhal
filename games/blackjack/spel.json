@@ -2,10 +2,10 @@
   "id": "blackjack",
   "naam": "Blackjack",
   "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Zo dicht mogelijk bij 21",
+  "icoon": "🃏",
+  "uitleg": "kom zo dicht mogelijk bij 21; blackjack betaalt 3 op 2.",
   "besturing": [
     "muis"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-sprookjes",
+  "naam": "Anagrammen: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema sprookjes weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

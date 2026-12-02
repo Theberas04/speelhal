@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-gevoelens",
+  "naam": "Memory in het donker: gevoelens",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over gevoelens waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

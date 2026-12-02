@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-muziek",
+  "naam": "Verbind de woorden: muziek",
+  "soort": "woord",
+  "icoon": "🎵",
+  "uitleg": "Verbind elk woord uit muziek met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

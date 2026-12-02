@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-techniek",
+  "naam": "Letters rapen: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit techniek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

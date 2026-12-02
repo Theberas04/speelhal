@@ -1,0 +1,11 @@
+{
+  "id": "blokkenpuzzel-3d",
+  "naam": "Blokkenpuzzel 3D",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Zet de blokken zó dat het een volle kubus (vierkant) wordt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

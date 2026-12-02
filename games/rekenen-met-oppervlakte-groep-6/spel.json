@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-oppervlakte-groep-6",
+  "naam": "Rekenen met oppervlakte (groep 6)",
+  "soort": "getal",
+  "icoon": "🟩",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 6: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

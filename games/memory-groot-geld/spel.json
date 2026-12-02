@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-geld",
+  "naam": "Memory groot: geld",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over geld met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

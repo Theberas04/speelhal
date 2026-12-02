@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-schoolvakken",
+  "naam": "Memory in het donker: schoolvakken",
+  "soort": "denken",
+  "icoon": "🌙",
+  "uitleg": "Memory over schoolvakken waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

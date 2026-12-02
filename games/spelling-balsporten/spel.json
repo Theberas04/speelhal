@@ -1,0 +1,11 @@
+{
+  "id": "spelling-balsporten",
+  "naam": "Spelling: balsporten",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema balsporten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

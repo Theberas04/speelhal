@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-feest-en-taart",
+  "naam": "Wat hoort er niet bij? feest en taart",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van feest en taart past.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

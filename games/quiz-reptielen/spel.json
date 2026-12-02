@@ -1,0 +1,11 @@
+{
+  "id": "quiz-reptielen",
+  "naam": "Quiz: reptielen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

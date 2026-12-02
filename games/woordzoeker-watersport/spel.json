@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-watersport",
+  "naam": "Woordzoeker: watersport",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema watersport in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

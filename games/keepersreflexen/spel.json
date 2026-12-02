@@ -1,0 +1,11 @@
+{
+  "id": "keepersreflexen",
+  "naam": "Keepersreflexen",
+  "soort": "arcade",
+  "icoon": "🧤",
+  "uitleg": "Stop de bal uit alle hoeken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

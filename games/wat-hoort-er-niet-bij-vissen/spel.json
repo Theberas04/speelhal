@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-vissen",
+  "naam": "Wat hoort er niet bij? vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vissen past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

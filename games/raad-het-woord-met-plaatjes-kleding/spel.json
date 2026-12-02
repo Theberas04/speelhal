@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-kleding",
+  "naam": "Raad het woord met plaatjes: kleding",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het kledingstuk aan de hand van de tekening.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

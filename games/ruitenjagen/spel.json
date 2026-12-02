@@ -2,8 +2,8 @@
   "id": "ruitenjagen",
   "naam": "Ruitenjagen",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "Vermijd de ruiten.",
+  "icoon": "🃋",
+  "uitleg": "Elke ruiten is 1 strafpunt, de ruitenvrouw 13; verplicht kleur bekennen.",
   "besturing": [
     "muis"
   ],

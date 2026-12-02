@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-sprookjes",
+  "naam": "Galgje met hints: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over sprookjes, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

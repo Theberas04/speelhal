@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-provincies-en-steden",
+  "naam": "Raad het woord met plaatjes: provincies en steden",
+  "soort": "woord",
+  "icoon": "🖼",
+  "uitleg": "Raad het woord uit provincies en steden aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

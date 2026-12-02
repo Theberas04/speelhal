@@ -1,0 +1,11 @@
+{
+  "id": "rubiks-2x2",
+  "naam": "Rubiks 2×2",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "De kleine kubus: draai de zes kanten tot elke kant één kleur heeft.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

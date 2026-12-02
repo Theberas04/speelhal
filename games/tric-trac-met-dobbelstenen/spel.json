@@ -1,0 +1,11 @@
+{
+  "id": "tric-trac-met-dobbelstenen",
+  "naam": "Backgammon-variant met lat",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Dobbelstenen, de lat die blokkeert, gedwongen zetten en uitgooien als alles thuis staat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

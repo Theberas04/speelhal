@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-reizen",
+  "naam": "Letters rapen: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

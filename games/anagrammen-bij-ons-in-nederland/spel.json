@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-bij-ons-in-nederland",
+  "naam": "Anagrammen: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema bij ons in Nederland weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

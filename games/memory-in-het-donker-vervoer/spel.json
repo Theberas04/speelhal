@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-vervoer",
+  "naam": "Memory in het donker: vervoer",
+  "soort": "denken",
+  "icoon": "🚌",
+  "uitleg": "Memory over vervoer waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

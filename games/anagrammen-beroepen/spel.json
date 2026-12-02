@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-beroepen",
+  "naam": "Anagrammen: beroepen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema beroepen weer goed.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

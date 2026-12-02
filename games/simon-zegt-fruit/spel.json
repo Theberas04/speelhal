@@ -1,0 +1,11 @@
+{
+  "id": "simon-zegt-fruit",
+  "naam": "Simon zegt: fruit",
+  "soort": "denken",
+  "icoon": "🍌",
+  "uitleg": "Onthoud de reeks van fruit en herhaal hem steeds langer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

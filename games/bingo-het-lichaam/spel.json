@@ -1,0 +1,9 @@
+{
+  "id": "bingo-het-lichaam",
+  "naam": "Bingo: het lichaam",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-vissen",
+  "naam": "Memory in het donker: vissen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over vissen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

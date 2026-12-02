@@ -1,0 +1,12 @@
+{
+  "id": "schatten-zoeken-op-zee",
+  "naam": "Schatten zoeken op zee",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Vind het eiland met de kaart.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

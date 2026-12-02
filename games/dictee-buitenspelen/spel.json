@@ -1,0 +1,12 @@
+{
+ "id": "dictee-buitenspelen",
+ "naam": "Dictee: buitenspelen",
+ "soort": "woord",
+ "icoon": "👂",
+ "uitleg": "Hoor het woord en schrijf het goed over. Gebruik 'Toon het woord' als je het niet hoort.",
+ "besturing": [
+  "muis",
+  "toetsenbord"
+ ],
+ "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "onthoud-de-tekening",
+  "naam": "Onthoud de tekening",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Maak de tekening precies na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

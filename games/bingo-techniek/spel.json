@@ -1,0 +1,12 @@
+{
+  "id": "bingo-techniek",
+  "naam": "Bingo: techniek",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema techniek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

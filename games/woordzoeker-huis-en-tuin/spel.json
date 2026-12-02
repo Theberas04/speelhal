@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-huis-en-tuin",
+  "naam": "Woordzoeker: huis en tuin",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema huis en tuin in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

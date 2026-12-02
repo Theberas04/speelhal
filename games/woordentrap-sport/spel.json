@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-sport",
+  "naam": "Woordentrap: sport",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit sport die steeds een letter langer worden.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

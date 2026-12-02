@@ -1,0 +1,9 @@
+{
+  "id": "memory-met-cijfers",
+  "naam": "Memory met cijfers",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over cijfers (bijvoorbeeld 1-2-3-4).",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "memory-groot-letters",
+  "naam": "Memory groot: letters",
+  "soort": "denken",
+  "icoon": "🔤",
+  "uitleg": "Memory over letters met meer kaartjes en een klok.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

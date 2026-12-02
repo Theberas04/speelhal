@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-de-lente",
+  "naam": "Verbind de woorden: de lente",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit de lente met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

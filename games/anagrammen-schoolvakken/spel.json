@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-schoolvakken",
+  "naam": "Anagrammen: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔣",
+  "uitleg": "Hussel de letters van woorden uit het thema schoolvakken weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "doolhof-wolken",
+  "naam": "Doolhof: wolken",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema wolken.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

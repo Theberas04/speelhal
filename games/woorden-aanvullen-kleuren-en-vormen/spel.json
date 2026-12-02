@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-kleuren-en-vormen",
+  "naam": "Woorden aanvullen: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit kleuren en vormen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tangram-met-een-voorbeeld",
+  "naam": "Tangram met een voorbeeld",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Leg de figuur precies na.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

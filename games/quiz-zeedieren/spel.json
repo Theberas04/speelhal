@@ -1,0 +1,11 @@
+{
+  "id": "quiz-zeedieren",
+  "naam": "Quiz: zeedieren",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over zeedieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

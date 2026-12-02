@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-reptielen",
+  "naam": "Woorden aanvullen: reptielen",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

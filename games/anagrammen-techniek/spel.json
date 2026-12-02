@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-techniek",
+  "naam": "Anagrammen: techniek",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema techniek weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

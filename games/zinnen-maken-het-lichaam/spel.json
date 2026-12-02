@@ -1,0 +1,9 @@
+{
+  "id": "zinnen-maken-het-lichaam",
+  "naam": "Zinnen maken: het lichaam",
+  "soort": "woord",
+  "icoon": "📖",
+  "uitleg": "Maak zinnen met de woorden uit het thema het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

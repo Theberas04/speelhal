@@ -1,0 +1,12 @@
+{
+  "id": "spiegelen",
+  "naam": "Spiegelen",
+  "soort": "puzzel",
+  "icoon": "🪞",
+  "uitleg": "Maak het spiegelbeeld af.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

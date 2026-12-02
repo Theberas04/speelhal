@@ -1,0 +1,11 @@
+{
+  "id": "dictee-kleding",
+  "naam": "Dictee: kleding",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Een woord over kleding flitst even voorbij; typ het daarna na.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

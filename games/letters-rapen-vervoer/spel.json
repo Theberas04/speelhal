@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-vervoer",
+  "naam": "Letters rapen: vervoer",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vervoer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

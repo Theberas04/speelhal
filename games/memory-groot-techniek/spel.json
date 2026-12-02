@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-techniek",
+  "naam": "Memory groot: techniek",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over techniek met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

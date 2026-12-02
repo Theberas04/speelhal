@@ -1,0 +1,12 @@
+{
+  "id": "simon-zegt-vruchten-van-de-zomer",
+  "naam": "Simon zegt: vruchten van de zomer",
+  "soort": "denken",
+  "icoon": "🍓",
+  "uitleg": "Onthoud de reeks van vruchten van de zomer en herhaal hem steeds langer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

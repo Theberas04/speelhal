@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-gewicht-groep-3",
+  "naam": "Rekenen met gewicht (groep 3)",
+  "soort": "getal",
+  "icoon": "⚖️",
+  "uitleg": "Oefen gewicht op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

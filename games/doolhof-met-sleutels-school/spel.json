@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-sleutels-school",
+  "naam": "Doolhof met sleutels: school",
+  "soort": "puzzel",
+  "icoon": "🏫",
+  "uitleg": "Een doolhof in het thema school waarin je eerst de sleutel moet vinden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

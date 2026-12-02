@@ -1,0 +1,12 @@
+{
+  "id": "kaarttorens-bouwen",
+  "naam": "Kaarttorens bouwen",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Kaartspel: kaarttorens bouwen -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

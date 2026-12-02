@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-bij-ons-in-nederland",
+  "naam": "Woorden sorteren: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "📦",
+  "uitleg": "Sleep de woorden uit bij ons in Nederland naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

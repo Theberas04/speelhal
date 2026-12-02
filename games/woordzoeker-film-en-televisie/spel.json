@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-film-en-televisie",
+  "naam": "Woordzoeker: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Zoek de woorden uit het thema film en televisie in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

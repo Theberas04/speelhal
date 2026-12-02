@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-huis-en-tuin",
+  "naam": "Anagrammen: huis en tuin",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hussel de letters van woorden uit het thema huis en tuin weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

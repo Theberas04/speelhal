@@ -1,0 +1,12 @@
+{
+  "id": "quiz-weer-en-seizoenen",
+  "naam": "Quiz: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over weer en seizoenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

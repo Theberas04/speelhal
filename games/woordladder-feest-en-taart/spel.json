@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-feest-en-taart",
+  "naam": "Woordladder: feest en taart",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit feest en taart bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-alle-bewerkingen-groep-5",
+  "naam": "Rekenen met alle bewerkingen (groep 5)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kruiswoordpuzzel-reizen",
+  "naam": "Kruiswoordpuzzel: reizen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Vul de woorden uit het thema reizen in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

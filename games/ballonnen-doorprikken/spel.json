@@ -1,0 +1,11 @@
+{
+  "id": "ballonnen-doorprikken",
+  "naam": "Ballonnen doorprikken",
+  "soort": "arcade",
+  "icoon": "🎈",
+  "uitleg": "Knal ze allemaal voor de tijd om is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

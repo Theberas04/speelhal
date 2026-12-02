@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-optellen-tot-100",
+  "naam": "Rekenen: optellen tot 100",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met optellen tot 100: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

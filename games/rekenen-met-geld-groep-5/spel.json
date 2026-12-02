@@ -1,0 +1,9 @@
+{
+  "id": "rekenen-met-geld-groep-5",
+  "naam": "Rekenen met geld (groep 5)",
+  "soort": "getal",
+  "icoon": "💶",
+  "uitleg": "Oefen geld op het niveau van groep 5: zoveel mogelijk sommen goed.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

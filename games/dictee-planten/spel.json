@@ -1,0 +1,12 @@
+{
+  "id": "dictee-planten",
+  "naam": "Dictee: planten",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over planten goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

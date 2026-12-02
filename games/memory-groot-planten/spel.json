@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-planten",
+  "naam": "Memory groot: planten",
+  "soort": "denken",
+  "icoon": "🌱",
+  "uitleg": "Memory over planten met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

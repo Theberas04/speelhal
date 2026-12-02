@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-inhoud-van-een-balk",
+  "naam": "Rekenen: inhoud van een balk",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met inhoud van een balk: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

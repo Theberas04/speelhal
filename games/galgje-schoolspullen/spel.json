@@ -1,0 +1,11 @@
+{
+  "id": "galgje-schoolspullen",
+  "naam": "Galgje: schoolspullen",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema schoolspullen letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "quiz-de-keuken",
+ "naam": "Quiz: de keuken",
+ "soort": "woord",
+ "icoon": "❓",
+ "uitleg": "Tien meerkeuzevragen over het thema de keuken.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

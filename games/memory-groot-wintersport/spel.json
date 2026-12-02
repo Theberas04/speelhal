@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-wintersport",
+  "naam": "Memory groot: wintersport",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over wintersport met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

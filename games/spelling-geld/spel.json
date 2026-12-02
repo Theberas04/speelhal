@@ -1,0 +1,12 @@
+{
+  "id": "spelling-geld",
+  "naam": "Spelling: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema geld.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

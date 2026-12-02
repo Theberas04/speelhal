@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-muziek",
+  "naam": "Woordzoeker groot: muziek",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over muziek.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

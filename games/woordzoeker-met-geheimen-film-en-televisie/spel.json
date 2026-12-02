@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-film-en-televisie",
+  "naam": "Woordzoeker met geheimen: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Woordzoeker over film en televisie waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

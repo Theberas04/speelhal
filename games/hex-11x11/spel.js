@@ -42,8 +42,19 @@
     for (i = 0; i < b.length; i++) if (naarRand(i) && dist[i] >= 0) beste = Math.min(beste, dist[i]);
     return beste;
   }
-  function witKlaar() { return pad(bord, 1, function (i) { return Math.floor(i / N) === 0; }, function (i) { return Math.floor(i / N) === N - 1; }) < 999; }
-  function zwartKlaar() { return pad(bord, 2, function (i) { return i % N === 0; }, function (i) { return i % N === N - 1; }) < 999; }
+  function verbindt(b, kleur, vanRand, naarRand) {
+    var gezien = {}, wacht = [], i;
+    for (i = 0; i < b.length; i++) if (b[i] === kleur && vanRand(i)) { gezien[i] = 1; wacht.push(i); }
+    while (wacht.length) {
+      var c = wacht.shift();
+      if (naarRand(c)) return true;
+      buren(c).forEach(function (n) { if (b[n] === kleur && !gezien[n]) { gezien[n] = 1; wacht.push(n); } });
+    }
+    return false;
+  }
+  window.__verbindt = verbindt;
+  function witKlaar() { return verbindt(bord, 1, function (i) { return Math.floor(i / N) === 0; }, function (i) { return Math.floor(i / N) === N - 1; }); }
+  function zwartKlaar() { return verbindt(bord, 2, function (i) { return i % N === 0; }, function (i) { return i % N === N - 1; }); }
   function klik(i) {
     if (klaar || bord[i]) return;
     bord[i] = 1; zetten++; teken();
@@ -92,6 +103,7 @@
     if (bd < maat) klik(beste);
   });
 
+  window.__regels = { N: N, buren: buren, pad: pad, verbindt: verbindt, wint: function (b, kleur) { if (kleur === 1) return verbindt(b, 1, function (i) { return Math.floor(i / N) === 0; }, function (i) { return Math.floor(i / N) === N - 1; }); return verbindt(b, 2, function (i) { return i % N === 0; }, function (i) { return i % N === N - 1; }); }, leeg: function () { return new Array(N * N).fill(0); } };
   window.spelOpnieuw = nieuw;
   nieuw();
 })();

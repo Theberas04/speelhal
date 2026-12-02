@@ -1,0 +1,11 @@
+{
+  "id": "zoek-het-verschil-in-patronen",
+  "naam": "Zoek het verschil in patronen",
+  "soort": "puzzel",
+  "icoon": "🔍",
+  "uitleg": "Twee tegels, één verschil.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-landen",
+  "naam": "Verbind de woorden: landen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verbind elk woord uit landen met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

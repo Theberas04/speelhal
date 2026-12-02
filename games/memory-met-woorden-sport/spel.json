@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-sport",
+  "naam": "Memory met woorden: sport",
+  "soort": "denken",
+  "icoon": "⚽",
+  "uitleg": "Zoek de woorden uit het thema sport bij elkaar.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

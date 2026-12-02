@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-landen",
+  "naam": "Memory groot: landen",
+  "soort": "denken",
+  "icoon": "🌍",
+  "uitleg": "Memory over landen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

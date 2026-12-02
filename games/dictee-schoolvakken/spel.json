@@ -1,0 +1,11 @@
+{
+  "id": "dictee-schoolvakken",
+  "naam": "Dictee: schoolvakken",
+  "soort": "woord",
+  "icoon": "👂",
+  "uitleg": "Schrijf het woord over schoolvakken goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

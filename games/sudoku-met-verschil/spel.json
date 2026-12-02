@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-verschil",
+  "naam": "Sudoku met verschil",
+  "soort": "puzzel",
+  "icoon": "↔️",
+  "uitleg": "Sudoku-variant: vakjes met een streepje verschillen precies een.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

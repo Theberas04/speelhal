@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-kleding",
+  "naam": "Wat hoort er niet bij? kleding",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kleding past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

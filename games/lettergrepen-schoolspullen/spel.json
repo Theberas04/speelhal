@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-schoolspullen",
+  "naam": "Lettergrepen: schoolspullen",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Tik woorden uit schoolspullen in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

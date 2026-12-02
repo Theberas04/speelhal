@@ -1,0 +1,13 @@
+{
+  "id": "galgje-met-hints-het-lichaam",
+  "naam": "Galgje met hints: het lichaam",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Galgje over het lichaam, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

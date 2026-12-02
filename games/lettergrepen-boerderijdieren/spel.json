@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-boerderijdieren",
+  "naam": "Lettergrepen: boerderijdieren",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Tik woorden uit boerderijdieren in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "skien-tussen-de-bomen",
+  "naam": "Skiën tussen de bomen",
+  "soort": "arcade",
+  "icoon": "🎿",
+  "uitleg": "Snel naar beneden, bomen ontwijken.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

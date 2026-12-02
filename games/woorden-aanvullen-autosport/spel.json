@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-autosport",
+  "naam": "Woorden aanvullen: autosport",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-reptielen",
+  "naam": "Anagrammen: reptielen",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema reptielen weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

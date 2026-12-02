@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-provincies-en-steden",
+  "naam": "Lettergrepen: provincies en steden",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Tik woorden uit provincies en steden in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

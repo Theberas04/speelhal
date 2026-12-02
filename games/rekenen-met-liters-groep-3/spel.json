@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-liters-groep-3",
+  "naam": "Rekenen met liters (groep 3)",
+  "soort": "getal",
+  "icoon": "🧪",
+  "uitleg": "Oefen liters op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

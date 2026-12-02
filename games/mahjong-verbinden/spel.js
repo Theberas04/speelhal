@@ -1,130 +1,113 @@
-// Mahjong verbinden: verbind gelijke steentjes met hoogstens twee bochten.
+// Mahjong verbinden: verbind gelijke stenen met een pad van hoogstens twee bochten door lege vakjes.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
   var B = 8, H = 6;
-  var WAARDEN = ["\u4E00", "\u4E8C", "\u4E09", "\u56DB", "\u4E94", "\u516D", "\u4E03", "\u516B", "\u4E2D", "\u767C", "\u767D", "\u6771"];
-  var bord, gekozen, klaar, zetten, begin, resterend;
-  var rooster = document.createElement("div");
-  rooster.className = "grid";
-  rooster.style.gridTemplateColumns = "repeat(" + B + ", 46px)";
-  rooster.style.gap = "4px";
-  vlak.appendChild(rooster);
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  vlak.appendChild(klad);
+  var FACES = ["\u4E00", "\u4E8C", "\u4E09", "\u56DB", "\u4E94", "\u516D", "\u4E03", "\u516B", "\u4E2D", "\u767C", "\u767D", "\u6771"];
+  function schud(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  // bord met rand van lege vakjes (B+2 x H+2) zodat paden buitenom kunnen lopen.
+  var bord, gekozen, klaar, zetten, begin, geselecteerd;
+  var rooster = document.createElement("div"); rooster.style.cssText = "display:grid;gap:2px;justify-content:center;";
+  var klad = document.createElement("p"); klad.className = "klad";
+  var stand = document.createElement("p"); stand.className = "klad";
+  vlak.appendChild(klad); vlak.appendChild(rooster); vlak.appendChild(stand);
+
+  function leeg(x, y) { return x >= 0 && x < B + 2 && y >= 0 && y < H + 2 && bord[y][x] === null; }
+  function hoek() { return true; }
 
   function nieuw() {
-    var stenen = [], n = B * H;
-    for (var p = 0; p < n / 2; p++) { stenen.push(WAARDEN[p % WAARDEN.length], WAARDEN[p % WAARDEN.length]); }
-    for (var i = stenen.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = stenen[i]; stenen[i] = stenen[j]; stenen[j] = t; }
-    bord = stenen;
-    gekozen = []; klaar = false; zetten = 0; begin = Date.now(); resterend = n;
-    klad.textContent = "Verbind twee gelijke steentjes met een pad van hoogstens twee bochten.";
+    bord = [];
+    for (var y = 0; y < H + 2; y++) { var r = []; for (var x = 0; x < B + 2; x++) r.push(null); bord.push(r); }
+    var kaarten = [];
+    for (var i = 0; i < B * H / 2; i++) { var f = FACES[i % FACES.length]; kaarten.push(f); kaarten.push(f); }
+    kaarten = schud(kaarten);
+    var idx = 0;
+    for (var yy = 1; yy <= H; yy++) for (var xx = 1; xx <= B; xx++) { bord[yy][xx] = kaarten[idx++]; }
+    gekozen = []; klaar = false; zetten = 0; begin = Date.now(); geselecteerd = null;
+    klad.textContent = "Klik twee gelijke stenen die met hoogstens twee bochten verbonden zijn.";
     Speelhal.bezig(0);
     teken();
   }
 
-  function leeg(x, y) {
-    if (x < -1 || x > B || y < -1 || y > H) return false;
-    if (x < 0 || x >= B || y < 0 || y >= H) return true;
-    return !bord[y * B + x];
-  }
-
-  function recht(a, b) {
-    var i;
-    if (a.x === b.x) {
-      var y1 = Math.min(a.y, b.y) + 1, y2 = Math.max(a.y, b.y);
-      for (i = y1; i < y2; i++) if (!leeg(a.x, i)) return false;
-      return true;
-    }
-    if (a.y === b.y) {
-      var x1 = Math.min(a.x, b.x) + 1, x2 = Math.max(a.x, b.x);
-      for (i = x1; i < x2; i++) if (!leeg(i, a.y)) return false;
-      return true;
-    }
-    return false;
-  }
-
-  function een(a, b) {
-    var c1 = { x: a.x, y: b.y }, c2 = { x: b.x, y: a.y };
-    if (leeg(c1.x, c1.y) && recht(a, c1) && recht(c1, b)) return true;
-    if (leeg(c2.x, c2.y) && recht(a, c2) && recht(c2, b)) return true;
-    return false;
-  }
-
+  // verbonden met max 2 bochten? (drie horizontale/verticale scan)
   function verbonden(a, b) {
-    if (recht(a, b)) return true;
-    if (een(a, b)) return true;
-    for (var y = 0; y < H; y++) for (var x = 0; x < B; x++) {
-      if (!leeg(x, y)) continue;
-      var c = { x: x, y: y };
-      if (recht(a, c) && een(c, b)) return true;
+    var ax = a.x, ay = a.y, bx = b.x, by = b.y;
+    // 0 bochten: zelfde rij/kolom met alles leeg ertussen
+    if (recht(ax, ay, bx, by)) return { ok: true, bochten: 0 };
+    // 1 bocht
+    if (leeg(ax, by) && recht(ax, ay, ax, by) && recht(ax, by, bx, by)) return { ok: true, bochten: 1 };
+    if (leeg(bx, ay) && recht(ax, ay, bx, ay) && recht(bx, ay, bx, by)) return { ok: true, bochten: 1 };
+    // 2 bochten: horizontaal tussenkolom
+    for (var x = 0; x < B + 2; x++) {
+      if (x === ax || x === bx) continue;
+      if (leeg(x, ay) && leeg(x, by) && recht(ax, ay, x, ay) && recht(x, ay, x, by) && recht(x, by, bx, by)) return { ok: true, bochten: 2 };
     }
+    // 2 bochten: verticale tussenrij
+    for (var y = 0; y < H + 2; y++) {
+      if (y === ay || y === by) continue;
+      if (leeg(ax, y) && leeg(bx, y) && recht(ax, ay, ax, y) && recht(ax, y, bx, y) && recht(bx, y, bx, by)) return { ok: true, bochten: 2 };
+    }
+    return { ok: false };
+  }
+  function recht(x1, y1, x2, y2) {
+    if (x1 === x2) { var lo = Math.min(y1, y2) + 1, hi = Math.max(y1, y2); for (var y = lo; y < hi; y++) if (!leeg(x1, y)) return false; return true; }
+    if (y1 === y2) { var lo2 = Math.min(x1, x2) + 1, hi2 = Math.max(x1, x2); for (var x = lo2; x < hi2; x++) if (!leeg(x, y1)) return false; return true; }
     return false;
-  }
-
-  function pos(i) { return { x: i % B, y: Math.floor(i / B) }; }
-
-  function nogEenZet() {
-    var vr = [];
-    for (var i = 0; i < bord.length; i++) if (bord[i]) vr.push(i);
-    for (var a = 0; a < vr.length; a++) for (var b = a + 1; b < vr.length; b++)
-      if (bord[vr[a]] === bord[vr[b]] && verbonden(pos(vr[a]), pos(vr[b]))) return true;
-    return false;
-  }
-
-  function herschik() {
-    var rest = bord.filter(function (t) { return t; });
-    var vulling = [];
-    for (var i = 0; i < bord.length; i++) if (bord[i]) vulling.push(i);
-    var poging = 0, j, k, t, m;
-    do {
-      for (j = rest.length - 1; j > 0; j--) { k = Math.floor(Math.random() * (j + 1)); t = rest[j]; rest[j] = rest[k]; rest[k] = t; }
-      for (m = 0; m < vulling.length; m++) bord[vulling[m]] = rest[m];
-      poging++;
-    } while (!nogEenZet() && poging < 80);
-    klad.textContent = "Geen zet meer: de steentjes zijn opnieuw geschud.";
-    teken();
-  }
-
-  function klik(i) {
-    if (klaar || !bord[i]) return;
-    var p = gekozen.indexOf(i);
-    if (p >= 0) { gekozen.splice(p, 1); teken(); return; }
-    gekozen.push(i);
-    if (gekozen.length === 2) {
-      var i1 = gekozen[0], i2 = gekozen[1];
-      zetten++; Speelhal.bezig(zetten);
-      if (bord[i1] === bord[i2] && verbonden(pos(i1), pos(i2))) { bord[i1] = ""; bord[i2] = ""; resterend -= 2; }
-      gekozen = [];
-    }
-    teken();
-    if (resterend <= 0) {
-      klaar = true;
-      Speelhal.klaar({ score: zetten, tijdMs: Date.now() - begin, zetten: zetten, gewonnen: true,
-        detail: "Alle steentjes weg in " + zetten + " zetten." });
-      return;
-    }
-    if (!nogEenZet()) herschik();
   }
 
   function teken() {
     rooster.innerHTML = "";
-    for (var i = 0; i < bord.length; i++) {
-      var knop = document.createElement("button");
-      knop.type = "button";
-      knop.className = "knopje";
-      var gekozenNu = gekozen.indexOf(i) >= 0;
-      knop.style.cssText = "width:46px;height:46px;font-size:1.15rem;border-radius:7px;" +
-        "background:" + (!bord[i] ? "#f3f4f9" : gekozenNu ? "#dbe6ff" : "#fff") + ";" +
-        "opacity:" + (bord[i] ? "1" : "0.3") + ";";
-      knop.textContent = bord[i];
-      (function (index) { knop.addEventListener("click", function () { klik(index); }); })(i);
-      rooster.appendChild(knop);
+    rooster.style.gridTemplateColumns = "repeat(" + (B + 2) + ", 46px)";
+    for (var y = 0; y < H + 2; y++) for (var x = 0; x < B + 2; x++) {
+      var d = document.createElement("div");
+      var rand = (x === 0 || x === B + 1 || y === 0 || y === H + 1);
+      d.style.cssText = "width:46px;height:46px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;" +
+        (rand ? "background:transparent;" : "border:1px solid #94a3b8;cursor:pointer;background:" + (geselecteerd && geselecteerd.x === x && geselecteerd.y === y ? "#fde68a" : bord[y][x] ? "#fff" : "#f1f5f9") + ";");
+      d.textContent = bord[y][x] || "";
+      (function (xx, yy) { d.addEventListener("click", function () { klik(xx, yy); }); })(x, y);
+      rooster.appendChild(d);
+    }
+    stand.textContent = "Over: " + bord.flat().filter(function (c) { return c; }).length + " \u2013 zetten: " + zetten;
+  }
+
+  function klik(x, y) {
+    if (klaar || !bord[y][x]) return;
+    if (!geselecteerd) { geselecteerd = { x: x, y: y }; teken(); return; }
+    if (geselecteerd.x === x && geselecteerd.y === y) { geselecteerd = null; teken(); return; }
+    zetten++;
+    if (bord[y][x] === bord[geselecteerd.y][geselecteerd.x] && verbonden(geselecteerd, { x: x, y: y }).ok) {
+      bord[y][x] = null; bord[geselecteerd.y][geselecteerd.x] = null;
+      Speelhal.bezig(zetten);
+      geselecteerd = null;
+    } else { klad.textContent = "Niet gelijk of geen pad met hoogstens twee bochten."; }
+    teken();
+    if (bord.flat().filter(function (c) { return c; }).length === 0) {
+      klaar = true;
+      Speelhal.klaar({ score: zetten, tijdMs: Date.now() - begin, zetten: zetten, gewonnen: true, detail: "alles weg in " + zetten + " zetten" });
     }
   }
 
   window.spelOpnieuw = nieuw;
+  window.spelTest = {
+    verbonden: verbonden,
+    bordMaken: function () { nieuw(); return bord.length; },
+    speelUit: function () {
+      nieuw();
+      var stappen = 0;
+      while (stappen++ < 5000) {
+        var cellen = [];
+        for (var y = 1; y <= H; y++) for (var x = 1; x <= B; x++) if (bord[y][x]) cellen.push({ x: x, y: y });
+        var gevonden = false;
+        for (var a = 0; a < cellen.length && !gevonden; a++) for (var b = a + 1; b < cellen.length && !gevonden; b++) {
+          if (cellen[a] && cellen[b] && bord[cellen[a].y][cellen[a].x] === bord[cellen[b].y][cellen[b].x] && verbonden(cellen[a], cellen[b]).ok) {
+            klik(cellen[a].x, cellen[a].y); klik(cellen[b].x, cellen[b].y); gevonden = true;
+          }
+        }
+        if (!gevonden) break;
+      }
+      return { over: bord.flat().filter(function (c) { return c; }).length };
+    }
+  };
   nieuw();
 })();

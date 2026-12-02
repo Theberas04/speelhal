@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-de-lente",
+  "naam": "Galgje met hints: de lente",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over de lente, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

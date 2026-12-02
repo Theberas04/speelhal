@@ -1,0 +1,11 @@
+{
+  "id": "spelling-sport",
+  "naam": "Spelling: sport",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema sport.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

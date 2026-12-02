@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-boerderijdieren",
+  "naam": "Letters rapen: boerderijdieren",
+  "soort": "woord",
+  "icoon": "🎣",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit boerderijdieren.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

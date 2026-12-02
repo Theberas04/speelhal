@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-schoolvakken",
+  "naam": "Woorden sorteren: schoolvakken",
+  "soort": "woord",
+  "icoon": "🗂",
+  "uitleg": "Sleep de woorden uit schoolvakken naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

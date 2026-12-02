@@ -1,0 +1,12 @@
+{
+  "id": "dictee-reptielen",
+  "naam": "Dictee: reptielen",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over reptielen goed over dat je hoort.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

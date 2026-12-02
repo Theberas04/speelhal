@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-breuken",
+  "naam": "Sommenrace met breuken",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Race tegen de klok met sommen over breuken.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

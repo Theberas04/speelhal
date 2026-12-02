@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-tafels-van-1-tot-5",
+  "naam": "Rekenen: tafels van 1 tot 5",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Rekenspel met tafels van 1 tot 5: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

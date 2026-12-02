@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-geld",
+  "naam": "Anagrammen: geld",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema geld weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

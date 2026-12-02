@@ -1,0 +1,12 @@
+{
+  "id": "pentomino-s",
+  "naam": "Pentomino's",
+  "soort": "puzzel",
+  "icoon": "🟦",
+  "uitleg": "Leg de puzzelstukken in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

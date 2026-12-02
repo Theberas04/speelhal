@@ -1,0 +1,11 @@
+{
+ "id": "raad-het-woord-met-plaatjes-de-ruimte",
+ "naam": "Raad het woord met plaatjes: de ruimte",
+ "soort": "woord",
+ "icoon": "🖼",
+ "uitleg": "Kijk naar de tekening en maak het juiste woord.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
+}

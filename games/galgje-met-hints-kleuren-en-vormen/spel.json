@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-kleuren-en-vormen",
+  "naam": "Galgje met hints: kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over kleuren en vormen, met een hint bij elke fout.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

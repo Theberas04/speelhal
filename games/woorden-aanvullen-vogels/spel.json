@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-vogels",
+  "naam": "Woorden aanvullen: vogels",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vogels.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

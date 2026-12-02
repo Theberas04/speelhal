@@ -1,0 +1,11 @@
+{
+  "id": "bingo-provincies-en-steden",
+  "naam": "Bingo: provincies en steden",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema provincies en steden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

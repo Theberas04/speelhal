@@ -1,0 +1,12 @@
+{
+  "id": "galgje-beroepen",
+  "naam": "Galgje: beroepen",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord uit het thema beroepen letter voor letter.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

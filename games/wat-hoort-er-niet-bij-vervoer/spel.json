@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-vervoer",
+  "naam": "Wat hoort er niet bij? vervoer",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vervoer past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

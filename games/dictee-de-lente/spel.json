@@ -1,0 +1,12 @@
+{
+  "id": "dictee-de-lente",
+  "naam": "Dictee: de lente",
+  "soort": "woord",
+  "icoon": "🎧",
+  "uitleg": "Schrijf het woord over de lente goed over dat je hoort.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

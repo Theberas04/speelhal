@@ -1,0 +1,11 @@
+{
+  "id": "kruiswoordpuzzel-schoolspullen",
+  "naam": "Kruiswoordpuzzel: schoolspullen",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema schoolspullen in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

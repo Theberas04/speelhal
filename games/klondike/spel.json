@@ -1,0 +1,11 @@
+{
+ "id": "klondike",
+ "naam": "Klondike (één kaart)",
+ "soort": "kaart",
+ "icoon": "🃏",
+ "uitleg": "Zeven kolommen; bouw afwisselend op kleur en aflopend, de azen naar de vier fundamenten. Je draait één kaart per keer om.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

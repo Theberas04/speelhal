@@ -1,0 +1,13 @@
+{
+  "id": "galgje-het-lichaam",
+  "naam": "Galgje: het lichaam",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema het lichaam letter voor letter.",
+  "besturing": [
+    "muis",
+    "aanraken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

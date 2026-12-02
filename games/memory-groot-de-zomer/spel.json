@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-de-zomer",
+  "naam": "Memory groot: de zomer",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de paren met dezelfde woorden bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

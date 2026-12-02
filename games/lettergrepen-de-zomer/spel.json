@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-de-zomer",
+  "naam": "Lettergrepen: de zomer",
+  "soort": "woord",
+  "icoon": "🧱",
+  "uitleg": "Tik woorden uit de zomer in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

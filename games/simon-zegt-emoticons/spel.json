@@ -1,0 +1,12 @@
+{
+  "id": "simon-zegt-emoticons",
+  "naam": "Simon zegt: emoticons",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud de reeks van emoticons en herhaal hem steeds langer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

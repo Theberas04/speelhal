@@ -1,0 +1,11 @@
+{
+  "id": "blokkenbouwsels-natekenen",
+  "naam": "Blokkenbouwsels natekenen",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Teken het bouwsel na van voren, opzij en boven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

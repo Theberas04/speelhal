@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-techniek",
+  "naam": "Wat hoort er niet bij? techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van techniek past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "reactiespel-links-en-rechts",
+  "naam": "Reactiespel: links en rechts",
+  "soort": "denken",
+  "icoon": "↔️",
+  "uitleg": "Doe het tegenovergestelde van de pijl die je ziet.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

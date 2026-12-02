@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-kommagetallen-optellen",
+  "naam": "Sommenrace: kommagetallen optellen",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen optellen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

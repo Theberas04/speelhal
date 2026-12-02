@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-schatten-hoe-groot-iets-is",
+  "naam": "Sommenrace: schatten hoe groot iets is",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over schatten hoe groot iets is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

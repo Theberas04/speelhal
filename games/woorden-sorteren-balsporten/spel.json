@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-balsporten",
+  "naam": "Woorden sorteren: balsporten",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit balsporten naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

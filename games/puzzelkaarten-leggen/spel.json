@@ -1,0 +1,12 @@
+{
+  "id": "puzzelkaarten-leggen",
+  "naam": "Puzzelkaarten leggen",
+  "soort": "kaart",
+  "icoon": "🃀",
+  "uitleg": "Speel puzzelkaarten leggen uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

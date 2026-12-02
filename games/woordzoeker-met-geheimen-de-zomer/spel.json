@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-de-zomer",
+  "naam": "Woordzoeker met geheimen: de zomer",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over de zomer waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

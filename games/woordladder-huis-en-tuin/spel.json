@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-huis-en-tuin",
+  "naam": "Woordladder: huis en tuin",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit huis en tuin bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

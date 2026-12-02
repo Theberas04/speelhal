@@ -1,0 +1,12 @@
+{
+  "id": "quiz-vissen",
+  "naam": "Quiz: vissen",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over vissen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

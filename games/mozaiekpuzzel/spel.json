@@ -1,0 +1,11 @@
+{
+  "id": "mozaiekpuzzel",
+  "naam": "Mozaïekpuzzel",
+  "soort": "puzzel",
+  "icoon": "🔷",
+  "uitleg": "Leg de tegels volgens de aanwijzingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

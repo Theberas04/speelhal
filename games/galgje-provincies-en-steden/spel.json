@@ -1,0 +1,12 @@
+{
+  "id": "galgje-provincies-en-steden",
+  "naam": "Galgje: provincies en steden",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Raad het woord uit het thema provincies en steden letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

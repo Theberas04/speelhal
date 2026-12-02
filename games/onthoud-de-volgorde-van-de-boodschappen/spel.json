@@ -1,0 +1,12 @@
+{
+  "id": "onthoud-de-volgorde-van-de-boodschappen",
+  "naam": "Onthoud de volgorde van de boodschappen",
+  "soort": "denken",
+  "icoon": "🛒",
+  "uitleg": "Onthoud het boodschappenlijstje en tik het in dezelfde volgorde na.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

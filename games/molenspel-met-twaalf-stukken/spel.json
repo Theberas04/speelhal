@@ -3,7 +3,7 @@
   "naam": "Molenspel met twaalf stukken",
   "soort": "bord",
   "icoon": "⭕",
-  "uitleg": "Langer spel met meer materiaal. Maak een molen van drie op een rij.",
+  "uitleg": "Twaalf stenen, gewoon schuiven (geen vliegen); een molen slaat een vrije steen.",
   "besturing": [
     "muis"
   ],

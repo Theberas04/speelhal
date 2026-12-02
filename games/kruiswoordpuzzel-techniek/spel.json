@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-techniek",
+  "naam": "Kruiswoordpuzzel: techniek",
+  "soort": "woord",
+  "icoon": "⬜",
+  "uitleg": "Vul de woorden uit het thema techniek in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

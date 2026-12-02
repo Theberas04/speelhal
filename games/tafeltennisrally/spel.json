@@ -1,0 +1,12 @@
+{
+  "id": "tafeltennisrally",
+  "naam": "Tafeltennisrally",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "Sla de bal terug, steeds sneller.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

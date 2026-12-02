@@ -1,0 +1,12 @@
+{
+  "id": "vrachtwagens-laden",
+  "naam": "Vrachtwagens laden",
+  "soort": "arcade",
+  "icoon": "🚚",
+  "uitleg": "Laad de vrachtwagen voordat de tijd om is.",
+  "besturing": [
+    "tikken",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

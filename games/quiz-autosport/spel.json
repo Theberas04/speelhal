@@ -1,0 +1,12 @@
+{
+  "id": "quiz-autosport",
+  "naam": "Quiz: autosport",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over autosport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

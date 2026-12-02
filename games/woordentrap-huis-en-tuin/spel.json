@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-huis-en-tuin",
+  "naam": "Woordentrap: huis en tuin",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit huis en tuin die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

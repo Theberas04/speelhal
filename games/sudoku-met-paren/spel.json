@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-paren",
+  "naam": "Sudoku met paren",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: aangrenzende paren hebben een vaste verhouding.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

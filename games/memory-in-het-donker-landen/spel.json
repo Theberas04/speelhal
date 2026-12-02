@@ -1,0 +1,11 @@
+{
+  "id": "memory-in-het-donker-landen",
+  "naam": "Memory in het donker: landen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over landen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

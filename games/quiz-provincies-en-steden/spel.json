@@ -1,0 +1,11 @@
+{
+  "id": "quiz-provincies-en-steden",
+  "naam": "Quiz: provincies en steden",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over provincies en steden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

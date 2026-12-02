@@ -1,0 +1,11 @@
+{
+  "id": "ludo",
+  "naam": "Ludo",
+  "soort": "bord",
+  "icoon": "🎯",
+  "uitleg": "Echte ludo: gooi een 6, sla terug en kom precies in het thuisvak.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

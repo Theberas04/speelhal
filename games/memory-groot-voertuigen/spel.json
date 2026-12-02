@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-voertuigen",
+  "naam": "Memory groot: voertuigen",
+  "soort": "denken",
+  "icoon": "🚕",
+  "uitleg": "Memory over voertuigen met meer kaartjes en een klok.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-kleuren-en-vormen",
+  "naam": "Wat hoort er niet bij? kleuren en vormen",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kleuren en vormen past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

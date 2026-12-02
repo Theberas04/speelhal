@@ -1,0 +1,11 @@
+{
+  "id": "backgammon-met-blokken",
+  "naam": "Backgammon met blokken",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Backgammon met blokstenen: een dam die alleen staat wordt geslagen en moet eerst van de lat terug.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

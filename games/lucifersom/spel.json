@@ -1,0 +1,11 @@
+{
+  "id": "lucifersom",
+  "naam": "Lucifersom",
+  "soort": "puzzel",
+  "icoon": "🧨",
+  "uitleg": "Verplaats één lucifer en de som klopt. Klik een lucifer weg, klik een leeg plekje om hem daar te leggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

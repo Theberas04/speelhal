@@ -1,0 +1,11 @@
+{
+  "id": "logica-de-dief-in-het-museum",
+  "naam": "Logica: de dief in het museum",
+  "soort": "denken",
+  "icoon": "🏛",
+  "uitleg": "Los de zaak op met aanwijzingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

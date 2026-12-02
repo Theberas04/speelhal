@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-film-en-televisie",
+  "naam": "Galgje met hints: film en televisie",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Galgje over film en televisie, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

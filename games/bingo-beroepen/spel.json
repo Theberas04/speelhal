@@ -1,0 +1,11 @@
+{
+  "id": "bingo-beroepen",
+  "naam": "Bingo: beroepen",
+  "soort": "woord",
+  "icoon": "🎟️",
+  "uitleg": "Speel bingo met woorden uit het thema beroepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

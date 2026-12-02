@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-gevoelens",
+  "naam": "Anagrammen: gevoelens",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema gevoelens weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

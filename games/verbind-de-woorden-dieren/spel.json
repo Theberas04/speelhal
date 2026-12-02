@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-dieren",
+  "naam": "Verbind de woorden: dieren",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Verbind elk woord uit dieren met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

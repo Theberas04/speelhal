@@ -1,0 +1,11 @@
+{
+  "id": "mieren-opruimen",
+  "naam": "Mieren opruimen",
+  "soort": "arcade",
+  "icoon": "🐜",
+  "uitleg": "Verzamel de kruimels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

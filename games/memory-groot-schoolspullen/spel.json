@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-schoolspullen",
+  "naam": "Memory groot: schoolspullen",
+  "soort": "denken",
+  "icoon": "🎒",
+  "uitleg": "Memory over schoolspullen met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

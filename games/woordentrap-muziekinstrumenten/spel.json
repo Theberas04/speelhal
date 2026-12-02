@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-muziekinstrumenten",
+  "naam": "Woordentrap: muziekinstrumenten",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit muziekinstrumenten die steeds een letter langer worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

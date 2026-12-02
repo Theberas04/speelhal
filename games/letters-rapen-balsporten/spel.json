@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-balsporten",
+  "naam": "Letters rapen: balsporten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit balsporten.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

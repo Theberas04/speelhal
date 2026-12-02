@@ -1,0 +1,12 @@
+{
+  "id": "woorden-van-vijf-letters-dieren",
+  "naam": "Woorden van vijf letters: dieren",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema dieren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

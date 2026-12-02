@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-reptielen",
+  "naam": "Letters rapen: reptielen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

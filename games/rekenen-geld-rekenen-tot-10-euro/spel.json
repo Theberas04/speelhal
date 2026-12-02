@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-geld-rekenen-tot-10-euro",
+  "naam": "Rekenen: geld rekenen tot 10 euro",
+  "soort": "getal",
+  "icoon": "💶",
+  "uitleg": "Rekenspel met geld rekenen tot 10 euro: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mexico",
+  "naam": "Mexico",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Mexen met twee dobbelstenen en drie worpen: Mex (2 en 1) is het hoogst, daarna de dubbels en pas dan de gewone worpen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

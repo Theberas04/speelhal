@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-kommagetallen-aftrekken",
+  "naam": "Sommenrace: kommagetallen aftrekken",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen aftrekken.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

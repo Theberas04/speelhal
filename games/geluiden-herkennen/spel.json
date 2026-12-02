@@ -1,0 +1,11 @@
+{
+  "id": "geluiden-herkennen",
+  "naam": "Piepjes tellen",
+  "soort": "denken",
+  "icoon": "🔉",
+  "uitleg": "Hoeveel piepjes hoor je? Luister goed en kies het juiste aantal.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

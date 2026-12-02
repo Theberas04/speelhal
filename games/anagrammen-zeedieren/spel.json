@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-zeedieren",
+  "naam": "Anagrammen: zeedieren",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema zeedieren weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

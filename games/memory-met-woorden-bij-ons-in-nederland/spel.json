@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-woorden-bij-ons-in-nederland",
+  "naam": "Memory met woorden: bij ons in Nederland",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema bij ons in Nederland bij elkaar.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-de-keuken",
+  "naam": "Anagrammen: de keuken",
+  "soort": "woord",
+  "icoon": "🔣",
+  "uitleg": "Hussel de letters van woorden uit het thema de keuken weer goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

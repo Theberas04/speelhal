@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-het-lichaam",
+  "naam": "Memory groot: het lichaam",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over het lichaam met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "letters-rapen-feestdagen",
+  "naam": "Letters rapen: feestdagen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit feestdagen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

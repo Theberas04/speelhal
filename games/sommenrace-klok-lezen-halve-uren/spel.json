@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-klok-lezen-halve-uren",
+  "naam": "Sommenrace: klok lezen halve uren",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over klok lezen halve uren.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

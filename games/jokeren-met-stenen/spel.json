@@ -1,0 +1,11 @@
+{
+  "id": "jokeren-met-stenen",
+  "naam": "Jokeren met stenen",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Zoals Rummikub: leg sets en rijen van genummerde stenen (1-13 in vier kleuren) en jokers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

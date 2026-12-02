@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-koningsspel",
+  "naam": "Bordspel: koningsspel",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Speel bordspel: koningsspel uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

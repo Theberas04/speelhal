@@ -1,0 +1,11 @@
+{
+  "id": "woordentrap-feest-en-taart",
+  "naam": "Woordentrap: feest en taart",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Maak woorden uit feest en taart die steeds een letter langer worden.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

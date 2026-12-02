@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-de-winter",
+  "naam": "Woordzoeker groot: de winter",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Een groot letterrooster met woorden over de winter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

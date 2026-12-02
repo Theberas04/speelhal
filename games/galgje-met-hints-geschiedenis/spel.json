@@ -1,0 +1,11 @@
+{
+  "id": "galgje-met-hints-geschiedenis",
+  "naam": "Galgje met hints: geschiedenis",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over geschiedenis, met een hint bij elke fout.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

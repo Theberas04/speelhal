@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-landen",
+  "naam": "Woordzoeker groot: landen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over landen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

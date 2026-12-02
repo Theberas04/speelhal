@@ -1,0 +1,11 @@
+{
+  "id": "sommenrace-met-keer-en-deel",
+  "naam": "Sommenrace met keer en deel",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Race tegen de klok met sommen over keer en deel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

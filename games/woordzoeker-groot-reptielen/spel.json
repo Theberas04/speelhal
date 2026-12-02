@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-reptielen",
+  "naam": "Woordzoeker groot: reptielen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over reptielen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "draak-ontwijken",
+  "naam": "Draak ontwijken",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Vlieg om de draak heen.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

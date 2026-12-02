@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-vogel",
+  "naam": "Nonogram 15x15: een vogel",
+  "soort": "puzzel",
+  "icoon": "🐦",
+  "uitleg": "Een groot nonogram waarin een vogel tevoorschijn komt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

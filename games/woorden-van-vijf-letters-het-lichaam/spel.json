@@ -1,0 +1,9 @@
+{
+  "id": "woorden-van-vijf-letters-het-lichaam",
+  "naam": "Woorden van vijf letters: het lichaam",
+  "soort": "woord",
+  "icoon": "🖐️",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema het lichaam.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

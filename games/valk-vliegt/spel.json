@@ -1,0 +1,12 @@
+{
+  "id": "valk-vliegt",
+  "naam": "Valk vliegt",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Duik en vang de muis.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

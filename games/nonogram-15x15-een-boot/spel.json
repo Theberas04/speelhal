@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-boot",
+  "naam": "Nonogram 15x15: een boot",
+  "soort": "puzzel",
+  "icoon": "🛥️",
+  "uitleg": "Een groot nonogram waarin een boot tevoorschijn komt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

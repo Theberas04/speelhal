@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-schoolvakken",
+  "naam": "Woordzoeker: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Zoek de woorden uit het thema schoolvakken in een letterrooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

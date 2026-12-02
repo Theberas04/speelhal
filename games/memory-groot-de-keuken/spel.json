@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-de-keuken",
+  "naam": "Memory groot: de keuken",
+  "soort": "denken",
+  "icoon": "🍳",
+  "uitleg": "Memory over de keuken met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

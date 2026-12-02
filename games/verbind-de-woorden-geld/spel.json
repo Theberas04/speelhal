@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-geld",
+  "naam": "Verbind de woorden: geld",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verbind elk woord uit geld met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

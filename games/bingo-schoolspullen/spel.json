@@ -1,0 +1,11 @@
+{
+  "id": "bingo-schoolspullen",
+  "naam": "Bingo: schoolspullen",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema schoolspullen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

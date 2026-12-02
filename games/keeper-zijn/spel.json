@@ -1,0 +1,13 @@
+{
+  "id": "keeper-zijn",
+  "naam": "Keeper zijn",
+  "soort": "arcade",
+  "icoon": "🥅",
+  "uitleg": "Stop zoveel mogelijk strafschoppen.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

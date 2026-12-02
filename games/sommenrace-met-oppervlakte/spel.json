@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-met-oppervlakte",
+  "naam": "Sommenrace met oppervlakte",
+  "soort": "getal",
+  "icoon": "⏱",
+  "uitleg": "Race tegen de klok met sommen over oppervlakte.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

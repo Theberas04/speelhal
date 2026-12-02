@@ -1,0 +1,12 @@
+{
+  "id": "spelling-insecten",
+  "naam": "Spelling: insecten",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema insecten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

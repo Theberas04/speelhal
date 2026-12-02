@@ -1,0 +1,13 @@
+{
+  "id": "darten-op-het-bord",
+  "naam": "Darten op het bord",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik precies op de vakken.",
+  "besturing": [
+    "muis",
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

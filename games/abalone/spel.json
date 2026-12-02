@@ -1,0 +1,12 @@
+{
+  "id": "abalone",
+  "naam": "Abalone",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "Grote zeshoek met 61 vakjes; schuif 1-3 knikkers en duw zes van de tegenstander eraf.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "simon-zegt-cijfers",
+  "naam": "Simon zegt: cijfers",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Onthoud de reeks van cijfers en herhaal hem steeds langer.",
+  "besturing": ["muis"],
+  "scoreSoort": "punten"
+}

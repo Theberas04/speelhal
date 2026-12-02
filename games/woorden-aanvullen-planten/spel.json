@@ -1,0 +1,11 @@
+{
+  "id": "woorden-aanvullen-planten",
+  "naam": "Woorden aanvullen: planten",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit planten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

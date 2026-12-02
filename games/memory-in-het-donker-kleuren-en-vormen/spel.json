@@ -1,0 +1,12 @@
+{
+  "id": "memory-in-het-donker-kleuren-en-vormen",
+  "naam": "Memory in het donker: kleuren en vormen",
+  "soort": "denken",
+  "icoon": "🌈",
+  "uitleg": "Memory over kleuren en vormen waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

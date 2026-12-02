@@ -1,0 +1,12 @@
+{
+  "id": "quiz-watersport",
+  "naam": "Quiz: watersport",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

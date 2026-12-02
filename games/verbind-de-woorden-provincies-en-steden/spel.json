@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-provincies-en-steden",
+  "naam": "Verbind de woorden: provincies en steden",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit provincies en steden met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

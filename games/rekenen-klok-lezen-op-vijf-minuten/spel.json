@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-klok-lezen-op-vijf-minuten",
+  "naam": "Rekenen: klok lezen op vijf minuten",
+  "soort": "getal",
+  "icoon": "🧮",
+  "uitleg": "Rekenspel met klok lezen op vijf minuten: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

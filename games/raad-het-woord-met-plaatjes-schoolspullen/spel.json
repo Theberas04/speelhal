@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-schoolspullen",
+  "naam": "Raad het woord met plaatjes: schoolspullen",
+  "soort": "woord",
+  "icoon": "🖼",
+  "uitleg": "Raad het woord uit schoolspullen aan de hand van tekeningen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "verbind-de-woorden-techniek",
+  "naam": "Verbind de woorden: techniek",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verbind elk woord uit techniek met de juiste omschrijving.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-watersport",
+  "naam": "Woorden sorteren: watersport",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Sleep de woorden uit watersport naar de juiste groep.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

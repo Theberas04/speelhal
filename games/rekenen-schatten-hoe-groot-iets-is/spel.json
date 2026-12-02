@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-schatten-hoe-groot-iets-is",
+  "naam": "Rekenen: schatten hoe groot iets is",
+  "soort": "getal",
+  "icoon": "📏",
+  "uitleg": "Rekenspel met schatten hoe groot iets is: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

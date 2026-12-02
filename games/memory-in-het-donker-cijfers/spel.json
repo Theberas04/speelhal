@@ -1,0 +1,9 @@
+{
+  "id": "memory-in-het-donker-cijfers",
+  "naam": "Memory in het donker: cijfers",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Memory over cijfers waarbij de kaartjes eerst heel even te zien zijn.",
+  "besturing": ["muis"],
+  "scoreSoort": "zetten"
+}

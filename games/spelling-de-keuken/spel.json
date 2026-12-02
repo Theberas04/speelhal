@@ -1,0 +1,11 @@
+{
+ "id": "spelling-de-keuken",
+ "naam": "Spelling: de keuken",
+ "soort": "woord",
+ "icoon": "📝",
+ "uitleg": "Kies de juiste schrijfwijze van woorden uit het thema de keuken.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "punten"
+}

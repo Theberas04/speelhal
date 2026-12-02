@@ -1,0 +1,11 @@
+{
+  "id": "quiz-sport",
+  "naam": "Quiz: sport",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over sport.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

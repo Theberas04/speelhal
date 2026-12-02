@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-boerderij",
+  "naam": "Memory met boerderij",
+  "soort": "denken",
+  "icoon": "🐄",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over boerderij (bijvoorbeeld koe-schaap-varken-kip).",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

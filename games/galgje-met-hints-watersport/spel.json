@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-watersport",
+  "naam": "Galgje met hints: watersport",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Galgje over watersport, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

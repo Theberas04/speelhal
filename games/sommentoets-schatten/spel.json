@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-schatten",
+  "naam": "Sommentoets schatten",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Tien sommen over schatten -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

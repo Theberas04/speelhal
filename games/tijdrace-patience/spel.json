@@ -1,11 +1,11 @@
 {
-  "id": "tijdrace-patience",
-  "naam": "Tijdrace patience",
-  "soort": "kaart",
-  "icoon": "🎲",
-  "uitleg": "Haal het binnen vijf minuten.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "tijdrace-patience",
+ "naam": "Klondike tegen de klok",
+ "soort": "kaart",
+ "icoon": "⏱",
+ "uitleg": "Klondike met één kaart per keer; speel het zo snel uit als je kunt.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

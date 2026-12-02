@@ -1,0 +1,12 @@
+{
+  "id": "simon-zegt-winter",
+  "naam": "Simon zegt: winter",
+  "soort": "denken",
+  "icoon": "❄️",
+  "uitleg": "Onthoud de reeks van winter en herhaal hem steeds langer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "punten"
+}

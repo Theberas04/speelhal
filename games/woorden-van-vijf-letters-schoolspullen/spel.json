@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-schoolspullen",
+  "naam": "Woorden van vijf letters: schoolspullen",
+  "soort": "woord",
+  "icoon": "⭐",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolspullen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

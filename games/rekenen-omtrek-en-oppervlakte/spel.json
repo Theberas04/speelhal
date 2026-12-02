@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-omtrek-en-oppervlakte",
+  "naam": "Rekenen: omtrek en oppervlakte",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Rekenspel met omtrek en oppervlakte: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

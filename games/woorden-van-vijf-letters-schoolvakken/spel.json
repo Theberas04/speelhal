@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-schoolvakken",
+  "naam": "Woorden van vijf letters: schoolvakken",
+  "soort": "woord",
+  "icoon": "⭐",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolvakken.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-de-winter",
+  "naam": "Kruiswoordpuzzel: de winter",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de woorden uit het thema de winter in het rooster.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

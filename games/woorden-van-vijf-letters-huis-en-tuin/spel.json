@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-huis-en-tuin",
+  "naam": "Woorden van vijf letters: huis en tuin",
+  "soort": "woord",
+  "icoon": "✋",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema huis en tuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

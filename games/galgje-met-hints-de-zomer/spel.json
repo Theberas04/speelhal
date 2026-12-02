@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-de-zomer",
+  "naam": "Galgje met hints: de zomer",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Galgje over de zomer, met een hint bij elke fout.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

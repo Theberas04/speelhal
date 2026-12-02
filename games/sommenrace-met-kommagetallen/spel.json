@@ -1,0 +1,9 @@
+{
+  "id": "sommenrace-met-kommagetallen",
+  "naam": "Sommenrace met kommagetallen",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen.",
+  "besturing": ["muis"],
+  "scoreSoort": "tijd"
+}

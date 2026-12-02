@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-dieren",
+  "naam": "Woordzoeker groot: dieren",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over dieren.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

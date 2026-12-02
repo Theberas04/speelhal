@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-de-ruimte",
+  "naam": "Doolhof: de ruimte",
+  "soort": "puzzel",
+  "icoon": "🚀",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema de ruimte.",
+  "besturing": [
+    "pijltjestoetsen",
+    "knoppen"
+  ],
+  "scoreSoort": "tijd"
+}

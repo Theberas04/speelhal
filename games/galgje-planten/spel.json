@@ -1,0 +1,12 @@
+{
+  "id": "galgje-planten",
+  "naam": "Galgje: planten",
+  "soort": "woord",
+  "icoon": "🟩",
+  "uitleg": "Raad het woord uit het thema planten letter voor letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

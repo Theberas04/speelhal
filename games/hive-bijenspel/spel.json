@@ -1,0 +1,12 @@
+{
+  "id": "hive-bijenspel",
+  "naam": "Hive (bijenspel)",
+  "soort": "bord",
+  "icoon": "🐝",
+  "uitleg": "Hive met de eigen verplaatsregel per stuk; omsingel de koningin van de tegenstander.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

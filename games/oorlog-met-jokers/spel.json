@@ -2,8 +2,8 @@
   "id": "oorlog-met-jokers",
   "naam": "Oorlog met jokers",
   "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Jokers winnen alles.",
+  "icoon": "🎲",
+  "uitleg": "Met twee jokers die alles verslaan; bij gelijk volgt een oorlog.",
   "besturing": [
     "muis"
   ],

@@ -1,0 +1,11 @@
+{
+  "id": "anagrammen-wilde-dieren",
+  "naam": "Anagrammen: wilde dieren",
+  "soort": "woord",
+  "icoon": "🔣",
+  "uitleg": "Hussel de letters van woorden uit het thema wilde dieren weer goed.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

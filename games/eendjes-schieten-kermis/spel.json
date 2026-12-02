@@ -1,0 +1,11 @@
+{
+  "id": "eendjes-schieten-kermis",
+  "naam": "Eendjes schieten (kermis)",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Schiet de eendjes op de kermisbaan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

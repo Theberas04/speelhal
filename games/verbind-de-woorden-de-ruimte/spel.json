@@ -1,0 +1,11 @@
+{
+ "id": "verbind-de-woorden-de-ruimte",
+ "naam": "Verbind de woorden: de ruimte",
+ "soort": "woord",
+ "icoon": "🔗",
+ "uitleg": "Koppel elk woord aan de juiste omschrijving.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

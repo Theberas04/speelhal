@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-liters-groep-8",
+  "naam": "Rekenen met liters (groep 8)",
+  "soort": "getal",
+  "icoon": "🧪",
+  "uitleg": "Oefen liters op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "knobbelen",
+  "naam": "Kassie-zes",
+  "soort": "denken",
+  "icoon": "🎲",
+  "uitleg": "Het knobbelspel met drie dobbelstenen: gooi achtereenvolgens een 4, een 1 en een 6; hoe minder worpen, hoe beter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-reptielen",
+  "naam": "Memory met woorden: reptielen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema reptielen bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

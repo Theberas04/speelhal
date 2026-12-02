@@ -1,0 +1,11 @@
+{
+  "id": "memory-groot-gereedschap",
+  "naam": "Memory groot: gereedschap",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over gereedschap met meer kaartjes en een klok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

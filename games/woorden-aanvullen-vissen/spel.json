@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-vissen",
+  "naam": "Woorden aanvullen: vissen",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vissen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pentomino",
+  "naam": "Pentomino",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Twaalf vormen in een rechthoek passen: vul de rechthoek met de zes stukken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

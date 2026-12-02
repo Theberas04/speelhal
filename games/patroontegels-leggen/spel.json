@@ -1,0 +1,11 @@
+{
+  "id": "patroontegels-leggen",
+  "naam": "Patroontegels leggen",
+  "soort": "denken",
+  "icoon": "🧱",
+  "uitleg": "Leg het patroon precies na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

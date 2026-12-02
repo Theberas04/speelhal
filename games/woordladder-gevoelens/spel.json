@@ -1,0 +1,12 @@
+{
+  "id": "woordladder-gevoelens",
+  "naam": "Woordladder: gevoelens",
+  "soort": "woord",
+  "icoon": "🧺",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit gevoelens bij het andere.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

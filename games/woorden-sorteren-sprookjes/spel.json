@@ -1,0 +1,11 @@
+{
+  "id": "woorden-sorteren-sprookjes",
+  "naam": "Woorden sorteren: sprookjes",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Sleep de woorden uit sprookjes naar de juiste groep.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

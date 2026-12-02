@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-geschiedenis",
+  "naam": "Lettergrepen: geschiedenis",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Tik woorden uit geschiedenis in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

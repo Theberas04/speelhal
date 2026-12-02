@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-woorden-vissen",
+  "naam": "Memory met woorden: vissen",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de woorden uit het thema vissen bij elkaar.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-in-beweging",
+  "naam": "Doolhof in beweging",
+  "soort": "arcade",
+  "icoon": "🧭",
+  "uitleg": "Een muren-doolhof waarvan de muren schuiven.",
+  "besturing": [
+    "pijltjes",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

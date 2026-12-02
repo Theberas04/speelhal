@@ -1,0 +1,11 @@
+{
+  "id": "verbind-de-woorden-wilde-dieren",
+  "naam": "Verbind de woorden: wilde dieren",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Verbind elk woord uit wilde dieren met de juiste omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

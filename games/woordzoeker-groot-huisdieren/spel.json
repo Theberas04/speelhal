@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groot-huisdieren",
+  "naam": "Woordzoeker groot: huisdieren",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Een groot letterrooster met woorden over huisdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

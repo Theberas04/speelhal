@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-de-ruimte",
+  "naam": "Memory groot: de ruimte",
+  "soort": "denken",
+  "icoon": "🚀",
+  "uitleg": "Memory over de ruimte met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-huis-en-tuin",
+  "naam": "Lettergrepen: huis en tuin",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Tik woorden uit huis en tuin in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

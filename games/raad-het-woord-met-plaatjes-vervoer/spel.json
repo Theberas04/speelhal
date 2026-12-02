@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-vervoer",
+  "naam": "Raad het woord met plaatjes: vervoer",
+  "soort": "woord",
+  "icoon": "🚗",
+  "uitleg": "Raad het woord uit vervoer aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

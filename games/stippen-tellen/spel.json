@@ -1,0 +1,11 @@
+{
+  "id": "stippen-tellen",
+  "naam": "Stippen tellen",
+  "soort": "denken",
+  "icoon": "🔘",
+  "uitleg": "Hoeveel stippen waren het?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

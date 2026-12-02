@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-15x15-een-huis",
+  "naam": "Nonogram 15x15: een huis",
+  "soort": "puzzel",
+  "icoon": "🏠",
+  "uitleg": "Een groot nonogram waarin een huis tevoorschijn komt.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

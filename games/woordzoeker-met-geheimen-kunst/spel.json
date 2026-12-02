@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-kunst",
+  "naam": "Woordzoeker met geheimen: kunst",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Woordzoeker over kunst waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

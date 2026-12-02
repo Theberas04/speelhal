@@ -1,0 +1,12 @@
+{
+  "id": "spelling-muziek",
+  "naam": "Spelling: muziek",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema muziek.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

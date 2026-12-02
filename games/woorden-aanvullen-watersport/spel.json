@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-watersport",
+  "naam": "Woorden aanvullen: watersport",
+  "soort": "woord",
+  "icoon": "🧩",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit watersport.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

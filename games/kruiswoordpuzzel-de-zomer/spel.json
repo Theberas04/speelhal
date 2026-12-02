@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoordpuzzel-de-zomer",
+  "naam": "Kruiswoordpuzzel: de zomer",
+  "soort": "woord",
+  "icoon": "📋",
+  "uitleg": "Vul de woorden uit het thema de zomer in het rooster.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

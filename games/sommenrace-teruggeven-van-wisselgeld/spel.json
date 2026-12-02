@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-teruggeven-van-wisselgeld",
+  "naam": "Sommenrace: teruggeven van wisselgeld",
+  "soort": "getal",
+  "icoon": "⏱️",
+  "uitleg": "Race tegen de klok met sommen over teruggeven van wisselgeld.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

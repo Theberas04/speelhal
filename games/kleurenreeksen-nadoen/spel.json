@@ -1,0 +1,11 @@
+{
+  "id": "kleurenreeksen-nadoen",
+  "naam": "Kleurenreeksen nadoen",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Doe de kleurreeks precies na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "botsbal-met-drie-niveaus",
+  "naam": "Botsbal met drie niveaus",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Drie verdiepingen blokjes boven elkaar.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

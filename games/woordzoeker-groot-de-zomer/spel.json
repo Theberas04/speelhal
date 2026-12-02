@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-groot-de-zomer",
+  "naam": "Woordzoeker groot: de zomer",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Een groot letterrooster met woorden over de zomer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

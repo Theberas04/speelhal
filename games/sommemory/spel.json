@@ -1,0 +1,11 @@
+{
+  "id": "sommemory",
+  "naam": "Sommemory",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Zoek de som en de uitkomst bij elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

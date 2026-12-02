@@ -1,0 +1,11 @@
+{
+  "id": "zoek-de-paren-in-een-wirwar",
+  "naam": "Zoek de paren in een wirwar",
+  "soort": "denken",
+  "icoon": "🔍",
+  "uitleg": "Vind de twee gelijke voorwerpen tussen de andere.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

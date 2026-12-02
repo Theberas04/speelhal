@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-lengte",
+  "naam": "Sommentoets lengte",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over lengte -- hoe hoog scoor jij?",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-kunst",
+  "naam": "Anagrammen: kunst",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema kunst weer goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

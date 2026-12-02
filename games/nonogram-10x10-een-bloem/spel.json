@@ -1,0 +1,12 @@
+{
+  "id": "nonogram-10x10-een-bloem",
+  "naam": "Nonogram 10x10: een bloem",
+  "soort": "puzzel",
+  "icoon": "🌼",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een bloem verschijnen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

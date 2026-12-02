@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-op-een-driehoekrooster",
+  "naam": "Puzzel op een driehoekrooster",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Een puzzel op een rooster van driehoeken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

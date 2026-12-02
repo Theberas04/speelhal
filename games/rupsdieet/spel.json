@@ -1,0 +1,12 @@
+{
+  "id": "rupsdieet",
+  "naam": "Rupsdieet",
+  "soort": "arcade",
+  "icoon": "🎮",
+  "uitleg": "Eet alles op, maar ontwijk de jager.",
+  "besturing": [
+    "pijltjestoetsen",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

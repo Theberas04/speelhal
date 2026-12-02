@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-buitenspelen",
+  "naam": "Wat hoort er niet bij? buitenspelen",
+  "soort": "woord",
+  "icoon": "🚫",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van buitenspelen past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

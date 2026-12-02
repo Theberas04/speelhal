@@ -1,0 +1,12 @@
+{
+  "id": "sommentoets-oppervlakte",
+  "naam": "Sommentoets oppervlakte",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over oppervlakte — hoe hoog scoor jij?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

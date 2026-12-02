@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-schoolvakken",
+  "naam": "Letters rapen: schoolvakken",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolvakken.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

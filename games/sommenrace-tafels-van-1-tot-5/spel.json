@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-tafels-van-1-tot-5",
+  "naam": "Sommenrace: tafels van 1 tot 5",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Race tegen de klok met sommen over tafels van 1 tot 5.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

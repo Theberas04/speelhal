@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-ongelijke-blokken",
+  "naam": "Sudoku met ongelijke blokken",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sudoku-variant: de blokken zijn geen vierkanten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

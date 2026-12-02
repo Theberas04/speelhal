@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-min-groep-8",
+  "naam": "Rekenen met min (groep 8)",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Oefen min op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

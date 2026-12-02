@@ -1,0 +1,12 @@
+{
+  "id": "anagrammen-balsporten",
+  "naam": "Anagrammen: balsporten",
+  "soort": "woord",
+  "icoon": "🔀",
+  "uitleg": "Hussel de letters van woorden uit het thema balsporten weer goed.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

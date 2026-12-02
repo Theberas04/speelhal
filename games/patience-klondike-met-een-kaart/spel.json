@@ -1,11 +1,11 @@
 {
-  "id": "patience-klondike-met-een-kaart",
-  "naam": "Patience: Klondike met één kaart",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "De makkelijkste variant.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "patience-klondike-met-een-kaart",
+ "naam": "Klondike met één kaart",
+ "soort": "kaart",
+ "icoon": "🃏",
+ "uitleg": "Klondike waarbij je telkens één kaart uit de stapel omdraait.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

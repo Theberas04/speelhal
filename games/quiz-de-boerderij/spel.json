@@ -1,0 +1,11 @@
+{
+  "id": "quiz-de-boerderij",
+  "naam": "Quiz: de boerderij",
+  "soort": "woord",
+  "icoon": "❓",
+  "uitleg": "Tien meerkeuzevragen over de boerderij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

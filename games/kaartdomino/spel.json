@@ -1,0 +1,12 @@
+{
+  "id": "kaartdomino",
+  "naam": "Kaartdomino",
+  "soort": "kaart",
+  "icoon": "🂱",
+  "uitleg": "Kaartspel: kaartdomino -- speel het uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

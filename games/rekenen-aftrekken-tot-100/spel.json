@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-aftrekken-tot-100",
+  "naam": "Rekenen: aftrekken tot 100",
+  "soort": "getal",
+  "icoon": "💯",
+  "uitleg": "Rekenspel met aftrekken tot 100: zoveel mogelijk sommen goed in de tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

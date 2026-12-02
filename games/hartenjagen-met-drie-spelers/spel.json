@@ -2,8 +2,8 @@
   "id": "hartenjagen-met-drie-spelers",
   "naam": "Hartenjagen met drie spelers",
   "soort": "kaart",
-  "icoon": "🃁",
-  "uitleg": "Met zijn drieën.",
+  "icoon": "♥️",
+  "uitleg": "Zo weinig mogelijk strafpunten; speel door tot iemand 100 haalt.",
   "besturing": [
     "muis"
   ],

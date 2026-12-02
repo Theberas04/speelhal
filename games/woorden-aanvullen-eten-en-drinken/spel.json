@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-eten-en-drinken",
+  "naam": "Woorden aanvullen: eten en drinken",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit eten en drinken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

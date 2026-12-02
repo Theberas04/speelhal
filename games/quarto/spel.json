@@ -1,0 +1,12 @@
+{
+  "id": "quarto",
+  "naam": "Quarto",
+  "soort": "bord",
+  "icoon": "🔷",
+  "uitleg": "Je kiest een stuk en geeft het aan de tegenstander; vier op een rij met een gedeelde eigenschap wint.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

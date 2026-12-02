@@ -1,0 +1,12 @@
+{
+  "id": "galgje-met-hints-planten",
+  "naam": "Galgje met hints: planten",
+  "soort": "woord",
+  "icoon": "🟩",
+  "uitleg": "Galgje over planten, met een hint bij elke fout.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

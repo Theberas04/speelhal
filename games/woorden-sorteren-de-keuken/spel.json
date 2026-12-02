@@ -1,0 +1,11 @@
+{
+ "id": "woorden-sorteren-de-keuken",
+ "naam": "Woorden sorteren: de keuken",
+ "soort": "woord",
+ "icoon": "🗂",
+ "uitleg": "Tik een woord en dan de groep waar het bij hoort.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kenken-4x4",
+  "naam": "Kenken 4x4",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Rekenen en sudoku in één klein rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

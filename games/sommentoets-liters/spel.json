@@ -1,0 +1,11 @@
+{
+  "id": "sommentoets-liters",
+  "naam": "Sommentoets liters",
+  "soort": "getal",
+  "icoon": "📝",
+  "uitleg": "Tien sommen over liters -- hoe hoog scoor jij?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

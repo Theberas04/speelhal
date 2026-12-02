@@ -1,0 +1,13 @@
+{
+  "id": "motorcross",
+  "naam": "Motorcross",
+  "soort": "arcade",
+  "icoon": "🏍️",
+  "uitleg": "Spring over heuvels en blijf op de motor.",
+  "besturing": [
+    "pijltjes",
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

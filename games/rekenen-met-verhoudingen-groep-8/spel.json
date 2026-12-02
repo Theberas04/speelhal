@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-verhoudingen-groep-8",
+  "naam": "Rekenen met verhoudingen (groep 8)",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 8: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

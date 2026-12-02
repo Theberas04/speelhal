@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-insecten",
+  "naam": "Woorden van vijf letters: insecten",
+  "soort": "woord",
+  "icoon": "5️⃣",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema insecten.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

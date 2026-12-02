@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-de-wolf-de-geit-en-de-kool",
+  "naam": "Puzzel: de wolf, de geit en de kool",
+  "soort": "puzzel",
+  "icoon": "🐺",
+  "uitleg": "Steek over zonder iets op te eten.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

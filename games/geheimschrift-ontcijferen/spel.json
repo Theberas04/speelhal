@@ -1,0 +1,12 @@
+{
+  "id": "geheimschrift-ontcijferen",
+  "naam": "Geheimschrift ontcijferen",
+  "soort": "denken",
+  "icoon": "🕷",
+  "uitleg": "Los de boodschap op.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rijmwoorden-huis-en-tuin",
+  "naam": "Rijmwoorden: huis en tuin",
+  "soort": "woord",
+  "icoon": "🎶",
+  "uitleg": "Koppel woorden uit het thema huis en tuin die op elkaar rijmen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

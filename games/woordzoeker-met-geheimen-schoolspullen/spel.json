@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-schoolspullen",
+  "naam": "Woordzoeker met geheimen: schoolspullen",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over schoolspullen waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

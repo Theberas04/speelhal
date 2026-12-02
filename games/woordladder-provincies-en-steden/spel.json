@@ -1,0 +1,11 @@
+{
+  "id": "woordladder-provincies-en-steden",
+  "naam": "Woordladder: provincies en steden",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit provincies en steden bij het andere.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

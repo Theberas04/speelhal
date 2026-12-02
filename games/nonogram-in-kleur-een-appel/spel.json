@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-in-kleur-een-appel",
+  "naam": "Nonogram in kleur: een appel",
+  "soort": "puzzel",
+  "icoon": "🟥",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een appel verschijnt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaken-pasklaar",
+  "naam": "Schaken: pasklaar",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Speel schaken: pasklaar uit tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

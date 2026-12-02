@@ -1,0 +1,11 @@
+{
+  "id": "wat-hoort-er-niet-bij-bij-ons-in-nederland",
+  "naam": "Wat hoort er niet bij? bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "❗",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van bij ons in Nederland past.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "letters-rapen-feest-en-taart",
+  "naam": "Letters rapen: feest en taart",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit feest en taart.",
+  "besturing": [
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

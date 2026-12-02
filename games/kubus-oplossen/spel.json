@@ -1,0 +1,11 @@
+{
+  "id": "kubus-oplossen",
+  "naam": "Kubus oplossen",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Draai de kubus naar één kleur per kant.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

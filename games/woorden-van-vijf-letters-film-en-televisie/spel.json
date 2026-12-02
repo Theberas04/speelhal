@@ -1,0 +1,11 @@
+{
+  "id": "woorden-van-vijf-letters-film-en-televisie",
+  "naam": "Woorden van vijf letters: film en televisie",
+  "soort": "woord",
+  "icoon": "🖐️",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema film en televisie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "schilderen-binnen-de-lijnen",
+  "naam": "Schilderen binnen de lijnen",
+  "soort": "arcade",
+  "icoon": "🎨",
+  "uitleg": "Kleur precies binnen de rand.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

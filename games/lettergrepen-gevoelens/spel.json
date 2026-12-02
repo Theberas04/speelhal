@@ -1,0 +1,11 @@
+{
+  "id": "lettergrepen-gevoelens",
+  "naam": "Lettergrepen: gevoelens",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit gevoelens in de juiste lettergrepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

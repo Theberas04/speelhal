@@ -1,0 +1,12 @@
+{
+  "id": "woorden-sorteren-kleding",
+  "naam": "Woorden sorteren: kleding",
+  "soort": "woord",
+  "icoon": "🗂️",
+  "uitleg": "Kies bij elk kledingwoord de juiste groep.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

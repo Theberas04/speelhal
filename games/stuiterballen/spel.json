@@ -1,0 +1,13 @@
+{
+  "id": "stuiterballen",
+  "naam": "Stuiterballen",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Bots tegen alles en scoor.",
+  "besturing": [
+    "muis",
+    "vegen",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

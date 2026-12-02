@@ -1,0 +1,12 @@
+{
+  "id": "woordzoeker-met-geheimen-insecten",
+  "naam": "Woordzoeker met geheimen: insecten",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Woordzoeker over insecten waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

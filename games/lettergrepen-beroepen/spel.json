@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-beroepen",
+  "naam": "Lettergrepen: beroepen",
+  "soort": "woord",
+  "icoon": "✂️",
+  "uitleg": "Tik woorden uit beroepen in de juiste lettergrepen.",
+  "besturing": [
+    "tikken",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

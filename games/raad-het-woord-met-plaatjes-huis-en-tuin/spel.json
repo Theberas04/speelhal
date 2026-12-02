@@ -1,0 +1,11 @@
+{
+  "id": "raad-het-woord-met-plaatjes-huis-en-tuin",
+  "naam": "Raad het woord met plaatjes: huis en tuin",
+  "soort": "woord",
+  "icoon": "🖌",
+  "uitleg": "Raad het woord uit huis en tuin aan de hand van tekeningen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

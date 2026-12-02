@@ -1,0 +1,12 @@
+{
+  "id": "raad-het-woord-met-plaatjes-beroepen",
+  "naam": "Raad het woord met plaatjes: beroepen",
+  "soort": "woord",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit beroepen aan de hand van tekeningen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "gewonnen"
+}

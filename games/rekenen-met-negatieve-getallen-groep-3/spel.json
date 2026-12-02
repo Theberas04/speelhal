@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-negatieve-getallen-groep-3",
+  "naam": "Rekenen met negatieve getallen (groep 3)",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 3: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

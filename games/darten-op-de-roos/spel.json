@@ -1,0 +1,11 @@
+{
+  "id": "darten-op-de-roos",
+  "naam": "Darten op de roos",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik op de roos.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

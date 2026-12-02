@@ -1,0 +1,12 @@
+{
+  "id": "wat-hoort-er-niet-bij-weer-en-seizoenen",
+  "naam": "Wat hoort er niet bij? weer en seizoenen",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van weer en seizoenen past.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

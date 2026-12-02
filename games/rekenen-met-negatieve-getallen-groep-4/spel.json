@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-negatieve-getallen-groep-4",
+  "naam": "Rekenen met negatieve getallen (groep 4)",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 4: zoveel mogelijk sommen goed.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

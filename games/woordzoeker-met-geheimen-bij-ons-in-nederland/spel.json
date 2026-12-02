@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-bij-ons-in-nederland",
+  "naam": "Woordzoeker met geheimen: bij ons in Nederland",
+  "soort": "woord",
+  "icoon": "🔑",
+  "uitleg": "Woordzoeker over bij ons in Nederland waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

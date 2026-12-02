@@ -1,0 +1,12 @@
+{
+  "id": "sommenrace-wortels-trekken",
+  "naam": "Sommenrace: wortels trekken",
+  "soort": "getal",
+  "icoon": "🏁",
+  "uitleg": "Race tegen de klok met sommen over wortels trekken.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

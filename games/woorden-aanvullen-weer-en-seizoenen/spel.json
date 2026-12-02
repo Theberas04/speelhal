@@ -1,0 +1,12 @@
+{
+  "id": "woorden-aanvullen-weer-en-seizoenen",
+  "naam": "Woorden aanvullen: weer en seizoenen",
+  "soort": "woord",
+  "icoon": "✏️",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit weer en seizoenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

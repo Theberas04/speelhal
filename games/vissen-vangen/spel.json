@@ -1,0 +1,12 @@
+{
+  "id": "vissen-vangen",
+  "naam": "Vissen vangen",
+  "soort": "arcade",
+  "icoon": "🎣",
+  "uitleg": "Haal de vissen binnen met een hengel.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

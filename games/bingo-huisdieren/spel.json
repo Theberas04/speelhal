@@ -1,0 +1,11 @@
+{
+  "id": "bingo-huisdieren",
+  "naam": "Bingo: huisdieren",
+  "soort": "woord",
+  "icoon": "🎱",
+  "uitleg": "Speel bingo met woorden uit het thema huisdieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

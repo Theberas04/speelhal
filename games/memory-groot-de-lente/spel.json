@@ -1,0 +1,12 @@
+{
+  "id": "memory-groot-de-lente",
+  "naam": "Memory groot: de lente",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Memory over de lente met meer kaartjes en een klok erbij.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

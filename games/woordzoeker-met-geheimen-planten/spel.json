@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-geheimen-planten",
+  "naam": "Woordzoeker met geheimen: planten",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Woordzoeker over planten waarbij je na elk gevonden woord een letter verdient.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

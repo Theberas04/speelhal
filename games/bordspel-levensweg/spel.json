@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-levensweg",
+  "naam": "Bordspel: levensweg",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Een eigen levensweg met draaischijf, keuzes en levenssaldo.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}
