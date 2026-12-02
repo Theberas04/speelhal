@@ -3,6 +3,9 @@
 (function () {
   "use strict";
   var begin = Date.now();
+  // In de speelhal zit dit spel in een kader; dan is de terugknop van de schil
+  // dubbel met die van de speelhal zelf.
+  if (window.parent !== window) document.body.classList.add("ingebed");
   var scoreVak = document.getElementById("hud-score");
   var tijdVak = document.getElementById("hud-tijd");
   var melding = document.getElementById("hud-melding");

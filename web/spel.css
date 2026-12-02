@@ -1,36 +1,88 @@
+/* De schil om een spel -- zelfde stijl als de speelhal: bosgroen, room en goud. */
 :root {
-  --accent: #2563eb; --accent-2: #7c3aed; --goed: #0f9d58;
-  --tekst: #1b1f2a; --muted: #6b7280; --lijn: #e6e8f0; --vlak: #fff; --achter: #f7f8fc;
+  --nacht-1: #0b1a14; --nacht-2: #143026;
+  --room: #fbf4e6; --room-2: #f3e7cf;
+  --goud: #e9a93c; --goud-2: #ffd27a; --goud-donker: #a86f1c;
+  --blad: #4aa862;
+  --tekst: #2a2119; --muted: #7b6a55; --lijn: #ded0b4; --goed: #3f8f4f;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
 body {
-  background: var(--achter); color: var(--tekst);
-  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tekst);
+  font: 16px/1.45 "Trebuchet MS", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   display: flex; flex-direction: column;
+  background:
+    radial-gradient(760px 300px at 15% -10%, rgba(255, 210, 122, .12), transparent 62%),
+    linear-gradient(180deg, var(--nacht-1), #10251d);
 }
 .kopspel {
-  padding: .7rem clamp(.8rem, 2.5vw, 1.3rem) .5rem;
-  background: var(--vlak); border-bottom: 1px solid var(--lijn);
+  padding: .7rem clamp(.8rem, 2.5vw, 1.3rem) .6rem;
+  border-bottom: 1px solid rgba(255, 210, 122, .2);
+  background: linear-gradient(180deg, rgba(23, 50, 40, .95), rgba(13, 30, 23, .92));
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .38);
+  color: #fdf6e6;
 }
-.kopspel h1 { margin: 0; font-size: 1.15rem; }
-.kopspel .uitleg { margin: .15rem 0 .4rem; color: var(--muted); font-size: .88rem; }
-.hud { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; font-size: .9rem; }
-.hud .vak { background: #f1f2f7; border-radius: 8px; padding: .25rem .6rem; color: var(--muted); }
-.hud .vak b { color: var(--tekst); }
+.spelkop-boven { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+.kopspel h1 { display: flex; align-items: center; gap: .5rem; margin: 0; font-size: 1.2rem; text-shadow: 0 2px 6px rgba(0, 0, 0, .5); }
+.spel-icoon {
+  display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; font-size: 1.1rem;
+  background: radial-gradient(circle at 34% 26%, #fffdf6, #ecdcbd 70%, #d9c39a);
+  border: 1px solid rgba(120, 90, 30, .35);
+  box-shadow: inset 0 2px 0 #fff, 0 4px 10px rgba(0, 0, 0, .35);
+}
+.spel-terug {
+  margin-left: auto; order: 2; text-decoration: none; font-size: .85rem; font-weight: 700;
+  color: #3a2405; padding: .35rem .75rem; border-radius: 999px; border: 1px solid #b07a1c;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 60%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .75), 0 2px 6px rgba(0, 0, 0, .3);
+}
+body.ingebed .spel-terug { display: none; }
+.kopspel .uitleg { margin: .35rem 0 .45rem; color: #c9dccf; font-size: .88rem; }
+.hud { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; margin: 0; font-size: .9rem; }
+.hud .vak {
+  display: inline-flex; align-items: baseline; gap: .4rem;
+  padding: .3rem .8rem; border-radius: 999px; color: #6f5c40; font-weight: 700; font-size: .8rem;
+  text-transform: uppercase; letter-spacing: .04em;
+  background: linear-gradient(180deg, #fffdf7, var(--room-2));
+  border: 1px solid var(--lijn);
+  box-shadow: inset 0 1px 0 #fff, 0 3px 8px rgba(0, 0, 0, .3);
+}
+.hud .vak b { color: var(--tekst); font-size: 1rem; text-transform: none; letter-spacing: 0; }
 .hud button {
-  font: inherit; font-weight: 600; cursor: pointer; margin-left: auto;
-  padding: .4rem .9rem; border-radius: 9px; border: 1px solid transparent;
-  background: var(--accent); color: #fff;
+  font: inherit; font-weight: 700; cursor: pointer; margin-left: auto;
+  padding: .45rem 1rem; border-radius: 12px; border: 1px solid #b07a1c;
+  color: #3a2405; text-shadow: 0 1px 0 rgba(255, 255, 255, .4);
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 3px 0 #96660f, 0 8px 16px rgba(0, 0, 0, .3);
+  transition: transform .06s ease, box-shadow .12s ease;
 }
-.hud button.zacht { background: #fff; border-color: var(--lijn); color: var(--tekst); font-weight: 500; margin-left: 0; }
-.vlak { flex: 1; display: grid; place-items: center; padding: clamp(.5rem, 2vw, 1.2rem); min-height: 0; overflow: auto; }
-canvas { background: #fff; border-radius: 12px; box-shadow: 0 1px 2px rgba(20,24,40,.06), 0 10px 26px rgba(20,24,40,.07); max-width: 100%; }
+.hud button:hover { filter: brightness(1.06); }
+.hud button:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), 0 1px 0 #96660f; }
+.hud button.zacht {
+  margin-left: 0; color: #fdf6e6; border-color: rgba(255, 255, 255, .22); text-shadow: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .05));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 2px 0 rgba(0, 0, 0, .3);
+}
+.vlak {
+  flex: 1; display: grid; place-items: center; min-height: 0; overflow: auto;
+  padding: clamp(.5rem, 2vw, 1.2rem);
+}
+canvas {
+  max-width: 100%; background: #fff; border-radius: 16px;
+  border: 1px solid rgba(255, 210, 122, .3);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+}
 .grid { display: grid; gap: .4rem; }
 .knopje {
-  font: inherit; cursor: pointer; border: 1px solid var(--lijn); background: #fff;
-  border-radius: 10px; padding: .1rem; aspect-ratio: 1;
+  font: inherit; cursor: pointer; padding: .1rem; aspect-ratio: 1;
+  border: 1px solid var(--lijn); border-radius: 12px; color: var(--tekst);
+  background: linear-gradient(180deg, #fffdf8, var(--room-2));
+  box-shadow: inset 0 1px 0 #fff, 0 3px 0 #d5c2a0, 0 6px 12px rgba(0, 0, 0, .25);
+  transition: transform .06s ease, box-shadow .1s ease;
 }
+.knopje:hover { filter: brightness(1.03); }
+.knopje:active { transform: translateY(2px); box-shadow: inset 0 1px 0 #fff, 0 1px 0 #d5c2a0; }
 .knopje.klein { aspect-ratio: auto; padding: .45rem .7rem; }
-.klaar-melding { color: var(--goed); font-weight: 600; min-height: 1.2em; }
-.klad { color: var(--muted); font-size: .85rem; text-align: center; }
+.klaar-melding { margin: .35rem 0 0; color: #ffd27a; font-weight: 700; min-height: 1.2em; }
+.klad { color: #c9dccf; font-size: .85rem; text-align: center; }

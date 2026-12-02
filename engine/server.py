@@ -58,12 +58,15 @@ SPELPAGINA = """<!DOCTYPE html>
 </head>
 <body>
 <header class="kopspel">
-  <h1>{icoon} {naam}</h1>
+  <div class="spelkop-boven">
+    <h1><span class="spel-icoon">{icoon}</span> {naam}</h1>
+    <a class="spel-terug" href="/">Terug naar de speelhal</a>
+  </div>
   <p class="uitleg">{uitleg}</p>
   <p class="hud">
-    <span class="vak">Score: <b id="hud-score">0</b></span>
-    <span class="vak">Tijd: <b id="hud-tijd">0:00</b></span>
-    <span class="vak">Besturing: {besturing}</span>
+    <span class="vak">Score <b id="hud-score">0</b></span>
+    <span class="vak">Tijd <b id="hud-tijd">0:00</b></span>
+    <span class="vak">Besturing <b>{besturing}</b></span>
     <button id="hud-opnieuw">Opnieuw</button>
   </p>
   <p id="hud-melding" class="klaar-melding"></p>

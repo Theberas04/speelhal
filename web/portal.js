@@ -65,7 +65,7 @@
     rooster.innerHTML = "";
     lijst.forEach(function (spel) {
       var kaart = document.createElement("button");
-      kaart.className = "spelkaart";
+      kaart.className = "spelkaart soort-" + spel.soort;
       kaart.type = "button";
       var vordering = (staat.vorderingen || []).filter(function (v) { return v.spel_id === spel.id; })[0];
       kaart.innerHTML =
