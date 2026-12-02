@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-dame-eindspel",
   "naam": "Schaakpuzzel: dame-eindspel",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Mat in het eindspel.",
+  "icoon": "♕",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat in het eindspel met de dame, in twee zetten."
 }

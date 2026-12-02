@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-de-ontdekking",
   "naam": "Schaakpuzzel: de ontdekking",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Val aan door weg te gaan.",
+  "icoon": "♝",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Beweeg het stuk tussen de toren en de zwarte dame weg voor een ontdekte aanval."
 }

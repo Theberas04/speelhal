@@ -3,10 +3,10 @@
   "naam": "Schaken (beginner)",
   "soort": "bord",
   "icoon": "♟️",
-  "uitleg": "Begin met de basisregels en een eenvoudige tegenstander.",
   "besturing": [
     "muis",
     "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Begin met de basisregels: legale zetten, schaak en schaakmat. Je wint door de zwarte koning mat te zetten."
 }

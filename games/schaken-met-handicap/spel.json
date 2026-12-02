@@ -2,10 +2,11 @@
   "id": "schaken-met-handicap",
   "naam": "Schaken met handicap",
   "soort": "bord",
-  "icoon": "♞",
-  "uitleg": "Bordspel: schaken met handicap -- speel het uit tegen de computer.",
+  "icoon": "♜",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Voorgeven: zwart begint zonder dame en zonder een toren."
 }

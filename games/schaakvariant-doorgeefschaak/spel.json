@@ -2,10 +2,11 @@
   "id": "schaakvariant-doorgeefschaak",
   "naam": "Schaakvariant: doorgeefschaak",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Bordspel: schaakvariant: doorgeefschaak -- speel het uit tegen de computer.",
+  "icoon": "♖",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Doorgeefschaak: twee spelers spelen om de beurt op hetzelfde bord, met alle regels. Winst door schaakmat."
 }

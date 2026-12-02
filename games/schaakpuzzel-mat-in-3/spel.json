@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-mat-in-3",
   "naam": "Schaakpuzzel: mat in 3",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Drie zetten vooruit denken.",
+  "icoon": "♜",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie zetten vooruit denken: dwing de mat af in drie zetten."
 }

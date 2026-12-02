@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-torenmat",
   "naam": "Schaakpuzzel: torenmat",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Mat met toren en koning.",
+  "icoon": "♖",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat met toren en koning in twee zetten."
 }

@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-pionpromotie",
   "naam": "Schaakpuzzel: pionpromotie",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Haal de dame.",
+  "icoon": "♙",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "De pion promoveert en geeft meteen mat. Kies het juiste stuk."
 }

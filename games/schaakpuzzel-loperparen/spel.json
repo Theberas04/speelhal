@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-loperparen",
   "naam": "Schaakpuzzel: loperparen",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Twee lopers tegen een koning.",
+  "icoon": "♗",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Het loperpaar zet de koning in de hoek mat in drie zetten."
 }

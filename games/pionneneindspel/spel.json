@@ -2,10 +2,11 @@
   "id": "pionneneindspel",
   "naam": "Pionneneindspel",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Leer de fijne kneepjes van het eindspel: breng je pion naar de overkant.",
+  "icoon": "♙",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Eindspel met één pion: breng hem legaal naar de promotie. De zwarte koning loert."
 }

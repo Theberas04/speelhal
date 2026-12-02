@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-verdedigen",
   "naam": "Schaakpuzzel: verdedigen",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Vind de enige redding.",
+  "icoon": "🛡️",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind de enige redding: blokkeer de dreigende mat."
 }

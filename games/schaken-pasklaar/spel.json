@@ -2,10 +2,11 @@
   "id": "schaken-pasklaar",
   "naam": "Schaken: pasklaar",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Speel schaken: pasklaar uit tegen de computer.",
+  "icoon": "♔",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Een gewone partij met alle regels. Winst door schaakmat."
 }

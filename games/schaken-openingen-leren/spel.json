@@ -2,10 +2,11 @@
   "id": "schaken-openingen-leren",
   "naam": "Schaken: openingen leren",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Speel schaken: openingen leren uit tegen de computer.",
+  "icoon": "📘",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Oefen een opening. De tip toont een bekende reeks; speel verder met de gewone regels."
 }

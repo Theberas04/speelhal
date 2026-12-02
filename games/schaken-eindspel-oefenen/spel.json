@@ -2,10 +2,11 @@
   "id": "schaken-eindspel-oefenen",
   "naam": "Schaken: eindspel oefenen",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Speel schaken: eindspel oefenen uit tegen de computer.",
+  "icoon": "♕",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Leer het basiseindspel: koning en dame mat tegen de zwarte koning."
 }

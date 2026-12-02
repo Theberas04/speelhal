@@ -1,0 +1,3005 @@
+3000 spellen; elk wordt in een echte browser geopend en bespeeld.
+
+  ok   2048             2048
+  ok   2048-met-blokkers 2048 met blokkers
+  ok   2048-op-6x6      2048 op 6×6
+  ok   24-spel          24-spel
+  ok   abalone          Abalone
+  ok   accordion-patience Accordion
+  ok   aces-up          Aces Up
+  ok   achtervolging-met-politie Achtervolging met politie
+  ok   afronden         Afronden
+  ok   afronden-op-decimalen Afronden op decimalen
+  ok   afronden-op-tientallen Afronden op tientallen
+  ok   aftrekken-onder-tijdsdruk Aftrekken onder tijdsdruk
+  ok   aftrekken-tot-100 Aftrekken tot 100
+  ok   aftrekken-tot-1000 Aftrekken tot 1000
+  ok   airhockey        Airhockey
+  ok   akari-lichten-aan Akari (lichten aan)
+  ok   amazone          Amazone
+  ok   amazone-met-muren Amazone met muren
+  ok   anagrammen       Anagrammen
+  ok   anagrammen-autosport Anagrammen: autosport
+  ok   anagrammen-balsporten Anagrammen: balsporten
+  ok   anagrammen-beroepen Anagrammen: beroepen
+  ok   anagrammen-bij-ons-in-nederland Anagrammen: bij ons in Nederland
+  ok   anagrammen-boerderijdieren Anagrammen: boerderijdieren
+  ok   anagrammen-buitenspelen Anagrammen: buitenspelen
+  ok   anagrammen-de-boerderij Anagrammen: de boerderij
+  ok   anagrammen-de-herfst Anagrammen: de herfst
+  ok   anagrammen-de-keuken Anagrammen: de keuken
+  ok   anagrammen-de-lente Anagrammen: de lente
+  ok   anagrammen-de-ruimte Anagrammen: de ruimte
+  ok   anagrammen-de-winter Anagrammen: de winter
+  ok   anagrammen-de-zomer Anagrammen: de zomer
+  ok   anagrammen-dieren Anagrammen: dieren
+  ok   anagrammen-eten-en-drinken Anagrammen: eten en drinken
+  ok   anagrammen-feest-en-taart Anagrammen: feest en taart
+  ok   anagrammen-feestdagen Anagrammen: feestdagen
+  ok   anagrammen-film-en-televisie Anagrammen: film en televisie
+  ok   anagrammen-geld  Anagrammen: geld
+  ok   anagrammen-geschiedenis Anagrammen: geschiedenis
+  ok   anagrammen-gevoelens Anagrammen: gevoelens
+  ok   anagrammen-het-lichaam Anagrammen: het lichaam
+  ok   anagrammen-huis-en-tuin Anagrammen: huis en tuin
+  ok   anagrammen-huisdieren Anagrammen: huisdieren
+  ok   anagrammen-insecten Anagrammen: insecten
+  ok   anagrammen-kleding Anagrammen: kleding
+  ok   anagrammen-kleuren-en-vormen Anagrammen: kleuren en vormen
+  ok   anagrammen-kunst Anagrammen: kunst
+  ok   anagrammen-landen Anagrammen: landen
+  ok   anagrammen-muziek Anagrammen: muziek
+  ok   anagrammen-muziekinstrumenten Anagrammen: muziekinstrumenten
+  ok   anagrammen-planten Anagrammen: planten
+  ok   anagrammen-provincies-en-steden Anagrammen: provincies en steden
+  ok   anagrammen-reizen Anagrammen: reizen
+  ok   anagrammen-reptielen Anagrammen: reptielen
+  ok   anagrammen-schoolspullen Anagrammen: schoolspullen
+  ok   anagrammen-schoolvakken Anagrammen: schoolvakken
+  ok   anagrammen-sport Anagrammen: sport
+  ok   anagrammen-sprookjes Anagrammen: sprookjes
+  ok   anagrammen-techniek Anagrammen: techniek
+  ok   anagrammen-vervoer Anagrammen: vervoer
+  ok   anagrammen-vissen Anagrammen: vissen
+  ok   anagrammen-vogels Anagrammen: vogels
+  ok   anagrammen-watersport Anagrammen: watersport
+  ok   anagrammen-weer-en-seizoenen Anagrammen: weer en seizoenen
+  ok   anagrammen-wilde-dieren Anagrammen: wilde dieren
+  ok   anagrammen-wintersport Anagrammen: wintersport
+  ok   anagrammen-zeedieren Anagrammen: zeedieren
+  ok   anagramrace      Anagramrace
+  ok   antoniemen       Antoniemen
+  ok   antoniemen-2     Antoniemen
+  ok   arkanoid-met-power-ups Arkanoid met power-ups
+  ok   arkanoid-met-power-ups-2 Arkanoid met power-ups
+  ok   arrow-sudoku     Arrow sudoku
+  ok   arrow-sudoku-9x9 Arrow sudoku 9x9
+  ok   arukone          Arukone
+  ok   arukone-groot    Arukone groot
+  ok   asteroiden-kapotschieten Asteroïden kapotschieten
+  ok   asteroiden-ontwijken Asteroiden ontwijken
+  ok   asteroids-met-splitstenen Asteroids met splitstenen
+  ok   asteroids-met-wormgat Asteroids met wormgat
+  ok   astronaut-in-het-ruimtestation Astronaut in het ruimtestation
+  ok   astronaut-op-de-maan Astronaut op de maan
+  ok   awele            Awele
+  ok   baccarat         Baccarat
+  ok   backgammon       Backgammon
+  ok   backgammon-met-blokken Backgammon met blokken
+  ok   backgammon-met-verdubbelaar Backgammon met verdubbelaar
+  ok   badminton-in-de-wind Badminton in de wind
+  ok   bal-hooghouden   Bal hooghouden
+  ok   bal-hooghouden-2 Bal hooghouden
+  ok   balanceren-op-een-bal Balanceren op een bal
+  ok   ballen-gooien    Ballen gooien
+  ok   ballen-vangen    Ballen vangen
+  ok   ballenkanon      Ballenkanon
+  ok   ballonnen-doorprikken Ballonnen doorprikken
+  ok   ballonnen-prikken Ballonnen prikken
+  ok   ballonvaart      Ballonvaart
+  ok   basketbal-in-een-minuut Basketbal in één minuut
+  ok   basketbal-met-wind Basketbal met wind
+  ok   basketbal-met-zwaartekracht Basketbal met zwaartekracht
+  ok   basketbal-mikken Basketbal mikken
+  ok   basketbal-schieten Basketbal schieten
+  ok   basketbalvrije-worpen Basketbalvrije worpen
+  ok   battleships-puzzel Battleships (puzzel)
+  ok   beecher-patience Westcliff
+  ok   begin-van-een-kaartspel Begin van een kaartspel
+  ok   beroepen-raden   Beroepen raden
+  ok   beroepen-uit-een-zin-raden Beroepen: uit een zin raden
+  ok   beroepen-vroeger-en-nu Beroepen: vroeger en nu
+  ok   beroepen-welk-gereedschap Beroepen: welk gereedschap?
+  ok   betekenis-van-namen Betekenis van namen
+  ok   bewerkingen-kiezen Bewerkingen kiezen
+  ok   bijtjes-naar-de-korf Bijtjes naar de korf
+  ok   bijtjes-vangen   Bijtjes vangen
+  ok   biljart          Biljart
+  ok   binair-rekenen   Binair rekenen
+  ok   bingo-autosport  Bingo: autosport
+  ok   bingo-balsporten Bingo: balsporten
+  ok   bingo-beroepen   Bingo: beroepen
+  ok   bingo-bij-ons-in-nederland Bingo: bij ons in Nederland
+  ok   bingo-boerderijdieren Bingo: boerderijdieren
+  ok   bingo-buitenspelen Bingo: buitenspelen
+  ok   bingo-de-boerderij Bingo: de boerderij
+  ok   bingo-de-herfst  Bingo: de herfst
+  ok   bingo-de-keuken  Bingo: de keuken
+  ok   bingo-de-lente   Bingo: de lente
+  ok   bingo-de-ruimte  Bingo: de ruimte
+  ok   bingo-de-winter  Bingo: de winter
+  ok   bingo-de-zomer   Bingo: de zomer
+  ok   bingo-dieren     Bingo: dieren
+  ok   bingo-eten-en-drinken Bingo: eten en drinken
+  ok   bingo-feest-en-taart Bingo: feest en taart
+  ok   bingo-feestdagen Bingo: feestdagen
+  ok   bingo-film-en-televisie Bingo: film en televisie
+  ok   bingo-geld       Bingo: geld
+  ok   bingo-geschiedenis Bingo: geschiedenis
+  ok   bingo-gevoelens  Bingo: gevoelens
+  ok   bingo-het-lichaam Bingo: het lichaam
+  ok   bingo-huis-en-tuin Bingo: huis en tuin
+  ok   bingo-huisdieren Bingo: huisdieren
+  ok   bingo-insecten   Bingo: insecten
+  ok   bingo-kleding    Bingo: kleding
+  ok   bingo-kleuren-en-vormen Bingo: kleuren en vormen
+  ok   bingo-kunst      Bingo: kunst
+  ok   bingo-landen     Bingo: landen
+  ok   bingo-met-sommen Bingo met sommen
+  ok   bingo-muziek     Bingo: muziek
+  ok   bingo-muziekinstrumenten Bingo: muziekinstrumenten
+  ok   bingo-planten    Bingo: planten
+  ok   bingo-provincies-en-steden Bingo: provincies en steden
+  ok   bingo-reizen     Bingo: reizen
+  ok   bingo-reptielen  Bingo: reptielen
+  ok   bingo-schoolspullen Bingo: schoolspullen
+  ok   bingo-schoolvakken Bingo: schoolvakken
+  ok   bingo-sport      Bingo: sport
+  ok   bingo-sprookjes  Bingo: sprookjes
+  ok   bingo-techniek   Bingo: techniek
+  ok   bingo-vervoer    Bingo: vervoer
+  ok   bingo-vissen     Bingo: vissen
+  ok   bingo-vogels     Bingo: vogels
+  ok   bingo-watersport Bingo: watersport
+  ok   bingo-weer-en-seizoenen Bingo: weer en seizoenen
+  ok   bingo-wilde-dieren Bingo: wilde dieren
+  ok   bingo-wintersport Bingo: wintersport
+  ok   bingo-zeedieren  Bingo: zeedieren
+  ok   blackjack        Blackjack
+  ok   blackjack-met-splitsen Blackjack met splitsen
+  ok   blackjack-met-verdubbelen Blackjack met verdubbelen
+  ok   blikgooien       Blikgooien
+  ok   blikgooien-met-punten Blikgooien met punten
+  ok   bliksemontwijker Bliksemontwijker
+  ok   blokjes-breken-met-een-bal Blokjes breken met een bal
+  ok   blokjes-stapelen Blokjes stapelen
+  ok   blokjes-stapelen-met-gaten Blokjes stapelen met gaten
+  ok   blokken-schuiven Blokken schuiven
+  ok   blokken-vangen   Blokken vangen
+  ok   blokkenbouwsels-natekenen Blokkenbouwsels natekenen
+  ok   blokkenpuzzel-3d Blokkenpuzzel 3D
+  ok   blokkenpuzzel-met-gewichten Blokkenpuzzel met gewichten
+  ok   blokus           Blokus
+  ok   blokus-lite      Blokus-lite
+  ok   blokus-met-alle-stukken Blokus met alle stukken
+  ok   bmx-parcours     BMX-parcours
+  ok   boerenbridge     Boerenbridge
+  ok   boerenbridge-met-bieden Boerenbridge met bieden
+  ok   boggle-4x4       Boggle 4×4
+  ok   boggle-5x5       Boggle 5×5
+  ok   boggle-6x6       Boggle 6×6
+  ok   boggle-met-thema Boggle met thema
+  ok   boggle-met-zelfstandige-naamwoorden Boggle met zelfstandige naamwoorden
+  ok   boksen-met-timing Boksen met timing
+  ok   bomberman-lite   Bomberman-lite
+  ok   bomberman-lite-2 Bomberman-lite
+  ok   boodschappen-dragen Boodschappen dragen
+  ok   boodschappen-lijstje-rekenen Boodschappen lijstje rekenen
+  ok   boogschieten     Boogschieten
+  ok   boogschieten-met-wind Boogschieten met wind
+  ok   bordspel-alquerque Bordspel: alquerque
+  ok   bordspel-cluedo-lite Bordspel: cluedo-lite
+  ok   bordspel-dammen-met-drie Bordspel: dammen met drie
+  ok   bordspel-drie-op-een-rij-groot Bordspel: drie op een rij groot
+  ok   bordspel-eilanden-ontdekken Bordspel: eilanden ontdekken
+  ok   bordspel-ganzenbord Bordspel: ganzenbord
+  ok   bordspel-ganzenbord-met-opdrachten Bordspel: ganzenbord met opdrachten
+  ok   bordspel-handel-en-winst Bordspel: handel en winst
+  ok   bordspel-kastelen-veroveren Bordspel: kastelen veroveren
+  ok   bordspel-kebo    Bordspel: kebo
+  ok   bordspel-koningsspel Bordspel: koningsspel
+  ok   bordspel-levensweg Bordspel: levensweg
+  ok   bordspel-mens-erger-je-niet Bordspel: mens erger je niet
+  ok   bordspel-molens  Bordspel: molens
+  ok   bordspel-monopoly-lite Vastgoedspel (kort)
+  ok   bordspel-negen-op-een-rij Bordspel: negen op een rij
+  ok   bordspel-piratenjacht Bordspel: piratenjacht
+  ok   bordspel-ridders-en-draken Bordspel: ridders en draken
+  ok   bordspel-schat-zoeken Bordspel: schat zoeken
+  ok   bordspel-spoorwegen-bouwen Bordspel: spoorwegen bouwen
+  ok   bordspel-steden-bouwen Bordspel: steden bouwen
+  ok   bordspel-stratego-lite Bordspel: stratego-lite
+  ok   bordspel-tovenaarsstrijd Bordspel: tovenaarsstrijd
+  ok   bordspel-vier-op-een-rij Bordspel: vier op een rij
+  ok   bordspel-vijf-op-een-rij Bordspel: vijf op een rij
+  ok   bordspel-vos-en-ganzen Bordspel: vos en ganzen
+  ok   bordspel-wereldreis Bordspel: wereldreis
+  ok   boter-kaas-en-eieren-4-op-een-rij Boter-kaas-en-eieren 4 op een rij
+  ok   boter-kaas-en-eieren-4x4 Boter-kaas-en-eieren 4x4
+  ok   boter-kaas-en-eieren-5x5 Boter-kaas-en-eieren 5×5
+  ok   boterkaaseneieren Boter-kaas-en-eieren
+  ok   botsbal          Botsbal
+  ok   botsbal-met-drie-niveaus Botsbal met drie niveaus
+  ok   boulder-dash     Boulder Dash
+  ok   boulder-dash-2   Boulder Dash
+  ok   bowlen-voor-een-strike Bowlen voor een strike
+  ok   bowling          Bowling
+  ok   brandjes-blussen Brandjes blussen
+  ok   breakout-met-een-baas Breakout met een baas
+  ok   breakout-met-levels Breakout met levels
+  ok   breakout-met-onverwoestbare-blokken Breakout met onverwoestbare blokken
+  ok   breakout-met-twee-ballen Breakout met twee ballen
+  ok   breuken-naar-kommagetallen Breuken naar kommagetallen
+  ok   bridgedrive      Bridgedrive
+  ok   bristol-patience Bristol
+  ok   buizen-leggen    Buizen leggen
+  ok   buizenpuzzel-met-afsluiters Buizenpuzzel met afsluiters
+  ok   calcudoku        Calcudoku
+  ok   calcudoku-makkelijk Calcudoku makkelijk
+  ok   canasta-lite     Canasta-lite
+  ok   canfield-patience Canfield
+  ok   carcassonne-lite Carcassonne-lite
+  ok   carcassonne-met-kloosters Carcassonne met kloosters
+  ok   catan-met-een-computer-tegenstander Catan met een computer-tegenstander
+  ok   centipede        Centipede
+  ok   centipede-2      Centipede
+  ok   chicane          Schip, kapitein en bemanning
+  ok   chinese-dammen   Chinese dammen
+  ok   chinese-dammen-groot Chinese dammen groot
+  ok   cijferreeksen-afmaken Cijferreeksen afmaken
+  ok   cijferreeksen-onthouden Cijferreeksen onthouden
+  ok   cijfers-achterstevoren Cijfers achterstevoren
+  ok   cluedo-logica    Cluedo-logica
+  ok   cluedo-met-drie-verdachten Cluedo met drie verdachten
+  ok   codes-kraken     Codes kraken
+  ok   cryptogram-groot Cryptogram groot
+  ok   cryptogram-makkelijk Cryptogram makkelijk
+  ok   cryptogram-met-hints Cryptogram met hints
+  ok   cryptogram-met-thema Cryptogram met thema
+  ok   curling          Curling
+  ok   dakloper         Dakloper
+  ok   dammen-8x8-tegen-de-computer Dammen 8x8 tegen de computer
+  ok   dammen-dam-halen Dammen: dam halen
+  ok   dammen-met-blokkades Dammen met blokkades
+  ok   dammen-met-dubbele-slag Dammen met dubbele slag
+  ok   dammen-met-koningen Dammen met koningen
+  ok   dansen-op-de-maat Dansen op de maat
+  ok   darten           Darten
+  ok   darten-301       Darten: 301
+  ok   darten-501       Darten: 501
+  ok   darten-cricket   Darten: cricket
+  ok   darten-op-de-roos Darten op de roos
+  ok   darten-op-het-bord Darten op het bord
+  ok   delen-met-rest   Delen met rest
+  ok   delen-met-rest-2 Delen met rest
+  ok   delen-zonder-rest Delen zonder rest
+  ok   delers-vinden    Delers vinden
+  ok   delers-zoeken    Delers zoeken
+  ok   dialectwoorden   Dialectwoorden
+  ok   dictee-autosport Dictee: autosport
+  ok   dictee-balsporten Dictee: balsporten
+  ok   dictee-beroepen  Dictee: beroepen
+  ok   dictee-bij-ons-in-nederland Dictee: bij ons in Nederland
+  ok   dictee-boerderijdieren Dictee: boerderijdieren
+  ok   dictee-buitenspelen Dictee: buitenspelen
+  ok   dictee-de-boerderij Dictee: de boerderij
+  ok   dictee-de-herfst Dictee: de herfst
+  ok   dictee-de-keuken Dictee: de keuken
+  ok   dictee-de-lente  Dictee: de lente
+  ok   dictee-de-ruimte Dictee: de ruimte
+  ok   dictee-de-winter Dictee: de winter
+  ok   dictee-de-zomer  Dictee: de zomer
+  ok   dictee-dieren    Dictee: dieren
+  ok   dictee-eten-en-drinken Dictee: eten en drinken
+  ok   dictee-feest-en-taart Dictee: feest en taart
+  ok   dictee-feestdagen Dictee: feestdagen
+  ok   dictee-film-en-televisie Dictee: film en televisie
+  ok   dictee-geld      Dictee: geld
+  ok   dictee-geschiedenis Dictee: geschiedenis
+  ok   dictee-gevoelens Dictee: gevoelens
+  ok   dictee-het-lichaam Dictee: het lichaam
+  ok   dictee-huis-en-tuin Dictee: huis en tuin
+  ok   dictee-huisdieren Dictee: huisdieren
+  ok   dictee-insecten  Dictee: insecten
+  ok   dictee-kleding   Dictee: kleding
+  ok   dictee-kleuren-en-vormen Dictee: kleuren en vormen
+  ok   dictee-kunst     Dictee: kunst
+  ok   dictee-landen    Dictee: landen
+  ok   dictee-muziek    Dictee: muziek
+  ok   dictee-muziekinstrumenten Dictee: muziekinstrumenten
+  ok   dictee-planten   Dictee: planten
+  ok   dictee-provincies-en-steden Dictee: provincies en steden
+  ok   dictee-reizen    Dictee: reizen
+  ok   dictee-reptielen Dictee: reptielen
+  ok   dictee-schoolspullen Dictee: schoolspullen
+  ok   dictee-schoolvakken Dictee: schoolvakken
+  ok   dictee-sport     Dictee: sport
+  ok   dictee-sprookjes Dictee: sprookjes
+  ok   dictee-techniek  Dictee: techniek
+  ok   dictee-vervoer   Dictee: vervoer
+  ok   dictee-vissen    Dictee: vissen
+  ok   dictee-vogels    Dictee: vogels
+  ok   dictee-watersport Dictee: watersport
+  ok   dictee-weer-en-seizoenen Dictee: weer en seizoenen
+  ok   dictee-wilde-dieren Dictee: wilde dieren
+  ok   dictee-wintersport Dictee: wintersport
+  ok   dictee-zeedieren Dictee: zeedieren
+  ok   dieren-geluiden  Dieren: geluiden
+  ok   dieren-groepen   Dieren: groepen
+  ok   dieren-herkennen-aan-hun-geluid Toonhoogtes herkennen
+  ok   dieren-in-spreekwoorden Dieren in spreekwoorden
+  ok   dieren-mannetje-vrouwtje-jong Dieren: mannetje, vrouwtje, jong
+  ok   digger           Digger
+  ok   digger-2         Digger
+  ok   dobbel-meer-of-minder Dobbel-meer-of-minder
+  ok   dobbelbingo      Dobbelbingo
+  ok   dobbelen-om-de-beurt Dobbelen om de beurt
+  ok   dobbelpoker      Dobbelpoker
+  ok   dobbelpoker-met-drie-worpen Dobbelpoker met drie worpen
+  ok   dobbelsom        Dobbelsom
+  ok   dobbelsteen-netten Dobbelsteen-netten
+  ok   dobbelstenen-torens Dobbelstenen-torens
+  ok   doelwit-schieten Doelwit schieten
+  ok   doelwitten-klikken Doelwitten klikken
+  ok   domino           Domino
+  ok   domino-leggen-tegen-de-computer Domino leggen tegen de computer
+  ok   domino-met-blokkeren Domino met blokkeren
+  ok   domino-puzzel    Domino-puzzel
+  ok   dominoblokken-leggen Dominoblokken leggen
+  ok   doolhof          Doolhof
+  ok   doolhof-bos      Doolhof: bos
+  ok   doolhof-de-ruimte Doolhof: de ruimte
+  ok   doolhof-dierenpark Doolhof: dierenpark
+  ok   doolhof-doolhof-met-deuren Doolhof: doolhof met deuren
+  ok   doolhof-grot     Doolhof: grot
+  ok   doolhof-in-beweging Doolhof in beweging
+  ok   doolhof-in-het-donker Doolhof in het donker
+  ok   doolhof-in-je-hoofd Doolhof in je hoofd
+  ok   doolhof-kasteel  Doolhof: kasteel
+  ok   doolhof-met-sleutels Doolhof met sleutels
+  ok   doolhof-met-sleutels-bos Doolhof met sleutels: bos
+  ok   doolhof-met-sleutels-de-ruimte Doolhof met sleutels: de ruimte
+  ok   doolhof-met-sleutels-dierenpark Doolhof met sleutels: dierenpark
+  ok   doolhof-met-sleutels-doolhof-met-deuren Doolhof met sleutels: doolhof met deuren
+  ok   doolhof-met-sleutels-en-deuren Doolhof met sleutels en deuren
+  ok   doolhof-met-sleutels-grot Doolhof met sleutels: grot
+  ok   doolhof-met-sleutels-kasteel Doolhof met sleutels: kasteel
+  ok   doolhof-met-sleutels-mijn Doolhof met sleutels: mijn
+  ok   doolhof-met-sleutels-nacht Doolhof met sleutels: nacht
+  ok   doolhof-met-sleutels-onder-water Doolhof met sleutels: onder water
+  ok   doolhof-met-sleutels-school Doolhof met sleutels: school
+  ok   doolhof-met-sleutels-sneeuw Doolhof met sleutels: sneeuw
+  ok   doolhof-met-sleutels-spookhuis Doolhof met sleutels: spookhuis
+  ok   doolhof-met-sleutels-stad Doolhof met sleutels: stad
+  ok   doolhof-met-sleutels-tuin Doolhof met sleutels: tuin
+  ok   doolhof-met-sleutels-woestijn Doolhof met sleutels: woestijn
+  ok   doolhof-met-sleutels-wolken Doolhof met sleutels: wolken
+  ok   doolhof-met-twee-lagen Doolhof met twee lagen
+  ok   doolhof-mijn     Doolhof: mijn
+  ok   doolhof-nacht    Doolhof: nacht
+  ok   doolhof-onder-water Doolhof: onder water
+  ok   doolhof-school   Doolhof: school
+  ok   doolhof-sneeuw   Doolhof: sneeuw
+  ok   doolhof-spookhuis Doolhof: spookhuis
+  ok   doolhof-stad     Doolhof: stad
+  ok   doolhof-tuin     Doolhof: tuin
+  ok   doolhof-van-de-dag Doolhof van de dag
+  ok   doolhof-woestijn Doolhof: woestijn
+  ok   doolhof-wolken   Doolhof: wolken
+  ok   doolhofrace      Doolhofrace
+  ok   doorloper        Doorloper
+  ok   doorloper-met-hints Doorloper met hints
+  ok   draaien-en-schuiven Draaien en schuiven
+  ok   draaisels-180-graden Draaisels: 180 graden
+  ok   draaisels-90-graden Draaisels: 90 graden
+  ok   draak-ontwijken  Draak ontwijken
+  ok   draak-verslaan   Draak verslaan
+  ok   driehoekjes-tellen Driehoekjes tellen
+  ok   drummen-op-het-ritme Drummen op het ritme
+  ok   drums-tikken     Drums tikken
+  ok   dubbel-springen  Dubbel springen
+  ok   dubbele-letters  Dubbele letters
+  ok   duikboot-torpedo-s Duikboot-torpedo's
+  ok   duikbootrace     Duikbootrace
+  ok   duiken-naar-de-bodem Duiken naar de bodem
+  ok   duizend-worden   Duizend worden
+  ok   duizendpoot      Duizendpoot
+  ok   eendjes-schieten-kermis Eendjes schieten (kermis)
+  ok   einsteinraadsel  Einsteinraadsel
+  ok   endless-runner   Endless runner
+  ok   estafette-lopen  Estafette lopen
+  ok   estafette-met-vier-lopers Estafette met vier lopers
+  ok   fabrieksband     Fabrieksband
+  ok   faculteiten      Faculteiten
+  ok   farkle           Farkle
+  ok   farkle-met-risico Farkle met risico
+  ok   feestdagen-woorden Feestdagen: woorden
+  ok   fibonacci        Fibonacci
+  ok   filippine        Filippine
+  ok   filippine-groot  Filippine groot
+  ok   filippine-met-thema Filippine met thema
+  ok   fillomino        Fillomino
+  ok   fillomino-groot  Fillomino groot
+  ok   frisbee-gooien   Frisbee gooien
+  ok   frogger-met-stapelen Frogger met stapelen
+  ok   frogger-met-verkeer Frogger met verkeer
+  ok   frogger-met-vlot Frogger met vlot
+  ok   galaga-lite      Galaga-lite
+  ok   galaga-lite-2    Galaga-lite
+  ok   galgje           Galgje
+  ok   galgje-autosport Galgje: autosport
+  ok   galgje-balsporten Galgje: balsporten
+  ok   galgje-beroepen  Galgje: beroepen
+  ok   galgje-bij-ons-in-nederland Galgje: bij ons in Nederland
+  ok   galgje-boerderijdieren Galgje: boerderijdieren
+  ok   galgje-buitenspelen Galgje: buitenspelen
+  ok   galgje-de-boerderij Galgje: de boerderij
+  ok   galgje-de-herfst Galgje: de herfst
+  ok   galgje-de-keuken Galgje: de keuken
+  ok   galgje-de-lente  Galgje: de lente
+  ok   galgje-de-ruimte Galgje: de ruimte
+  ok   galgje-de-winter Galgje: de winter
+  ok   galgje-de-zomer  Galgje: de zomer
+  ok   galgje-dieren    Galgje: dieren
+  ok   galgje-eten-en-drinken Galgje: eten en drinken
+  ok   galgje-feest-en-taart Galgje: feest en taart
+  ok   galgje-feestdagen Galgje: feestdagen
+  ok   galgje-film-en-televisie Galgje: film en televisie
+  ok   galgje-geld      Galgje: geld
+  ok   galgje-geschiedenis Galgje: geschiedenis
+  ok   galgje-gevoelens Galgje: gevoelens
+  ok   galgje-het-lichaam Galgje: het lichaam
+  ok   galgje-huis-en-tuin Galgje: huis en tuin
+  ok   galgje-huisdieren Galgje: huisdieren
+  ok   galgje-insecten  Galgje: insecten
+  ok   galgje-kleding   Galgje: kleding
+  ok   galgje-kleuren-en-vormen Galgje: kleuren en vormen
+  ok   galgje-kunst     Galgje: kunst
+  ok   galgje-landen    Galgje: landen
+  ok   galgje-met-hints-autosport Galgje met hints: autosport
+  ok   galgje-met-hints-balsporten Galgje met hints: balsporten
+  ok   galgje-met-hints-beroepen Galgje met hints: beroepen
+  ok   galgje-met-hints-bij-ons-in-nederland Galgje met hints: bij ons in Nederland
+  ok   galgje-met-hints-boerderijdieren Galgje met hints: boerderijdieren
+  ok   galgje-met-hints-buitenspelen Galgje met hints: buitenspelen
+  ok   galgje-met-hints-de-boerderij Galgje met hints: de boerderij
+  ok   galgje-met-hints-de-herfst Galgje met hints: de herfst
+  ok   galgje-met-hints-de-keuken Galgje met hints: de keuken
+  ok   galgje-met-hints-de-lente Galgje met hints: de lente
+  ok   galgje-met-hints-de-ruimte Galgje met hints: de ruimte
+  ok   galgje-met-hints-de-winter Galgje met hints: de winter
+  ok   galgje-met-hints-de-zomer Galgje met hints: de zomer
+  ok   galgje-met-hints-dieren Galgje met hints: dieren
+  ok   galgje-met-hints-eten-en-drinken Galgje met hints: eten en drinken
+  ok   galgje-met-hints-feest-en-taart Galgje met hints: feest en taart
+  ok   galgje-met-hints-feestdagen Galgje met hints: feestdagen
+  ok   galgje-met-hints-film-en-televisie Galgje met hints: film en televisie
+  ok   galgje-met-hints-geld Galgje met hints: geld
+  ok   galgje-met-hints-geschiedenis Galgje met hints: geschiedenis
+  ok   galgje-met-hints-gevoelens Galgje met hints: gevoelens
+  ok   galgje-met-hints-het-lichaam Galgje met hints: het lichaam
+  ok   galgje-met-hints-huis-en-tuin Galgje met hints: huis en tuin
+  ok   galgje-met-hints-huisdieren Galgje met hints: huisdieren
+  ok   galgje-met-hints-insecten Galgje met hints: insecten
+  ok   galgje-met-hints-kleding Galgje met hints: kleding
+  ok   galgje-met-hints-kleuren-en-vormen Galgje met hints: kleuren en vormen
+  ok   galgje-met-hints-kunst Galgje met hints: kunst
+  ok   galgje-met-hints-landen Galgje met hints: landen
+  ok   galgje-met-hints-muziek Galgje met hints: muziek
+  ok   galgje-met-hints-muziekinstrumenten Galgje met hints: muziekinstrumenten
+  ok   galgje-met-hints-planten Galgje met hints: planten
+  ok   galgje-met-hints-provincies-en-steden Galgje met hints: provincies en steden
+  ok   galgje-met-hints-reizen Galgje met hints: reizen
+  ok   galgje-met-hints-reptielen Galgje met hints: reptielen
+  ok   galgje-met-hints-schoolspullen Galgje met hints: schoolspullen
+  ok   galgje-met-hints-schoolvakken Galgje met hints: schoolvakken
+  ok   galgje-met-hints-sport Galgje met hints: sport
+  ok   galgje-met-hints-sprookjes Galgje met hints: sprookjes
+  ok   galgje-met-hints-techniek Galgje met hints: techniek
+  ok   galgje-met-hints-vervoer Galgje met hints: vervoer
+  ok   galgje-met-hints-vissen Galgje met hints: vissen
+  ok   galgje-met-hints-vogels Galgje met hints: vogels
+  ok   galgje-met-hints-watersport Galgje met hints: watersport
+  ok   galgje-met-hints-weer-en-seizoenen Galgje met hints: weer en seizoenen
+  ok   galgje-met-hints-wilde-dieren Galgje met hints: wilde dieren
+  ok   galgje-met-hints-wintersport Galgje met hints: wintersport
+  ok   galgje-met-hints-zeedieren Galgje met hints: zeedieren
+  ok   galgje-met-onderwerpen Galgje met onderwerpen
+  ok   galgje-muziek    Galgje: muziek
+  ok   galgje-muziekinstrumenten Galgje: muziekinstrumenten
+  ok   galgje-planten   Galgje: planten
+  ok   galgje-provincies-en-steden Galgje: provincies en steden
+  ok   galgje-reizen    Galgje: reizen
+  ok   galgje-reptielen Galgje: reptielen
+  ok   galgje-schoolspullen Galgje: schoolspullen
+  ok   galgje-schoolvakken Galgje: schoolvakken
+  ok   galgje-sport     Galgje: sport
+  ok   galgje-sprookjes Galgje: sprookjes
+  ok   galgje-techniek  Galgje: techniek
+  ok   galgje-vervoer   Galgje: vervoer
+  ok   galgje-vissen    Galgje: vissen
+  ok   galgje-vogels    Galgje: vogels
+  ok   galgje-watersport Galgje: watersport
+  ok   galgje-weer-en-seizoenen Galgje: weer en seizoenen
+  ok   galgje-wilde-dieren Galgje: wilde dieren
+  ok   galgje-wintersport Galgje: wintersport
+  ok   galgje-zeedieren Galgje: zeedieren
+  ok   ganzenbord       Ganzenbord
+  ok   ganzenbord-met-rekensommen Ganzenbord met rekensommen
+  ok   ganzenbord-met-tegenslagen Ganzenbord met tegenslagen
+  ok   geheimschrift-ontcijferen Geheimschrift ontcijferen
+  ok   geheugen         Geheugen
+  ok   geheugen-boodschappenlijstje Geheugen: boodschappenlijstje
+  ok   geheugen-getallenreeks Geheugen: getallenreeks
+  ok   geheugen-kaartspel-onthouden Geheugen: kaartspel onthouden
+  ok   geheugen-kleur-en-vorm-tegelijk Geheugen: kleur en vorm tegelijk
+  ok   geheugen-kleurenreeks Geheugen: kleurenreeks
+  ok   geheugen-reeks-van-tien Geheugen: reeks van tien
+  ok   geheugen-reeks-van-twintig Geheugen: reeks van twintig
+  ok   geheugen-reeks-van-vijf Geheugen: reeks van vijf
+  ok   geheugen-voorwerpen-in-een-kamer Geheugen: voorwerpen in een kamer
+  ok   geheugen-wat-is-er-weg Geheugen: wat is er weg?
+  ok   geheugen-wat-is-erbij-gekomen Geheugen: wat is erbij gekomen?
+  ok   geheugen-woorden-in-thema Geheugen: woorden in thema
+  ok   geld-sorteren    Geld sorteren
+  ok   geluiden-herkennen Piepjes tellen
+  ok   geluksrad-met-sommen Geluksrad met sommen
+  ok   gemiddelde-van-een-reeks Gemiddelde van een reeks
+  ok   gemiddelde-van-een-reeks-2 Gemiddelde van een reeks
+  ok   gemiddelde-van-je-cijfers Gemiddelde van je cijfers
+  ok   gemiddelde-van-twee-getallen Gemiddelde van twee getallen
+  ok   gemiddelden      Gemiddelden
+  ok   generala         Generala
+  ok   getallen-ontbinden Getallen ontbinden
+  ok   getallen-op-volgorde-zetten Getallen op volgorde zetten
+  ok   getallenkruiswoord Getallenkruiswoord
+  ok   getallenkruiswoord-groot Getallenkruiswoord groot
+  ok   getallenmolen    Getallenmolen
+  ok   getallenrad      Getallenrad
+  ok   getallenreeksen  Getallenreeksen
+  ok   getallenvriendjes-zoeken Getallenvriendjes zoeken
+  ok   gewicht-raden    Gewicht raden
+  ok   gewichten-wegen  Gewichten wegen
+  ok   gewogen-gemiddelde Gewogen gemiddelde
+  ok   gezegdes         Gezegdes
+  ok   gezegdes-rijmend-afmaken Gezegdes: rijmend afmaken
+  ok   glas-in-lood-in-elkaar-zetten Glas-in-lood in elkaar zetten
+  ok   glazen-vullen    Glazen vullen
+  ok   glijbaanrace     Glijbaanrace
+  ok   glijden          Glijden
+  ok   go-op-13x13      Go op 13x13
+  ok   go-op-9x9        Go op 9x9
+  ok   golf-met-hindernissen Golf met hindernissen
+  ok   grafieken-lezen  Grafieken lezen
+  ok   grootste-gemene-deler Grootste gemene deler
+  ok   grootste-gemene-deler-2 Grootste gemene deler
+  ok   halma-8x8        Halma 8x8
+  ok   halma-met-springen Halma met springen
+  ok   hartenjagen-met-drie Hartenjagen met drie
+  ok   hartenjagen-met-drie-spelers Hartenjagen met drie spelers
+  ok   hashi            Hashi
+  ok   hashi-bruggen-bouwen Hashi (bruggen bouwen)
+  ok   hashi-groot      Hashi groot
+  ok   helikopter-in-de-grot Helikopter in de grot
+  ok   hex              Hex
+  ok   hex-11x11        Hex 11×11
+  ok   hex-11x11-2      Hex 11x11
+  ok   hex-7x7          Hex 7x7
+  ok   hexadecimaal-rekenen Hexadecimaal rekenen
+  ok   heyawake         Heyawake
+  ok   heyawake-groot   Heyawake groot
+  ok   hinkelen         Hinkelen
+  ok   hive             Hive
+  ok   hive-bijenspel   Hive (bijenspel)
+  ok   hockey-mikken    Hockey mikken
+  ok   hoelahoep-volhouden Hoelahoep volhouden
+  ok   hoge-kaart       Hoge kaart
+  ok   hoger-lager-met-inzet Hoger-lager met inzet
+  ok   hogere-kaart-trekken Hogere kaart trekken
+  ok   honderdduizend   Tienduizend
+  ok   honderdzevenen   Honderdzevenen
+  ok   hoogspringen     Hoogspringen
+  ok   hordelopen       Hordelopen
+  ok   hyper-sudoku     Hyper sudoku
+  ok   ijsberen-ontwijken IJsberen ontwijken
+  ok   ijshockey-met-keeper IJshockey met keeper
+  ok   instrumenten-herkennen-aan-hun-klank Instrumenten herkennen aan hun klank
+  ok   internationaal-dammen Internationaal dammen
+  ok   interpunctie     Interpunctie
+  ok   jokeren          Jokeren
+  ok   jokeren-met-kaarten Jokeren met kaarten
+  ok   jokeren-met-stenen Jokeren met stenen
+  ok   jokeren-met-straatjes Jokeren met straatjes
+  ok   jongleren        Jongleren
+  ok   joust            Joust
+  ok   joust-2          Joust
+  ok   kaartdomino      Kaartdomino
+  ok   kaarten-tellen   Kaarten tellen
+  ok   kaartenhuis      Kaartenhuis
+  ok   kaartenhuis-bouwen Kaartenhuis bouwen
+  ok   kaartenpaar-zoeken Kaartenpaar zoeken
+  ok   kaartlezen-uit-je-hoofd Kaartlezen uit je hoofd
+  ok   kaartpuzzel      Kaartpuzzel
+  ok   kaarttorens-bouwen Kaarttorens bouwen
+  ok   kakuro-12x12     Kakuro 12×12
+  ok   kakuro-6x6       Kakuro 6×6
+  ok   kakuro-groot     Kakuro groot
+  ok   kakuro-klein     Kakuro klein
+  ok   kakuro-met-breuken Kakuro met breuken
+  ok   kakuro-met-drie-cijfers Kakuro met drie cijfers
+  ok   kakuro-met-grote-getallen Kakuro met grote getallen
+  ok   kalender-rekenen Kalender-rekenen
+  ok   kano-puzzel      Kano-puzzel
+  ok   kanon-met-kruit  Kanon met kruit
+  ok   kanon-mikken     Kanon mikken
+  ok   kans-met-dobbelstenen Kans met dobbelstenen
+  ok   kans-met-kaarten Kans met kaarten
+  ok   kans-met-knikkers Kans met knikkers
+  ok   kansen-met-dobbelstenen Kansen met dobbelstenen
+  ok   kansen-met-een-munt Kansen met een munt
+  ok   kansen-met-kaarten Kansen met kaarten
+  ok   kansen-met-knikkers Kansen met knikkers
+  ok   karaoke-met-timing Karaoke met timing
+  ok   kart-race        Kart-race
+  ok   katapult         Katapult
+  ok   katapult-met-mikken Katapult met mikken
+  ok   keeper-zijn      Keeper zijn
+  ok   keepersreflexen  Keepersreflexen
+  ok   kegelen          Kegelen
+  ok   kegels-omrollen  Kegels omrollen
+  ok   kenken           KenKen
+  ok   kenken-4x4       Kenken 4x4
+  ok   kenken-6x6       Kenken 6x6
+  ok   keuken-kookwoorden Keuken: kookwoorden
+  ok   kikkers-laten-springen Kikkers laten springen
+  ok   kikkersprong     Kikkersprong
+  ok   killer-sudoku-12x12 Killer sudoku 12×12
+  ok   killer-sudoku-12x12-2 Killer sudoku 12x12
+  ok   killer-sudoku-6x6 Killer sudoku 6×6
+  ok   killer-sudoku-6x6-2 Killer sudoku 6x6
+  ok   killer-sudoku-9x9 Killer sudoku 9x9
+  ok   king-albert      King Albert
+  ok   kippen-vangen    Kippen vangen
+  ok   klaverjassen-in-tweetallen Klaverjassen in tweetallen
+  ok   klaverjassen-met-drie Klaverjassen met drie
+  ok   klaverjassen-met-troefkeuze Klaverjassen met troefkeuze
+  ok   klaverjassen-voor-beginners Klaverjassen voor beginners
+  ok   kleiduiven-schieten Kleiduiven schieten
+  ok   kleinste-gemene-veelvoud Kleinste gemene veelvoud
+  ok   kleinste-gemene-veelvoud-2 Kleinste gemene veelvoud
+  ok   kleur-matchen    Kleur matchen
+  ok   kleuren-schakeringen Kleuren: schakeringen
+  ok   kleuren-zonder-buren Kleuren zonder buren
+  ok   kleurenreeksen-nadoen Kleurenreeksen nadoen
+  ok   klimmen          Klimmen
+  ok   klimmen-met-grepen Klimmen met grepen
+  ok   klimmen-naar-de-top Klimmen naar de top
+  ok   klimmuur         Klimmuur
+  ok   klinkers-zoeken  Klinkers zoeken
+  ok   klok-onthouden   Klok onthouden
+  ok   klokkijken-met-wijzers Klokkijken met wijzers
+  ok   klondike         Klondike (één kaart)
+  ok   klondike-met-drie-kaarten Klondike met drie kaarten
+  ok   knikkeren        Knikkeren
+  ok   knobbelen        Kassie-zes
+  ok   koeien-naar-de-stal Koeien naar de stal
+  ok   kogelstoten      Kogelstoten
+  ok   kolonialisme-wereldkaart-veroveren Kolonialisme: wereldkaart veroveren
+  ok   kommagetallen    Kommagetallen
+  ok   koning-en-koningin Koning en koningin
+  ok   kortingen-uitrekenen Kortingen uitrekenen
+  ok   kranten-bezorgen Kranten bezorgen
+  ok   kropki           Kropki
+  ok   kropki-met-breuken Kropki met breuken
+  ok   kruisend-verkeer Kruisend verkeer
+  ok   kruiswoord-10x10 Kruiswoord 10×10
+  ok   kruiswoord-13x13 Kruiswoord 13×13
+  ok   kruiswoord-15x15 Kruiswoord 15×15
+  ok   kruiswoord-7x7   Kruiswoord 7×7
+  ok   kruiswoord-met-hints Kruiswoord met hints
+  ok   kruiswoord-met-thema Kruiswoord met thema
+  ok   kruiswoord-zelf-maken Kruiswoord zelf maken
+  ok   kruiswoordpuzzel-autosport Kruiswoordpuzzel: autosport
+  ok   kruiswoordpuzzel-balsporten Kruiswoordpuzzel: balsporten
+  ok   kruiswoordpuzzel-beroepen Kruiswoordpuzzel: beroepen
+  ok   kruiswoordpuzzel-bij-ons-in-nederland Kruiswoordpuzzel: bij ons in Nederland
+  ok   kruiswoordpuzzel-boerderijdieren Kruiswoordpuzzel: boerderijdieren
+  ok   kruiswoordpuzzel-buitenspelen Kruiswoordpuzzel: buitenspelen
+  ok   kruiswoordpuzzel-de-boerderij Kruiswoordpuzzel: de boerderij
+  ok   kruiswoordpuzzel-de-herfst Kruiswoordpuzzel: de herfst
+  ok   kruiswoordpuzzel-de-keuken Kruiswoordpuzzel: de keuken
+  ok   kruiswoordpuzzel-de-lente Kruiswoordpuzzel: de lente
+  ok   kruiswoordpuzzel-de-ruimte Kruiswoordpuzzel: de ruimte
+  ok   kruiswoordpuzzel-de-winter Kruiswoordpuzzel: de winter
+  ok   kruiswoordpuzzel-de-zomer Kruiswoordpuzzel: de zomer
+  ok   kruiswoordpuzzel-dieren Kruiswoordpuzzel: dieren
+  ok   kruiswoordpuzzel-eten-en-drinken Kruiswoordpuzzel: eten en drinken
+  ok   kruiswoordpuzzel-feest-en-taart Kruiswoordpuzzel: feest en taart
+  ok   kruiswoordpuzzel-feestdagen Kruiswoordpuzzel: feestdagen
+  ok   kruiswoordpuzzel-film-en-televisie Kruiswoordpuzzel: film en televisie
+  ok   kruiswoordpuzzel-geld Kruiswoordpuzzel: geld
+  ok   kruiswoordpuzzel-geschiedenis Kruiswoordpuzzel: geschiedenis
+  ok   kruiswoordpuzzel-gevoelens Kruiswoordpuzzel: gevoelens
+  ok   kruiswoordpuzzel-het-lichaam Kruiswoordpuzzel: het lichaam
+  ok   kruiswoordpuzzel-huis-en-tuin Kruiswoordpuzzel: huis en tuin
+  ok   kruiswoordpuzzel-huisdieren Kruiswoordpuzzel: huisdieren
+  ok   kruiswoordpuzzel-insecten Kruiswoordpuzzel: insecten
+  ok   kruiswoordpuzzel-kleding Kruiswoordpuzzel: kleding
+  ok   kruiswoordpuzzel-kleuren-en-vormen Kruiswoordpuzzel: kleuren en vormen
+  ok   kruiswoordpuzzel-kunst Kruiswoordpuzzel: kunst
+  ok   kruiswoordpuzzel-landen Kruiswoordpuzzel: landen
+  ok   kruiswoordpuzzel-muziek Kruiswoordpuzzel: muziek
+  ok   kruiswoordpuzzel-muziekinstrumenten Kruiswoordpuzzel: muziekinstrumenten
+  ok   kruiswoordpuzzel-planten Kruiswoordpuzzel: planten
+  ok   kruiswoordpuzzel-provincies-en-steden Kruiswoordpuzzel: provincies en steden
+  ok   kruiswoordpuzzel-reizen Kruiswoordpuzzel: reizen
+  ok   kruiswoordpuzzel-reptielen Kruiswoordpuzzel: reptielen
+  ok   kruiswoordpuzzel-schoolspullen Kruiswoordpuzzel: schoolspullen
+  ok   kruiswoordpuzzel-schoolvakken Kruiswoordpuzzel: schoolvakken
+  ok   kruiswoordpuzzel-sport Kruiswoordpuzzel: sport
+  ok   kruiswoordpuzzel-sprookjes Kruiswoordpuzzel: sprookjes
+  ok   kruiswoordpuzzel-techniek Kruiswoordpuzzel: techniek
+  ok   kruiswoordpuzzel-vervoer Kruiswoordpuzzel: vervoer
+  ok   kruiswoordpuzzel-vissen Kruiswoordpuzzel: vissen
+  ok   kruiswoordpuzzel-vogels Kruiswoordpuzzel: vogels
+  ok   kruiswoordpuzzel-watersport Kruiswoordpuzzel: watersport
+  ok   kruiswoordpuzzel-weer-en-seizoenen Kruiswoordpuzzel: weer en seizoenen
+  ok   kruiswoordpuzzel-wilde-dieren Kruiswoordpuzzel: wilde dieren
+  ok   kruiswoordpuzzel-wintersport Kruiswoordpuzzel: wintersport
+  ok   kruiswoordpuzzel-zeedieren Kruiswoordpuzzel: zeedieren
+  ok   kubus-met-patroon Kubus met patroon
+  ok   kubus-ontvouwen  Kubus ontvouwen
+  ok   kubus-oplossen   Kubus oplossen
+  ok   kubus-tegenoverliggende-vlakken Kubus: tegenoverliggende vlakken
+  ok   kubus-welke-uitslag Kubus: welke uitslag?
+  ok   kubuspuzzel-4x4  Kubuspuzzel 4×4
+  ok   kubuspuzzel-5x5  Kubuspuzzel 5×5
+  ok   kubusuitslagen   Kubusuitslagen
+  ok   kuromasu         Kuromasu
+  ok   kuromasu-groot   Kuromasu groot
+  ok   kwadraten-uit-het-hoofd Kwadraten uit het hoofd
+  ok   kwartet          Kwartet
+  ok   kwartet-autosport Kwartet: autosport
+  ok   kwartet-balsporten Kwartet: balsporten
+  ok   kwartet-beroepen Kwartet: beroepen
+  ok   kwartet-bij-ons-in-nederland Kwartet: bij ons in Nederland
+  ok   kwartet-boerderijdieren Kwartet: boerderijdieren
+  ok   kwartet-buitenspelen Kwartet: buitenspelen
+  ok   kwartet-de-boerderij Kwartet: de boerderij
+  ok   kwartet-de-herfst Kwartet: de herfst
+  ok   kwartet-de-keuken Kwartet: de keuken
+  ok   kwartet-de-lente Kwartet: de lente
+  ok   kwartet-de-ruimte Kwartet: de ruimte
+  ok   kwartet-de-winter Kwartet: de winter
+  ok   kwartet-de-zomer Kwartet: de zomer
+  ok   kwartet-dieren   Kwartet: dieren
+  ok   kwartet-eten-en-drinken Kwartet: eten en drinken
+  ok   kwartet-feest-en-taart Kwartet: feest en taart
+  ok   kwartet-feestdagen Kwartet: feestdagen
+  ok   kwartet-film-en-televisie Kwartet: film en televisie
+  ok   kwartet-geld     Kwartet: geld
+  ok   kwartet-geschiedenis Kwartet: geschiedenis
+  ok   kwartet-gevoelens Kwartet: gevoelens
+  ok   kwartet-het-lichaam Kwartet: het lichaam
+  ok   kwartet-huis-en-tuin Kwartet: huis en tuin
+  ok   kwartet-huisdieren Kwartet: huisdieren
+  ok   kwartet-insecten Kwartet: insecten
+  ok   kwartet-kleding  Kwartet: kleding
+  ok   kwartet-kleuren-en-vormen Kwartet: kleuren en vormen
+  ok   kwartet-kunst    Kwartet: kunst
+  ok   kwartet-landen   Kwartet: landen
+  ok   kwartet-met-thema Kwartet met thema
+  ok   kwartet-muziek   Kwartet: muziek
+  ok   kwartet-muziekinstrumenten Kwartet: muziekinstrumenten
+  ok   kwartet-planten  Kwartet: planten
+  ok   kwartet-provincies-en-steden Kwartet: provincies en steden
+  ok   kwartet-reizen   Kwartet: reizen
+  ok   kwartet-reptielen Kwartet: reptielen
+  ok   kwartet-schoolspullen Kwartet: schoolspullen
+  ok   kwartet-schoolvakken Kwartet: schoolvakken
+  ok   kwartet-sport    Kwartet: sport
+  ok   kwartet-sprookjes Kwartet: sprookjes
+  ok   kwartet-techniek Kwartet: techniek
+  ok   kwartet-vervoer  Kwartet: vervoer
+  ok   kwartet-vissen   Kwartet: vissen
+  ok   kwartet-vogels   Kwartet: vogels
+  ok   kwartet-watersport Kwartet: watersport
+  ok   kwartet-weer-en-seizoenen Kwartet: weer en seizoenen
+  ok   kwartet-wilde-dieren Kwartet: wilde dieren
+  ok   kwartet-wintersport Kwartet: wintersport
+  ok   kwartet-zeedieren Kwartet: zeedieren
+  ok   landweg          Landweg
+  ok   lange-woordreeksen-onthouden Lange woordreeksen onthouden
+  ok   lava-ontwijken   Lava ontwijken
+  ok   leenwoorden-uit-het-engels Leenwoorden uit het Engels
+  ok   leenwoorden-uit-het-frans Leenwoorden uit het Frans
+  ok   lego-auto-bouwen Lego-auto bouwen
+  ok   letterdobbelsteen Letterdobbelsteen
+  ok   lettergrepen-autosport Lettergrepen: autosport
+  ok   lettergrepen-balsporten Lettergrepen: balsporten
+  ok   lettergrepen-beroepen Lettergrepen: beroepen
+  ok   lettergrepen-bij-ons-in-nederland Lettergrepen: bij ons in Nederland
+  ok   lettergrepen-boerderijdieren Lettergrepen: boerderijdieren
+  ok   lettergrepen-buitenspelen Lettergrepen: buitenspelen
+  ok   lettergrepen-de-boerderij Lettergrepen: de boerderij
+  ok   lettergrepen-de-herfst Lettergrepen: de herfst
+  ok   lettergrepen-de-keuken Lettergrepen: de keuken
+  ok   lettergrepen-de-lente Lettergrepen: de lente
+  ok   lettergrepen-de-ruimte Lettergrepen: de ruimte
+  ok   lettergrepen-de-winter Lettergrepen: de winter
+  ok   lettergrepen-de-zomer Lettergrepen: de zomer
+  ok   lettergrepen-dieren Lettergrepen: dieren
+  ok   lettergrepen-eten-en-drinken Lettergrepen: eten en drinken
+  ok   lettergrepen-feest-en-taart Lettergrepen: feest en taart
+  ok   lettergrepen-feestdagen Lettergrepen: feestdagen
+  ok   lettergrepen-film-en-televisie Lettergrepen: film en televisie
+  ok   lettergrepen-geld Lettergrepen: geld
+  ok   lettergrepen-geschiedenis Lettergrepen: geschiedenis
+  ok   lettergrepen-gevoelens Lettergrepen: gevoelens
+  ok   lettergrepen-het-lichaam Lettergrepen: het lichaam
+  ok   lettergrepen-huis-en-tuin Lettergrepen: huis en tuin
+  ok   lettergrepen-huisdieren Lettergrepen: huisdieren
+  ok   lettergrepen-insecten Lettergrepen: insecten
+  ok   lettergrepen-kleding Lettergrepen: kleding
+  ok   lettergrepen-kleuren-en-vormen Lettergrepen: kleuren en vormen
+  ok   lettergrepen-kunst Lettergrepen: kunst
+  ok   lettergrepen-landen Lettergrepen: landen
+  ok   lettergrepen-muziek Lettergrepen: muziek
+  ok   lettergrepen-muziekinstrumenten Lettergrepen: muziekinstrumenten
+  ok   lettergrepen-planten Lettergrepen: planten
+  ok   lettergrepen-provincies-en-steden Lettergrepen: provincies en steden
+  ok   lettergrepen-reizen Lettergrepen: reizen
+  ok   lettergrepen-reptielen Lettergrepen: reptielen
+  ok   lettergrepen-scheiden Lettergrepen scheiden
+  ok   lettergrepen-schoolspullen Lettergrepen: schoolspullen
+  ok   lettergrepen-schoolvakken Lettergrepen: schoolvakken
+  ok   lettergrepen-sport Lettergrepen: sport
+  ok   lettergrepen-sprookjes Lettergrepen: sprookjes
+  ok   lettergrepen-techniek Lettergrepen: techniek
+  ok   lettergrepen-tellen Lettergrepen tellen
+  ok   lettergrepen-vervoer Lettergrepen: vervoer
+  ok   lettergrepen-vissen Lettergrepen: vissen
+  ok   lettergrepen-vogels Lettergrepen: vogels
+  ok   lettergrepen-watersport Lettergrepen: watersport
+  ok   lettergrepen-weer-en-seizoenen Lettergrepen: weer en seizoenen
+  ok   lettergrepen-wilde-dieren Lettergrepen: wilde dieren
+  ok   lettergrepen-wintersport Lettergrepen: wintersport
+  ok   lettergrepen-zeedieren Lettergrepen: zeedieren
+  ok   letters-rapen-autosport Letters rapen: autosport
+  ok   letters-rapen-balsporten Letters rapen: balsporten
+  ok   letters-rapen-beroepen Letters rapen: beroepen
+  ok   letters-rapen-bij-ons-in-nederland Letters rapen: bij ons in Nederland
+  ok   letters-rapen-boerderijdieren Letters rapen: boerderijdieren
+  ok   letters-rapen-buitenspelen Letters rapen: buitenspelen
+  ok   letters-rapen-de-boerderij Letters rapen: de boerderij
+  ok   letters-rapen-de-herfst Letters rapen: de herfst
+  ok   letters-rapen-de-keuken Letters rapen: de keuken
+  ok   letters-rapen-de-lente Letters rapen: de lente
+  ok   letters-rapen-de-ruimte Letters rapen: de ruimte
+  ok   letters-rapen-de-winter Letters rapen: de winter
+  ok   letters-rapen-de-zomer Letters rapen: de zomer
+  ok   letters-rapen-dieren Letters rapen: dieren
+  ok   letters-rapen-eten-en-drinken Letters rapen: eten en drinken
+  ok   letters-rapen-feest-en-taart Letters rapen: feest en taart
+  ok   letters-rapen-feestdagen Letters rapen: feestdagen
+  ok   letters-rapen-film-en-televisie Letters rapen: film en televisie
+  ok   letters-rapen-geld Letters rapen: geld
+  ok   letters-rapen-geschiedenis Letters rapen: geschiedenis
+  ok   letters-rapen-gevoelens Letters rapen: gevoelens
+  ok   letters-rapen-het-lichaam Letters rapen: het lichaam
+  ok   letters-rapen-huis-en-tuin Letters rapen: huis en tuin
+  ok   letters-rapen-huisdieren Letters rapen: huisdieren
+  ok   letters-rapen-insecten Letters rapen: insecten
+  ok   letters-rapen-kleding Letters rapen: kleding
+  ok   letters-rapen-kleuren-en-vormen Letters rapen: kleuren en vormen
+  ok   letters-rapen-kunst Letters rapen: kunst
+  ok   letters-rapen-landen Letters rapen: landen
+  ok   letters-rapen-muziek Letters rapen: muziek
+  ok   letters-rapen-muziekinstrumenten Letters rapen: muziekinstrumenten
+  ok   letters-rapen-planten Letters rapen: planten
+  ok   letters-rapen-provincies-en-steden Letters rapen: provincies en steden
+  ok   letters-rapen-reizen Letters rapen: reizen
+  ok   letters-rapen-reptielen Letters rapen: reptielen
+  ok   letters-rapen-schoolspullen Letters rapen: schoolspullen
+  ok   letters-rapen-schoolvakken Letters rapen: schoolvakken
+  ok   letters-rapen-sport Letters rapen: sport
+  ok   letters-rapen-sprookjes Letters rapen: sprookjes
+  ok   letters-rapen-techniek Letters rapen: techniek
+  ok   letters-rapen-vervoer Letters rapen: vervoer
+  ok   letters-rapen-vissen Letters rapen: vissen
+  ok   letters-rapen-vogels Letters rapen: vogels
+  ok   letters-rapen-watersport Letters rapen: watersport
+  ok   letters-rapen-weer-en-seizoenen Letters rapen: weer en seizoenen
+  ok   letters-rapen-wilde-dieren Letters rapen: wilde dieren
+  ok   letters-rapen-wintersport Letters rapen: wintersport
+  ok   letters-rapen-zeedieren Letters rapen: zeedieren
+  ok   letterwoord-zoeken Letterwoord zoeken
+  ok   letterwoord-zoeken-2 Letterwoord zoeken
+  ok   levensweg        Levensweg
+  ok   lichtenuit       Lichten uit
+  ok   lidwoorden       Lidwoorden
+  ok   lijnen-trekken-zonder-te-kruisen Lijnen trekken zonder te kruisen
+  ok   lingo-in-twee-teams Lingo in twee teams
+  ok   lingo-met-hints  Lingo met hints
+  ok   lingo-met-zes-letters Lingo met zes letters
+  ok   lingo-met-zeven-letters Lingo met zeven letters
+  ok   little-killer    Little Killer
+  ok   little-killer-9x9 Little killer 9x9
+  ok   lode-runner      Lode Runner
+  ok   lode-runner-2    Lode Runner
+  ok   logica-de-dief-in-het-museum Logica: de dief in het museum
+  ok   logica-de-stoelen-in-de-klas Logica: de stoelen in de klas
+  ok   logica-de-taart-voor-de-verjaardag Logica: de taart voor de verjaardag
+  ok   logica-de-trein-gemist Logica: de trein gemist
+  ok   logica-de-verdwenen-sleutel Logica: de verdwenen sleutel
+  ok   logica-wegen-en-bruggen Logica: wegen en bruggen
+  ok   logica-wie-is-de-dader Logica: wie is de dader?
+  ok   logica-wie-woont-waar Logica: wie woont waar?
+  ok   logigram-de-bioscoop Logigram: de bioscoop
+  ok   logigram-de-boerderij Logigram: de boerderij
+  ok   logigram-de-buurt Logigram: de buurt
+  ok   logigram-de-camping Logigram: de camping
+  ok   logigram-de-dieren Logigram: de dieren
+  ok   logigram-de-familie Logigram: de familie
+  ok   logigram-de-klas Logigram: de klas
+  ok   logigram-de-markt Logigram: de markt
+  ok   logigram-de-sportclub Logigram: de sportclub
+  ok   logigram-de-trein Logigram: de trein
+  ok   logigram-de-vakantie Logigram: de vakantie
+  ok   logigram-het-zwembad Logigram: het zwembad
+  ok   logiquiz-4x4     Logiquiz 4×4
+  ok   logiquiz-6x6     Logiquiz 6×6
+  ok   logiquiz-met-beroepen Logiquiz met beroepen
+  ok   logiquiz-met-huizen Logiquiz met huizen
+  ok   logische-raadsels Logische raadsels
+  ok   lopen-en-springen Lopen en springen
+  ok   lopen-op-een-lijn Lopen op een lijn
+  ok   lopende-band-ontwijken Lopende band ontwijken
+  ok   luchtballonnen-prikken Luchtballonnen prikken
+  ok   luchtballonnenrace Luchtballonnenrace
+  ok   lucifersom       Lucifersom
+  ok   luciferspuzzel-groot Luciferspuzzel groot
+  ok   ludo             Ludo
+  ok   luizenleven-met-dobbelstenen Luizenleven met dobbelstenen
+  ok   maanlanding      Maanlanding
+  ok   maanlandschap-rijden Maanlandschap rijden
+  ok   maat-houden      Maat houden
+  ok   machten          Machten
+  ok   magisch-vierkant-5x5 Magisch vierkant 5×5
+  ok   mahjong          Mahjong
+  ok   mahjong-in-drie-lagen Mahjong in drie lagen
+  ok   mahjong-met-seizoenen Mahjong met seizoenen
+  ok   mahjong-solitaire Mahjong solitaire
+  ok   mahjong-solitaire-2 Mahjong-solitaire
+  ok   mahjong-tegen-de-klok Mahjong tegen de klok
+  ok   mahjong-verbinden Mahjong verbinden
+  ok   mancala          Mancala
+  ok   marathon         Marathon
+  ok   mastermind       Mastermind
+  ok   mat-in-2         Mat in 2
+  ok   mathdoku         Mathdoku
+  ok   medeklinkers-zoeken Medeklinkers zoeken
+  ok   mediaan          Mediaan
+  ok   mediaan-en-modus Mediaan en modus
+  ok   meervoud         Meervoud
+  ok   melkflessen-vangen Melkflessen vangen
+  ok   melodie-naspelen Melodie naspelen
+  ok   memory-6x6       Memory 6×6
+  ok   memory-groot-autosport Memory groot: autosport
+  ok   memory-groot-balsporten Memory groot: balsporten
+  ok   memory-groot-beroepen Memory groot: beroepen
+  ok   memory-groot-beroeper Memory groot: beroeper
+  ok   memory-groot-bij-ons-in-nederland Memory groot: bij ons in Nederland
+  ok   memory-groot-bloemen Memory groot: bloemen
+  ok   memory-groot-boerderij Memory groot: boerderij
+  ok   memory-groot-boerderijdieren Memory groot: boerderijdieren
+  ok   memory-groot-buitenspelen Memory groot: buitenspelen
+  ok   memory-groot-cijfers Memory groot: cijfers
+  ok   memory-groot-de-boerderij Memory groot: de boerderij
+  ok   memory-groot-de-herfst Memory groot: de herfst
+  ok   memory-groot-de-keuken Memory groot: de keuken
+  ok   memory-groot-de-lente Memory groot: de lente
+  ok   memory-groot-de-ruimte Memory groot: de ruimte
+  ok   memory-groot-de-winter Memory groot: de winter
+  ok   memory-groot-de-zomer Memory groot: de zomer
+  ok   memory-groot-dieren Memory groot: dieren
+  ok   memory-groot-emoticons Memory groot: emoticons
+  ok   memory-groot-eten-en-drinken Memory groot: eten en drinken
+  ok   memory-groot-feest-en-taart Memory groot: feest en taart
+  ok   memory-groot-feestdagen Memory groot: feestdagen
+  ok   memory-groot-film-en-televisie Memory groot: film en televisie
+  ok   memory-groot-fruit Memory groot: fruit
+  ok   memory-groot-geld Memory groot: geld
+  ok   memory-groot-gereedschap Memory groot: gereedschap
+  ok   memory-groot-geschiedenis Memory groot: geschiedenis
+  ok   memory-groot-gevoelens Memory groot: gevoelens
+  ok   memory-groot-het-lichaam Memory groot: het lichaam
+  ok   memory-groot-huis-en-tuin Memory groot: huis en tuin
+  ok   memory-groot-huisdieren Memory groot: huisdieren
+  ok   memory-groot-insecten Memory groot: insecten
+  ok   memory-groot-kinderen Memory groot: kinderen
+  ok   memory-groot-kleding Memory groot: kleding
+  ok   memory-groot-kleuren-en-vormen Memory groot: kleuren en vormen
+  ok   memory-groot-kunst Memory groot: kunst
+  ok   memory-groot-landen Memory groot: landen
+  ok   memory-groot-letters Memory groot: letters
+  ok   memory-groot-muziek Memory groot: muziek
+  ok   memory-groot-muziekinstrumenten Memory groot: muziekinstrumenten
+  ok   memory-groot-planten Memory groot: planten
+  ok   memory-groot-provincies-en-steden Memory groot: provincies en steden
+  ok   memory-groot-reizen Memory groot: reizen
+  ok   memory-groot-reptielen Memory groot: reptielen
+  ok   memory-groot-schoolspullen Memory groot: schoolspullen
+  ok   memory-groot-schoolvakken Memory groot: schoolvakken
+  ok   memory-groot-snoep Memory groot: snoep
+  ok   memory-groot-sport Memory groot: sport
+  ok   memory-groot-sprookjes Memory groot: sprookjes
+  ok   memory-groot-techniek Memory groot: techniek
+  ok   memory-groot-vervoer Memory groot: vervoer
+  ok   memory-groot-vissen Memory groot: vissen
+  ok   memory-groot-vlaggen Memory groot: vlaggen
+  ok   memory-groot-voertuigen Memory groot: voertuigen
+  ok   memory-groot-vogels Memory groot: vogels
+  ok   memory-groot-vormen Memory groot: vormen
+  ok   memory-groot-vruchten-van-de-zomer Memory groot: vruchten van de zomer
+  ok   memory-groot-watersport Memory groot: watersport
+  ok   memory-groot-weer Memory groot: weer
+  ok   memory-groot-weer-en-seizoenen Memory groot: weer en seizoenen
+  ok   memory-groot-wilde-dieren Memory groot: wilde dieren
+  ok   memory-groot-winter Memory groot: winter
+  ok   memory-groot-wintersport Memory groot: wintersport
+  ok   memory-groot-zeedieren Memory groot: zeedieren
+  ok   memory-in-het-donker-autosport Memory in het donker: autosport
+  ok   memory-in-het-donker-balsporten Memory in het donker: balsporten
+  ok   memory-in-het-donker-beroepen Memory in het donker: beroepen
+  ok   memory-in-het-donker-beroeper Memory in het donker: beroeper
+  ok   memory-in-het-donker-bij-ons-in-nederland Memory in het donker: bij ons in Nederland
+  ok   memory-in-het-donker-bloemen Memory in het donker: bloemen
+  ok   memory-in-het-donker-boerderij Memory in het donker: boerderij
+  ok   memory-in-het-donker-boerderijdieren Memory in het donker: boerderijdieren
+  ok   memory-in-het-donker-buitenspelen Memory in het donker: buitenspelen
+  ok   memory-in-het-donker-cijfers Memory in het donker: cijfers
+  ok   memory-in-het-donker-de-boerderij Memory in het donker: de boerderij
+  ok   memory-in-het-donker-de-herfst Memory in het donker: de herfst
+  ok   memory-in-het-donker-de-keuken Memory in het donker: de keuken
+  ok   memory-in-het-donker-de-lente Memory in het donker: de lente
+  ok   memory-in-het-donker-de-ruimte Memory in het donker: de ruimte
+  ok   memory-in-het-donker-de-winter Memory in het donker: de winter
+  ok   memory-in-het-donker-de-zomer Memory in het donker: de zomer
+  ok   memory-in-het-donker-dieren Memory in het donker: dieren
+  ok   memory-in-het-donker-emoticons Memory in het donker: emoticons
+  ok   memory-in-het-donker-eten-en-drinken Memory in het donker: eten en drinken
+  ok   memory-in-het-donker-feest-en-taart Memory in het donker: feest en taart
+  ok   memory-in-het-donker-feestdagen Memory in het donker: feestdagen
+  ok   memory-in-het-donker-film-en-televisie Memory in het donker: film en televisie
+  ok   memory-in-het-donker-fruit Memory in het donker: fruit
+  ok   memory-in-het-donker-geld Memory in het donker: geld
+  ok   memory-in-het-donker-gereedschap Memory in het donker: gereedschap
+  ok   memory-in-het-donker-geschiedenis Memory in het donker: geschiedenis
+  ok   memory-in-het-donker-gevoelens Memory in het donker: gevoelens
+  ok   memory-in-het-donker-het-lichaam Memory in het donker: het lichaam
+  ok   memory-in-het-donker-huis-en-tuin Memory in het donker: huis en tuin
+  ok   memory-in-het-donker-huisdieren Memory in het donker: huisdieren
+  ok   memory-in-het-donker-insecten Memory in het donker: insecten
+  ok   memory-in-het-donker-kinderen Memory in het donker: kinderen
+  ok   memory-in-het-donker-kleding Memory in het donker: kleding
+  ok   memory-in-het-donker-kleuren-en-vormen Memory in het donker: kleuren en vormen
+  ok   memory-in-het-donker-kunst Memory in het donker: kunst
+  ok   memory-in-het-donker-landen Memory in het donker: landen
+  ok   memory-in-het-donker-letters Memory in het donker: letters
+  ok   memory-in-het-donker-muziek Memory in het donker: muziek
+  ok   memory-in-het-donker-muziekinstrumenten Memory in het donker: muziekinstrumenten
+  ok   memory-in-het-donker-planten Memory in het donker: planten
+  ok   memory-in-het-donker-provincies-en-steden Memory in het donker: provincies en steden
+  ok   memory-in-het-donker-reizen Memory in het donker: reizen
+  ok   memory-in-het-donker-reptielen Memory in het donker: reptielen
+  ok   memory-in-het-donker-schoolspullen Memory in het donker: schoolspullen
+  ok   memory-in-het-donker-schoolvakken Memory in het donker: schoolvakken
+  ok   memory-in-het-donker-snoep Memory in het donker: snoep
+  ok   memory-in-het-donker-sport Memory in het donker: sport
+  ok   memory-in-het-donker-sprookjes Memory in het donker: sprookjes
+  ok   memory-in-het-donker-techniek Memory in het donker: techniek
+  ok   memory-in-het-donker-vervoer Memory in het donker: vervoer
+  ok   memory-in-het-donker-vissen Memory in het donker: vissen
+  ok   memory-in-het-donker-vlaggen Memory in het donker: vlaggen
+  ok   memory-in-het-donker-voertuigen Memory in het donker: voertuigen
+  ok   memory-in-het-donker-vogels Memory in het donker: vogels
+  ok   memory-in-het-donker-vormen Memory in het donker: vormen
+  ok   memory-in-het-donker-vruchten-van-de-zomer Memory in het donker: vruchten van de zomer
+  ok   memory-in-het-donker-watersport Memory in het donker: watersport
+  ok   memory-in-het-donker-weer Memory in het donker: weer
+  ok   memory-in-het-donker-weer-en-seizoenen Memory in het donker: weer en seizoenen
+  ok   memory-in-het-donker-wilde-dieren Memory in het donker: wilde dieren
+  ok   memory-in-het-donker-winter Memory in het donker: winter
+  ok   memory-in-het-donker-wintersport Memory in het donker: wintersport
+  ok   memory-in-het-donker-zeedieren Memory in het donker: zeedieren
+  ok   memory-met-beroepen Memory met beroepen
+  ok   memory-met-beroeper Memory met beroeper
+  ok   memory-met-bloemen Memory met bloemen
+  ok   memory-met-boerderij Memory met boerderij
+  ok   memory-met-cijfers Memory met cijfers
+  ok   memory-met-cijfers-en-stippen Memory met cijfers en stippen
+  ok   memory-met-dieren Memory met dieren
+  ok   memory-met-dieren-in-het-water Memory met dieren in het water
+  ok   memory-met-emoticons Memory met emoticons
+  ok   memory-met-fruit Memory met fruit
+  ok   memory-met-gereedschap Memory met gereedschap
+  ok   memory-met-getallen Memory met getallen
+  ok   memory-met-gevoelens Memory met gevoelens
+  ok   memory-met-groenten Memory met groenten
+  ok   memory-met-kinderen Memory met kinderen
+  ok   memory-met-kleding Memory met kleding
+  ok   memory-met-kleuren Memory met kleuren
+  ok   memory-met-letters Memory met letters
+  ok   memory-met-muziek Memory met muziek
+  ok   memory-met-muziekinstrumenten Memory met muziekinstrumenten
+  ok   memory-met-snoep Memory met snoep
+  ok   memory-met-sommen Memory met sommen
+  ok   memory-met-speelkaarten Memory met speelkaarten
+  ok   memory-met-sprookjes Memory met sprookjes
+  ok   memory-met-tegenstellingen Memory met tegenstellingen
+  ok   memory-met-verkeersborden Memory met verkeersborden
+  ok   memory-met-vertalingen Memory met vertalingen
+  ok   memory-met-vervoer Memory met vervoer
+  ok   memory-met-vlaggen Memory met vlaggen
+  ok   memory-met-voertuigen Memory met voertuigen
+  ok   memory-met-voetbalclubs Memory met voetbalclubs
+  ok   memory-met-vogels Memory met vogels
+  ok   memory-met-vormen Memory met vormen
+  ok   memory-met-vruchten-van-de-zomer Memory met vruchten van de zomer
+  ok   memory-met-weer  Memory met weer
+  ok   memory-met-winter Memory met winter
+  ok   memory-met-woorden-autosport Memory met woorden: autosport
+  ok   memory-met-woorden-balsporten Memory met woorden: balsporten
+  ok   memory-met-woorden-beroepen Memory met woorden: beroepen
+  ok   memory-met-woorden-bij-ons-in-nederland Memory met woorden: bij ons in Nederland
+  ok   memory-met-woorden-boerderijdieren Memory met woorden: boerderijdieren
+  ok   memory-met-woorden-buitenspelen Memory met woorden: buitenspelen
+  ok   memory-met-woorden-de-boerderij Memory met woorden: de boerderij
+  ok   memory-met-woorden-de-herfst Memory met woorden: de herfst
+  ok   memory-met-woorden-de-keuken Memory met woorden: de keuken
+  ok   memory-met-woorden-de-lente Memory met woorden: de lente
+  ok   memory-met-woorden-de-ruimte Memory met woorden: de ruimte
+  ok   memory-met-woorden-de-winter Memory met woorden: de winter
+  ok   memory-met-woorden-de-zomer Memory met woorden: de zomer
+  ok   memory-met-woorden-dieren Memory met woorden: dieren
+  ok   memory-met-woorden-eten-en-drinken Memory met woorden: eten en drinken
+  ok   memory-met-woorden-feest-en-taart Memory met woorden: feest en taart
+  ok   memory-met-woorden-feestdagen Memory met woorden: feestdagen
+  ok   memory-met-woorden-film-en-televisie Memory met woorden: film en televisie
+  ok   memory-met-woorden-geld Memory met woorden: geld
+  ok   memory-met-woorden-geschiedenis Memory met woorden: geschiedenis
+  ok   memory-met-woorden-gevoelens Memory met woorden: gevoelens
+  ok   memory-met-woorden-het-lichaam Memory met woorden: het lichaam
+  ok   memory-met-woorden-huis-en-tuin Memory met woorden: huis en tuin
+  ok   memory-met-woorden-huisdieren Memory met woorden: huisdieren
+  ok   memory-met-woorden-insecten Memory met woorden: insecten
+  ok   memory-met-woorden-kleding Memory met woorden: kleding
+  ok   memory-met-woorden-kleuren-en-vormen Memory met woorden: kleuren en vormen
+  ok   memory-met-woorden-kunst Memory met woorden: kunst
+  ok   memory-met-woorden-landen Memory met woorden: landen
+  ok   memory-met-woorden-muziek Memory met woorden: muziek
+  ok   memory-met-woorden-muziekinstrumenten Memory met woorden: muziekinstrumenten
+  ok   memory-met-woorden-planten Memory met woorden: planten
+  ok   memory-met-woorden-provincies-en-steden Memory met woorden: provincies en steden
+  ok   memory-met-woorden-reizen Memory met woorden: reizen
+  ok   memory-met-woorden-reptielen Memory met woorden: reptielen
+  ok   memory-met-woorden-schoolspullen Memory met woorden: schoolspullen
+  ok   memory-met-woorden-schoolvakken Memory met woorden: schoolvakken
+  ok   memory-met-woorden-sport Memory met woorden: sport
+  ok   memory-met-woorden-sprookjes Memory met woorden: sprookjes
+  ok   memory-met-woorden-techniek Memory met woorden: techniek
+  ok   memory-met-woorden-vervoer Memory met woorden: vervoer
+  ok   memory-met-woorden-vissen Memory met woorden: vissen
+  ok   memory-met-woorden-vogels Memory met woorden: vogels
+  ok   memory-met-woorden-watersport Memory met woorden: watersport
+  ok   memory-met-woorden-weer-en-seizoenen Memory met woorden: weer en seizoenen
+  ok   memory-met-woorden-wilde-dieren Memory met woorden: wilde dieren
+  ok   memory-met-woorden-wintersport Memory met woorden: wintersport
+  ok   memory-met-woorden-zeedieren Memory met woorden: zeedieren
+  ok   memory-met-zeedieren Memory met zeedieren
+  ok   memory-oplopend  Memory oplopend
+  ok   memory-reeksen   Memory reeksen
+  ok   memory-tegen-de-klok Memory tegen de klok
+  ok   memory-voor-twee-spelers Memory voor twee spelers
+  ok   mens-erger-je-niet Mens erger je niet
+  ok   mens-erger-je-niet-met-drie Mens erger je niet met drie
+  ok   mexican-train    Mexican train
+  ok   mexico           Mexico
+  ok   mieren-opruimen  Mieren opruimen
+  ok   mijnenveger      Mijnenveger
+  ok   mijnenveld-in-de-ruimte Mijnenveld in de ruimte
+  ok   mikado           Mikado
+  ok   mini-golf-met-lussen Mini-golf met lussen
+  ok   modus            Modus
+  ok   molen-nine-men-s-morris Molen (nine men's morris)
+  ok   molenspel-met-twaalf-stukken Molenspel met twaalf stukken
+  ok   molenspel-met-vliegen Molenspel met vliegen
+  ok   mollen-slaan-snel Mollen slaan snel
+  ok   molslaan         Mollen slaan
+  ok   monopoly-met-straten Monopoly met straten
+  ok   monte-carlo-patience Monte Carlo
+  ok   moordmysterie    Moordmysterie
+  ok   motorcross       Motorcross
+  ok   motorrace        Motorrace
+  ok   mozaiekpuzzel    Mozaïekpuzzel
+  ok   ms-pac-man-lite  Ms. Pac-Man-lite
+  ok   muntjes-vangen   Muntjes vangen
+  ok   muurklimmen      Muurklimmen
+  ok   negatieve-getallen Negatieve getallen
+  ok   nonogram-10x10   Nonogram 10×10
+  ok   nonogram-10x10-een-appel Nonogram 10x10: een appel
+  ok   nonogram-10x10-een-auto Nonogram 10x10: een auto
+  ok   nonogram-10x10-een-bloem Nonogram 10x10: een bloem
+  ok   nonogram-10x10-een-boom Nonogram 10x10: een boom
+  ok   nonogram-10x10-een-boot Nonogram 10x10: een boot
+  ok   nonogram-10x10-een-cijfer Nonogram 10x10: een cijfer
+  ok   nonogram-10x10-een-fiets Nonogram 10x10: een fiets
+  ok   nonogram-10x10-een-hart Nonogram 10x10: een hart
+  ok   nonogram-10x10-een-hoed Nonogram 10x10: een hoed
+  ok   nonogram-10x10-een-huis Nonogram 10x10: een huis
+  ok   nonogram-10x10-een-kat Nonogram 10x10: een kat
+  ok   nonogram-10x10-een-kroon Nonogram 10x10: een kroon
+  ok   nonogram-10x10-een-lamp Nonogram 10x10: een lamp
+  ok   nonogram-10x10-een-letter Nonogram 10x10: een letter
+  ok   nonogram-10x10-een-raket Nonogram 10x10: een raket
+  ok   nonogram-10x10-een-sleutel Nonogram 10x10: een sleutel
+  ok   nonogram-10x10-een-ster Nonogram 10x10: een ster
+  ok   nonogram-10x10-een-uil Nonogram 10x10: een uil
+  ok   nonogram-10x10-een-vis Nonogram 10x10: een vis
+  ok   nonogram-10x10-een-vogel Nonogram 10x10: een vogel
+  ok   nonogram-12x12   Nonogram 12×12
+  ok   nonogram-15x15   Nonogram 15×15
+  ok   nonogram-15x15-een-appel Nonogram 15x15: een appel
+  ok   nonogram-15x15-een-bloem Nonogram 15x15: een bloem
+  ok   nonogram-15x15-een-boot Nonogram 15x15: een boot
+  ok   nonogram-15x15-een-hart Nonogram 15x15: een hart
+  ok   nonogram-15x15-een-huis Nonogram 15x15: een huis
+  ok   nonogram-15x15-een-kat Nonogram 15x15: een kat
+  ok   nonogram-15x15-een-raket Nonogram 15x15: een raket
+  ok   nonogram-15x15-een-vogel Nonogram 15x15: een vogel
+  ok   nonogram-20x20   Nonogram 20×20
+  ok   nonogram-20x20-een-appel Nonogram 20x20: een appel
+  ok   nonogram-20x20-een-bloem Nonogram 20x20: een bloem
+  ok   nonogram-20x20-een-boot Nonogram 20x20: een boot
+  ok   nonogram-20x20-een-hart Nonogram 20x20: een hart
+  ok   nonogram-20x20-een-huis Nonogram 20x20: een huis
+  ok   nonogram-20x20-een-kat Nonogram 20x20: een kat
+  ok   nonogram-20x20-een-raket Nonogram 20x20: een raket
+  ok   nonogram-20x20-een-vogel Nonogram 20x20: een vogel
+  ok   nonogram-25x25   Nonogram 25×25
+  ok   nonogram-5x5     Nonogram 5×5
+  ok   nonogram-5x5-een-appel Nonogram 5x5: een appel
+  ok   nonogram-5x5-een-auto Nonogram 5x5: een auto
+  ok   nonogram-5x5-een-bloem Nonogram 5x5: een bloem
+  ok   nonogram-5x5-een-boom Nonogram 5x5: een boom
+  ok   nonogram-5x5-een-boot Nonogram 5x5: een boot
+  ok   nonogram-5x5-een-cijfer Nonogram 5x5: een cijfer
+  ok   nonogram-5x5-een-fiets Nonogram 5x5: een fiets
+  ok   nonogram-5x5-een-hart Nonogram 5x5: een hart
+  ok   nonogram-5x5-een-hoed Nonogram 5x5: een hoed
+  ok   nonogram-5x5-een-huis Nonogram 5x5: een huis
+  ok   nonogram-5x5-een-kat Nonogram 5x5: een kat
+  ok   nonogram-5x5-een-kroon Nonogram 5x5: een kroon
+  ok   nonogram-5x5-een-lamp Nonogram 5x5: een lamp
+  ok   nonogram-5x5-een-letter Nonogram 5x5: een letter
+  ok   nonogram-5x5-een-raket Nonogram 5x5: een raket
+  ok   nonogram-5x5-een-sleutel Nonogram 5x5: een sleutel
+  ok   nonogram-5x5-een-ster Nonogram 5x5: een ster
+  ok   nonogram-5x5-een-uil Nonogram 5x5: een uil
+  ok   nonogram-5x5-een-vis Nonogram 5x5: een vis
+  ok   nonogram-5x5-een-vogel Nonogram 5x5: een vogel
+  ok   nonogram-dieren  Nonogram-dieren
+  ok   nonogram-gebouwen Nonogram-gebouwen
+  ok   nonogram-in-kleur Nonogram in kleur
+  ok   nonogram-in-kleur-een-appel Nonogram in kleur: een appel
+  ok   nonogram-in-kleur-een-bloem Nonogram in kleur: een bloem
+  ok   nonogram-in-kleur-een-boot Nonogram in kleur: een boot
+  ok   nonogram-in-kleur-een-hart Nonogram in kleur: een hart
+  ok   nonogram-in-kleur-een-huis Nonogram in kleur: een huis
+  ok   nonogram-in-kleur-een-kat Nonogram in kleur: een kat
+  ok   nonogram-in-kleur-een-letter Nonogram in kleur: een letter
+  ok   nonogram-in-kleur-een-raket Nonogram in kleur: een raket
+  ok   nonogram-in-kleur-een-sleutel Nonogram in kleur: een sleutel
+  ok   nonogram-in-kleur-een-vogel Nonogram in kleur: een vogel
+  ok   nonogram-met-letters Nonogram met letters
+  ok   nonogram-met-twee-kleuren Nonogram met twee kleuren
+  ok   nonogram-van-de-dag Nonogram van de dag
+  ok   noten-lezen      Noten lezen
+  ok   nurikabe         Nurikabe
+  ok   nurikabe-groot   Nurikabe groot
+  ok   omrekenen-gewicht Omrekenen gewicht
+  ok   omrekenen-inhoud Omrekenen inhoud
+  ok   omrekenen-lengte Omrekenen lengte
+  ok   omrekenen-oppervlakte Omrekenen oppervlakte
+  ok   omrekenen-snelheid Omrekenen snelheid
+  ok   omrekenen-tijd   Omrekenen tijd
+  ok   onderwater-bubbels Onderwater-bubbels
+  ok   onderzeeboot-duiken Onderzeeboot duiken
+  ok   ontbinden-in-priemfactoren Ontbinden in priemfactoren
+  ok   onthoud-de-boodschappenlijst Onthoud de boodschappenlijst
+  ok   onthoud-de-getallenrij Onthoud de getallenrij
+  ok   onthoud-de-route Onthoud de route
+  ok   onthoud-de-tekening Onthoud de tekening
+  ok   onthoud-de-volgorde-van-de-boodschappen Onthoud de volgorde van de boodschappen
+  ok   oorlog           Oorlog
+  ok   oorlog-met-jokers Oorlog met jokers
+  ok   oorlogje         Oorlogje
+  ok   optellen-onder-tijdsdruk Optellen onder tijdsdruk
+  ok   optellen-tot-100 Optellen tot 100
+  ok   optellen-tot-1000 Optellen tot 1000
+  ok   orkest-dirigeren Orkest dirigeren
+  ok   othello-variant-6x6 Othello-variant 6x6
+  ok   oversteekpuzzel-met-drie-stellen Oversteekpuzzel met drie stellen
+  ok   pac-man-lite     Pac-Man-lite
+  ok   pac-man-met-gangen Pac-Man met gangen
+  ok   pac-man-met-power-ups Pac-Man met power-ups
+  ok   pac-man-met-spookhuis Pac-Man met spookhuis
+  ok   pakketjes-sorteren Pakketjes sorteren
+  ok   parachutespringen Parachutespringen
+  ok   parkeerpuzzel    Parkeerpuzzel
+  ok   parkeren         Parkeren
+  ok   patience-aces-up Aces Up
+  ok   patience-beecher Easthaven
+  ok   patience-bristol Bristol (streng)
+  ok   patience-canfield-met-hulpstapel Canfield met hulpstapel
+  ok   patience-duizendpoot Schorpioen
+  ok   patience-fortuin Fortuin
+  ok   patience-king-albert King Albert met reeksen
+  ok   patience-klondike-groot Freecell
+  ok   patience-klondike-met-een-kaart Klondike met één kaart
+  ok   patience-napoleon Napoleon
+  ok   patience-oorlogspatience Veertig rovers
+  ok   patience-oplopend Golf
+  ok   patience-piramide-met-twee-kaarten Piramide
+  ok   patience-russisch Russisch patience
+  ok   patience-solitaire Solitaire (één pas)
+  ok   patience-spinnenweb Spider
+  ok   patience-van-de-dag Patience van de dag
+  ok   patronen-afmaken Patronen afmaken
+  ok   patronen-getallen-met-sprongen Patronen: getallen met sprongen
+  ok   patronen-grafisch Patronen: grafisch
+  ok   patronen-herkennen Patronen herkennen
+  ok   patronen-in-een-matrix Patronen: in een matrix
+  ok   patronen-in-een-rooster Patronen in een rooster
+  ok   patronen-verspringend Patronen: verspringend
+  ok   patronen-wat-komt-erna Patronen: wat komt erna?
+  ok   patroon-voortzetten Patroon voortzetten
+  ok   patroontegels-leggen Patroontegels leggen
+  ok   peg-solitaire    Peg solitaire
+  ok   penalty-s-met-effect Penalty's met effect
+  ok   penalty-s-nemen  Penalty's nemen
+  ok   pentomino        Pentomino
+  ok   pentomino-6x10   Pentomino 6×10
+  ok   pentomino-s      Pentomino's
+  ok   percentage-van-een-getal Percentage van een getal
+  ok   pesten-met-regels Pesten met regels
+  ok   pesten-met-stapels Pesten met stapels
+  ok   pesten-zonder-regels Pesten zonder regels
+  ok   piano-spelen-met-acht-toetsen Piano spelen met acht toetsen
+  ok   piano-tikken     Piano tikken
+  ok   picross-met-hints Picross met hints
+  ok   pijlenpuzzel-groot Pijlenpuzzel groot
+  ok   pijlpuzzel       Pijlpuzzel
+  ok   pim-pam-pet      Pim-pam-pet
+  ok   pinball          Pinball
+  ok   pingpong         Pingpong
+  ok   pingpong-in-het-donker Pingpong in het donker
+  ok   pingpong-met-power-ups Pingpong met power-ups
+  ok   pingpong-met-twee-ballen Pingpong met twee ballen
+  ok   pingpong-met-versnelling Pingpong met versnelling
+  ok   pingpong-met-vier-plankjes Pingpong met vier plankjes
+  ok   pionneneindspel  Pionneneindspel
+  ok   pionnenrace-op-het-schaakbord Pionnenrace op het schaakbord
+  ok   piratenkanon     Piratenkanon
+  ok   pizzabezorger    Pizzabezorger
+  ok   plaatsen-onthouden-op-een-kaart Plaatsen onthouden op een kaart
+  ok   poker-five-card-draw Poker (five card draw)
+  ok   poker-met-zeven-kaarten Poker met zeven kaarten
+  ok   poker-texas-hold-em Poker (Texas hold'em)
+  ok   poker-vijf-kaarten Poker: vijf kaarten
+  ok   pong-twee-spelers Pong twee spelers
+  ok   pool             Pool
+  ok   pools-dammen     Pools dammen
+  ok   poppentheater-optreden Poppentheater optreden
+  ok   priemgetallen-tot-100 Priemgetallen tot 100
+  ok   priemgetallen-zoeken Priemgetallen zoeken
+  ok   procenten-in-het-hoofd Procenten in het hoofd
+  ok   procenten-met-btw Procenten met btw
+  ok   procenten-met-korting Procenten met korting
+  ok   puzzel-24-punt   Puzzel: 24-punt
+  ok   puzzel-de-brug-over Puzzel: de brug over
+  ok   puzzel-de-kan-met-water Puzzel: de kan met water
+  ok   puzzel-de-kapotte-lift Puzzel: de kapotte lift
+  ok   puzzel-de-wolf-de-geit-en-de-kool Puzzel: de wolf, de geit en de kool
+  ok   puzzel-het-luie-paard Puzzel: het luie paard
+  ok   puzzel-met-de-kaarsen Puzzel met de kaarsen
+  ok   puzzel-met-de-klok Puzzel met de klok
+  ok   puzzel-met-de-lift Puzzel met de lift
+  ok   puzzel-met-de-oneerlijke-handelaar Puzzel met de oneerlijke handelaar
+  ok   puzzel-met-de-schaduw Puzzel met de schaduw
+  ok   puzzel-met-de-trap Puzzel met de trap
+  ok   puzzel-met-de-veerboot Puzzel met de veerboot
+  ok   puzzel-met-een-geheim Puzzel met een geheim
+  ok   puzzel-met-gewichten-en-schalen Puzzel met gewichten en schalen
+  ok   puzzel-met-het-touw Puzzel met het touw
+  ok   puzzel-met-spiegels Puzzel met spiegels
+  ok   puzzel-met-tandwielen Puzzel met tandwielen
+  ok   puzzel-met-water-en-vuur Puzzel met water en vuur
+  ok   puzzel-met-zwaartekracht Puzzel met zwaartekracht
+  ok   puzzel-op-een-cirkelrooster Puzzel op een cirkelrooster
+  ok   puzzel-op-een-driehoekrooster Puzzel op een driehoekrooster
+  ok   puzzel-op-een-onregelmatigrooster Puzzel op een onregelmatigrooster
+  ok   puzzel-op-een-ruitrooster Puzzel op een ruitrooster
+  ok   puzzel-op-een-zeshoekrooster Puzzel op een zeshoekrooster
+  ok   puzzel-van-de-dag Puzzel van de dag
+  ok   puzzel-van-de-week Puzzel van de week
+  ok   puzzelkaarten-leggen Puzzelkaarten leggen
+  ok   puzzelreeks      Puzzelreeks
+  ok   puzzelreeks-van-tien Puzzelreeks van tien
+  ok   puzzelstukjes-leggen Puzzelstukjes leggen
+  ok   q-bert-lite      Q*bert-lite
+  ok   q-bert-lite-2    Q*bert-lite
+  ok   quarto           Quarto
+  ok   quiz-autosport   Quiz: autosport
+  ok   quiz-balsporten  Quiz: balsporten
+  ok   quiz-beroepen    Quiz: beroepen
+  ok   quiz-bij-ons-in-nederland Quiz: bij ons in Nederland
+  ok   quiz-boerderijdieren Quiz: boerderijdieren
+  ok   quiz-buitenspelen Quiz: buitenspelen
+  ok   quiz-de-boerderij Quiz: de boerderij
+  ok   quiz-de-herfst   Quiz: de herfst
+  ok   quiz-de-keuken   Quiz: de keuken
+  ok   quiz-de-lente    Quiz: de lente
+  ok   quiz-de-ruimte   Quiz: de ruimte
+  ok   quiz-de-winter   Quiz: de winter
+  ok   quiz-de-zomer    Quiz: de zomer
+  ok   quiz-dieren      Quiz: dieren
+  ok   quiz-eten-en-drinken Quiz: eten en drinken
+  ok   quiz-feest-en-taart Quiz: feest en taart
+  ok   quiz-feestdagen  Quiz: feestdagen
+  ok   quiz-film-en-televisie Quiz: film en televisie
+  ok   quiz-geld        Quiz: geld
+  ok   quiz-geschiedenis Quiz: geschiedenis
+  ok   quiz-gevoelens   Quiz: gevoelens
+  ok   quiz-het-lichaam Quiz: het lichaam
+  ok   quiz-huis-en-tuin Quiz: huis en tuin
+  ok   quiz-huisdieren  Quiz: huisdieren
+  ok   quiz-insecten    Quiz: insecten
+  ok   quiz-kleding     Quiz: kleding
+  ok   quiz-kleuren-en-vormen Quiz: kleuren en vormen
+  ok   quiz-kunst       Quiz: kunst
+  ok   quiz-landen      Quiz: landen
+  ok   quiz-muziek      Quiz: muziek
+  ok   quiz-muziekinstrumenten Quiz: muziekinstrumenten
+  ok   quiz-planten     Quiz: planten
+  ok   quiz-provincies-en-steden Quiz: provincies en steden
+  ok   quiz-reizen      Quiz: reizen
+  ok   quiz-reptielen   Quiz: reptielen
+  ok   quiz-schoolspullen Quiz: schoolspullen
+  ok   quiz-schoolvakken Quiz: schoolvakken
+  ok   quiz-sport       Quiz: sport
+  ok   quiz-sprookjes   Quiz: sprookjes
+  ok   quiz-techniek    Quiz: techniek
+  ok   quiz-vervoer     Quiz: vervoer
+  ok   quiz-vissen      Quiz: vissen
+  ok   quiz-vogels      Quiz: vogels
+  ok   quiz-watersport  Quiz: watersport
+  ok   quiz-weer-en-seizoenen Quiz: weer en seizoenen
+  ok   quiz-wilde-dieren Quiz: wilde dieren
+  ok   quiz-wintersport Quiz: wintersport
+  ok   quiz-zeedieren   Quiz: zeedieren
+  ok   quoridor         Quoridor
+  ok   quoridor-met-muren Quoridor met muren
+  ok   raad-de-kaart    Raad de kaart
+  ok   raad-het-woord-met-plaatjes-autosport Raad het woord met plaatjes: autosport
+  ok   raad-het-woord-met-plaatjes-balsporten Raad het woord met plaatjes: balsporten
+  ok   raad-het-woord-met-plaatjes-beroepen Raad het woord met plaatjes: beroepen
+  ok   raad-het-woord-met-plaatjes-bij-ons-in-nederland Raad het woord met plaatjes: bij ons in Nederland
+  ok   raad-het-woord-met-plaatjes-boerderijdieren Raad het woord met plaatjes: boerderijdieren
+  ok   raad-het-woord-met-plaatjes-buitenspelen Raad het woord met plaatjes: buitenspelen
+  ok   raad-het-woord-met-plaatjes-de-boerderij Raad het woord met plaatjes: de boerderij
+  ok   raad-het-woord-met-plaatjes-de-herfst Raad het woord met plaatjes: de herfst
+  ok   raad-het-woord-met-plaatjes-de-keuken Raad het woord met plaatjes: de keuken
+  ok   raad-het-woord-met-plaatjes-de-lente Raad het woord met plaatjes: de lente
+  ok   raad-het-woord-met-plaatjes-de-ruimte Raad het woord met plaatjes: de ruimte
+  ok   raad-het-woord-met-plaatjes-de-winter Raad het woord met plaatjes: de winter
+  ok   raad-het-woord-met-plaatjes-de-zomer Raad het woord met plaatjes: de zomer
+  ok   raad-het-woord-met-plaatjes-dieren Raad het woord met plaatjes: dieren
+  ok   raad-het-woord-met-plaatjes-eten-en-drinken Raad het woord met plaatjes: eten en drinken
+  ok   raad-het-woord-met-plaatjes-feest-en-taart Raad het woord met plaatjes: feest en taart
+  ok   raad-het-woord-met-plaatjes-feestdagen Raad het woord met plaatjes: feestdagen
+  ok   raad-het-woord-met-plaatjes-film-en-televisie Raad het woord met plaatjes: film en televisie
+  ok   raad-het-woord-met-plaatjes-geld Raad het woord met plaatjes: geld
+  ok   raad-het-woord-met-plaatjes-geschiedenis Raad het woord met plaatjes: geschiedenis
+  ok   raad-het-woord-met-plaatjes-gevoelens Raad het woord met plaatjes: gevoelens
+  ok   raad-het-woord-met-plaatjes-het-lichaam Raad het woord met plaatjes: het lichaam
+  ok   raad-het-woord-met-plaatjes-huis-en-tuin Raad het woord met plaatjes: huis en tuin
+  ok   raad-het-woord-met-plaatjes-huisdieren Raad het woord met plaatjes: huisdieren
+  ok   raad-het-woord-met-plaatjes-insecten Raad het woord met plaatjes: insecten
+  ok   raad-het-woord-met-plaatjes-kleding Raad het woord met plaatjes: kleding
+  ok   raad-het-woord-met-plaatjes-kleuren-en-vormen Raad het woord met plaatjes: kleuren en vormen
+  ok   raad-het-woord-met-plaatjes-kunst Raad het woord met plaatjes: kunst
+  ok   raad-het-woord-met-plaatjes-landen Raad het woord met plaatjes: landen
+  ok   raad-het-woord-met-plaatjes-muziek Raad het woord met plaatjes: muziek
+  ok   raad-het-woord-met-plaatjes-muziekinstrumenten Raad het woord met plaatjes: muziekinstrumenten
+  ok   raad-het-woord-met-plaatjes-planten Raad het woord met plaatjes: planten
+  ok   raad-het-woord-met-plaatjes-provincies-en-steden Raad het woord met plaatjes: provincies en steden
+  ok   raad-het-woord-met-plaatjes-reizen Raad het woord met plaatjes: reizen
+  ok   raad-het-woord-met-plaatjes-reptielen Raad het woord met plaatjes: reptielen
+  ok   raad-het-woord-met-plaatjes-schoolspullen Raad het woord met plaatjes: schoolspullen
+  ok   raad-het-woord-met-plaatjes-schoolvakken Raad het woord met plaatjes: schoolvakken
+  ok   raad-het-woord-met-plaatjes-sport Raad het woord met plaatjes: sport
+  ok   raad-het-woord-met-plaatjes-sprookjes Raad het woord met plaatjes: sprookjes
+  ok   raad-het-woord-met-plaatjes-techniek Raad het woord met plaatjes: techniek
+  ok   raad-het-woord-met-plaatjes-vervoer Raad het woord met plaatjes: vervoer
+  ok   raad-het-woord-met-plaatjes-vissen Raad het woord met plaatjes: vissen
+  ok   raad-het-woord-met-plaatjes-vogels Raad het woord met plaatjes: vogels
+  ok   raad-het-woord-met-plaatjes-watersport Raad het woord met plaatjes: watersport
+  ok   raad-het-woord-met-plaatjes-weer-en-seizoenen Raad het woord met plaatjes: weer en seizoenen
+  ok   raad-het-woord-met-plaatjes-wilde-dieren Raad het woord met plaatjes: wilde dieren
+  ok   raad-het-woord-met-plaatjes-wintersport Raad het woord met plaatjes: wintersport
+  ok   race-op-de-snelweg Race op de snelweg
+  ok   raket-bouwen     Raket bouwen
+  ok   raket-landen     Raket landen
+  ok   raketlancering   Raketlancering
+  ok   raketten-ontwijken Raketten ontwijken
+  ok   ravijn-oversteken Ravijn oversteken
+  ok   reactie-met-kleuren Reactie met kleuren
+  ok   reactiesnelheid-testen Reactiesnelheid testen
+  ok   reactiespel-kleuren Reactiespel: kleuren
+  ok   reactiespel-links-en-rechts Reactiespel: links en rechts
+  ok   reactietijd      Reactietijd
+  ok   reakentest       Reakentest
+  ok   reeksen-nazeggen Reeksen nazeggen
+  ok   rekenen          Rekenen
+  ok   rekenen-afronden-op-tientallen Rekenen: afronden op tientallen
+  ok   rekenen-aftrekken-tot-10 Rekenen: aftrekken tot 10
+  ok   rekenen-aftrekken-tot-100 Rekenen: aftrekken tot 100
+  ok   rekenen-aftrekken-tot-1000 Rekenen: aftrekken tot 1000
+  ok   rekenen-aftrekken-tot-20 Rekenen: aftrekken tot 20
+  ok   rekenen-alle-tafels-door-elkaar Rekenen: alle tafels door elkaar
+  ok   rekenen-breuken-optellen-met-dezelfde-noemer Rekenen: breuken optellen met dezelfde noemer
+  ok   rekenen-breuken-van-pizza-s Rekenen: breuken van pizza's
+  ok   rekenen-breuken-vereenvoudigen Rekenen: breuken vereenvoudigen
+  ok   rekenen-breuken-vergelijken Rekenen: breuken vergelijken
+  ok   rekenen-cijferen-met-drie-getallen Rekenen: cijferen met drie getallen
+  ok   rekenen-deeltafels-door-elkaar Rekenen: deeltafels door elkaar
+  ok   rekenen-delen-met-rest Rekenen: delen met rest
+  ok   rekenen-delen-zonder-rest Rekenen: delen zonder rest
+  ok   rekenen-geld-rekenen-tot-10-euro Rekenen: geld rekenen tot 10 euro
+  ok   rekenen-geld-rekenen-tot-100-euro Rekenen: geld rekenen tot 100 euro
+  ok   rekenen-gemiddelde-uitrekenen Rekenen: gemiddelde uitrekenen
+  ok   rekenen-getallen-tot-10-000 Rekenen: getallen tot 10.000
+  ok   rekenen-getallen-tot-100-000 Rekenen: getallen tot 100.000
+  ok   rekenen-getallenlijn Rekenen: getallenlijn
+  ok   rekenen-gewichten-gram-en-kilogram Rekenen: gewichten: gram en kilogram
+  ok   rekenen-grote-vermenigvuldigingen Rekenen: grote vermenigvuldigingen
+  ok   rekenen-inhoud-liters-en-milliliters Rekenen: inhoud: liters en milliliters
+  ok   rekenen-inhoud-van-een-balk Rekenen: inhoud van een balk
+  ok   rekenen-keersommen-en-deelsommen-mix Rekenen: keersommen en deelsommen mix
+  ok   rekenen-klok-lezen-halve-uren Rekenen: klok lezen halve uren
+  ok   rekenen-klok-lezen-hele-uren Rekenen: klok lezen hele uren
+  ok   rekenen-klok-lezen-op-vijf-minuten Rekenen: klok lezen op vijf minuten
+  ok   rekenen-kommagetallen-aftrekken Rekenen: kommagetallen aftrekken
+  ok   rekenen-kommagetallen-optellen Rekenen: kommagetallen optellen
+  ok   rekenen-kwadraatgetallen Rekenen: kwadraatgetallen
+  ok   rekenen-machtsverheffen Rekenen: machtsverheffen
+  ok   rekenen-maten-kilometers Rekenen: maten: kilometers
+  ok   rekenen-maten-meters-en-centimeters Rekenen: maten: meters en centimeters
+  ok   rekenen-met-alle-bewerkingen-groep-3 Rekenen met alle bewerkingen (groep 3)
+  ok   rekenen-met-alle-bewerkingen-groep-4 Rekenen met alle bewerkingen (groep 4)
+  ok   rekenen-met-alle-bewerkingen-groep-5 Rekenen met alle bewerkingen (groep 5)
+  ok   rekenen-met-alle-bewerkingen-groep-6 Rekenen met alle bewerkingen (groep 6)
+  ok   rekenen-met-alle-bewerkingen-groep-7 Rekenen met alle bewerkingen (groep 7)
+  ok   rekenen-met-alle-bewerkingen-groep-8 Rekenen met alle bewerkingen (groep 8)
+  ok   rekenen-met-breuken Rekenen met breuken
+  ok   rekenen-met-breuken-groep-3 Rekenen met breuken (groep 3)
+  ok   rekenen-met-breuken-groep-4 Rekenen met breuken (groep 4)
+  ok   rekenen-met-breuken-groep-5 Rekenen met breuken (groep 5)
+  ok   rekenen-met-breuken-groep-6 Rekenen met breuken (groep 6)
+  ok   rekenen-met-breuken-groep-7 Rekenen met breuken (groep 7)
+  ok   rekenen-met-breuken-groep-8 Rekenen met breuken (groep 8)
+  ok   rekenen-met-cijferen-groep-3 Rekenen met cijferen (groep 3)
+  ok   rekenen-met-cijferen-groep-4 Rekenen met cijferen (groep 4)
+  ok   rekenen-met-cijferen-groep-5 Rekenen met cijferen (groep 5)
+  ok   rekenen-met-cijferen-groep-6 Rekenen met cijferen (groep 6)
+  ok   rekenen-met-cijferen-groep-7 Rekenen met cijferen (groep 7)
+  ok   rekenen-met-cijferen-groep-8 Rekenen met cijferen (groep 8)
+  ok   rekenen-met-deel-groep-3 Rekenen met deel (groep 3)
+  ok   rekenen-met-deel-groep-4 Rekenen met deel (groep 4)
+  ok   rekenen-met-deel-groep-5 Rekenen met deel (groep 5)
+  ok   rekenen-met-deel-groep-6 Rekenen met deel (groep 6)
+  ok   rekenen-met-deel-groep-7 Rekenen met deel (groep 7)
+  ok   rekenen-met-deel-groep-8 Rekenen met deel (groep 8)
+  ok   rekenen-met-geld Rekenen met geld
+  ok   rekenen-met-geld-2 Rekenen met geld
+  ok   rekenen-met-geld-groep-3 Rekenen met geld (groep 3)
+  ok   rekenen-met-geld-groep-4 Rekenen met geld (groep 4)
+  ok   rekenen-met-geld-groep-5 Rekenen met geld (groep 5)
+  ok   rekenen-met-geld-groep-6 Rekenen met geld (groep 6)
+  ok   rekenen-met-geld-groep-7 Rekenen met geld (groep 7)
+  ok   rekenen-met-geld-groep-8 Rekenen met geld (groep 8)
+  ok   rekenen-met-gemiddelden-groep-3 Rekenen met gemiddelden (groep 3)
+  ok   rekenen-met-gemiddelden-groep-4 Rekenen met gemiddelden (groep 4)
+  ok   rekenen-met-gemiddelden-groep-5 Rekenen met gemiddelden (groep 5)
+  ok   rekenen-met-gemiddelden-groep-6 Rekenen met gemiddelden (groep 6)
+  ok   rekenen-met-gemiddelden-groep-7 Rekenen met gemiddelden (groep 7)
+  ok   rekenen-met-gemiddelden-groep-8 Rekenen met gemiddelden (groep 8)
+  ok   rekenen-met-gewicht-groep-3 Rekenen met gewicht (groep 3)
+  ok   rekenen-met-gewicht-groep-4 Rekenen met gewicht (groep 4)
+  ok   rekenen-met-gewicht-groep-5 Rekenen met gewicht (groep 5)
+  ok   rekenen-met-gewicht-groep-6 Rekenen met gewicht (groep 6)
+  ok   rekenen-met-gewicht-groep-7 Rekenen met gewicht (groep 7)
+  ok   rekenen-met-gewicht-groep-8 Rekenen met gewicht (groep 8)
+  ok   rekenen-met-grote-getallen-groep-3 Rekenen met grote getallen (groep 3)
+  ok   rekenen-met-grote-getallen-groep-4 Rekenen met grote getallen (groep 4)
+  ok   rekenen-met-grote-getallen-groep-5 Rekenen met grote getallen (groep 5)
+  ok   rekenen-met-grote-getallen-groep-6 Rekenen met grote getallen (groep 6)
+  ok   rekenen-met-grote-getallen-groep-7 Rekenen met grote getallen (groep 7)
+  ok   rekenen-met-grote-getallen-groep-8 Rekenen met grote getallen (groep 8)
+  ok   rekenen-met-keer-en-deel-groep-3 Rekenen met keer en deel (groep 3)
+  ok   rekenen-met-keer-en-deel-groep-4 Rekenen met keer en deel (groep 4)
+  ok   rekenen-met-keer-en-deel-groep-5 Rekenen met keer en deel (groep 5)
+  ok   rekenen-met-keer-en-deel-groep-6 Rekenen met keer en deel (groep 6)
+  ok   rekenen-met-keer-en-deel-groep-7 Rekenen met keer en deel (groep 7)
+  ok   rekenen-met-keer-en-deel-groep-8 Rekenen met keer en deel (groep 8)
+  ok   rekenen-met-keer-groep-3 Rekenen met keer (groep 3)
+  ok   rekenen-met-keer-groep-4 Rekenen met keer (groep 4)
+  ok   rekenen-met-keer-groep-5 Rekenen met keer (groep 5)
+  ok   rekenen-met-keer-groep-6 Rekenen met keer (groep 6)
+  ok   rekenen-met-keer-groep-7 Rekenen met keer (groep 7)
+  ok   rekenen-met-keer-groep-8 Rekenen met keer (groep 8)
+  ok   rekenen-met-kommagetallen-groep-3 Rekenen met kommagetallen (groep 3)
+  ok   rekenen-met-kommagetallen-groep-4 Rekenen met kommagetallen (groep 4)
+  ok   rekenen-met-kommagetallen-groep-5 Rekenen met kommagetallen (groep 5)
+  ok   rekenen-met-kommagetallen-groep-6 Rekenen met kommagetallen (groep 6)
+  ok   rekenen-met-kommagetallen-groep-7 Rekenen met kommagetallen (groep 7)
+  ok   rekenen-met-kommagetallen-groep-8 Rekenen met kommagetallen (groep 8)
+  ok   rekenen-met-lengte-groep-3 Rekenen met lengte (groep 3)
+  ok   rekenen-met-lengte-groep-4 Rekenen met lengte (groep 4)
+  ok   rekenen-met-lengte-groep-5 Rekenen met lengte (groep 5)
+  ok   rekenen-met-lengte-groep-6 Rekenen met lengte (groep 6)
+  ok   rekenen-met-lengte-groep-7 Rekenen met lengte (groep 7)
+  ok   rekenen-met-lengte-groep-8 Rekenen met lengte (groep 8)
+  ok   rekenen-met-liters-groep-3 Rekenen met liters (groep 3)
+  ok   rekenen-met-liters-groep-4 Rekenen met liters (groep 4)
+  ok   rekenen-met-liters-groep-5 Rekenen met liters (groep 5)
+  ok   rekenen-met-liters-groep-6 Rekenen met liters (groep 6)
+  ok   rekenen-met-liters-groep-7 Rekenen met liters (groep 7)
+  ok   rekenen-met-liters-groep-8 Rekenen met liters (groep 8)
+  ok   rekenen-met-lucifers Rekenen met lucifers
+  ok   rekenen-met-min-groep-3 Rekenen met min (groep 3)
+  ok   rekenen-met-min-groep-4 Rekenen met min (groep 4)
+  ok   rekenen-met-min-groep-5 Rekenen met min (groep 5)
+  ok   rekenen-met-min-groep-6 Rekenen met min (groep 6)
+  ok   rekenen-met-min-groep-7 Rekenen met min (groep 7)
+  ok   rekenen-met-min-groep-8 Rekenen met min (groep 8)
+  ok   rekenen-met-negatieve-getallen Rekenen met negatieve getallen
+  ok   rekenen-met-negatieve-getallen-groep-3 Rekenen met negatieve getallen (groep 3)
+  ok   rekenen-met-negatieve-getallen-groep-4 Rekenen met negatieve getallen (groep 4)
+  ok   rekenen-met-negatieve-getallen-groep-5 Rekenen met negatieve getallen (groep 5)
+  ok   rekenen-met-negatieve-getallen-groep-6 Rekenen met negatieve getallen (groep 6)
+  ok   rekenen-met-negatieve-getallen-groep-7 Rekenen met negatieve getallen (groep 7)
+  ok   rekenen-met-negatieve-getallen-groep-8 Rekenen met negatieve getallen (groep 8)
+  ok   rekenen-met-omtrek-groep-3 Rekenen met omtrek (groep 3)
+  ok   rekenen-met-omtrek-groep-4 Rekenen met omtrek (groep 4)
+  ok   rekenen-met-omtrek-groep-5 Rekenen met omtrek (groep 5)
+  ok   rekenen-met-omtrek-groep-6 Rekenen met omtrek (groep 6)
+  ok   rekenen-met-omtrek-groep-7 Rekenen met omtrek (groep 7)
+  ok   rekenen-met-omtrek-groep-8 Rekenen met omtrek (groep 8)
+  ok   rekenen-met-oppervlakte-groep-3 Rekenen met oppervlakte (groep 3)
+  ok   rekenen-met-oppervlakte-groep-4 Rekenen met oppervlakte (groep 4)
+  ok   rekenen-met-oppervlakte-groep-5 Rekenen met oppervlakte (groep 5)
+  ok   rekenen-met-oppervlakte-groep-6 Rekenen met oppervlakte (groep 6)
+  ok   rekenen-met-oppervlakte-groep-7 Rekenen met oppervlakte (groep 7)
+  ok   rekenen-met-oppervlakte-groep-8 Rekenen met oppervlakte (groep 8)
+  ok   rekenen-met-pijlen Rekenen met pijlen
+  ok   rekenen-met-plus-en-min-groep-3 Rekenen met plus en min (groep 3)
+  ok   rekenen-met-plus-en-min-groep-4 Rekenen met plus en min (groep 4)
+  ok   rekenen-met-plus-en-min-groep-5 Rekenen met plus en min (groep 5)
+  ok   rekenen-met-plus-en-min-groep-6 Rekenen met plus en min (groep 6)
+  ok   rekenen-met-plus-en-min-groep-7 Rekenen met plus en min (groep 7)
+  ok   rekenen-met-plus-en-min-groep-8 Rekenen met plus en min (groep 8)
+  ok   rekenen-met-plus-groep-3 Rekenen met plus (groep 3)
+  ok   rekenen-met-plus-groep-4 Rekenen met plus (groep 4)
+  ok   rekenen-met-plus-groep-5 Rekenen met plus (groep 5)
+  ok   rekenen-met-plus-groep-6 Rekenen met plus (groep 6)
+  ok   rekenen-met-plus-groep-7 Rekenen met plus (groep 7)
+  ok   rekenen-met-plus-groep-8 Rekenen met plus (groep 8)
+  ok   rekenen-met-procenten-groep-3 Rekenen met procenten (groep 3)
+  ok   rekenen-met-procenten-groep-4 Rekenen met procenten (groep 4)
+  ok   rekenen-met-procenten-groep-5 Rekenen met procenten (groep 5)
+  ok   rekenen-met-procenten-groep-6 Rekenen met procenten (groep 6)
+  ok   rekenen-met-procenten-groep-7 Rekenen met procenten (groep 7)
+  ok   rekenen-met-procenten-groep-8 Rekenen met procenten (groep 8)
+  ok   rekenen-met-recepten Rekenen met recepten
+  ok   rekenen-met-schaal-groep-3 Rekenen met schaal (groep 3)
+  ok   rekenen-met-schaal-groep-4 Rekenen met schaal (groep 4)
+  ok   rekenen-met-schaal-groep-5 Rekenen met schaal (groep 5)
+  ok   rekenen-met-schaal-groep-6 Rekenen met schaal (groep 6)
+  ok   rekenen-met-schaal-groep-7 Rekenen met schaal (groep 7)
+  ok   rekenen-met-schaal-groep-8 Rekenen met schaal (groep 8)
+  ok   rekenen-met-schatten-groep-3 Rekenen met schatten (groep 3)
+  ok   rekenen-met-schatten-groep-4 Rekenen met schatten (groep 4)
+  ok   rekenen-met-schatten-groep-5 Rekenen met schatten (groep 5)
+  ok   rekenen-met-schatten-groep-6 Rekenen met schatten (groep 6)
+  ok   rekenen-met-schatten-groep-7 Rekenen met schatten (groep 7)
+  ok   rekenen-met-schatten-groep-8 Rekenen met schatten (groep 8)
+  ok   rekenen-met-tijd Rekenen met tijd
+  ok   rekenen-met-tijd-groep-3 Rekenen met tijd (groep 3)
+  ok   rekenen-met-tijd-groep-4 Rekenen met tijd (groep 4)
+  ok   rekenen-met-tijd-groep-5 Rekenen met tijd (groep 5)
+  ok   rekenen-met-tijd-groep-6 Rekenen met tijd (groep 6)
+  ok   rekenen-met-tijd-groep-7 Rekenen met tijd (groep 7)
+  ok   rekenen-met-tijd-groep-8 Rekenen met tijd (groep 8)
+  ok   rekenen-met-verhoudingen-groep-3 Rekenen met verhoudingen (groep 3)
+  ok   rekenen-met-verhoudingen-groep-4 Rekenen met verhoudingen (groep 4)
+  ok   rekenen-met-verhoudingen-groep-5 Rekenen met verhoudingen (groep 5)
+  ok   rekenen-met-verhoudingen-groep-6 Rekenen met verhoudingen (groep 6)
+  ok   rekenen-met-verhoudingen-groep-7 Rekenen met verhoudingen (groep 7)
+  ok   rekenen-met-verhoudingen-groep-8 Rekenen met verhoudingen (groep 8)
+  ok   rekenen-met-wisselgeld Rekenen met wisselgeld
+  ok   rekenen-negatieve-getallen Rekenen: negatieve getallen
+  ok   rekenen-omtrek-en-oppervlakte Rekenen: omtrek en oppervlakte
+  ok   rekenen-onder-tijdsdruk Rekenen onder tijdsdruk
+  ok   rekenen-optellen-tot-10 Rekenen: optellen tot 10
+  ok   rekenen-optellen-tot-100 Rekenen: optellen tot 100
+  ok   rekenen-optellen-tot-1000 Rekenen: optellen tot 1000
+  ok   rekenen-optellen-tot-20 Rekenen: optellen tot 20
+  ok   rekenen-procenten-erbij-en-eraf Rekenen: procenten erbij en eraf
+  ok   rekenen-procenten-van-een-getal Rekenen: procenten van een getal
+  ok   rekenen-schaal-rekenen Rekenen: schaal rekenen
+  ok   rekenen-schatten-hoe-groot-iets-is Rekenen: schatten hoe groot iets is
+  ok   rekenen-tafels-van-1-tot-5 Rekenen: tafels van 1 tot 5
+  ok   rekenen-tafels-van-6-tot-10 Rekenen: tafels van 6 tot 10
+  ok   rekenen-teruggeven-van-wisselgeld Rekenen: teruggeven van wisselgeld
+  ok   rekenen-tijd-rekenen-met-uren-en-minuten Rekenen: tijd rekenen met uren en minuten
+  ok   rekenen-verhoudingen Rekenen: verhoudingen
+  ok   rekenen-wortels-trekken Rekenen: wortels trekken
+  ok   rekenkundig-denken Rekenkundig denken
+  ok   rekenpiramide    Rekenpiramide
+  ok   rekenraadsels    Rekenraadsels
+  ok   rekenslang       Rekenslang
+  ok   rekenslang-met-breuken Rekenslang met breuken
+  ok   renban-sudoku    Renban sudoku
+  ok   renvoku-9x9      Renvoku 9x9
+  ok   reversi-10x10    Reversi 10x10
+  ok   reversi-6x6      Reversi 6x6
+  ok   reversi-met-tijdklok Reversi met tijdklok
+  ok   ridder-en-schurk Ridder en schurk
+  ok   rijden           Rijden
+  ok   rijmwoorden-autosport Rijmwoorden: autosport
+  ok   rijmwoorden-balsporten Rijmwoorden: balsporten
+  ok   rijmwoorden-beroepen Rijmwoorden: beroepen
+  ok   rijmwoorden-bij-ons-in-nederland Rijmwoorden: bij ons in Nederland
+  ok   rijmwoorden-boerderijdieren Rijmwoorden: boerderijdieren
+  ok   rijmwoorden-buitenspelen Rijmwoorden: buitenspelen
+  ok   rijmwoorden-de-boerderij Rijmwoorden: de boerderij
+  ok   rijmwoorden-de-herfst Rijmwoorden: de herfst
+  ok   rijmwoorden-de-keuken Rijmwoorden: de keuken
+  ok   rijmwoorden-de-lente Rijmwoorden: de lente
+  ok   rijmwoorden-de-ruimte Rijmwoorden: de ruimte
+  ok   rijmwoorden-de-winter Rijmwoorden: de winter
+  ok   rijmwoorden-de-zomer Rijmwoorden: de zomer
+  ok   rijmwoorden-dieren Rijmwoorden: dieren
+  ok   rijmwoorden-eten-en-drinken Rijmwoorden: eten en drinken
+  ok   rijmwoorden-feest-en-taart Rijmwoorden: feest en taart
+  ok   rijmwoorden-feestdagen Rijmwoorden: feestdagen
+  ok   rijmwoorden-film-en-televisie Rijmwoorden: film en televisie
+  ok   rijmwoorden-geld Rijmwoorden: geld
+  ok   rijmwoorden-geschiedenis Rijmwoorden: geschiedenis
+  ok   rijmwoorden-gevoelens Rijmwoorden: gevoelens
+  ok   rijmwoorden-het-lichaam Rijmwoorden: het lichaam
+  ok   rijmwoorden-huis-en-tuin Rijmwoorden: huis en tuin
+  ok   rijmwoorden-huisdieren Rijmwoorden: huisdieren
+  ok   rijmwoorden-insecten Rijmwoorden: insecten
+  ok   rijmwoorden-kleding Rijmwoorden: kleding
+  ok   rijmwoorden-kleuren-en-vormen Rijmwoorden: kleuren en vormen
+  ok   rijmwoorden-kunst Rijmwoorden: kunst
+  ok   rijmwoorden-landen Rijmwoorden: landen
+  ok   rijmwoorden-maken Rijmwoorden maken
+  ok   rijmwoorden-muziek Rijmwoorden: muziek
+  ok   rijmwoorden-muziekinstrumenten Rijmwoorden: muziekinstrumenten
+  ok   rijmwoorden-planten Rijmwoorden: planten
+  ok   rijmwoorden-provincies-en-steden Rijmwoorden: provincies en steden
+  ok   rijmwoorden-reizen Rijmwoorden: reizen
+  ok   rijmwoorden-reptielen Rijmwoorden: reptielen
+  ok   rijmwoorden-schoolspullen Rijmwoorden: schoolspullen
+  ok   rijmwoorden-schoolvakken Rijmwoorden: schoolvakken
+  ok   rijmwoorden-sport Rijmwoorden: sport
+  ok   rijmwoorden-sprookjes Rijmwoorden: sprookjes
+  ok   rijmwoorden-techniek Rijmwoorden: techniek
+  ok   rijmwoorden-vervoer Rijmwoorden: vervoer
+  ok   rijmwoorden-vissen Rijmwoorden: vissen
+  ok   rijmwoorden-vogels Rijmwoorden: vogels
+  ok   rijmwoorden-watersport Rijmwoorden: watersport
+  ok   rijmwoorden-weer-en-seizoenen Rijmwoorden: weer en seizoenen
+  ok   rijmwoorden-wilde-dieren Rijmwoorden: wilde dieren
+  ok   rijmwoorden-wintersport Rijmwoorden: wintersport
+  ok   rijmwoorden-zeedieren Rijmwoorden: zeedieren
+  ok   rijmwoorden-zoeken Rijmwoorden zoeken
+  ok   rijmwoorden-zoeken-2 Rijmwoorden zoeken
+  ok   rikken           Rikken
+  ok   ringen-naar-de-paal Ringen naar de paal
+  ok   ringenwerpen     Ringenwerpen
+  ok   risico-met-landenkaart Risico met landenkaart
+  ok   ritme-tikken     Ritme tikken
+  ok   ritmespel        Ritmespel
+  ok   rivieroversteek  Rivieroversteek
+  ok   robot-programmeren Robot programmeren
+  ok   rodelen          Rodelen
+  ok   roeiwedstrijd    Roeiwedstrijd
+  ok   romeinse-cijfers Romeinse cijfers
+  ok   romeinse-cijfers-lezen Romeinse cijfers lezen
+  ok   rotaties         Rotaties
+  ok   roulette-met-kaarten Roulette met kaarten
+  ok   rubiks-2x2       Rubiks 2×2
+  ok   rugby-ontwijken  Rugby ontwijken
+  ok   ruimte-verdediging Ruimte-verdediging
+  ok   ruimtepuin-ontwijken Ruimtepuin ontwijken
+  ok   ruimteschietspel Ruimteschietspel
+  ok   ruimteschietspel-met-baasgevecht Ruimteschietspel met baasgevecht
+  ok   ruimteschietspel-met-levels Ruimteschietspel met levels
+  ok   ruimteschietspel-met-upgrades Ruimteschietspel met upgrades
+  ok   ruimteschip-bouwen Ruimteschip bouwen
+  ok   ruitenjagen      Ruitenjagen
+  ok   rummikub         Rummikub
+  ok   rummikub-lite    Rummikub-lite
+  ok   rummikub-met-tijd Rummikub met tijd
+  ok   rummy            Rummy
+  ok   runner-in-de-stad Runner in de stad
+  ok   runner-met-obstakels-van-boven Runner met obstakels van boven
+  ok   runner-met-raketaandrijving Runner met raketaandrijving
+  ok   runner-met-schuiven Runner met schuiven
+  ok   rupsdieet        Rupsdieet
+  ok   rush-hour-moeilijk Rush Hour moeilijk
+  ok   samenstellingen  Samenstellingen
+  ok   samurai-sudoku   Samurai sudoku
+  ok   schaak-met-hulpstukken Schaak met hulpstukken
+  ok   schaak-met-twee-tegenstanders Schaak met twee tegenstanders
+  ok   schaakmat-in-een Schaakmat in één
+  ok   schaakmat-in-twee Schaakmat in twee
+  ok   schaakmat-voorkomen Schaakmat voorkomen
+  ok   schaakpuzzel-dame-eindspel Schaakpuzzel: dame-eindspel
+  ok   schaakpuzzel-de-ontdekking Schaakpuzzel: de ontdekking
+  ok   schaakpuzzel-de-penning Schaakpuzzel: de penning
+  ok   schaakpuzzel-de-vork Schaakpuzzel: de vork
+  ok   schaakpuzzel-het-offer Schaakpuzzel: het offer
+  ok   schaakpuzzel-loperparen Schaakpuzzel: loperparen
+  ok   schaakpuzzel-mat-in-1 Schaakpuzzel: mat in 1
+  ok   schaakpuzzel-mat-in-3 Schaakpuzzel: mat in 3
+  ok   schaakpuzzel-pionpromotie Schaakpuzzel: pionpromotie
+  ok   schaakpuzzel-torenmat Schaakpuzzel: torenmat
+  ok   schaakpuzzel-van-de-dag Schaakpuzzel van de dag
+  ok   schaakpuzzel-verdedigen Schaakpuzzel: verdedigen
+  ok   schaakpuzzels    Schaakpuzzels
+  ok   schaakvariant-doorgeefschaak Schaakvariant: doorgeefschaak
+  ok   schaalrekenen    Schaalrekenen
+  ok   schaapjes-hoeden Schaapjes hoeden
+  ok   schaken-960-fischer-random Schaken 960 (Fischer random)
+  ok   schaken-beginner Schaken (beginner)
+  ok   schaken-eindspel-oefenen Schaken: eindspel oefenen
+  ok   schaken-gevorderd Schaken (gevorderd)
+  ok   schaken-met-handicap Schaken met handicap
+  ok   schaken-met-klok Schaken met klok
+  ok   schaken-openingen-leren Schaken: openingen leren
+  ok   schaken-pasklaar Schaken: pasklaar
+  ok   schaken-tegen-de-klok Schaken tegen de klok
+  ok   schatten         Schatten
+  ok   schatten-van-aantallen Schatten van aantallen
+  ok   schatten-zoeken-op-zee Schatten zoeken op zee
+  ok   schilderen-binnen-de-lijnen Schilderen binnen de lijnen
+  ok   schoppenjagen    Schoppenjagen
+  ok   schuifpuzzel     Schuifpuzzel
+  ok   schuifpuzzel-3x3 Schuifpuzzel 3x3
+  ok   schuifpuzzel-4x4 Schuifpuzzel 4x4
+  ok   schuifpuzzel-5x5 Schuifpuzzel 5x5
+  ok   schuifpuzzel-6x6 Schuifpuzzel 6×6
+  ok   schuifpuzzel-6x6-2 Schuifpuzzel 6x6
+  ok   schuifpuzzel-groot Schuifpuzzel groot
+  ok   schuifpuzzel-met-plaatje Schuifpuzzel met plaatje
+  ok   schuifpuzzel-met-tekens Schuifpuzzel met tekens
+  ok   seintje-volgen   Seintje volgen
+  ok   settlers-variant-met-dobbelstenen Settlers-variant met dobbelstenen
+  ok   shakashaka       Shakashaka
+  ok   shakashaka-groot Shakashaka groot
+  ok   shikaku          Shikaku
+  ok   shikaku-groot    Shikaku groot
+  ok   simon            Simon zegt
+  ok   simon-achterstevoren Simon achterstevoren
+  ok   simon-met-cijfers Simon met cijfers
+  ok   simon-met-geluid Simon met geluid
+  ok   simon-met-kleuren-en-tonen Simon met kleuren en tonen
+  ok   simon-met-tonen  Simon met tonen
+  ok   simon-met-tonen-2 Simon met tonen
+  ok   simon-met-twee-reeksen Simon met twee reeksen
+  ok   simon-met-vier-kleuren Simon met vier kleuren
+  ok   simon-met-vormen Simon met vormen
+  ok   simon-met-zes-kleuren Simon met zes kleuren
+  ok   simon-zegt-beroeper Simon zegt: beroeper
+  ok   simon-zegt-bloemen Simon zegt: bloemen
+  ok   simon-zegt-boerderij Simon zegt: boerderij
+  ok   simon-zegt-cijfers Simon zegt: cijfers
+  ok   simon-zegt-dieren Simon zegt: dieren
+  ok   simon-zegt-emoticons Simon zegt: emoticons
+  ok   simon-zegt-fruit Simon zegt: fruit
+  ok   simon-zegt-gereedschap Simon zegt: gereedschap
+  ok   simon-zegt-kinderen Simon zegt: kinderen
+  ok   simon-zegt-kleding Simon zegt: kleding
+  ok   simon-zegt-letters Simon zegt: letters
+  ok   simon-zegt-muziekinstrumenten Simon zegt: muziekinstrumenten
+  ok   simon-zegt-snoep Simon zegt: snoep
+  ok   simon-zegt-vlaggen Simon zegt: vlaggen
+  ok   simon-zegt-voertuigen Simon zegt: voertuigen
+  ok   simon-zegt-vormen Simon zegt: vormen
+  ok   simon-zegt-vruchten-van-de-zomer Simon zegt: vruchten van de zomer
+  ok   simon-zegt-weer  Simon zegt: weer
+  ok   simon-zegt-winter Simon zegt: winter
+  ok   simon-zegt-zeedieren Simon zegt: zeedieren
+  ok   sjoelbak         Sjoelbak
+  ok   sjoelbak-met-tellen Sjoelbak met tellen
+  ok   sjoelen-met-kaarten Sjoelen met kaarten
+  ok   skateboarden     Skateboarden
+  ok   skien-met-poortjes Skien met poortjes
+  ok   skien-tussen-de-bomen Skiën tussen de bomen
+  ok   skyscrapers      Skyscrapers
+  ok   slangen          Slangen
+  ok   slangen-en-ladders Slangen en ladders
+  ok   slangen-in-het-donker Slangen in het donker
+  ok   slangen-met-muren Slangen met muren
+  ok   slee-van-de-berg Slee van de berg
+  ok   slingeren-aan-touwen Slingeren aan touwen
+  ok   snake-in-het-donker Snake in het donker
+  ok   snake-klassiek   Snake klassiek
+  ok   snake-met-gif    Snake met gif
+  ok   snake-met-gouden-appels Snake met gouden appels
+  ok   snake-met-muren  Snake met muren
+  ok   snake-met-portalen Snake met portalen
+  ok   snake-met-snelheidskeuze Snake met snelheidskeuze
+  ok   snake-met-twee-spelers Snake met twee spelers
+  ok   snake-met-twee-spelers-2 Snake met twee spelers
+  ok   sneeuwballen-gooien Sneeuwballen gooien
+  ok   snel-klikken     Snel klikken
+  ok   snel-typen       Snel typen
+  ok   snoepjes-vangen  Snoepjes vangen
+  ok   snooker          Snooker
+  ok   sokoban          Sokoban
+  ok   sokoban-groot    Sokoban groot
+  ok   solitair-met-klok Solitair met klok
+  ok   sommemory        Sommemory
+  ok   sommenrace-afronden-op-tientallen Sommenrace: afronden op tientallen
+  ok   sommenrace-aftrekken-tot-10 Sommenrace: aftrekken tot 10
+  ok   sommenrace-aftrekken-tot-100 Sommenrace: aftrekken tot 100
+  ok   sommenrace-aftrekken-tot-1000 Sommenrace: aftrekken tot 1000
+  ok   sommenrace-aftrekken-tot-20 Sommenrace: aftrekken tot 20
+  ok   sommenrace-alle-tafels-door-elkaar Sommenrace: alle tafels door elkaar
+  ok   sommenrace-breuken-optellen-met-dezelfde-noemer Sommenrace: breuken optellen met dezelfde noemer
+  ok   sommenrace-breuken-van-pizza-s Sommenrace: breuken van pizza's
+  ok   sommenrace-breuken-vereenvoudigen Sommenrace: breuken vereenvoudigen
+  ok   sommenrace-breuken-vergelijken Sommenrace: breuken vergelijken
+  ok   sommenrace-cijferen-met-drie-getallen Sommenrace: cijferen met drie getallen
+  ok   sommenrace-deeltafels-door-elkaar Sommenrace: deeltafels door elkaar
+  ok   sommenrace-delen-met-rest Sommenrace: delen met rest
+  ok   sommenrace-delen-zonder-rest Sommenrace: delen zonder rest
+  ok   sommenrace-geld-rekenen-tot-10-euro Sommenrace: geld rekenen tot 10 euro
+  ok   sommenrace-geld-rekenen-tot-100-euro Sommenrace: geld rekenen tot 100 euro
+  ok   sommenrace-gemiddelde-uitrekenen Sommenrace: gemiddelde uitrekenen
+  ok   sommenrace-getallen-tot-10-000 Sommenrace: getallen tot 10.000
+  ok   sommenrace-getallen-tot-100-000 Sommenrace: getallen tot 100.000
+  ok   sommenrace-getallenlijn Sommenrace: getallenlijn
+  ok   sommenrace-gewichten-gram-en-kilogram Sommenrace: gewichten: gram en kilogram
+  ok   sommenrace-grote-vermenigvuldigingen Sommenrace: grote vermenigvuldigingen
+  ok   sommenrace-inhoud-liters-en-milliliters Sommenrace: inhoud: liters en milliliters
+  ok   sommenrace-inhoud-van-een-balk Sommenrace: inhoud van een balk
+  ok   sommenrace-keersommen-en-deelsommen-mix Sommenrace: keersommen en deelsommen mix
+  ok   sommenrace-klok-lezen-halve-uren Sommenrace: klok lezen halve uren
+  ok   sommenrace-klok-lezen-hele-uren Sommenrace: klok lezen hele uren
+  ok   sommenrace-klok-lezen-op-vijf-minuten Sommenrace: klok lezen op vijf minuten
+  ok   sommenrace-kommagetallen-aftrekken Sommenrace: kommagetallen aftrekken
+  ok   sommenrace-kommagetallen-optellen Sommenrace: kommagetallen optellen
+  ok   sommenrace-kwadraatgetallen Sommenrace: kwadraatgetallen
+  ok   sommenrace-machtsverheffen Sommenrace: machtsverheffen
+  ok   sommenrace-maten-kilometers Sommenrace: maten: kilometers
+  ok   sommenrace-maten-meters-en-centimeters Sommenrace: maten: meters en centimeters
+  ok   sommenrace-met-alle-bewerkingen Sommenrace met alle bewerkingen
+  ok   sommenrace-met-breuken Sommenrace met breuken
+  ok   sommenrace-met-cijferen Sommenrace met cijferen
+  ok   sommenrace-met-deel Sommenrace met deel
+  ok   sommenrace-met-geld Sommenrace met geld
+  ok   sommenrace-met-gemiddelden Sommenrace met gemiddelden
+  ok   sommenrace-met-gewicht Sommenrace met gewicht
+  ok   sommenrace-met-grote-getallen Sommenrace met grote getallen
+  ok   sommenrace-met-keer Sommenrace met keer
+  ok   sommenrace-met-keer-en-deel Sommenrace met keer en deel
+  ok   sommenrace-met-kommagetallen Sommenrace met kommagetallen
+  ok   sommenrace-met-lengte Sommenrace met lengte
+  ok   sommenrace-met-liters Sommenrace met liters
+  ok   sommenrace-met-min Sommenrace met min
+  ok   sommenrace-met-negatieve-getallen Sommenrace met negatieve getallen
+  ok   sommenrace-met-omtrek Sommenrace met omtrek
+  ok   sommenrace-met-oppervlakte Sommenrace met oppervlakte
+  ok   sommenrace-met-plus Sommenrace met plus
+  ok   sommenrace-met-plus-en-min Sommenrace met plus en min
+  ok   sommenrace-met-procenten Sommenrace met procenten
+  ok   sommenrace-met-schaal Sommenrace met schaal
+  ok   sommenrace-met-schatten Sommenrace met schatten
+  ok   sommenrace-met-tijd Sommenrace met tijd
+  ok   sommenrace-met-verhoudingen Sommenrace met verhoudingen
+  ok   sommenrace-negatieve-getallen Sommenrace: negatieve getallen
+  ok   sommenrace-omtrek-en-oppervlakte Sommenrace: omtrek en oppervlakte
+  ok   sommenrace-optellen-tot-10 Sommenrace: optellen tot 10
+  ok   sommenrace-optellen-tot-100 Sommenrace: optellen tot 100
+  ok   sommenrace-optellen-tot-1000 Sommenrace: optellen tot 1000
+  ok   sommenrace-optellen-tot-20 Sommenrace: optellen tot 20
+  ok   sommenrace-procenten-erbij-en-eraf Sommenrace: procenten erbij en eraf
+  ok   sommenrace-procenten-van-een-getal Sommenrace: procenten van een getal
+  ok   sommenrace-schaal-rekenen Sommenrace: schaal rekenen
+  ok   sommenrace-schatten-hoe-groot-iets-is Sommenrace: schatten hoe groot iets is
+  ok   sommenrace-tafels-van-1-tot-5 Sommenrace: tafels van 1 tot 5
+  ok   sommenrace-tafels-van-6-tot-10 Sommenrace: tafels van 6 tot 10
+  ok   sommenrace-teruggeven-van-wisselgeld Sommenrace: teruggeven van wisselgeld
+  ok   sommenrace-tijd-rekenen-met-uren-en-minuten Sommenrace: tijd rekenen met uren en minuten
+  ok   sommenrace-verhoudingen Sommenrace: verhoudingen
+  ok   sommenrace-wortels-trekken Sommenrace: wortels trekken
+  ok   sommenrooster    Sommenrooster
+  ok   sommentoets-alle-bewerkingen Sommentoets alle bewerkingen
+  ok   sommentoets-breuken Sommentoets breuken
+  ok   sommentoets-cijferen Sommentoets cijferen
+  ok   sommentoets-deel Sommentoets deel
+  ok   sommentoets-geld Sommentoets geld
+  ok   sommentoets-gemiddelden Sommentoets gemiddelden
+  ok   sommentoets-gewicht Sommentoets gewicht
+  ok   sommentoets-grote-getallen Sommentoets grote getallen
+  ok   sommentoets-keer Sommentoets keer
+  ok   sommentoets-keer-en-deel Sommentoets keer en deel
+  ok   sommentoets-kommagetallen Sommentoets kommagetallen
+  ok   sommentoets-lengte Sommentoets lengte
+  ok   sommentoets-liters Sommentoets liters
+  ok   sommentoets-min  Sommentoets min
+  ok   sommentoets-negatieve-getallen Sommentoets negatieve getallen
+  ok   sommentoets-omtrek Sommentoets omtrek
+  ok   sommentoets-oppervlakte Sommentoets oppervlakte
+  ok   sommentoets-plus Sommentoets plus
+  ok   sommentoets-plus-en-min Sommentoets plus en min
+  ok   sommentoets-procenten Sommentoets procenten
+  ok   sommentoets-schaal Sommentoets schaal
+  ok   sommentoets-schatten Sommentoets schatten
+  ok   sommentoets-tijd Sommentoets tijd
+  ok   sommentoets-verhoudingen Sommentoets verhoudingen
+  ok   sorteren-op-grootte Sorteren op grootte
+  ok   space-invaders-met-schilden Space Invaders met schilden
+  ok   space-invaders-met-snelle-golven Space Invaders met snelle golven
+  ok   space-invaders-van-twee-kanten Space Invaders van twee kanten
+  ok   speerwerpen      Speerwerpen
+  ok   spelling-autosport Spelling: autosport
+  ok   spelling-balsporten Spelling: balsporten
+  ok   spelling-beroepen Spelling: beroepen
+  ok   spelling-bij-ons-in-nederland Spelling: bij ons in Nederland
+  ok   spelling-boerderijdieren Spelling: boerderijdieren
+  ok   spelling-buitenspelen Spelling: buitenspelen
+  ok   spelling-d-of-t  Spelling: d of t
+  ok   spelling-de-boerderij Spelling: de boerderij
+  ok   spelling-de-herfst Spelling: de herfst
+  ok   spelling-de-keuken Spelling: de keuken
+  ok   spelling-de-lente Spelling: de lente
+  ok   spelling-de-ruimte Spelling: de ruimte
+  ok   spelling-de-winter Spelling: de winter
+  ok   spelling-de-zomer Spelling: de zomer
+  ok   spelling-dieren  Spelling: dieren
+  ok   spelling-eten-en-drinken Spelling: eten en drinken
+  ok   spelling-feest-en-taart Spelling: feest en taart
+  ok   spelling-feestdagen Spelling: feestdagen
+  ok   spelling-film-en-televisie Spelling: film en televisie
+  ok   spelling-geld    Spelling: geld
+  ok   spelling-geschiedenis Spelling: geschiedenis
+  ok   spelling-gevoelens Spelling: gevoelens
+  ok   spelling-het-lichaam Spelling: het lichaam
+  ok   spelling-huis-en-tuin Spelling: huis en tuin
+  ok   spelling-huisdieren Spelling: huisdieren
+  ok   spelling-insecten Spelling: insecten
+  ok   spelling-kleding Spelling: kleding
+  ok   spelling-kleuren-en-vormen Spelling: kleuren en vormen
+  ok   spelling-kunst   Spelling: kunst
+  ok   spelling-landen  Spelling: landen
+  ok   spelling-leenwoorden Spelling: leenwoorden
+  ok   spelling-muziek  Spelling: muziek
+  ok   spelling-muziekinstrumenten Spelling: muziekinstrumenten
+  ok   spelling-planten Spelling: planten
+  ok   spelling-provincies-en-steden Spelling: provincies en steden
+  ok   spelling-reizen  Spelling: reizen
+  ok   spelling-reptielen Spelling: reptielen
+  ok   spelling-schoolspullen Spelling: schoolspullen
+  ok   spelling-schoolvakken Spelling: schoolvakken
+  ok   spelling-sport   Spelling: sport
+  ok   spelling-sprookjes Spelling: sprookjes
+  ok   spelling-techniek Spelling: techniek
+  ok   spelling-vervoer Spelling: vervoer
+  ok   spelling-vissen  Spelling: vissen
+  ok   spelling-vogels  Spelling: vogels
+  ok   spelling-watersport Spelling: watersport
+  ok   spelling-weer-en-seizoenen Spelling: weer en seizoenen
+  ok   spelling-wilde-dieren Spelling: wilde dieren
+  ok   spelling-wintersport Spelling: wintersport
+  ok   spelling-zeedieren Spelling: zeedieren
+  ok   spiegelbeelden   Spiegelbeelden
+  ok   spiegelbeelden-figuren Spiegelbeelden: figuren
+  ok   spiegelbeelden-letters Spiegelbeelden: letters
+  ok   spiegelen        Spiegelen
+  ok   spiegels-en-lichtstralen Spiegels en lichtstralen
+  ok   spot-het-verschil-in-een-rij Spot het verschil in een rij
+  ok   spreekwoorden    Spreekwoorden
+  ok   spreekwoorden-maak-af Spreekwoorden: maak af
+  ok   spreekwoorden-wat-betekent-het Spreekwoorden: wat betekent het?
+  ok   spreekwoorden-welk-dier Spreekwoorden: welk dier?
+  ok   spreiding        Spreiding
+  ok   springen-over-gaten Springen over gaten
+  ok   springen-over-hindernissen Springen over hindernissen
+  ok   springkussen     Springkussen
+  ok   springtouw       Springtouw
+  ok   springtouw-met-vrienden Springtouw met vrienden
+  ok   squash           Squash
+  ok   stapelen         Stapelen
+  ok   stapelen-zonder-vallen Stapelen zonder vallen
+  ok   stapelrace       Stapelrace
+  ok   statue-park      Statue Park
+  ok   stippen-tellen   Stippen tellen
+  ok   stratego         Stratego
+  ok   stratego-in-het-klein Stratego in het klein
+  ok   stuiterballen    Stuiterballen
+  ok   sudoku-10x10     Sudoku 10×10
+  ok   sudoku-12x12-2   Sudoku 12x12
+  ok   sudoku-16x16-met-letters Sudoku 16x16 met letters
+  ok   sudoku-18x18     Sudoku 18×18
+  ok   sudoku-5x5       Sudoku 5×5
+  ok   sudoku-7x7       Sudoku 7×7
+  ok   sudoku-8x8       Sudoku 8×8
+  ok   sudoku-estafette Sudoku-estafette
+  ok   sudoku-estafette-2 Sudoku estafette
+  ok   sudoku-expert    Sudoku-expert
+  ok   sudoku-expert-zonder-hulpvakjes Sudoku-expert zonder hulpvakjes
+  ok   sudoku-in-het-donker Sudoku in het donker
+  ok   sudoku-met-alleen-letters Sudoku met alleen letters
+  ok   sudoku-met-dubbele-blokken Sudoku met dubbele blokken
+  ok   sudoku-met-een-eigen-regeltje Sudoku met een eigen regeltje
+  ok   sudoku-met-even-vakjes Sudoku met even vakjes
+  ok   sudoku-met-even-vakken Sudoku met even vakken
+  ok   sudoku-met-extra-diagonaal Sudoku met extra diagonaal
+  ok   sudoku-met-groot-en-klein Sudoku met groot en klein
+  ok   sudoku-met-groter-dan-tekens Sudoku met 'groter dan'-tekens
+  ok   sudoku-met-kleuren Sudoku met kleuren
+  ok   sudoku-met-letters Sudoku met letters
+  ok   sudoku-met-letters-2 Sudoku met letters
+  ok   sudoku-met-muren Sudoku met muren
+  ok   sudoku-met-oneven-vakjes Sudoku met oneven vakjes
+  ok   sudoku-met-oneven-vakken Sudoku met oneven vakken
+  ok   sudoku-met-ongelijke-blokken Sudoku met ongelijke blokken
+  ok   sudoku-met-optellen Sudoku met optellen
+  ok   sudoku-met-paren Sudoku met paren
+  ok   sudoku-met-pijlen Sudoku met pijlen
+  ok   sudoku-met-sommen-sanmo Sudoku met sommen (Sanmo)
+  ok   sudoku-met-somstreepjes Sudoku met somstreepjes
+  ok   sudoku-met-symbolen Sudoku met symbolen
+  ok   sudoku-met-thermometers Sudoku met thermometers
+  ok   sudoku-met-tips  Sudoku met tips
+  ok   sudoku-met-tussenpozen Sudoku met tussenpozen
+  ok   sudoku-met-vermenigvuldigen Sudoku met vermenigvuldigen
+  ok   sudoku-met-verschil Sudoku met verschil
+  ok   sudoku-samen     Sudoku samen
+  ok   sudoku-samen-oplossen Sudoku samen oplossen
+  ok   sudoku-tegen-de-klok Sudoku tegen de klok
+  ok   sudoku-torens    Sudoku-torens
+  ok   sudoku-trein     Sudoku-trein
+  ok   sudoku-van-4x4-voor-beginners Sudoku van 4x4 voor beginners
+  ok   sudoku-van-cijfers-onthouden Sudoku van cijfers onthouden
+  ok   sudoku-van-de-dag Sudoku van de dag
+  ok   sudoku-voor-kinderen Sudoku voor kinderen
+  ok   sudoku-x         Sudoku X
+  ok   sudoku-x-voor-gevorderden Sudoku X voor gevorderden
+  ok   suguru           Suguru
+  ok   sumoworstelen    Sumoworstelen
+  ok   surfen-op-de-golf Surfen op de golf
+  ok   synoniemen       Synoniemen
+  ok   synoniemen-2     Synoniemen
+  ok   t-puzzel         T-puzzel
+  ok   taalquiz-aan-elkaar-of-los Taalquiz: aan elkaar of los
+  ok   taalquiz-afkortingen Taalquiz: afkortingen
+  ok   taalquiz-bijvoeglijke-naamwoorden Taalquiz: bijvoeglijke naamwoorden
+  ok   taalquiz-getallen-in-woorden Taalquiz: getallen in woorden
+  ok   taalquiz-hoe-zeg-je-dat Taalquiz: hoe zeg je dat?
+  ok   taalquiz-hoofdletters Taalquiz: hoofdletters
+  ok   taalquiz-hulpwerkwoorden Taalquiz: hulpwerkwoorden
+  ok   taalquiz-koppelteken Taalquiz: koppelteken
+  ok   taalquiz-leestekens Taalquiz: leestekens
+  ok   taalquiz-meervoud-of-enkelvoud Taalquiz: meervoud of enkelvoud
+  ok   taalquiz-samenstellingen-met-streepje Taalquiz: samenstellingen met streepje
+  ok   taalquiz-sterke-werkwoorden Taalquiz: sterke werkwoorden
+  ok   taalquiz-synoniemen-van-gevoelens Taalquiz: synoniemen van gevoelens
+  ok   taalquiz-trappen-van-vergelijking Taalquiz: trappen van vergelijking
+  ok   taalquiz-tussenletters Taalquiz: tussenletters
+  ok   taalquiz-verkleinwoord Taalquiz: verkleinwoord
+  ok   taalquiz-voegwoorden Taalquiz: voegwoorden
+  ok   taalquiz-voorzetsels Taalquiz: voorzetsels
+  ok   taalquiz-welk-woord-is-goed-gespeld Taalquiz: welk woord is goed gespeld?
+  ok   taalquiz-werkwoord-vervoegen Taalquiz: werkwoord vervoegen
+  ok   taalquiz-woorden-met-au-of-ou Taalquiz: woorden met au of ou
+  ok   taalquiz-woorden-met-g-of-ch Taalquiz: woorden met g of ch
+  ok   taalquiz-woorden-met-ie-of-ei Taalquiz: woorden met ie of ei
+  ok   taalquiz-woorden-met-ij-of-ei Taalquiz: woorden met ij of ei
+  ok   tabellen-lezen   Tabellen lezen
+  ok   tafel-van-1      Tafel van 1
+  ok   tafel-van-10     Tafel van 10
+  ok   tafel-van-11     Tafel van 11
+  ok   tafel-van-12     Tafel van 12
+  ok   tafel-van-2      Tafel van 2
+  ok   tafel-van-3      Tafel van 3
+  ok   tafel-van-4      Tafel van 4
+  ok   tafel-van-5      Tafel van 5
+  ok   tafel-van-6      Tafel van 6
+  ok   tafel-van-7      Tafel van 7
+  ok   tafel-van-8      Tafel van 8
+  ok   tafel-van-9      Tafel van 9
+  ok   tafels-door-elkaar Tafels door elkaar
+  ok   tafels-van-1-tot-10 Tafels van 1 tot 10
+  ok   tafels-van-11-tot-20 Tafels van 11 tot 20
+  ok   tafels-van-twee-kanten Tafels van twee kanten
+  ok   tafeltennis      Tafeltennis
+  ok   tafeltennisrally Tafeltennisrally
+  ok   tafelvoetbal     Tafelvoetbal
+  ok   tangram          Tangram
+  ok   tangram-met-een-voorbeeld Tangram met een voorbeeld
+  ok   tangram-met-voorbeelden Tangram met voorbeelden
+  ok   tankslag         Tankslag
+  ok   tantrix          Tantrix
+  ok   tapa             Tapa
+  ok   tegels-leggen-in-tempo Tegels leggen in tempo
+  ok   tegels-matchen   Tegels matchen
+  ok   tegels-tikken    Tegels tikken
+  ok   tegels-verbinden-met-bochten Tegels verbinden met bochten
+  ok   temperatuur-rekenen Temperatuur rekenen
+  ok   tennis-met-timing Tennis met timing
+  ok   tennisrally      Tennisrally
+  ok   tentje-boompje   Tentje-boompje
+  ok   tetris-in-het-donker Tetris in het donker
+  ok   tetris-met-bommen Tetris met bommen
+  ok   tetris-met-gaten Tetris met gaten
+  ok   tetris-met-twee-spelers Tetris met twee spelers
+  ok   tetris-met-voorraadblok Tetris met voorraadblok
+  ok   tetris-sprint    Tetris sprint
+  ok   tetris-sprint-2  Tetris sprint
+  ok   tetris-tegen-de-klok Tetris tegen de klok
+  ok   texas-hold-em-tegen-de-computer Texas hold'em tegen de computer
+  ok   thermo-sudoku    Thermo sudoku
+  ok   thermo-sudoku-9x9 Thermo sudoku 9x9
+  ok   threes           Threes
+  ok   tijdpuzzel       Tijdpuzzel
+  ok   tijdrace-patience Klondike tegen de klok
+  ok   tikkertje-met-obstakels Tikkertje met obstakels
+  ok   tikspel-met-achtervolgers Tikspel met achtervolgers
+  ok   timingbalk       Timingbalk
+  ok   toepen           Toepen
+  ok   toernooi-met-acht-tegenstanders Toernooi met acht tegenstanders
+  ok   toren-bouwen     Toren bouwen
+  ok   toreneindspel    Toreneindspel
+  ok   torens-bouwen-met-wind Torens bouwen met wind
+  ok   torens-bouwen-onder-tijdsdruk Torens bouwen onder tijdsdruk
+  ok   torens-patience  Belegerde burcht
+  ok   torens-van-hanoi Torens van Hanoi
+  ok   torens-van-hanoi-groot Torens van Hanoi groot
+  ok   torens-van-hanoi-met-vier-schijven Torens van Hanoi met vier schijven
+  ok   torens-verdedigen Torens verdedigen
+  ok   touwspringen-met-tempo Touwspringen met tempo
+  ok   touwtje-springen Touwtje springen
+  ok   touwtrekken      Touwtrekken
+  ok   trampoline-met-salto-s Trampoline met salto's
+  ok   trappen-van-vergelijking Trappen van vergelijking
+  ok   tric-trac-met-dobbelstenen Backgammon-variant met lat
+  ok   trictrac         Backgammon-variant met blokkades
+  ok   triviant-lite    Triviant-lite
+  ok   tunnelrace       Tunnelrace
+  ok   twaalf-molens    Twaalf-molens
+  ok   twixt            Twixt
+  ok   twixt-met-bruggen Twixt met bruggen
+  ok   uitdrukkingen    Uitdrukkingen
+  ok   uitdrukkingen-letterlijk-of-figuurlijk Uitdrukkingen: letterlijk of figuurlijk
+  ok   vakjes-tellen    Vakjes tellen
+  ok   valk-vliegt      Valk vliegt
+  ok   vallende-blokken-ontwijken Vallende blokken ontwijken
+  ok   vangen-en-ontwijken Vangen en ontwijken
+  ok   vechtspel-met-blokkades Vechtspel met blokkades
+  ok   vechtspel-met-combo-s Vechtspel met combo's
+  ok   verbind-de-stippen-tot-een-tekening Verbind de stippen tot een tekening
+  ok   verbind-de-woorden-autosport Verbind de woorden: autosport
+  ok   verbind-de-woorden-balsporten Verbind de woorden: balsporten
+  ok   verbind-de-woorden-beroepen Verbind de woorden: beroepen
+  ok   verbind-de-woorden-bij-ons-in-nederland Verbind de woorden: bij ons in Nederland
+  ok   verbind-de-woorden-boerderijdieren Verbind de woorden: boerderijdieren
+  ok   verbind-de-woorden-buitenspelen Verbind de woorden: buitenspelen
+  ok   verbind-de-woorden-de-boerderij Verbind de woorden: de boerderij
+  ok   verbind-de-woorden-de-herfst Verbind de woorden: de herfst
+  ok   verbind-de-woorden-de-keuken Verbind de woorden: de keuken
+  ok   verbind-de-woorden-de-lente Verbind de woorden: de lente
+  ok   verbind-de-woorden-de-ruimte Verbind de woorden: de ruimte
+  ok   verbind-de-woorden-de-winter Verbind de woorden: de winter
+  ok   verbind-de-woorden-de-zomer Verbind de woorden: de zomer
+  ok   verbind-de-woorden-dieren Verbind de woorden: dieren
+  ok   verbind-de-woorden-eten-en-drinken Verbind de woorden: eten en drinken
+  ok   verbind-de-woorden-feest-en-taart Verbind de woorden: feest en taart
+  ok   verbind-de-woorden-feestdagen Verbind de woorden: feestdagen
+  ok   verbind-de-woorden-film-en-televisie Verbind de woorden: film en televisie
+  ok   verbind-de-woorden-geld Verbind de woorden: geld
+  ok   verbind-de-woorden-geschiedenis Verbind de woorden: geschiedenis
+  ok   verbind-de-woorden-gevoelens Verbind de woorden: gevoelens
+  ok   verbind-de-woorden-het-lichaam Verbind de woorden: het lichaam
+  ok   verbind-de-woorden-huis-en-tuin Verbind de woorden: huis en tuin
+  ok   verbind-de-woorden-huisdieren Verbind de woorden: huisdieren
+  ok   verbind-de-woorden-insecten Verbind de woorden: insecten
+  ok   verbind-de-woorden-kleding Verbind de woorden: kleding
+  ok   verbind-de-woorden-kleuren-en-vormen Verbind de woorden: kleuren en vormen
+  ok   verbind-de-woorden-kunst Verbind de woorden: kunst
+  ok   verbind-de-woorden-landen Verbind de woorden: landen
+  ok   verbind-de-woorden-muziek Verbind de woorden: muziek
+  ok   verbind-de-woorden-muziekinstrumenten Verbind de woorden: muziekinstrumenten
+  ok   verbind-de-woorden-planten Verbind de woorden: planten
+  ok   verbind-de-woorden-provincies-en-steden Verbind de woorden: provincies en steden
+  ok   verbind-de-woorden-reizen Verbind de woorden: reizen
+  ok   verbind-de-woorden-reptielen Verbind de woorden: reptielen
+  ok   verbind-de-woorden-schoolspullen Verbind de woorden: schoolspullen
+  ok   verbind-de-woorden-schoolvakken Verbind de woorden: schoolvakken
+  ok   verbind-de-woorden-sport Verbind de woorden: sport
+  ok   verbind-de-woorden-sprookjes Verbind de woorden: sprookjes
+  ok   verbind-de-woorden-techniek Verbind de woorden: techniek
+  ok   verbind-de-woorden-vervoer Verbind de woorden: vervoer
+  ok   verbind-de-woorden-vissen Verbind de woorden: vissen
+  ok   verbind-de-woorden-vogels Verbind de woorden: vogels
+  ok   verbind-de-woorden-watersport Verbind de woorden: watersport
+  ok   verbind-de-woorden-weer-en-seizoenen Verbind de woorden: weer en seizoenen
+  ok   verbind-de-woorden-wilde-dieren Verbind de woorden: wilde dieren
+  ok   verbind-de-woorden-wintersport Verbind de woorden: wintersport
+  ok   verbindvier      Vier op een rij
+  ok   verhaal-in-vijf-woorden Verhaal in vijf woorden
+  ok   verhoudingen     Verhoudingen
+  ok   verkeer-bordentaal Verkeer: bordentaal
+  ok   verkleinwoorden  Verkleinwoorden
+  ok   vermenigvuldigen-met-grote-getallen Vermenigvuldigen met grote getallen
+  ok   vermenigvuldigen-tot-20 Vermenigvuldigen tot 20
+  ok   verouderde-woorden Verouderde woorden
+  ok   verspringen      Verspringen
+  ok   verstoppertje-zoeken Verstoppertje zoeken
+  ok   vier-op-een-rij-8x8 Vier op een rij 8x8
+  ok   vier-op-een-rij-met-blokkade Vier op een rij met blokkade
+  ok   vijf-op-een-rij-15x15 Vijf op een rij 15x15
+  ok   vijf-op-een-rij-met-drie-spelers Vijf op een rij met drie spelers
+  ok   vijfhoekpuzzel   Vijfhoekpuzzel
+  ok   vijftienpuzzel-met-plaatje Vijftienpuzzel met plaatje
+  ok   vind-de-indringer Vind de indringer
+  ok   vissen-met-geduld Vissen met geduld
+  ok   vissen-uit-de-kom Vissen uit de kom
+  ok   vissen-vangen    Vissen vangen
+  ok   vissenkom-ontwijken Vissenkom ontwijken
+  ok   vlaggen-herkennen Vlaggen herkennen
+  ok   vlaggenroof      Vlaggenroof
+  ok   vliegen          Vliegen
+  ok   vliegen-door-ringen Vliegen door ringen
+  ok   vliegen-met-een-straaljager Vliegen met een straaljager
+  ok   vliegeren        Vliegeren
+  ok   vliegtuigje-gooien Vliegtuigje gooien
+  ok   vliegtuigjes-neerschieten-klassiek Vliegtuigjes neerschieten (klassiek)
+  ok   vliegtuigjes-vouwen Vliegtuigjes vouwen
+  ok   vlinders-in-het-net Vlinders in het net
+  ok   vlinders-vangen  Vlinders vangen
+  ok   vloeistofpuzzel  Vloeistofpuzzel
+  ok   vloeistofpuzzel-groot Vloeistofpuzzel groot
+  ok   voetbal-met-keeper Voetbal met keeper
+  ok   voetbal-met-vrije-trap Voetbal met vrije trap
+  ok   voetbalpenalty   Voetbalpenalty
+  ok   volgorde-raden   Volgorde raden
+  ok   volgorde-van-gebeurtenissen Volgorde van gebeurtenissen
+  ok   volgordelijke-reeksen Volgordelijke reeksen
+  ok   volgordepuzzel   Volgordepuzzel
+  ok   volleybal-over-het-net Volleybal over het net
+  ok   voltooid-deelwoord Voltooid deelwoord
+  ok   vormen-tellen    Vormen tellen
+  ok   vormenpuzzel-in-de-ruimte Vormenpuzzel in de ruimte
+  ok   vos-en-ganzen    Vos en ganzen
+  ok   vos-en-konijn    Vos en konijn
+  ok   vouwbladen       Vouwbladen
+  ok   vouwen-een-keer  Vouwen: één keer
+  ok   vouwen-twee-keer Vouwen: twee keer
+  ok   vrachtwagen-lossen Vrachtwagen lossen
+  ok   vrachtwagens-laden Vrachtwagens laden
+  ok   waarheid-en-leugen Waarheid en leugen
+  ok   waarheidsraadsel Waarheidsraadsel
+  ok   wat-hoort-er-niet-bij-autosport Wat hoort er niet bij? autosport
+  ok   wat-hoort-er-niet-bij-balsporten Wat hoort er niet bij? balsporten
+  ok   wat-hoort-er-niet-bij-beroepen Wat hoort er niet bij? beroepen
+  ok   wat-hoort-er-niet-bij-bij-ons-in-nederland Wat hoort er niet bij? bij ons in Nederland
+  ok   wat-hoort-er-niet-bij-boerderijdieren Wat hoort er niet bij? boerderijdieren
+  ok   wat-hoort-er-niet-bij-buitenspelen Wat hoort er niet bij? buitenspelen
+  ok   wat-hoort-er-niet-bij-de-boerderij Wat hoort er niet bij? de boerderij
+  ok   wat-hoort-er-niet-bij-de-herfst Wat hoort er niet bij? de herfst
+  ok   wat-hoort-er-niet-bij-de-keuken Wat hoort er niet bij? de keuken
+  ok   wat-hoort-er-niet-bij-de-lente Wat hoort er niet bij? de lente
+  ok   wat-hoort-er-niet-bij-de-ruimte Wat hoort er niet bij? de ruimte
+  ok   wat-hoort-er-niet-bij-de-winter Wat hoort er niet bij? de winter
+  ok   wat-hoort-er-niet-bij-de-zomer Wat hoort er niet bij? de zomer
+  ok   wat-hoort-er-niet-bij-dieren Wat hoort er niet bij? dieren
+  ok   wat-hoort-er-niet-bij-eten-en-drinken Wat hoort er niet bij? eten en drinken
+  ok   wat-hoort-er-niet-bij-feest-en-taart Wat hoort er niet bij? feest en taart
+  ok   wat-hoort-er-niet-bij-feestdagen Wat hoort er niet bij? feestdagen
+  ok   wat-hoort-er-niet-bij-film-en-televisie Wat hoort er niet bij? film en televisie
+  ok   wat-hoort-er-niet-bij-geld Wat hoort er niet bij? geld
+  ok   wat-hoort-er-niet-bij-geschiedenis Wat hoort er niet bij? geschiedenis
+  ok   wat-hoort-er-niet-bij-gevoelens Wat hoort er niet bij? gevoelens
+  ok   wat-hoort-er-niet-bij-het-lichaam Wat hoort er niet bij? het lichaam
+  ok   wat-hoort-er-niet-bij-huis-en-tuin Wat hoort er niet bij? huis en tuin
+  ok   wat-hoort-er-niet-bij-huisdieren Wat hoort er niet bij? huisdieren
+  ok   wat-hoort-er-niet-bij-insecten Wat hoort er niet bij? insecten
+  ok   wat-hoort-er-niet-bij-kleding Wat hoort er niet bij? kleding
+  ok   wat-hoort-er-niet-bij-kleuren-en-vormen Wat hoort er niet bij? kleuren en vormen
+  ok   wat-hoort-er-niet-bij-kunst Wat hoort er niet bij? kunst
+  ok   wat-hoort-er-niet-bij-landen Wat hoort er niet bij? landen
+  ok   wat-hoort-er-niet-bij-muziek Wat hoort er niet bij? muziek
+  ok   wat-hoort-er-niet-bij-muziekinstrumenten Wat hoort er niet bij? muziekinstrumenten
+  ok   wat-hoort-er-niet-bij-planten Wat hoort er niet bij? planten
+  ok   wat-hoort-er-niet-bij-provincies-en-steden Wat hoort er niet bij? provincies en steden
+  ok   wat-hoort-er-niet-bij-reizen Wat hoort er niet bij? reizen
+  ok   wat-hoort-er-niet-bij-reptielen Wat hoort er niet bij? reptielen
+  ok   wat-hoort-er-niet-bij-schoolspullen Wat hoort er niet bij? schoolspullen
+  ok   wat-hoort-er-niet-bij-schoolvakken Wat hoort er niet bij? schoolvakken
+  ok   wat-hoort-er-niet-bij-sport Wat hoort er niet bij? sport
+  ok   wat-hoort-er-niet-bij-sprookjes Wat hoort er niet bij? sprookjes
+  ok   wat-hoort-er-niet-bij-techniek Wat hoort er niet bij? techniek
+  ok   wat-hoort-er-niet-bij-vervoer Wat hoort er niet bij? vervoer
+  ok   wat-hoort-er-niet-bij-vissen Wat hoort er niet bij? vissen
+  ok   wat-hoort-er-niet-bij-vogels Wat hoort er niet bij? vogels
+  ok   wat-hoort-er-niet-bij-watersport Wat hoort er niet bij? watersport
+  ok   wat-hoort-er-niet-bij-weer-en-seizoenen Wat hoort er niet bij? weer en seizoenen
+  ok   wat-hoort-er-niet-bij-wilde-dieren Wat hoort er niet bij? wilde dieren
+  ok   wat-hoort-er-niet-bij-wintersport Wat hoort er niet bij? wintersport
+  ok   water-en-emmer   Water en emmer
+  ok   water-overgieten Water overgieten
+  ok   water-schenken   Water schenken
+  ok   water-spuiten    Water spuiten
+  ok   waterglijbaan    Waterglijbaan
+  ok   waterverdelen    Waterverdelen
+  ok   weer-wolken-en-wind Weer: wolken en wind
+  ok   werken-met-een-sleutel Werken met een sleutel
+  ok   werkwoordtijden  Werkwoordtijden
+  ok   whist            Whist
+  ok   wie-is-het-logisch Wie is het? (logisch)
+  ok   wie-liegt-er     Wie liegt er?
+  ok   wie-was-er-ook-alweer Wie was er ook alweer?
+  ok   wie-woont-waar   Wie woont waar
+  ok   windoku          Windoku
+  ok   wolf             Wolf, geit en kool
+  ok   wonen-huiswoorden Wonen: huiswoorden
+  ok   woord-van-de-dag Woord van de dag
+  ok   woorden-aanvullen-autosport Woorden aanvullen: autosport
+  ok   woorden-aanvullen-balsporten Woorden aanvullen: balsporten
+  ok   woorden-aanvullen-beroepen Woorden aanvullen: beroepen
+  ok   woorden-aanvullen-bij-ons-in-nederland Woorden aanvullen: bij ons in Nederland
+  ok   woorden-aanvullen-boerderijdieren Woorden aanvullen: boerderijdieren
+  ok   woorden-aanvullen-buitenspelen Woorden aanvullen: buitenspelen
+  ok   woorden-aanvullen-de-boerderij Woorden aanvullen: de boerderij
+  ok   woorden-aanvullen-de-herfst Woorden aanvullen: de herfst
+  ok   woorden-aanvullen-de-keuken Woorden aanvullen: de keuken
+  ok   woorden-aanvullen-de-lente Woorden aanvullen: de lente
+  ok   woorden-aanvullen-de-ruimte Woorden aanvullen: de ruimte
+  ok   woorden-aanvullen-de-winter Woorden aanvullen: de winter
+  ok   woorden-aanvullen-de-zomer Woorden aanvullen: de zomer
+  ok   woorden-aanvullen-dieren Woorden aanvullen: dieren
+  ok   woorden-aanvullen-eten-en-drinken Woorden aanvullen: eten en drinken
+  ok   woorden-aanvullen-feest-en-taart Woorden aanvullen: feest en taart
+  ok   woorden-aanvullen-feestdagen Woorden aanvullen: feestdagen
+  ok   woorden-aanvullen-film-en-televisie Woorden aanvullen: film en televisie
+  ok   woorden-aanvullen-geld Woorden aanvullen: geld
+  ok   woorden-aanvullen-geschiedenis Woorden aanvullen: geschiedenis
+  ok   woorden-aanvullen-gevoelens Woorden aanvullen: gevoelens
+  ok   woorden-aanvullen-het-lichaam Woorden aanvullen: het lichaam
+  ok   woorden-aanvullen-huis-en-tuin Woorden aanvullen: huis en tuin
+  ok   woorden-aanvullen-huisdieren Woorden aanvullen: huisdieren
+  ok   woorden-aanvullen-insecten Woorden aanvullen: insecten
+  ok   woorden-aanvullen-kleding Woorden aanvullen: kleding
+  ok   woorden-aanvullen-kleuren-en-vormen Woorden aanvullen: kleuren en vormen
+  ok   woorden-aanvullen-kunst Woorden aanvullen: kunst
+  ok   woorden-aanvullen-landen Woorden aanvullen: landen
+  ok   woorden-aanvullen-muziek Woorden aanvullen: muziek
+  ok   woorden-aanvullen-muziekinstrumenten Woorden aanvullen: muziekinstrumenten
+  ok   woorden-aanvullen-planten Woorden aanvullen: planten
+  ok   woorden-aanvullen-provincies-en-steden Woorden aanvullen: provincies en steden
+  ok   woorden-aanvullen-reizen Woorden aanvullen: reizen
+  ok   woorden-aanvullen-reptielen Woorden aanvullen: reptielen
+  ok   woorden-aanvullen-schoolspullen Woorden aanvullen: schoolspullen
+  ok   woorden-aanvullen-schoolvakken Woorden aanvullen: schoolvakken
+  ok   woorden-aanvullen-sport Woorden aanvullen: sport
+  ok   woorden-aanvullen-sprookjes Woorden aanvullen: sprookjes
+  ok   woorden-aanvullen-techniek Woorden aanvullen: techniek
+  ok   woorden-aanvullen-vervoer Woorden aanvullen: vervoer
+  ok   woorden-aanvullen-vissen Woorden aanvullen: vissen
+  ok   woorden-aanvullen-vogels Woorden aanvullen: vogels
+  ok   woorden-aanvullen-watersport Woorden aanvullen: watersport
+  ok   woorden-aanvullen-weer-en-seizoenen Woorden aanvullen: weer en seizoenen
+  ok   woorden-aanvullen-wilde-dieren Woorden aanvullen: wilde dieren
+  ok   woorden-aanvullen-wintersport Woorden aanvullen: wintersport
+  ok   woorden-onthouden Woorden onthouden
+  ok   woorden-sorteren-autosport Woorden sorteren: autosport
+  ok   woorden-sorteren-balsporten Woorden sorteren: balsporten
+  ok   woorden-sorteren-beroepen Woorden sorteren: beroepen
+  ok   woorden-sorteren-bij-ons-in-nederland Woorden sorteren: bij ons in Nederland
+  ok   woorden-sorteren-boerderijdieren Woorden sorteren: boerderijdieren
+  ok   woorden-sorteren-buitenspelen Woorden sorteren: buitenspelen
+  ok   woorden-sorteren-de-boerderij Woorden sorteren: de boerderij
+  ok   woorden-sorteren-de-herfst Woorden sorteren: de herfst
+  ok   woorden-sorteren-de-keuken Woorden sorteren: de keuken
+  ok   woorden-sorteren-de-lente Woorden sorteren: de lente
+  ok   woorden-sorteren-de-ruimte Woorden sorteren: de ruimte
+  ok   woorden-sorteren-de-winter Woorden sorteren: de winter
+  ok   woorden-sorteren-de-zomer Woorden sorteren: de zomer
+  ok   woorden-sorteren-dieren Woorden sorteren: dieren
+  ok   woorden-sorteren-eten-en-drinken Woorden sorteren: eten en drinken
+  ok   woorden-sorteren-feest-en-taart Woorden sorteren: feest en taart
+  ok   woorden-sorteren-feestdagen Woorden sorteren: feestdagen
+  ok   woorden-sorteren-film-en-televisie Woorden sorteren: film en televisie
+  ok   woorden-sorteren-geld Woorden sorteren: geld
+  ok   woorden-sorteren-geschiedenis Woorden sorteren: geschiedenis
+  ok   woorden-sorteren-gevoelens Woorden sorteren: gevoelens
+  ok   woorden-sorteren-het-lichaam Woorden sorteren: het lichaam
+  ok   woorden-sorteren-huis-en-tuin Woorden sorteren: huis en tuin
+  ok   woorden-sorteren-huisdieren Woorden sorteren: huisdieren
+  ok   woorden-sorteren-insecten Woorden sorteren: insecten
+  ok   woorden-sorteren-kleding Woorden sorteren: kleding
+  ok   woorden-sorteren-kleuren-en-vormen Woorden sorteren: kleuren en vormen
+  ok   woorden-sorteren-kunst Woorden sorteren: kunst
+  ok   woorden-sorteren-landen Woorden sorteren: landen
+  ok   woorden-sorteren-muziek Woorden sorteren: muziek
+  ok   woorden-sorteren-muziekinstrumenten Woorden sorteren: muziekinstrumenten
+  ok   woorden-sorteren-planten Woorden sorteren: planten
+  ok   woorden-sorteren-provincies-en-steden Woorden sorteren: provincies en steden
+  ok   woorden-sorteren-reizen Woorden sorteren: reizen
+  ok   woorden-sorteren-reptielen Woorden sorteren: reptielen
+  ok   woorden-sorteren-schoolspullen Woorden sorteren: schoolspullen
+  ok   woorden-sorteren-schoolvakken Woorden sorteren: schoolvakken
+  ok   woorden-sorteren-sport Woorden sorteren: sport
+  ok   woorden-sorteren-sprookjes Woorden sorteren: sprookjes
+  ok   woorden-sorteren-techniek Woorden sorteren: techniek
+  ok   woorden-sorteren-vervoer Woorden sorteren: vervoer
+  ok   woorden-sorteren-vissen Woorden sorteren: vissen
+  ok   woorden-sorteren-vogels Woorden sorteren: vogels
+  ok   woorden-sorteren-watersport Woorden sorteren: watersport
+  ok   woorden-sorteren-weer-en-seizoenen Woorden sorteren: weer en seizoenen
+  ok   woorden-sorteren-wilde-dieren Woorden sorteren: wilde dieren
+  ok   woorden-sorteren-wintersport Woorden sorteren: wintersport
+  ok   woorden-sorteren-zeedieren Woorden sorteren: zeedieren
+  ok   woorden-tellen   Woorden tellen
+  ok   woorden-van-vijf-letters-autosport Woorden van vijf letters: autosport
+  ok   woorden-van-vijf-letters-balsporten Woorden van vijf letters: balsporten
+  ok   woorden-van-vijf-letters-beroepen Woorden van vijf letters: beroepen
+  ok   woorden-van-vijf-letters-bij-ons-in-nederland Woorden van vijf letters: bij ons in Nederland
+  ok   woorden-van-vijf-letters-boerderijdieren Woorden van vijf letters: boerderijdieren
+  ok   woorden-van-vijf-letters-buitenspelen Woorden van vijf letters: buitenspelen
+  ok   woorden-van-vijf-letters-de-boerderij Woorden van vijf letters: de boerderij
+  ok   woorden-van-vijf-letters-de-herfst Woorden van vijf letters: de herfst
+  ok   woorden-van-vijf-letters-de-keuken Woorden van vijf letters: de keuken
+  ok   woorden-van-vijf-letters-de-lente Woorden van vijf letters: de lente
+  ok   woorden-van-vijf-letters-de-ruimte Woorden van vijf letters: de ruimte
+  ok   woorden-van-vijf-letters-de-winter Woorden van vijf letters: de winter
+  ok   woorden-van-vijf-letters-de-zomer Woorden van vijf letters: de zomer
+  ok   woorden-van-vijf-letters-dieren Woorden van vijf letters: dieren
+  ok   woorden-van-vijf-letters-eten-en-drinken Woorden van vijf letters: eten en drinken
+  ok   woorden-van-vijf-letters-feest-en-taart Woorden van vijf letters: feest en taart
+  ok   woorden-van-vijf-letters-feestdagen Woorden van vijf letters: feestdagen
+  ok   woorden-van-vijf-letters-film-en-televisie Woorden van vijf letters: film en televisie
+  ok   woorden-van-vijf-letters-geld Woorden van vijf letters: geld
+  ok   woorden-van-vijf-letters-geschiedenis Woorden van vijf letters: geschiedenis
+  ok   woorden-van-vijf-letters-gevoelens Woorden van vijf letters: gevoelens
+  ok   woorden-van-vijf-letters-het-lichaam Woorden van vijf letters: het lichaam
+  ok   woorden-van-vijf-letters-huis-en-tuin Woorden van vijf letters: huis en tuin
+  ok   woorden-van-vijf-letters-huisdieren Woorden van vijf letters: huisdieren
+  ok   woorden-van-vijf-letters-insecten Woorden van vijf letters: insecten
+  ok   woorden-van-vijf-letters-kleding Woorden van vijf letters: kleding
+  ok   woorden-van-vijf-letters-kleuren-en-vormen Woorden van vijf letters: kleuren en vormen
+  ok   woorden-van-vijf-letters-kunst Woorden van vijf letters: kunst
+  ok   woorden-van-vijf-letters-landen Woorden van vijf letters: landen
+  ok   woorden-van-vijf-letters-muziek Woorden van vijf letters: muziek
+  ok   woorden-van-vijf-letters-muziekinstrumenten Woorden van vijf letters: muziekinstrumenten
+  ok   woorden-van-vijf-letters-planten Woorden van vijf letters: planten
+  ok   woorden-van-vijf-letters-provincies-en-steden Woorden van vijf letters: provincies en steden
+  ok   woorden-van-vijf-letters-reizen Woorden van vijf letters: reizen
+  ok   woorden-van-vijf-letters-reptielen Woorden van vijf letters: reptielen
+  ok   woorden-van-vijf-letters-schoolspullen Woorden van vijf letters: schoolspullen
+  ok   woorden-van-vijf-letters-schoolvakken Woorden van vijf letters: schoolvakken
+  ok   woorden-van-vijf-letters-sport Woorden van vijf letters: sport
+  ok   woorden-van-vijf-letters-sprookjes Woorden van vijf letters: sprookjes
+  ok   woorden-van-vijf-letters-techniek Woorden van vijf letters: techniek
+  ok   woorden-van-vijf-letters-vervoer Woorden van vijf letters: vervoer
+  ok   woorden-van-vijf-letters-vissen Woorden van vijf letters: vissen
+  ok   woorden-van-vijf-letters-vogels Woorden van vijf letters: vogels
+  ok   woorden-van-vijf-letters-watersport Woorden van vijf letters: watersport
+  ok   woorden-van-vijf-letters-weer-en-seizoenen Woorden van vijf letters: weer en seizoenen
+  ok   woorden-van-vijf-letters-wilde-dieren Woorden van vijf letters: wilde dieren
+  ok   woorden-van-vijf-letters-wintersport Woorden van vijf letters: wintersport
+  ok   woordentrap-autosport Woordentrap: autosport
+  ok   woordentrap-balsporten Woordentrap: balsporten
+  ok   woordentrap-beroepen Woordentrap: beroepen
+  ok   woordentrap-bij-ons-in-nederland Woordentrap: bij ons in Nederland
+  ok   woordentrap-boerderijdieren Woordentrap: boerderijdieren
+  ok   woordentrap-buitenspelen Woordentrap: buitenspelen
+  ok   woordentrap-de-boerderij Woordentrap: de boerderij
+  ok   woordentrap-de-herfst Woordentrap: de herfst
+  ok   woordentrap-de-keuken Woordentrap: de keuken
+  ok   woordentrap-de-lente Woordentrap: de lente
+  ok   woordentrap-de-ruimte Woordentrap: de ruimte
+  ok   woordentrap-de-winter Woordentrap: de winter
+  ok   woordentrap-de-zomer Woordentrap: de zomer
+  ok   woordentrap-dieren Woordentrap: dieren
+  ok   woordentrap-eten-en-drinken Woordentrap: eten en drinken
+  ok   woordentrap-feest-en-taart Woordentrap: feest en taart
+  ok   woordentrap-feestdagen Woordentrap: feestdagen
+  ok   woordentrap-film-en-televisie Woordentrap: film en televisie
+  ok   woordentrap-geld Woordentrap: geld
+  ok   woordentrap-geschiedenis Woordentrap: geschiedenis
+  ok   woordentrap-gevoelens Woordentrap: gevoelens
+  ok   woordentrap-het-lichaam Woordentrap: het lichaam
+  ok   woordentrap-huis-en-tuin Woordentrap: huis en tuin
+  ok   woordentrap-huisdieren Woordentrap: huisdieren
+  ok   woordentrap-insecten Woordentrap: insecten
+  ok   woordentrap-kleding Woordentrap: kleding
+  ok   woordentrap-kleuren-en-vormen Woordentrap: kleuren en vormen
+  ok   woordentrap-kunst Woordentrap: kunst
+  ok   woordentrap-landen Woordentrap: landen
+  ok   woordentrap-muziek Woordentrap: muziek
+  ok   woordentrap-muziekinstrumenten Woordentrap: muziekinstrumenten
+  ok   woordentrap-planten Woordentrap: planten
+  ok   woordentrap-provincies-en-steden Woordentrap: provincies en steden
+  ok   woordentrap-reizen Woordentrap: reizen
+  ok   woordentrap-reptielen Woordentrap: reptielen
+  ok   woordentrap-schoolspullen Woordentrap: schoolspullen
+  ok   woordentrap-schoolvakken Woordentrap: schoolvakken
+  ok   woordentrap-sport Woordentrap: sport
+  ok   woordentrap-sprookjes Woordentrap: sprookjes
+  ok   woordentrap-techniek Woordentrap: techniek
+  ok   woordentrap-vervoer Woordentrap: vervoer
+  ok   woordentrap-vissen Woordentrap: vissen
+  ok   woordentrap-vogels Woordentrap: vogels
+  ok   woordentrap-watersport Woordentrap: watersport
+  ok   woordentrap-weer-en-seizoenen Woordentrap: weer en seizoenen
+  ok   woordentrap-wilde-dieren Woordentrap: wilde dieren
+  ok   woordentrap-wintersport Woordentrap: wintersport
+  ok   woordgeheugen-dieren Woordgeheugen: dieren
+  ok   woordketting-met-thema Woordketting met thema
+  ok   woordladder-autosport Woordladder: autosport
+  ok   woordladder-balsporten Woordladder: balsporten
+  ok   woordladder-beroepen Woordladder: beroepen
+  ok   woordladder-bij-ons-in-nederland Woordladder: bij ons in Nederland
+  ok   woordladder-boerderijdieren Woordladder: boerderijdieren
+  ok   woordladder-buitenspelen Woordladder: buitenspelen
+  ok   woordladder-de-boerderij Woordladder: de boerderij
+  ok   woordladder-de-herfst Woordladder: de herfst
+  ok   woordladder-de-keuken Woordladder: de keuken
+  ok   woordladder-de-lente Woordladder: de lente
+  ok   woordladder-de-ruimte Woordladder: de ruimte
+  ok   woordladder-de-winter Woordladder: de winter
+  ok   woordladder-de-zomer Woordladder: de zomer
+  ok   woordladder-dieren Woordladder: dieren
+  ok   woordladder-eten-en-drinken Woordladder: eten en drinken
+  ok   woordladder-feest-en-taart Woordladder: feest en taart
+  ok   woordladder-feestdagen Woordladder: feestdagen
+  ok   woordladder-film-en-televisie Woordladder: film en televisie
+  ok   woordladder-geld Woordladder: geld
+  ok   woordladder-geschiedenis Woordladder: geschiedenis
+  ok   woordladder-gevoelens Woordladder: gevoelens
+  ok   woordladder-het-lichaam Woordladder: het lichaam
+  ok   woordladder-huis-en-tuin Woordladder: huis en tuin
+  ok   woordladder-huisdieren Woordladder: huisdieren
+  ok   woordladder-insecten Woordladder: insecten
+  ok   woordladder-kleding Woordladder: kleding
+  ok   woordladder-kleuren-en-vormen Woordladder: kleuren en vormen
+  ok   woordladder-kunst Woordladder: kunst
+  ok   woordladder-landen Woordladder: landen
+  ok   woordladder-muziek Woordladder: muziek
+  ok   woordladder-muziekinstrumenten Woordladder: muziekinstrumenten
+  ok   woordladder-planten Woordladder: planten
+  ok   woordladder-provincies-en-steden Woordladder: provincies en steden
+  ok   woordladder-reizen Woordladder: reizen
+  ok   woordladder-reptielen Woordladder: reptielen
+  ok   woordladder-schoolspullen Woordladder: schoolspullen
+  ok   woordladder-schoolvakken Woordladder: schoolvakken
+  ok   woordladder-sport Woordladder: sport
+  ok   woordladder-sprookjes Woordladder: sprookjes
+  ok   woordladder-techniek Woordladder: techniek
+  ok   woordladder-vervoer Woordladder: vervoer
+  ok   woordladder-vissen Woordladder: vissen
+  ok   woordladder-vogels Woordladder: vogels
+  ok   woordladder-watersport Woordladder: watersport
+  ok   woordladder-weer-en-seizoenen Woordladder: weer en seizoenen
+  ok   woordladder-wilde-dieren Woordladder: wilde dieren
+  ok   woordladder-wintersport Woordladder: wintersport
+  ok   woordladder-zeedieren Woordladder: zeedieren
+  ok   woordmix         Woordmix
+  ok   woordpiramide    Woordpiramide
+  ok   woordraden-met-hints Woordraden met hints
+  ok   woordsoorten     Woordsoorten
+  ok   woordtrap        Woordtrap
+  ok   woordzoeker      Woordzoeker
+  ok   woordzoeker-20x20 Woordzoeker 20×20
+  ok   woordzoeker-achterstevoren Woordzoeker achterstevoren
+  ok   woordzoeker-autosport Woordzoeker: autosport
+  ok   woordzoeker-balsporten Woordzoeker: balsporten
+  ok   woordzoeker-beroepen Woordzoeker: beroepen
+  ok   woordzoeker-beroepen-2 Woordzoeker: beroepen
+  ok   woordzoeker-bij-ons-in-nederland Woordzoeker: bij ons in Nederland
+  ok   woordzoeker-bloemen Woordzoeker: bloemen
+  ok   woordzoeker-boerderijdieren Woordzoeker: boerderijdieren
+  ok   woordzoeker-buitenspelen Woordzoeker: buitenspelen
+  ok   woordzoeker-de-boerderij Woordzoeker: de boerderij
+  ok   woordzoeker-de-herfst Woordzoeker: de herfst
+  ok   woordzoeker-de-keuken Woordzoeker: de keuken
+  ok   woordzoeker-de-lente Woordzoeker: de lente
+  ok   woordzoeker-de-ruimte Woordzoeker: de ruimte
+  ok   woordzoeker-de-winter Woordzoeker: de winter
+  ok   woordzoeker-de-zomer Woordzoeker: de zomer
+  ok   woordzoeker-dieren Woordzoeker: dieren
+  ok   woordzoeker-dieren-2 Woordzoeker: dieren
+  ok   woordzoeker-dorpen Woordzoeker: dorpen
+  ok   woordzoeker-eten Woordzoeker: eten
+  ok   woordzoeker-eten-2 Woordzoeker: eten
+  ok   woordzoeker-eten-en-drinken Woordzoeker: eten en drinken
+  ok   woordzoeker-feest-en-taart Woordzoeker: feest en taart
+  ok   woordzoeker-feestdagen Woordzoeker: feestdagen
+  ok   woordzoeker-film-en-televisie Woordzoeker: film en televisie
+  ok   woordzoeker-fruit Woordzoeker: fruit
+  ok   woordzoeker-geld Woordzoeker: geld
+  ok   woordzoeker-gereedschap Woordzoeker: gereedschap
+  ok   woordzoeker-geschiedenis Woordzoeker: geschiedenis
+  ok   woordzoeker-gevoelens Woordzoeker: gevoelens
+  ok   woordzoeker-groenten Woordzoeker: groenten
+  ok   woordzoeker-groot-autosport Woordzoeker groot: autosport
+  ok   woordzoeker-groot-balsporten Woordzoeker groot: balsporten
+  ok   woordzoeker-groot-beroepen Woordzoeker groot: beroepen
+  ok   woordzoeker-groot-bij-ons-in-nederland Woordzoeker groot: bij ons in Nederland
+  ok   woordzoeker-groot-boerderijdieren Woordzoeker groot: boerderijdieren
+  ok   woordzoeker-groot-buitenspelen Woordzoeker groot: buitenspelen
+  ok   woordzoeker-groot-de-boerderij Woordzoeker groot: de boerderij
+  ok   woordzoeker-groot-de-herfst Woordzoeker groot: de herfst
+  ok   woordzoeker-groot-de-keuken Woordzoeker groot: de keuken
+  ok   woordzoeker-groot-de-lente Woordzoeker groot: de lente
+  ok   woordzoeker-groot-de-ruimte Woordzoeker groot: de ruimte
+  ok   woordzoeker-groot-de-winter Woordzoeker groot: de winter
+  ok   woordzoeker-groot-de-zomer Woordzoeker groot: de zomer
+  ok   woordzoeker-groot-dieren Woordzoeker groot: dieren
+  ok   woordzoeker-groot-eten-en-drinken Woordzoeker groot: eten en drinken
+  ok   woordzoeker-groot-feest-en-taart Woordzoeker groot: feest en taart
+  ok   woordzoeker-groot-feestdagen Woordzoeker groot: feestdagen
+  ok   woordzoeker-groot-film-en-televisie Woordzoeker groot: film en televisie
+  ok   woordzoeker-groot-geld Woordzoeker groot: geld
+  ok   woordzoeker-groot-geschiedenis Woordzoeker groot: geschiedenis
+  ok   woordzoeker-groot-gevoelens Woordzoeker groot: gevoelens
+  ok   woordzoeker-groot-het-lichaam Woordzoeker groot: het lichaam
+  ok   woordzoeker-groot-huis-en-tuin Woordzoeker groot: huis en tuin
+  ok   woordzoeker-groot-huisdieren Woordzoeker groot: huisdieren
+  ok   woordzoeker-groot-insecten Woordzoeker groot: insecten
+  ok   woordzoeker-groot-kleding Woordzoeker groot: kleding
+  ok   woordzoeker-groot-kleuren-en-vormen Woordzoeker groot: kleuren en vormen
+  ok   woordzoeker-groot-kunst Woordzoeker groot: kunst
+  ok   woordzoeker-groot-landen Woordzoeker groot: landen
+  ok   woordzoeker-groot-muziek Woordzoeker groot: muziek
+  ok   woordzoeker-groot-muziekinstrumenten Woordzoeker groot: muziekinstrumenten
+  ok   woordzoeker-groot-planten Woordzoeker groot: planten
+  ok   woordzoeker-groot-provincies-en-steden Woordzoeker groot: provincies en steden
+  ok   woordzoeker-groot-reizen Woordzoeker groot: reizen
+  ok   woordzoeker-groot-reptielen Woordzoeker groot: reptielen
+  ok   woordzoeker-groot-schoolspullen Woordzoeker groot: schoolspullen
+  ok   woordzoeker-groot-schoolvakken Woordzoeker groot: schoolvakken
+  ok   woordzoeker-groot-sport Woordzoeker groot: sport
+  ok   woordzoeker-groot-sprookjes Woordzoeker groot: sprookjes
+  ok   woordzoeker-groot-techniek Woordzoeker groot: techniek
+  ok   woordzoeker-groot-vervoer Woordzoeker groot: vervoer
+  ok   woordzoeker-groot-vissen Woordzoeker groot: vissen
+  ok   woordzoeker-groot-vogels Woordzoeker groot: vogels
+  ok   woordzoeker-groot-watersport Woordzoeker groot: watersport
+  ok   woordzoeker-groot-weer-en-seizoenen Woordzoeker groot: weer en seizoenen
+  ok   woordzoeker-groot-wilde-dieren Woordzoeker groot: wilde dieren
+  ok   woordzoeker-groot-wintersport Woordzoeker groot: wintersport
+  ok   woordzoeker-groot-zeedieren Woordzoeker groot: zeedieren
+  ok   woordzoeker-het-lichaam Woordzoeker: het lichaam
+  ok   woordzoeker-hoofdsteden Woordzoeker: hoofdsteden
+  ok   woordzoeker-huis-en-tuin Woordzoeker: huis en tuin
+  ok   woordzoeker-huisdieren Woordzoeker: huisdieren
+  ok   woordzoeker-insecten Woordzoeker: insecten
+  ok   woordzoeker-kleding Woordzoeker: kleding
+  ok   woordzoeker-kleuren-en-vormen Woordzoeker: kleuren en vormen
+  ok   woordzoeker-kunst Woordzoeker: kunst
+  ok   woordzoeker-landen Woordzoeker: landen
+  ok   woordzoeker-landen-2 Woordzoeker: landen
+  ok   woordzoeker-met-diagonalen Woordzoeker met diagonalen
+  ok   woordzoeker-met-geheimen-autosport Woordzoeker met geheimen: autosport
+  ok   woordzoeker-met-geheimen-balsporten Woordzoeker met geheimen: balsporten
+  ok   woordzoeker-met-geheimen-beroepen Woordzoeker met geheimen: beroepen
+  ok   woordzoeker-met-geheimen-bij-ons-in-nederland Woordzoeker met geheimen: bij ons in Nederland
+  ok   woordzoeker-met-geheimen-boerderijdieren Woordzoeker met geheimen: boerderijdieren
+  ok   woordzoeker-met-geheimen-buitenspelen Woordzoeker met geheimen: buitenspelen
+  ok   woordzoeker-met-geheimen-de-boerderij Woordzoeker met geheimen: de boerderij
+  ok   woordzoeker-met-geheimen-de-herfst Woordzoeker met geheimen: de herfst
+  ok   woordzoeker-met-geheimen-de-keuken Woordzoeker met geheimen: de keuken
+  ok   woordzoeker-met-geheimen-de-lente Woordzoeker met geheimen: de lente
+  ok   woordzoeker-met-geheimen-de-ruimte Woordzoeker met geheimen: de ruimte
+  ok   woordzoeker-met-geheimen-de-winter Woordzoeker met geheimen: de winter
+  ok   woordzoeker-met-geheimen-de-zomer Woordzoeker met geheimen: de zomer
+  ok   woordzoeker-met-geheimen-dieren Woordzoeker met geheimen: dieren
+  ok   woordzoeker-met-geheimen-eten-en-drinken Woordzoeker met geheimen: eten en drinken
+  ok   woordzoeker-met-geheimen-feest-en-taart Woordzoeker met geheimen: feest en taart
+  ok   woordzoeker-met-geheimen-feestdagen Woordzoeker met geheimen: feestdagen
+  ok   woordzoeker-met-geheimen-film-en-televisie Woordzoeker met geheimen: film en televisie
+  ok   woordzoeker-met-geheimen-geld Woordzoeker met geheimen: geld
+  ok   woordzoeker-met-geheimen-geschiedenis Woordzoeker met geheimen: geschiedenis
+  ok   woordzoeker-met-geheimen-gevoelens Woordzoeker met geheimen: gevoelens
+  ok   woordzoeker-met-geheimen-het-lichaam Woordzoeker met geheimen: het lichaam
+  ok   woordzoeker-met-geheimen-huis-en-tuin Woordzoeker met geheimen: huis en tuin
+  ok   woordzoeker-met-geheimen-huisdieren Woordzoeker met geheimen: huisdieren
+  ok   woordzoeker-met-geheimen-insecten Woordzoeker met geheimen: insecten
+  ok   woordzoeker-met-geheimen-kleding Woordzoeker met geheimen: kleding
+  ok   woordzoeker-met-geheimen-kleuren-en-vormen Woordzoeker met geheimen: kleuren en vormen
+  ok   woordzoeker-met-geheimen-kunst Woordzoeker met geheimen: kunst
+  ok   woordzoeker-met-geheimen-landen Woordzoeker met geheimen: landen
+  ok   woordzoeker-met-geheimen-muziek Woordzoeker met geheimen: muziek
+  ok   woordzoeker-met-geheimen-muziekinstrumenten Woordzoeker met geheimen: muziekinstrumenten
+  ok   woordzoeker-met-geheimen-planten Woordzoeker met geheimen: planten
+  ok   woordzoeker-met-geheimen-provincies-en-steden Woordzoeker met geheimen: provincies en steden
+  ok   woordzoeker-met-geheimen-reizen Woordzoeker met geheimen: reizen
+  ok   woordzoeker-met-geheimen-reptielen Woordzoeker met geheimen: reptielen
+  ok   woordzoeker-met-geheimen-schoolspullen Woordzoeker met geheimen: schoolspullen
+  ok   woordzoeker-met-geheimen-schoolvakken Woordzoeker met geheimen: schoolvakken
+  ok   woordzoeker-met-geheimen-sport Woordzoeker met geheimen: sport
+  ok   woordzoeker-met-geheimen-sprookjes Woordzoeker met geheimen: sprookjes
+  ok   woordzoeker-met-geheimen-techniek Woordzoeker met geheimen: techniek
+  ok   woordzoeker-met-geheimen-vervoer Woordzoeker met geheimen: vervoer
+  ok   woordzoeker-met-geheimen-vissen Woordzoeker met geheimen: vissen
+  ok   woordzoeker-met-geheimen-vogels Woordzoeker met geheimen: vogels
+  ok   woordzoeker-met-geheimen-watersport Woordzoeker met geheimen: watersport
+  ok   woordzoeker-met-geheimen-weer-en-seizoenen Woordzoeker met geheimen: weer en seizoenen
+  ok   woordzoeker-met-geheimen-wilde-dieren Woordzoeker met geheimen: wilde dieren
+  ok   woordzoeker-met-geheimen-wintersport Woordzoeker met geheimen: wintersport
+  ok   woordzoeker-met-geheimen-zeedieren Woordzoeker met geheimen: zeedieren
+  ok   woordzoeker-met-kleuren Woordzoeker met kleuren
+  ok   woordzoeker-met-namen Woordzoeker met namen
+  ok   woordzoeker-met-spreekwoorden Woordzoeker met spreekwoorden
+  ok   woordzoeker-met-tien-woorden Woordzoeker met tien woorden
+  ok   woordzoeker-met-twee-thema-s Woordzoeker met twee thema's
+  ok   woordzoeker-met-werkwoorden Woordzoeker met werkwoorden
+  ok   woordzoeker-molens Woordzoeker: molens
+  ok   woordzoeker-muziek Woordzoeker: muziek
+  ok   woordzoeker-muziek-2 Woordzoeker: muziek
+  ok   woordzoeker-muziekinstrumenten Woordzoeker: muziekinstrumenten
+  ok   woordzoeker-planten Woordzoeker: planten
+  ok   woordzoeker-provincies Woordzoeker: provincies
+  ok   woordzoeker-provincies-en-steden Woordzoeker: provincies en steden
+  ok   woordzoeker-reizen Woordzoeker: reizen
+  ok   woordzoeker-reptielen Woordzoeker: reptielen
+  ok   woordzoeker-schoolspullen Woordzoeker: schoolspullen
+  ok   woordzoeker-schoolvakken Woordzoeker: schoolvakken
+  ok   woordzoeker-sport Woordzoeker: sport
+  ok   woordzoeker-sprookjes Woordzoeker: sprookjes
+  ok   woordzoeker-techniek Woordzoeker: techniek
+  ok   woordzoeker-tegen-de-klok Woordzoeker tegen de klok
+  ok   woordzoeker-vervoer Woordzoeker: vervoer
+  ok   woordzoeker-vissen Woordzoeker: vissen
+  ok   woordzoeker-vogels Woordzoeker: vogels
+  ok   woordzoeker-waternamen Woordzoeker: waternamen
+  ok   woordzoeker-watersport Woordzoeker: watersport
+  ok   woordzoeker-weer-en-seizoenen Woordzoeker: weer en seizoenen
+  ok   woordzoeker-wilde-dieren Woordzoeker: wilde dieren
+  ok   woordzoeker-wintersport Woordzoeker: wintersport
+  ok   woordzoeker-zeedieren Woordzoeker: zeedieren
+  ok   wordle-met-moeilijke-woorden Wordle met moeilijke woorden
+  ok   wordle-met-zes-letters Wordle met zes letters
+  ok   wordle-met-zes-letters-2 Wordle met zes letters
+  ok   wordle-met-zeven-letters Wordle met zeven letters
+  ok   wordle-met-zeven-letters-2 Wordle met zeven letters
+  ok   wordle-voor-beginners Wordle voor beginners
+  ok   wortels          Wortels
+  ok   worteltrekken    Worteltrekken
+  ok   yacht            Yacht
+  ok   yahtzee          Yahtzee
+  ok   yahtzee-met-bonus Yahtzee met bonus
+  ok   yajilin          Yajilin
+  ok   yajilin-groot    Yajilin groot
+  ok   yukon            Yukon
+  ok   zakkenvuller     Zakkenvuller
+  ok   zandstorm-ontwijken Zandstorm ontwijken
+  ok   zebra-puzzel     Zebra-puzzel
+  ok   zebra-puzzel-groot Zebra-puzzel groot
+  ok   zeepkistenrace   Zeepkistenrace
+  ok   zeeslag-met-dobbelstenen Zeeslag met dobbelstenen
+  ok   zeeslag-met-hints Zeeslag met hints
+  ok   zeeslag-met-kanonnen Zeeslag met kanonnen
+  ok   zeeslag-met-mijnen Zeeslag met mijnen
+  ok   zeeslag-met-radar Zeeslag met radar
+  ok   zeilen           Zeilen
+  ok   zeilen-in-de-wind Zeilen in de wind
+  ok   zeilrace         Zeilrace
+  ok   zevenen          Zevenen
+  ok   zevensprong-groot Zevensprong groot
+  ok   zin-in-stukjes   Zin in stukjes
+  ok   zinnen-bouwen    Zinnen bouwen
+  ok   zinnen-maken-autosport Zinnen maken: autosport
+  ok   zinnen-maken-balsporten Zinnen maken: balsporten
+  ok   zinnen-maken-beroepen Zinnen maken: beroepen
+  ok   zinnen-maken-bij-ons-in-nederland Zinnen maken: bij ons in Nederland
+  ok   zinnen-maken-boerderijdieren Zinnen maken: boerderijdieren
+  ok   zinnen-maken-buitenspelen Zinnen maken: buitenspelen
+  ok   zinnen-maken-de-boerderij Zinnen maken: de boerderij
+  ok   zinnen-maken-de-herfst Zinnen maken: de herfst
+  ok   zinnen-maken-de-keuken Zinnen maken: de keuken
+  ok   zinnen-maken-de-lente Zinnen maken: de lente
+  ok   zinnen-maken-de-ruimte Zinnen maken: de ruimte
+  ok   zinnen-maken-de-winter Zinnen maken: de winter
+  ok   zinnen-maken-de-zomer Zinnen maken: de zomer
+  ok   zinnen-maken-dieren Zinnen maken: dieren
+  ok   zinnen-maken-eten-en-drinken Zinnen maken: eten en drinken
+  ok   zinnen-maken-feest-en-taart Zinnen maken: feest en taart
+  ok   zinnen-maken-feestdagen Zinnen maken: feestdagen
+  ok   zinnen-maken-film-en-televisie Zinnen maken: film en televisie
+  ok   zinnen-maken-geld Zinnen maken: geld
+  ok   zinnen-maken-geschiedenis Zinnen maken: geschiedenis
+  ok   zinnen-maken-gevoelens Zinnen maken: gevoelens
+  ok   zinnen-maken-het-lichaam Zinnen maken: het lichaam
+  ok   zinnen-maken-huis-en-tuin Zinnen maken: huis en tuin
+  ok   zinnen-maken-huisdieren Zinnen maken: huisdieren
+  ok   zinnen-maken-insecten Zinnen maken: insecten
+  ok   zinnen-maken-kleding Zinnen maken: kleding
+  ok   zinnen-maken-kleuren-en-vormen Zinnen maken: kleuren en vormen
+  ok   zinnen-maken-kunst Zinnen maken: kunst
+  ok   zinnen-maken-landen Zinnen maken: landen
+  ok   zinnen-maken-muziek Zinnen maken: muziek
+  ok   zinnen-maken-muziekinstrumenten Zinnen maken: muziekinstrumenten
+  ok   zinnen-maken-planten Zinnen maken: planten
+  ok   zinnen-maken-provincies-en-steden Zinnen maken: provincies en steden
+  ok   zinnen-maken-reizen Zinnen maken: reizen
+  ok   zinnen-maken-reptielen Zinnen maken: reptielen
+  ok   zinnen-maken-schoolspullen Zinnen maken: schoolspullen
+  ok   zinnen-maken-schoolvakken Zinnen maken: schoolvakken
+  ok   zinnen-maken-sport Zinnen maken: sport
+  ok   zinnen-maken-sprookjes Zinnen maken: sprookjes
+  ok   zinnen-maken-techniek Zinnen maken: techniek
+  ok   zinnen-maken-vervoer Zinnen maken: vervoer
+  ok   zinnen-maken-vissen Zinnen maken: vissen
+  ok   zinnen-maken-vogels Zinnen maken: vogels
+  ok   zinnen-maken-watersport Zinnen maken: watersport
+  ok   zinnen-maken-weer-en-seizoenen Zinnen maken: weer en seizoenen
+  ok   zinnen-maken-wilde-dieren Zinnen maken: wilde dieren
+  ok   zinnen-maken-wintersport Zinnen maken: wintersport
+  ok   zinnen-maken-zeedieren Zinnen maken: zeedieren
+  ok   zinsontleding    Zinsontleding
+  ok   zoek-de-paren-in-een-wirwar Zoek de paren in een wirwar
+  ok   zoek-de-tweeling Zoek de tweeling
+  ok   zoek-de-verschillen Zoek de verschillen
+  ok   zoek-de-verschillen-dieren Zoek de verschillen: dieren
+  ok   zoek-de-verschillen-huis Zoek de verschillen: huis
+  ok   zoek-de-verschillen-stad Zoek de verschillen: stad
+  ok   zoek-de-verschillen-strand Zoek de verschillen: strand
+  ok   zoek-het-verschil-in-gezichten Zoek het verschil in gezichten
+  ok   zoek-het-verschil-in-patronen Zoek het verschil in patronen
+  ok   zwaartekracht-2048 Zwaartekracht 2048
+  ok   zwaartekracht-torens Zwaartekracht-torens
+  ok   zwaartekracht-wisselen Zwaartekracht wisselen
+  ok   zwarte-pieten    Zwarte Pieten
+  ok   zweedse-puzzel-groot Zweedse puzzel groot
+  ok   zweedse-puzzel-met-plaatjes Zweedse puzzel met plaatjes
+  ok   zweefvliegen     Zweefvliegen
+  ok   zweefvliegen-met-thermiek Zweefvliegen met thermiek
+  ok   zwemmen-met-hindernissen Zwemmen met hindernissen
+  ok   zwemrace         Zwemrace
+
+3000 van 3000 spellen zonder fouten.
+exit=0

@@ -2,10 +2,11 @@
   "id": "schaakmat-in-twee",
   "naam": "Schaakmat in twee",
   "soort": "bord",
-  "icoon": "♛",
-  "uitleg": "Bordspel: schaakmat in twee -- speel het uit tegen de computer.",
+  "icoon": "♕",
   "besturing": [
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Een gedwongen mat in twee zetten."
 }

@@ -3,9 +3,10 @@
   "naam": "Schaakpuzzels",
   "soort": "bord",
   "icoon": "🧩",
-  "uitleg": "Bordspel: schaakpuzzels -- speel het uit tegen de computer.",
   "besturing": [
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie matpuzzels achter elkaar: mat in 1, 2 en 3."
 }

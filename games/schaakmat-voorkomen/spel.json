@@ -2,10 +2,11 @@
   "id": "schaakmat-voorkomen",
   "naam": "Schaakmat voorkomen",
   "soort": "denken",
-  "icoon": "⚔",
-  "uitleg": "Vind de enige zet die de dreigende mat voorkomt.",
+  "icoon": "🛡️",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind de enige zet die de dreigende mat voorkomt."
 }

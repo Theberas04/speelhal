@@ -2,10 +2,11 @@
   "id": "schaken-gevorderd",
   "naam": "Schaken (gevorderd)",
   "soort": "bord",
-  "icoon": "♟️",
-  "uitleg": "Bordspel: schaken (gevorderd) -- speel het uit tegen de computer.",
+  "icoon": "♞",
   "besturing": [
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Een sterkere tegenstander. Alle schaakregels gelden: rokade, en passant en promotie."
 }

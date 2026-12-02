@@ -2,11 +2,11 @@
   "id": "pionnenrace-op-het-schaakbord",
   "naam": "Pionnenrace op het schaakbord",
   "soort": "bord",
-  "icoon": "🏁",
-  "uitleg": "Wie het eerst de overkant haalt.",
+  "icoon": "♙",
   "besturing": [
-    "pijltjestoetsen",
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "tijd"
+  "scoreSoort": "tijd",
+  "uitleg": "Wie het eerst zijn pion promoveert, wint. Beide pionnen lopen volgens de echte regels."
 }

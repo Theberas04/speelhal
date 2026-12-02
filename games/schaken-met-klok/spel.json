@@ -2,10 +2,11 @@
   "id": "schaken-met-klok",
   "naam": "Schaken met klok",
   "soort": "bord",
-  "icoon": "⏳",
-  "uitleg": "Bordspel: schaken met klok -- speel het uit tegen de computer.",
+  "icoon": "⏱️",
   "besturing": [
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vijf minuten per speler. Wie door zijn tijd is, verliest."
 }

@@ -2,10 +2,11 @@
   "id": "schaakpuzzel-de-vork",
   "naam": "Schaakpuzzel: de vork",
   "soort": "denken",
-  "icoon": "♟️",
-  "uitleg": "Val twee stukken tegelijk aan.",
+  "icoon": "♘",
   "besturing": [
-    "muis"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Val koning en toren tegelijk aan met een paardvork."
 }

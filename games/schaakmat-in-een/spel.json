@@ -2,10 +2,11 @@
   "id": "schaakmat-in-een",
   "naam": "Schaakmat in één",
   "soort": "bord",
-  "icoon": "♚",
-  "uitleg": "Bordspel: schaakmat in één -- speel het uit tegen de computer.",
+  "icoon": "♔",
   "besturing": [
-    "tikken"
+    "muis",
+    "aanraken"
   ],
-  "scoreSoort": "gewonnen"
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind de zet die zwart meteen schaakmat zet."
 }
