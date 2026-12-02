@@ -1,4 +1,4 @@
-3000 spellen; elk wordt in een echte browser geopend en bespeeld.
+3098 spellen; elk wordt in een echte browser geopend en bespeeld.
 
   ok   2048             2048
   ok   2048-met-blokkers 2048 met blokkers
@@ -91,12 +91,15 @@
   ok   bal-hooghouden   Bal hooghouden
   ok   bal-hooghouden-2 Bal hooghouden
   ok   balanceren-op-een-bal Balanceren op een bal
+  ok   balanstrap       Balanstrap
   ok   ballen-gooien    Ballen gooien
+  ok   ballen-sorteren  Ballen sorteren
   ok   ballen-vangen    Ballen vangen
   ok   ballenkanon      Ballenkanon
   ok   ballonnen-doorprikken Ballonnen doorprikken
   ok   ballonnen-prikken Ballonnen prikken
   ok   ballonvaart      Ballonvaart
+  ok   basketbal-gooien Basketbal gooien
   ok   basketbal-in-een-minuut Basketbal in één minuut
   ok   basketbal-met-wind Basketbal met wind
   ok   basketbal-met-zwaartekracht Basketbal met zwaartekracht
@@ -106,6 +109,8 @@
   ok   battleships-puzzel Battleships (puzzel)
   ok   beecher-patience Westcliff
   ok   begin-van-een-kaartspel Begin van een kaartspel
+  ok   bekerspel        Bekerspel
+  ok   bellenknaller    Bellenknaller
   ok   beroepen-raden   Beroepen raden
   ok   beroepen-uit-een-zin-raden Beroepen: uit een zin raden
   ok   beroepen-vroeger-en-nu Beroepen: vroeger en nu
@@ -170,12 +175,16 @@
   ok   blackjack-met-verdubbelen Blackjack met verdubbelen
   ok   blikgooien       Blikgooien
   ok   blikgooien-met-punten Blikgooien met punten
+  ok   blikgooien-op-een-toren Blikgooien op een toren
   ok   bliksemontwijker Bliksemontwijker
   ok   blokjes-breken-met-een-bal Blokjes breken met een bal
   ok   blokjes-stapelen Blokjes stapelen
   ok   blokjes-stapelen-met-gaten Blokjes stapelen met gaten
+  ok   blokjespad-leggen Blokjespad leggen
+  ok   blokken-samenvoegen Blokken samenvoegen
   ok   blokken-schuiven Blokken schuiven
   ok   blokken-vangen   Blokken vangen
+  ok   blokkenbouwpuzzel Blokkenbouwpuzzel
   ok   blokkenbouwsels-natekenen Blokkenbouwsels natekenen
   ok   blokkenpuzzel-3d Blokkenpuzzel 3D
   ok   blokkenpuzzel-met-gewichten Blokkenpuzzel met gewichten
@@ -234,6 +243,7 @@
   ok   boulder-dash-2   Boulder Dash
   ok   bowlen-voor-een-strike Bowlen voor een strike
   ok   bowling          Bowling
+  ok   boze-vogels      Boze vogels
   ok   brandjes-blussen Brandjes blussen
   ok   breakout-met-een-baas Breakout met een baas
   ok   breakout-met-levels Breakout met levels
@@ -242,8 +252,12 @@
   ok   breuken-naar-kommagetallen Breuken naar kommagetallen
   ok   bridgedrive      Bridgedrive
   ok   bristol-patience Bristol
+  ok   brug-bouwen      Brug bouwen
+  ok   bubbelschieten   Bubbelschieten
   ok   buizen-leggen    Buizen leggen
+  ok   buizen-verbinden Buizen verbinden
   ok   buizenpuzzel-met-afsluiters Buizenpuzzel met afsluiters
+  ok   bullen-en-koeien Bullen en koeien
   ok   calcudoku        Calcudoku
   ok   calcudoku-makkelijk Calcudoku makkelijk
   ok   canasta-lite     Canasta-lite
@@ -261,6 +275,7 @@
   ok   cijfers-achterstevoren Cijfers achterstevoren
   ok   cluedo-logica    Cluedo-logica
   ok   cluedo-met-drie-verdachten Cluedo met drie verdachten
+  ok   codekraker       Codekraker
   ok   codes-kraken     Codes kraken
   ok   cryptogram-groot Cryptogram groot
   ok   cryptogram-makkelijk Cryptogram makkelijk
@@ -339,8 +354,11 @@
   ok   dieren-herkennen-aan-hun-geluid Toonhoogtes herkennen
   ok   dieren-in-spreekwoorden Dieren in spreekwoorden
   ok   dieren-mannetje-vrouwtje-jong Dieren: mannetje, vrouwtje, jong
+  ok   dierenblokjes    Dierenblokjes
+  ok   dierenraden      Dierenraden
   ok   digger           Digger
   ok   digger-2         Digger
+  ok   digitaal-huisdier Digitaal huisdier
   ok   dobbel-meer-of-minder Dobbel-meer-of-minder
   ok   dobbelbingo      Dobbelbingo
   ok   dobbelen-om-de-beurt Dobbelen om de beurt
@@ -394,12 +412,14 @@
   ok   doolhof-stad     Doolhof: stad
   ok   doolhof-tuin     Doolhof: tuin
   ok   doolhof-van-de-dag Doolhof van de dag
+  ok   doolhof-voor-de-tijd Doolhof voor de tijd
   ok   doolhof-woestijn Doolhof: woestijn
   ok   doolhof-wolken   Doolhof: wolken
   ok   doolhofrace      Doolhofrace
   ok   doorloper        Doorloper
   ok   doorloper-met-hints Doorloper met hints
   ok   draaien-en-schuiven Draaien en schuiven
+  ok   draaischijf      Draaischijf
   ok   draaisels-180-graden Draaisels: 180 graden
   ok   draaisels-90-graden Draaisels: 90 graden
   ok   draak-ontwijken  Draak ontwijken
@@ -407,6 +427,7 @@
   ok   driehoekjes-tellen Driehoekjes tellen
   ok   drummen-op-het-ritme Drummen op het ritme
   ok   drums-tikken     Drums tikken
+  ok   drumstel         Drumstel
   ok   dubbel-springen  Dubbel springen
   ok   dubbele-letters  Dubbele letters
   ok   duikboot-torpedo-s Duikboot-torpedo's
@@ -414,9 +435,13 @@
   ok   duiken-naar-de-bodem Duiken naar de bodem
   ok   duizend-worden   Duizend worden
   ok   duizendpoot      Duizendpoot
+  ok   eendenjacht      Eendenjacht
   ok   eendjes-schieten-kermis Eendjes schieten (kermis)
+  ok   eendjes-vangen   Eendjes vangen
   ok   einsteinraadsel  Einsteinraadsel
+  ok   emoji-uitbeelden Emoji uitbeelden
   ok   endless-runner   Endless runner
+  ok   escape-room      Escape room
   ok   estafette-lopen  Estafette lopen
   ok   estafette-met-vier-lopers Estafette met vier lopers
   ok   fabrieksband     Fabrieksband
@@ -430,10 +455,13 @@
   ok   filippine-met-thema Filippine met thema
   ok   fillomino        Fillomino
   ok   fillomino-groot  Fillomino groot
+  ok   fladderen        Fladderen
+  ok   flipperkast      Flipperkast
   ok   frisbee-gooien   Frisbee gooien
   ok   frogger-met-stapelen Frogger met stapelen
   ok   frogger-met-verkeer Frogger met verkeer
   ok   frogger-met-vlot Frogger met vlot
+  ok   fruit-snijden    Fruit snijden
   ok   galaga-lite      Galaga-lite
   ok   galaga-lite-2    Galaga-lite
   ok   galgje           Galgje
@@ -537,6 +565,7 @@
   ok   ganzenbord       Ganzenbord
   ok   ganzenbord-met-rekensommen Ganzenbord met rekensommen
   ok   ganzenbord-met-tegenslagen Ganzenbord met tegenslagen
+  ok   gatenkikker      Gatenkikker
   ok   geheimschrift-ontcijferen Geheimschrift ontcijferen
   ok   geheugen         Geheugen
   ok   geheugen-boodschappenlijstje Geheugen: boodschappenlijstje
@@ -581,6 +610,7 @@
   ok   go-op-9x9        Go op 9x9
   ok   golf-met-hindernissen Golf met hindernissen
   ok   grafieken-lezen  Grafieken lezen
+  ok   grijpmachine     Grijpmachine
   ok   grootste-gemene-deler Grootste gemene deler
   ok   grootste-gemene-deler-2 Grootste gemene deler
   ok   halma-8x8        Halma 8x8
@@ -591,6 +621,8 @@
   ok   hashi-bruggen-bouwen Hashi (bruggen bouwen)
   ok   hashi-groot      Hashi groot
   ok   helikopter-in-de-grot Helikopter in de grot
+  ok   helixsprong      Helixsprong
+  ok   heuvelklimmer    Heuvelklimmer
   ok   hex              Hex
   ok   hex-11x11        Hex 11×11
   ok   hex-11x11-2      Hex 11x11
@@ -610,9 +642,11 @@
   ok   honderdzevenen   Honderdzevenen
   ok   hoogspringen     Hoogspringen
   ok   hordelopen       Hordelopen
+  ok   houthakker       Houthakker
   ok   hyper-sudoku     Hyper sudoku
   ok   ijsberen-ontwijken IJsberen ontwijken
   ok   ijshockey-met-keeper IJshockey met keeper
+  ok   ijshoorntje-stapelen IJshoorntje stapelen
   ok   instrumenten-herkennen-aan-hun-klank Instrumenten herkennen aan hun klank
   ok   internationaal-dammen Internationaal dammen
   ok   interpunctie     Interpunctie
@@ -660,7 +694,9 @@
   ok   kenken           KenKen
   ok   kenken-4x4       Kenken 4x4
   ok   kenken-6x6       Kenken 6x6
+  ok   kettingreactie   Kettingreactie
   ok   keuken-kookwoorden Keuken: kookwoorden
+  ok   kikker-oversteken Kikker oversteken
   ok   kikkers-laten-springen Kikkers laten springen
   ok   kikkersprong     Kikkersprong
   ok   killer-sudoku-12x12 Killer sudoku 12×12
@@ -680,7 +716,12 @@
   ok   kleur-matchen    Kleur matchen
   ok   kleuren-schakeringen Kleuren: schakeringen
   ok   kleuren-zonder-buren Kleuren zonder buren
+  ok   kleurencodes     Kleurencodes
+  ok   kleurenmatch     Kleurenmatch
+  ok   kleurenrad       Kleurenrad
   ok   kleurenreeksen-nadoen Kleurenreeksen nadoen
+  ok   kleurenwissel    Kleurenwissel
+  ok   kleurgeheugen    Kleurgeheugen
   ok   klimmen          Klimmen
   ok   klimmen-met-grepen Klimmen met grepen
   ok   klimmen-naar-de-top Klimmen naar de top
@@ -697,6 +738,7 @@
   ok   kolonialisme-wereldkaart-veroveren Kolonialisme: wereldkaart veroveren
   ok   kommagetallen    Kommagetallen
   ok   koning-en-koningin Koning en koningin
+  ok   kookwedstrijd    Kookwedstrijd
   ok   kortingen-uitrekenen Kortingen uitrekenen
   ok   kranten-bezorgen Kranten bezorgen
   ok   kropki           Kropki
@@ -818,12 +860,15 @@
   ok   kwartet-wilde-dieren Kwartet: wilde dieren
   ok   kwartet-wintersport Kwartet: wintersport
   ok   kwartet-zeedieren Kwartet: zeedieren
+  ok   landen-raden     Landen raden
   ok   landweg          Landweg
   ok   lange-woordreeksen-onthouden Lange woordreeksen onthouden
+  ok   laserdoolhof     Laserdoolhof
   ok   lava-ontwijken   Lava ontwijken
   ok   leenwoorden-uit-het-engels Leenwoorden uit het Engels
   ok   leenwoorden-uit-het-frans Leenwoorden uit het Frans
   ok   lego-auto-bouwen Lego-auto bouwen
+  ok   legpuzzel        Legpuzzel
   ok   letterdobbelsteen Letterdobbelsteen
   ok   lettergrepen-autosport Lettergrepen: autosport
   ok   lettergrepen-balsporten Lettergrepen: balsporten
@@ -967,14 +1012,17 @@
   ok   lopende-band-ontwijken Lopende band ontwijken
   ok   luchtballonnen-prikken Luchtballonnen prikken
   ok   luchtballonnenrace Luchtballonnenrace
+  ok   luchthockey      Luchthockey
   ok   lucifersom       Lucifersom
   ok   luciferspuzzel-groot Luciferspuzzel groot
   ok   ludo             Ludo
   ok   luizenleven-met-dobbelstenen Luizenleven met dobbelstenen
+  ok   maanlander       Maanlander
   ok   maanlanding      Maanlanding
   ok   maanlandschap-rijden Maanlandschap rijden
   ok   maat-houden      Maat houden
   ok   machten          Machten
+  ok   magisch-cijferblok Magisch cijferblok
   ok   magisch-vierkant-5x5 Magisch vierkant 5×5
   ok   mahjong          Mahjong
   ok   mahjong-in-drie-lagen Mahjong in drie lagen
@@ -1214,6 +1262,7 @@
   ok   memory-voor-twee-spelers Memory voor twee spelers
   ok   mens-erger-je-niet Mens erger je niet
   ok   mens-erger-je-niet-met-drie Mens erger je niet met drie
+  ok   meteorenjacht    Meteorenjacht
   ok   mexican-train    Mexican train
   ok   mexico           Mexico
   ok   mieren-opruimen  Mieren opruimen
@@ -1221,11 +1270,13 @@
   ok   mijnenveld-in-de-ruimte Mijnenveld in de ruimte
   ok   mikado           Mikado
   ok   mini-golf-met-lussen Mini-golf met lussen
+  ok   minigolf         Minigolf
   ok   modus            Modus
   ok   molen-nine-men-s-morris Molen (nine men's morris)
   ok   molenspel-met-twaalf-stukken Molenspel met twaalf stukken
   ok   molenspel-met-vliegen Molenspel met vliegen
   ok   mollen-slaan-snel Mollen slaan snel
+  ok   mollenmeppen     Mollenmeppen
   ok   molslaan         Mollen slaan
   ok   monopoly-met-straten Monopoly met straten
   ok   monte-carlo-patience Monte Carlo
@@ -1236,7 +1287,9 @@
   ok   ms-pac-man-lite  Ms. Pac-Man-lite
   ok   muntjes-vangen   Muntjes vangen
   ok   muurklimmen      Muurklimmen
+  ok   muziekraden      Muziekraden
   ok   negatieve-getallen Negatieve getallen
+  ok   ninjasprong      Ninjasprong
   ok   nonogram-10x10   Nonogram 10×10
   ok   nonogram-10x10-een-appel Nonogram 10x10: een appel
   ok   nonogram-10x10-een-auto Nonogram 10x10: een auto
@@ -1388,6 +1441,7 @@
   ok   pesten-zonder-regels Pesten zonder regels
   ok   piano-spelen-met-acht-toetsen Piano spelen met acht toetsen
   ok   piano-tikken     Piano tikken
+  ok   pianotegels      Pianotegels
   ok   picross-met-hints Picross met hints
   ok   pijlenpuzzel-groot Pijlenpuzzel groot
   ok   pijlpuzzel       Pijlpuzzel
@@ -1401,9 +1455,11 @@
   ok   pingpong-met-vier-plankjes Pingpong met vier plankjes
   ok   pionneneindspel  Pionneneindspel
   ok   pionnenrace-op-het-schaakbord Pionnenrace op het schaakbord
+  ok   piramidepuzzel   Piramidepuzzel
   ok   piratenkanon     Piratenkanon
   ok   pizzabezorger    Pizzabezorger
   ok   plaatsen-onthouden-op-een-kaart Plaatsen onthouden op een kaart
+  ok   platformloper    Platformloper
   ok   poker-five-card-draw Poker (five card draw)
   ok   poker-met-zeven-kaarten Poker met zeven kaarten
   ok   poker-texas-hold-em Poker (Texas hold'em)
@@ -1553,6 +1609,7 @@
   ok   raket-bouwen     Raket bouwen
   ok   raket-landen     Raket landen
   ok   raketlancering   Raketlancering
+  ok   raketlanding     Raketlanding
   ok   raketten-ontwijken Raketten ontwijken
   ok   ravijn-oversteken Ravijn oversteken
   ok   reactie-met-kleuren Reactie met kleuren
@@ -1772,6 +1829,7 @@
   ok   rekenraadsels    Rekenraadsels
   ok   rekenslang       Rekenslang
   ok   rekenslang-met-breuken Rekenslang met breuken
+  ok   rekentorens      Rekentorens
   ok   renban-sudoku    Renban sudoku
   ok   renvoku-9x9      Renvoku 9x9
   ok   reversi-10x10    Reversi 10x10
@@ -1832,6 +1890,7 @@
   ok   rijmwoorden-zoeken-2 Rijmwoorden zoeken
   ok   rikken           Rikken
   ok   ringen-naar-de-paal Ringen naar de paal
+  ok   ringenvlucht     Ringenvlucht
   ok   ringenwerpen     Ringenwerpen
   ok   risico-met-landenkaart Risico met landenkaart
   ok   ritme-tikken     Ritme tikken
@@ -1847,6 +1906,7 @@
   ok   rubiks-2x2       Rubiks 2×2
   ok   rugby-ontwijken  Rugby ontwijken
   ok   ruimte-verdediging Ruimte-verdediging
+  ok   ruimtedrijver    Ruimtedrijver
   ok   ruimtepuin-ontwijken Ruimtepuin ontwijken
   ok   ruimteschietspel Ruimteschietspel
   ok   ruimteschietspel-met-baasgevecht Ruimteschietspel met baasgevecht
@@ -1899,6 +1959,7 @@
   ok   schatten         Schatten
   ok   schatten-van-aantallen Schatten van aantallen
   ok   schatten-zoeken-op-zee Schatten zoeken op zee
+  ok   schattenjacht    Schattenjacht
   ok   schilderen-binnen-de-lijnen Schilderen binnen de lijnen
   ok   schoppenjagen    Schoppenjagen
   ok   schuifpuzzel     Schuifpuzzel
@@ -1911,6 +1972,7 @@
   ok   schuifpuzzel-met-plaatje Schuifpuzzel met plaatje
   ok   schuifpuzzel-met-tekens Schuifpuzzel met tekens
   ok   seintje-volgen   Seintje volgen
+  ok   set-vinden       Set vinden
   ok   settlers-variant-met-dobbelstenen Settlers-variant met dobbelstenen
   ok   shakashaka       Shakashaka
   ok   shakashaka-groot Shakashaka groot
@@ -1958,7 +2020,9 @@
   ok   slangen-en-ladders Slangen en ladders
   ok   slangen-in-het-donker Slangen in het donker
   ok   slangen-met-muren Slangen met muren
+  ok   slangenrace      Slangenrace
   ok   slee-van-de-berg Slee van de berg
+  ok   slijmgroei       Slijmgroei
   ok   slingeren-aan-touwen Slingeren aan touwen
   ok   snake-in-het-donker Snake in het donker
   ok   snake-klassiek   Snake klassiek
@@ -1970,8 +2034,11 @@
   ok   snake-met-twee-spelers Snake met twee spelers
   ok   snake-met-twee-spelers-2 Snake met twee spelers
   ok   sneeuwballen-gooien Sneeuwballen gooien
+  ok   sneeuwballengevecht Sneeuwballengevecht
   ok   snel-klikken     Snel klikken
   ok   snel-typen       Snel typen
+  ok   sneltypen        Sneltypen
+  ok   snoepjes-rijgen  Snoepjes rijgen
   ok   snoepjes-vangen  Snoepjes vangen
   ok   snooker          Snooker
   ok   sokoban          Sokoban
@@ -2143,6 +2210,7 @@
   ok   spreekwoorden-wat-betekent-het Spreekwoorden: wat betekent het?
   ok   spreekwoorden-welk-dier Spreekwoorden: welk dier?
   ok   spreiding        Spreiding
+  ok   spring-omhoog    Spring omhoog
   ok   springen-over-gaten Springen over gaten
   ok   springen-over-hindernissen Springen over hindernissen
   ok   springkussen     Springkussen
@@ -2154,8 +2222,12 @@
   ok   stapelrace       Stapelrace
   ok   statue-park      Statue Park
   ok   stippen-tellen   Stippen tellen
+  ok   stokheld         Stokheld
+  ok   stoplicht        Stoplicht
+  ok   strafschoppen    Strafschoppen
   ok   stratego         Stratego
   ok   stratego-in-het-klein Stratego in het klein
+  ok   stroomkring      Stroomkring
   ok   stuiterballen    Stuiterballen
   ok   sudoku-10x10     Sudoku 10×10
   ok   sudoku-12x12-2   Sudoku 12x12
@@ -2262,10 +2334,12 @@
   ok   tankslag         Tankslag
   ok   tantrix          Tantrix
   ok   tapa             Tapa
+  ok   tegelkunst       Tegelkunst
   ok   tegels-leggen-in-tempo Tegels leggen in tempo
   ok   tegels-matchen   Tegels matchen
   ok   tegels-tikken    Tegels tikken
   ok   tegels-verbinden-met-bochten Tegels verbinden met bochten
+  ok   tekenbord        Tekenbord
   ok   temperatuur-rekenen Temperatuur rekenen
   ok   tennis-met-timing Tennis met timing
   ok   tennisrally      Tennisrally
@@ -2298,11 +2372,15 @@
   ok   torens-van-hanoi-groot Torens van Hanoi groot
   ok   torens-van-hanoi-met-vier-schijven Torens van Hanoi met vier schijven
   ok   torens-verdedigen Torens verdedigen
+  ok   torenstapel      Torenstapel
+  ok   touw-doorknippen Touw doorknippen
   ok   touwspringen-met-tempo Touwspringen met tempo
   ok   touwtje-springen Touwtje springen
   ok   touwtrekken      Touwtrekken
+  ok   toverbol         Toverbol
   ok   trampoline-met-salto-s Trampoline met salto's
   ok   trappen-van-vergelijking Trappen van vergelijking
+  ok   treinontwijker   Treinontwijker
   ok   tric-trac-met-dobbelstenen Backgammon-variant met lat
   ok   trictrac         Backgammon-variant met blokkades
   ok   triviant-lite    Triviant-lite
@@ -2315,9 +2393,11 @@
   ok   vakjes-tellen    Vakjes tellen
   ok   valk-vliegt      Valk vliegt
   ok   vallende-blokken-ontwijken Vallende blokken ontwijken
+  ok   vallende-sterren-vangen Vallende sterren vangen
   ok   vangen-en-ontwijken Vangen en ontwijken
   ok   vechtspel-met-blokkades Vechtspel met blokkades
   ok   vechtspel-met-combo-s Vechtspel met combo's
+  ok   verbind-de-paren Verbind de paren
   ok   verbind-de-stippen-tot-een-tekening Verbind de stippen tot een tekening
   ok   verbind-de-woorden-autosport Verbind de woorden: autosport
   ok   verbind-de-woorden-balsporten Verbind de woorden: balsporten
@@ -2377,6 +2457,7 @@
   ok   verspringen      Verspringen
   ok   verstoppertje-zoeken Verstoppertje zoeken
   ok   vier-op-een-rij-8x8 Vier op een rij 8x8
+  ok   vier-op-een-rij-extra Vier op een rij extra
   ok   vier-op-een-rij-met-blokkade Vier op een rij met blokkade
   ok   vijf-op-een-rij-15x15 Vijf op een rij 15x15
   ok   vijf-op-een-rij-met-drie-spelers Vijf op een rij met drie spelers
@@ -2384,10 +2465,12 @@
   ok   vijftienpuzzel-met-plaatje Vijftienpuzzel met plaatje
   ok   vind-de-indringer Vind de indringer
   ok   vissen-met-geduld Vissen met geduld
+  ok   vissen-naar-de-bodem Vissen naar de bodem
   ok   vissen-uit-de-kom Vissen uit de kom
   ok   vissen-vangen    Vissen vangen
   ok   vissenkom-ontwijken Vissenkom ontwijken
   ok   vlaggen-herkennen Vlaggen herkennen
+  ok   vlaggen-raden    Vlaggen raden
   ok   vlaggenroof      Vlaggenroof
   ok   vliegen          Vliegen
   ok   vliegen-door-ringen Vliegen door ringen
@@ -2400,17 +2483,20 @@
   ok   vlinders-vangen  Vlinders vangen
   ok   vloeistofpuzzel  Vloeistofpuzzel
   ok   vloeistofpuzzel-groot Vloeistofpuzzel groot
+  ok   vlotten-bouwen   Vlotten bouwen
   ok   voetbal-met-keeper Voetbal met keeper
   ok   voetbal-met-vrije-trap Voetbal met vrije trap
   ok   voetbalpenalty   Voetbalpenalty
   ok   volgorde-raden   Volgorde raden
   ok   volgorde-van-gebeurtenissen Volgorde van gebeurtenissen
+  ok   volgordegeheugen Volgordegeheugen
   ok   volgordelijke-reeksen Volgordelijke reeksen
   ok   volgordepuzzel   Volgordepuzzel
   ok   volleybal-over-het-net Volleybal over het net
   ok   voltooid-deelwoord Voltooid deelwoord
   ok   vormen-tellen    Vormen tellen
   ok   vormenpuzzel-in-de-ruimte Vormenpuzzel in de ruimte
+  ok   vormenzoeker     Vormenzoeker
   ok   vos-en-ganzen    Vos en ganzen
   ok   vos-en-konijn    Vos en konijn
   ok   vouwbladen       Vouwbladen
@@ -2419,6 +2505,7 @@
   ok   vrachtwagen-lossen Vrachtwagen lossen
   ok   vrachtwagens-laden Vrachtwagens laden
   ok   waarheid-en-leugen Waarheid en leugen
+  ok   waarheid-of-durven Waarheid of durven
   ok   waarheidsraadsel Waarheidsraadsel
   ok   wat-hoort-er-niet-bij-autosport Wat hoort er niet bij? autosport
   ok   wat-hoort-er-niet-bij-balsporten Wat hoort er niet bij? balsporten
@@ -2470,8 +2557,10 @@
   ok   water-en-emmer   Water en emmer
   ok   water-overgieten Water overgieten
   ok   water-schenken   Water schenken
+  ok   water-sorteren   Water sorteren
   ok   water-spuiten    Water spuiten
   ok   waterglijbaan    Waterglijbaan
+  ok   watermeloen-splitsen Watermeloen splitsen
   ok   waterverdelen    Waterverdelen
   ok   weer-wolken-en-wind Weer: wolken en wind
   ok   werken-met-een-sleutel Werken met een sleutel
@@ -2482,6 +2571,7 @@
   ok   wie-was-er-ook-alweer Wie was er ook alweer?
   ok   wie-woont-waar   Wie woont waar
   ok   windoku          Windoku
+  ok   winkel-bedienen  Winkel bedienen
   ok   wolf             Wolf, geit en kool
   ok   wonen-huiswoorden Wonen: huiswoorden
   ok   woord-van-de-dag Woord van de dag
@@ -2728,6 +2818,7 @@
   ok   woordladder-zeedieren Woordladder: zeedieren
   ok   woordmix         Woordmix
   ok   woordpiramide    Woordpiramide
+  ok   woordpuzzelblokken Woordpuzzelblokken
   ok   woordraden-met-hints Woordraden met hints
   ok   woordsoorten     Woordsoorten
   ok   woordtrap        Woordtrap
@@ -2907,6 +2998,7 @@
   ok   wordle-met-zeven-letters Wordle met zeven letters
   ok   wordle-met-zeven-letters-2 Wordle met zeven letters
   ok   wordle-voor-beginners Wordle voor beginners
+  ok   wormenloopgraaf  Wormenloopgraaf
   ok   wortels          Wortels
   ok   worteltrekken    Worteltrekken
   ok   yacht            Yacht
@@ -2917,6 +3009,7 @@
   ok   yukon            Yukon
   ok   zakkenvuller     Zakkenvuller
   ok   zandstorm-ontwijken Zandstorm ontwijken
+  ok   zandtetris       Zandtetris
   ok   zebra-puzzel     Zebra-puzzel
   ok   zebra-puzzel-groot Zebra-puzzel groot
   ok   zeepkistenrace   Zeepkistenrace
@@ -2928,6 +3021,7 @@
   ok   zeilen           Zeilen
   ok   zeilen-in-de-wind Zeilen in de wind
   ok   zeilrace         Zeilrace
+  ok   zeshoek-samenvoegen Zeshoek samenvoegen
   ok   zevenen          Zevenen
   ok   zevensprong-groot Zevensprong groot
   ok   zin-in-stukjes   Zin in stukjes
@@ -2990,16 +3084,20 @@
   ok   zoek-de-verschillen-strand Zoek de verschillen: strand
   ok   zoek-het-verschil-in-gezichten Zoek het verschil in gezichten
   ok   zoek-het-verschil-in-patronen Zoek het verschil in patronen
+  ok   zombiejacht      Zombiejacht
+  ok   zwaardvechten    Zwaardvechten
   ok   zwaartekracht-2048 Zwaartekracht 2048
   ok   zwaartekracht-torens Zwaartekracht-torens
   ok   zwaartekracht-wisselen Zwaartekracht wisselen
+  ok   zwaartekrachtbal Zwaartekrachtbal
   ok   zwarte-pieten    Zwarte Pieten
   ok   zweedse-puzzel-groot Zweedse puzzel groot
   ok   zweedse-puzzel-met-plaatjes Zweedse puzzel met plaatjes
+  ok   zweefparachute   Zweefparachute
   ok   zweefvliegen     Zweefvliegen
   ok   zweefvliegen-met-thermiek Zweefvliegen met thermiek
   ok   zwemmen-met-hindernissen Zwemmen met hindernissen
   ok   zwemrace         Zwemrace
 
-3000 van 3000 spellen zonder fouten.
+3098 van 3098 spellen zonder fouten.
 exit=0

@@ -4,20 +4,20 @@ Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen on
 een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
 naar de server, en de volgende keer ga je verder waar je gebleven was.
 
-![Spellen](https://img.shields.io/badge/spellen-3.000%20stuks-2563eb)
+![Spellen](https://img.shields.io/badge/spellen-3.098%20stuks-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.0.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.1.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
 
-- **Spelen**: **drieduizend spellen**, van Slangen en 2048 tot Mijnenveger, Mastermind, Woordzoeker,
-  Schaak en Rekenen. Elk spel werkt op een telefoon, met muis of met het toetsenbord. Waar een spel
-  een bekende regel belooft (schaken, dammen, go, patience, yahtzee, backgammon, ...) speelt het die
-  regel ook echt: legale zetten, schaakmat/pat, verplicht kleur bekennen, gedwongen zetten, precies
-  één sudoku-oplossing.
+- **Spelen**: **ruim drieduizend spellen**, van Slangen en 2048 tot Mijnenveger, Mastermind,
+  Woordzoeker, Schaak en Rekenen. Elk spel werkt op een telefoon, met muis of met het toetsenbord.
+  Waar een spel een bekende regel belooft (schaken, dammen, go, patience, yahtzee, backgammon, ...)
+  speelt het die regel ook echt: legale zetten, schaakmat/pat, verplicht kleur bekennen, gedwongen
+  zetten, precies één sudoku-oplossing. Alles is in het Nederlands.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,
@@ -135,6 +135,12 @@ De spellen die een specifieke regel beloven, zijn in een aparte ronde herschreve
 kloppen. Waar een naam te veel beloofde voor wat betrouwbaar te bouwen is, kreeg het spel een
 **eerlijker naam** ("Backgammon-variant met blokkades" in plaats van een half tric-trac). De
 regelspellen staan per groep beschreven in **[docs/regels/](docs/regels/)**.
+
+Daar bovenop staan er **98 spellen naar het voorbeeld van bekende browserspellen** (een katapultspel,
+een klimspel, fruit snijden, water sorteren, een laserdoolhof, een bekerspel, ...): herkenbare spelen
+die op internet veel voorkomen, maar hier **opnieuw als eigen code** gebouwd zijn, in het Nederlands,
+zonder code van derden over te nemen. Zie **[docs/bronnen.md](docs/bronnen.md)** voor de bronnen en de
+werkwijze.
 
 ## Bestanden
 
