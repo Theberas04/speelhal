@@ -37,7 +37,7 @@
     var alle = schud([r.woord].concat(rest));
     opties.innerHTML = "";
     alle.forEach(function (w) {
-      var b = maak("button", "knopje", w); b.type = "button";
+      var b = maak("button", "knopje klein", w); b.type = "button";
       b.addEventListener("click", function () {
         if (klaar) return;
         klaar = true;

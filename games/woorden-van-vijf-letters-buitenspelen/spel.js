@@ -5,7 +5,7 @@
   function maak(tag, klas, tekst) { var e = document.createElement(tag); if (klas) e.className = klas; if (tekst != null) e.textContent = tekst; return e; }
   function schud(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function kies(a) { return a[Math.floor(Math.random() * a.length)]; }
-  var D = {"letters": ["n", "e", "a", "k", "d", "s", "r"], "antwoorden": ["aders", "arend", "daken", "drank", "knars", "krans", "nader", "raden"]};
+  var D = {"letters": ["s", "a", "r", "k", "e", "d", "n"], "antwoorden": ["aders", "arend", "daken", "drank", "knars", "krans", "nader", "raden"]};
 
   var gevonden, buffer, klaar, seconden, timer, score;
   var kop = maak("p", "klein", "");
