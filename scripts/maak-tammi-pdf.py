@@ -101,14 +101,15 @@ def main():
 
 <section class="pagina">
   <h1 style="font-size:24px">Naar jouw voorbeelden</h1>
-  <p class="lead">Zo zien Tammi en Mayra eruit sinds de hertekening, naast de voorbeelden die je stuurde.</p>
+  <p class="lead">Het hele spel is in de stijl van de twee voorbeelden die je stuurde.</p>
+  @@STIJL@@
   <div class="rast">
     <div><img class="shot" src="@@VTAMMI@@" style="height:70mm;object-fit:contain;background:#f4f6fb"><p style="font-size:11px;color:#4a5262;text-align:center">Jouw voorbeeld van Tammi</p></div>
     <div><img class="shot" src="@@VMAYRA@@" style="height:70mm;object-fit:contain;background:#f4f6fb"><p style="font-size:11px;color:#4a5262;text-align:center">Jouw voorbeeld van Mayra</p></div>
   </div>
   <img class="shot" src="@@TAMMIGROOT@@">
-  <p style="font-size:11px;color:#4a5262;text-align:center">Tammi in het spel: goudwitte vacht, witte bles, lange golvende oren, groot glanzend oog en een pluimstaart met witte punt</p>
-  <p style="font-size:11px;color:#4a5262;text-align:center">Mayra in het spel: lang steil blond haar, blauwe ogen, groene trui in een open donkerblauw fleecejasje, wijdere spijkerbroek en lichte schoenen</p>
+  <p style="font-size:11px;color:#4a5262;text-align:center">Tammi in het spel, in de stijl van jouw voorbeeld</p>
+  <p style="font-size:11px;color:#4a5262;text-align:center">Mayra in het spel, in de stijl van jouw voorbeeld</p>
 </section>
 
 <section class="pagina">
@@ -166,6 +167,12 @@ def main():
                  "tekent zelf op een doek, werkt op een telefoon, heeft geen internet nodig en stuurt de score naar de "
                  "Speelhal. De naam <b>Tammi op missie</b> is de naam van de hond, en wat de naam belooft -- schatten "
                  "zoeken en opgraven met Tammi -- is precies wat het spel doet.")
+    stijl = blok("De stijl", "Alles wat je in dit spel ziet is in dezelfde stijl als de twee voorbeelden die je "
+                 "stuurde: een 3D-animatiefilmlook met zachte belichting en gladde, glanzende vormen. Dat geldt voor "
+                 "de twee personages, maar net zo goed voor het bos (loofbomen, dennen, stronken, rotsen, varens, "
+                 "paddestoelen, bosjes en bloemen), voor de schatten (bot, bal en touwspeeltje) en voor de bosgrond "
+                 "zelf. De beelden staan in de map <code>beelden</code> bij het spel, dus het spel heeft nog steeds "
+                 "geen internet nodig.")
     mayra = blok("Wie is Mayra?", "Rond missie 150 staat er iemand in het bos: <b>Mayra</b>, een meisje met lang "
                  "steil blond haar, blauwe ogen, een groene gebreide trui onder een open donkerblauw fleecejasje en een "
                  "wijde spijkerbroek. Ze staat rustig te wachten en heet Tammi welkom. Kom "
@@ -185,7 +192,9 @@ def main():
              "beelden ziet, gebeurt echt: Tammi loopt door een bos dat groter is dan het scherm, snuffelt naar geursporen, "
              "graaft schatten op, de tijd loopt af en de score gaat naar de Speelhal. De video bij dit ontwerp is een "
              "opname van het spel dat met toetsaanslagen is uitgespeeld. Het spel telt <b>250 missies in tien "
-             "hoofdstukken</b>, kiest zelf een missie op het startscherm, en rond missie 150 kom je Mayra tegen.</p>")
+             "hoofdstukken</b>, kiest zelf een missie op het startscherm, en rond missie 150 kom je Mayra tegen. "
+             "Het hele spel is getekend in de 3D-filmpjesstijl van de voorbeeldfoto's: de twee personages, het hele "
+             "bos, de schatten en de bosgrond.</p>")
     slot = ("<div class=\"let-op\"><b>Ter goedkeuring:</b> klopt het idee, de naam en de uitstraling? Dan bouw ik dit "
             "spel volgens hetzelfde contract als de rest van de Speelhal, in het Nederlands, en zet ik het in de site. "
             "Wil je iets anders -- andere schatten, een andere hond, andere missies -- dan hoor ik het graag voordat ik "
@@ -196,7 +205,7 @@ def main():
         ("@@MISSIES@@", missies), ("@@SCORE@@", score), ("@@WAAROM@@", waarom), ("@@IDEEEN@@", ideeen),
         ("@@KLAAR@@", klaar), ("@@SLOT@@", slot), ("@@MAYRA@@", mayra),
         ("@@MFOTO@@", mfoto), ("@@MMAYRA@@", mmayra), ("@@VTAMMI@@", vtammi), ("@@VMAYRA@@", vmayra),
-        ("@@TAMMIGROOT@@", mmayra)):
+        ("@@TAMMIGROOT@@", mmayra), ("@@STIJL@@", stijl)):
         html = html.replace(tok, val)
 
     with open(HTML_PAD, "w", encoding="utf-8") as f:

@@ -24,6 +24,43 @@
   vlak.appendChild(doek);
   var s = doek.getContext("2d");
 
+  // ---------------------------------------------------------------- beelden
+  // Het spel gebruikt beelden in 3D-filmpjesstijl, zoals de voorbeeldfoto's. Ze
+  // staan in de map "beelden" naast dit bestand, dus er is geen internet nodig.
+  var BEELDEN = {};
+  var BEELDNAMEN = [
+    "tammi-loop", "tammi-snuffel", "tammi-front", "mayra",
+    "boom-loof", "boom-den", "strunk", "rots", "varen", "paddestoel", "bosje", "bloem",
+    "schat-bot", "schat-bal", "schat-speelgoed", "bodem",
+  ];
+  // hoe hoog elk beeld in de wereld hoort te zijn
+  var HOOGTE = {
+    "boom-loof": 232, "boom-den": 252, "strunk": 64, "rots": 52,
+    "varen": 46, "paddestoel": 30, "bosje": 40, "bloem": 26,
+  };
+  var beeldMap = (function () {
+    var hier = (document.currentScript && document.currentScript.src) || "";
+    return hier.replace(/spel\.js.*$/, "");
+  })();
+  var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
+  (function laad() {
+    for (var i = 0; i < BEELDNAMEN.length; i++) {
+      (function (naam) {
+        var beeld = new Image();
+        beeld.onload = function () {
+          BEELDEN[naam] = beeld;
+          teLaden--;
+          if (teLaden <= 0) klaarMetLaden = true;
+        };
+        beeld.onerror = function () {
+          teLaden--;
+          if (teLaden <= 0) klaarMetLaden = true;
+        };
+        beeld.src = beeldMap + "beelden/" + naam + "." + (naam === "bodem" ? "jpg" : "png");
+      })(BEELDNAMEN[i]);
+    }
+  })();
+
   // ---------------------------------------------------------------- hulpjes
   function rnd(zaad) {
     var a = zaad >>> 0;
@@ -85,8 +122,8 @@
         hoofdstuk: hs,
         b: Math.round(1200 + t * 1100),                  // wereldbreedte
         h: Math.round(880 + t * 820),                    // wereldhoogte
-        bomen: Math.round(34 + t * 58),
-        stronken: Math.round(4 + t * 9),
+        bomen: Math.round(13 + t * 20),
+        stronken: Math.round(3 + t * 7),
         schatten: Math.round(5 + t * 10),                // 5 tot 15 schatten
         tijd: Math.round(85 + t * 150),                  // 85 tot 235 seconden
         mayra: (i + 1 >= 150 && i + 1 <= 175)            // rond missie 150 loopt Mayra mee
@@ -173,46 +210,40 @@
       T.schatten.push({ x: x, y: y, soort: (T.schatten.length % 3), op: false, gat: 0, wiebel: tussen(r, 0, 6) });
     }
 
-    // decor: bomen, stronken, rotsen, varens, paddenstoelen, bloemen, bosjes.
-    // De plaatjes worden één keer voorgerekend; daarna is het alleen nog neerzetten.
+    // decor: bomen, stronken, rotsen, varens, paddenstoelen, bloemen en bosjes
     T.decor = [];
-    var dicht = Math.round(m.b * m.h / 16000);      // hoeveel klein grut er staat
-    var sprBoom = [], sprStrunk = [], sprRots = [], sprVaren = [], sprPad = [], sprBloem = [], sprBosje = [];
-    for (var sb = 0; sb < 6; sb++) sprBoom.push(boomSprite(sb));
-    for (var ss = 0; ss < 4; ss++) sprStrunk.push(strunkSprite(ss));
-    for (var sr = 0; sr < 4; sr++) sprRots.push(rotsSprite(sr));
-    for (var sv = 0; sv < 3; sv++) sprVaren.push(varenSprite(sv));
-    for (var sp2 = 0; sp2 < 2; sp2++) sprPad.push(padSprite(sp2));
-    for (var sbl = 0; sbl < 4; sbl++) sprBloem.push(bloemSprite(sbl));
-    for (var sbo = 0; sbo < 2; sbo++) sprBosje.push(bosjeSprite(sbo));
-
+    var dicht = Math.round(m.b * m.h / 26000);      // hoeveel klein grut er staat
+    function maat(naam, speling) {
+      return (HOOGTE[naam] / BEELDEN[naam].height) * tussen(r, 1 - speling, 1 + speling);
+    }
     for (var b = 0; b < m.bomen; b++) {
+      var soortBoom = r() > 0.45 ? "boom-den" : "boom-loof";
       T.decor.push({ t: "boom", x: tussen(r, 70, m.b - 70), y: tussen(r, 70, m.h - 70),
-        g: tussen(r, 0.85, 1.3), spr: kies(r, sprBoom) });
+        g: maat(soortBoom, 0.22), spr: BEELDEN[soortBoom] });
     }
     for (var st = 0; st < m.stronken; st++) {
       T.decor.push({ t: "strunk", x: tussen(r, 90, m.b - 90), y: tussen(r, 90, m.h - 90),
-        a: tussen(r, -1, 1), g: tussen(r, 0.8, 1.1), spr: kies(r, sprStrunk) });
+        a: tussen(r, -1, 1), g: maat("strunk", 0.2), spr: BEELDEN["strunk"] });
     }
     for (var ro = 0; ro < Math.round(dicht / 6); ro++) {
       T.decor.push({ t: "rots", x: tussen(r, 60, m.b - 60), y: tussen(r, 60, m.h - 60),
-        g: tussen(r, 0.6, 1.3), spr: kies(r, sprRots) });
+        g: maat("rots", 0.3), spr: BEELDEN["rots"] });
     }
     for (var va = 0; va < dicht; va++) {
       T.decor.push({ t: "varen", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
-        g: tussen(r, 0.7, 1.2), spr: kies(r, sprVaren) });
+        g: maat("varen", 0.25), spr: BEELDEN["varen"] });
     }
     for (var pa = 0; pa < Math.round(dicht / 3); pa++) {
       T.decor.push({ t: "paddestoel", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
-        g: tussen(r, 0.7, 1.2), spr: kies(r, sprPad) });
+        g: maat("paddestoel", 0.3), spr: BEELDEN["paddestoel"] });
     }
     for (var bl = 0; bl < Math.round(dicht / 1.5); bl++) {
       T.decor.push({ t: "bloem", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
-        g: tussen(r, 0.7, 1.1), spr: kies(r, sprBloem) });
+        g: maat("bloem", 0.3), spr: BEELDEN["bloem"] });
     }
     for (var bo = 0; bo < Math.round(dicht / 2.5); bo++) {
       T.decor.push({ t: "bosje", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
-        g: tussen(r, 0.7, 1.25), spr: kies(r, sprBosje) });
+        g: maat("bosje", 0.25), spr: BEELDEN["bosje"] });
     }
     T.decor.sort(function (a, b2) { return a.y - b2.y; });
 
@@ -257,8 +288,20 @@
     var c = document.createElement("canvas");
     c.width = T.wereld.b; c.height = T.wereld.h;
     var g = c.getContext("2d");
-    g.fillStyle = ["#5d8a3c", "#567f38", "#638f41"][i % 3];
-    g.fillRect(0, 0, c.width, c.height);
+    var bodembeeld = BEELDEN["bodem"];
+    if (bodembeeld) {
+      // de bosgrond als tegel: hij wordt iets verkleind zodat het gras fijn blijft
+      var k = 300 / bodembeeld.width;
+      g.save();
+      g.translate(-(i * 53 % 300), -(i * 97 % 300));
+      g.scale(k, k);
+      g.fillStyle = g.createPattern(bodembeeld, "repeat");
+      g.fillRect(0, 0, c.width / k + 620, c.height / k + 620);
+      g.restore();
+    } else {
+      g.fillStyle = ["#5d8a3c", "#567f38", "#638f41"][i % 3];
+      g.fillRect(0, 0, c.width, c.height);
+    }
 
     // grote zachte vlekken mos en aarde
     for (var p = 0; p < 260; p++) {
@@ -314,700 +357,117 @@
   }
 
   // ---------------------------------------------------------------- decor
-  // Elk sieraad wordt één keer voorgerekend en daarna als plaatje neergezet.
-  // Daardoor kan er veel meer detail in zitten zonder dat het spel langzamer wordt.
-  function sprite(b, h, fn) {
-    var c = document.createElement("canvas");
-    c.width = b; c.height = h;
-    var oud = s;
-    s = c.getContext("2d");
-    fn();
-    s = oud;
-    return c;
+  // De sieraden komen uit de map "beelden": dezelfde stijl als de voorbeeldfoto's.
+  // Ze worden met drawImage neergezet, geschaald naar de maat die bij het stuk bos past.
+  function schaduw(x, y, b, h, sterkte) {
+    s.fillStyle = "rgba(24,40,18," + (sterkte || 0.22) + ")";
+    s.beginPath(); s.ellipse(x, y, b, h, 0, 0, 7); s.fill();
   }
-
-  function grasPol(len, dik, kleur) {
-    s.strokeStyle = kleur; s.lineWidth = dik; s.lineCap = "round";
-    for (var i = 0; i < len; i++) {
-      var bx = (i - (len - 1) / 2) * 2.3;
-      s.beginPath(); s.moveTo(bx, 0);
-      s.quadraticCurveTo(bx + 2, -7, bx + 4.5, -13); s.stroke();
-    }
-  }
-
-  var BOOMB = 210, BOOMH = 272, BOOMX = 105, BOOMY = 238;
-
-  function boomSprite(i) {
-    var den = i < 3;
-    return sprite(BOOMB, BOOMH, function () {
-      s.translate(BOOMX, BOOMY);
-      // zachte schaduw op de grond, zon van linksboven
-      s.fillStyle = "rgba(24,38,14,0.30)";
-      s.beginPath(); s.ellipse(18, 1, 56, 17, 0.16, 0, 7); s.fill();
-      // stam met nerf
-      var stam = s.createLinearGradient(-11, 0, 11, 0);
-      stam.addColorStop(0, "#4f371f"); stam.addColorStop(0.34, "#7d5733"); stam.addColorStop(1, "#422c19");
-      s.fillStyle = stam;
-      s.beginPath();
-      s.moveTo(-11, 2); s.quadraticCurveTo(-7, -44, -5, -84); s.lineTo(5, -84);
-      s.quadraticCurveTo(7, -44, 11, 2); s.closePath(); s.fill();
-      s.strokeStyle = "rgba(52,36,21,0.5)"; s.lineWidth = 1.1;
-      for (var n = 0; n < 4; n++) {
-        var nx = -7 + n * 4.6;
-        s.beginPath(); s.moveTo(nx, 0); s.quadraticCurveTo(nx + 1.5, -44, nx - 1, -82); s.stroke();
-      }
-      s.strokeStyle = "rgba(255,235,200,0.10)"; s.lineWidth = 2.4;
-      s.beginPath(); s.moveTo(-7, 0); s.quadraticCurveTo(-5, -44, -4, -82); s.stroke();
-      // mos aan de voet
-      s.fillStyle = "rgba(88,124,54,0.92)";
-      s.beginPath(); s.ellipse(-8, 0, 15, 8, 0.15, 0, 7); s.fill();
-      s.beginPath(); s.ellipse(10, 1, 10, 6, -0.15, 0, 7); s.fill();
-      s.fillStyle = "rgba(146,182,90,0.65)";
-      s.beginPath(); s.ellipse(-10, -2.5, 8, 4, 0.1, 0, 7); s.fill();
-
-      if (den) {
-        var la = [["#245021", 48, -88], ["#2f6629", 38, -110], ["#3d7d33", 27, -132]];
-        for (var k = 0; k < la.length; k++) {
-          var kleur = la[k][0], str = la[k][1], yc = la[k][2];
-          s.fillStyle = kleur;
-          s.beginPath();
-          for (var t = 0; t <= 12; t++) {
-            var aa = t / 12 * Math.PI * 2;
-            var rr = str * (0.78 + 0.3 * Math.sin(t * 2.3 + k));
-            var xx = Math.cos(aa) * rr, yy = yc + Math.sin(aa) * rr * 0.66;
-            if (t === 0) s.moveTo(xx, yy); else s.lineTo(xx, yy);
-          }
-          s.closePath(); s.fill();
-          // lichtrand van de zon
-          s.strokeStyle = "rgba(226,244,170,0.30)"; s.lineWidth = 2;
-          s.beginPath();
-          for (var t2 = 4; t2 <= 8; t2++) {
-            var a2 = t2 / 12 * Math.PI * 2;
-            var r2 = str * (0.78 + 0.3 * Math.sin(t2 * 2.3 + k));
-            var x2 = Math.cos(a2) * r2, y2 = yc + Math.sin(a2) * r2 * 0.66;
-            if (t2 === 4) s.moveTo(x2, y2); else s.lineTo(x2, y2);
-          }
-          s.stroke();
-        }
-        s.fillStyle = "rgba(255,250,200,0.20)";
-        s.beginPath(); s.ellipse(-12, -138, 16, 8, -0.5, 0, 7); s.fill();
-      } else {
-        var lb = [[-20, -92, 27, "#2b5726"], [1, -108, 30, "#356b2c"], [21, -90, 26, "#417c33"]];
-        for (var q = 0; q < lb.length; q++) {
-          var lx = lb[q][0], ly = lb[q][1], lr = lb[q][2];
-          s.fillStyle = lb[q][3];
-          s.beginPath();
-          for (var t3 = 0; t3 <= 14; t3++) {
-            var a3 = t3 / 14 * Math.PI * 2;
-            var r3 = lr * (0.82 + 0.24 * Math.sin(t3 * 1.7 + q));
-            var x3 = lx + Math.cos(a3) * r3, y3 = ly + Math.sin(a3) * r3 * 0.8;
-            if (t3 === 0) s.moveTo(x3, y3); else s.lineTo(x3, y3);
-          }
-          s.closePath(); s.fill();
-        }
-        // losse blaadjes als textuur
-        var rl = rnd(7 + i * 31);
-        s.fillStyle = "rgba(120,170,80,0.5)";
-        for (var lf = 0; lf < 26; lf++) {
-          var fx = tussen(rl, -40, 40), fy = tussen(rl, -126, -74);
-          s.beginPath(); s.ellipse(fx, fy, tussen(rl, 2, 4), tussen(rl, 1.2, 2.4), tussen(rl, 0, 3.14), 0, 7); s.fill();
-        }
-        s.fillStyle = "rgba(255,250,205,0.22)";
-        s.beginPath(); s.ellipse(-14, -122, 20, 10, -0.5, 0, 7); s.fill();
-      }
-    });
-  }
-
-  function strunkSprite(i) {
-    var r = rnd(90 + i * 17);
-    return sprite(300, 96, function () {
-      s.translate(150, 56);
-      s.fillStyle = "rgba(24,38,14,0.28)";
-      s.beginPath(); s.ellipse(4, 12, 132, 15, 0, 0, 7); s.fill();
-      var lg = s.createLinearGradient(0, -20, 0, 20);
-      lg.addColorStop(0, "#7d5733"); lg.addColorStop(0.45, "#6a4728"); lg.addColorStop(1, "#4a3220");
-      s.fillStyle = lg;
-      rond(0, 0, 130, 20, 18); s.fill();
-      // nerven over de lengte
-      s.strokeStyle = "rgba(48,32,18,0.4)"; s.lineWidth = 1.2;
-      for (var n = 0; n < 6; n++) {
-        var ny = -14 + n * 5.6;
-        s.beginPath(); s.moveTo(-124, ny); s.lineTo(118, ny + tussen(r, -2, 2)); s.stroke();
-      }
-      // mosplekken en barsten
-      s.fillStyle = "rgba(88,124,54,0.85)";
-      for (var m = 0; m < 5; m++) {
-        var mx = tussen(r, -110, 100);
-        s.beginPath(); s.ellipse(mx, tussen(r, -12, -4), tussen(r, 12, 26), tussen(r, 4, 7), tussen(r, -0.2, 0.2), 0, 7); s.fill();
-      }
-      s.fillStyle = "rgba(148,184,92,0.5)";
-      for (var m2 = 0; m2 < 4; m2++) {
-        s.beginPath(); s.ellipse(tussen(r, -100, 90), tussen(r, -13, -6), tussen(r, 7, 14), tussen(r, 2, 4), 0, 0, 7); s.fill();
-      }
-      // kopse kant met jaarringen
-      s.fillStyle = "#54371f";
-      s.beginPath(); s.ellipse(-130, 0, 11, 20, 0, 0, 7); s.fill();
-      s.strokeStyle = "rgba(30,20,10,0.6)"; s.lineWidth = 1.4;
-      for (var jr = 1; jr <= 3; jr++) {
-        s.beginPath(); s.ellipse(-130, 0, jr * 3, jr * 5.4, 0, 0, 7); s.stroke();
-      }
-    });
-  }
-
-  function rotsSprite(i) {
-    var r = rnd(300 + i * 23);
-    return sprite(120, 96, function () {
-      s.translate(60, 84);
-      s.fillStyle = "rgba(24,38,14,0.28)";
-      s.beginPath(); s.ellipse(6, 2, 42, 12, 0, 0, 7); s.fill();
-      var rg = s.createLinearGradient(-20, -60, 24, 0);
-      rg.addColorStop(0, "#b3b6bd"); rg.addColorStop(0.5, "#8d8f96"); rg.addColorStop(1, "#6d6f77");
-      s.fillStyle = rg;
-      s.beginPath();
-      s.moveTo(-38, 4); s.quadraticCurveTo(-42, -22, -22, -38);
-      s.quadraticCurveTo(-2, -54, 22, -40); s.quadraticCurveTo(40, -28, 34, 4);
-      s.closePath(); s.fill();
-      // lichte vlakken en spikkels
-      s.fillStyle = "rgba(255,255,255,0.22)";
-      s.beginPath();
-      s.moveTo(-24, -6); s.quadraticCurveTo(-26, -26, -8, -34);
-      s.quadraticCurveTo(8, -40, 14, -20); s.closePath(); s.fill();
-      s.fillStyle = "rgba(70,72,80,0.35)";
-      for (var sp = 0; sp < 16; sp++) {
-        s.beginPath(); s.arc(tussen(r, -28, 26), tussen(r, -34, -2), tussen(r, 1, 2.4), 0, 7); s.fill();
-      }
-      // mos op de noordkant
-      s.fillStyle = "rgba(88,124,54,0.8)";
-      s.beginPath(); s.ellipse(-14, -30, 16, 8, 0.4, 0, 7); s.fill();
-      s.beginPath(); s.ellipse(6, -38, 11, 6, 0.2, 0, 7); s.fill();
-      s.fillStyle = "rgba(150,186,94,0.6)";
-      s.beginPath(); s.ellipse(-16, -32, 9, 4, 0.4, 0, 7); s.fill();
-    });
-  }
-
-  function varenSprite(i) {
-    var r = rnd(500 + i * 13);
-    return sprite(70, 52, function () {
-      s.translate(35, 48);
-      s.strokeStyle = "#3d7a34"; s.lineWidth = 1.8; s.lineCap = "round";
-      for (var k = 0; k < 9; k++) {
-        var a = -Math.PI / 2 + (k - 4) * 0.3;
-        var lx = Math.cos(a) * 22, ly = Math.sin(a) * 22;
-        s.beginPath(); s.moveTo(0, 2); s.quadraticCurveTo(lx * 0.6, ly * 0.6 - 5, lx, ly); s.stroke();
-        s.fillStyle = "rgba(96,150,62,0.6)";
-        s.beginPath(); s.ellipse(lx * 0.68, ly * 0.68, tussen(r, 2.6, 3.6), 1.6, a, 0, 7); s.fill();
-      }
-      s.fillStyle = "rgba(150,190,96,0.5)";
-      s.beginPath(); s.ellipse(-6, -14, 5, 2.6, -0.7, 0, 7); s.fill();
-    });
-  }
-
-  function padSprite(i) {
-    var rood = i % 2 === 0;
-    return sprite(34, 38, function () {
-      s.translate(17, 34);
-      s.fillStyle = "rgba(24,38,14,0.24)";
-      s.beginPath(); s.ellipse(1, 1, 9, 3.4, 0, 0, 7); s.fill();
-      var st = s.createLinearGradient(-3, 0, 3, 0);
-      st.addColorStop(0, "#fffaf0"); st.addColorStop(1, "#ded6c4");
-      s.fillStyle = st;
-      s.beginPath(); s.moveTo(-3, 0); s.quadraticCurveTo(-3.4, -9, -2.6, -13);
-      s.lineTo(2.6, -13); s.quadraticCurveTo(3.4, -9, 3, 0); s.closePath(); s.fill();
-      var hg = s.createLinearGradient(-8, -22, 8, -10);
-      hg.addColorStop(0, rood ? "#e35b45" : "#e0ab63"); hg.addColorStop(1, rood ? "#a7301f" : "#b07c3c");
-      s.fillStyle = hg;
-      s.beginPath(); s.moveTo(-10, -13); s.quadraticCurveTo(-9, -25, 0, -25);
-      s.quadraticCurveTo(9, -25, 10, -13); s.closePath(); s.fill();
-      s.fillStyle = "rgba(255,255,255,0.8)";
-      stip(-3.6, -18, 1.6, "rgba(255,255,255,0.85)");
-      stip(3.2, -17, 1.2, "rgba(255,255,255,0.7)");
-      stip(0.4, -21.5, 1.1, "rgba(255,255,255,0.6)");
-    });
-  }
-
-  function bloemSprite(i) {
-    var kleuren = ["#f7d54e", "#f28bb6", "#c58cf0", "#ffffff"];
-    var kleur = kleuren[i % 4];
-    return sprite(24, 28, function () {
-      s.translate(12, 26);
-      s.strokeStyle = "rgba(74,124,52,0.9)"; s.lineWidth = 1.4;
-      s.beginPath(); s.moveTo(0, 0); s.quadraticCurveTo(2, -4, 0, -8); s.stroke();
-      s.fillStyle = "rgba(96,150,62,0.85)";
-      s.beginPath(); s.ellipse(-3, -3, 3, 1.6, -0.5, 0, 7); s.fill();
-      for (var k = 0; k < 5; k++) {
-        var a = k / 5 * Math.PI * 2 + i * 0.4;
-        stip(Math.cos(a) * 3.4, -9 + Math.sin(a) * 3.4, 2.4, kleur);
-      }
-      stip(0, -9, 1.8, "#e8a92a");
-    });
-  }
-
-  function bosjeSprite(i) {
-    var metBes = i % 2 === 0;
-    return sprite(84, 60, function () {
-      s.translate(42, 56);
-      s.fillStyle = "rgba(24,38,14,0.24)";
-      s.beginPath(); s.ellipse(2, 1, 30, 8, 0, 0, 7); s.fill();
-      var groen = ["#2f6127", "#3b7031", "#498239"];
-      for (var k = 0; k < 5; k++) {
-        var bx = [-20, -9, 4, 15, 0][k], by = [-10, -18, -12, -8, -24][k], br = [14, 15, 13, 12, 14][k];
-        s.fillStyle = groen[k % 3];
-        s.beginPath();
-        for (var t = 0; t <= 10; t++) {
-          var a = t / 10 * Math.PI * 2;
-          var rr = br * (0.8 + 0.26 * Math.sin(t * 2.1 + k));
-          var xx = bx + Math.cos(a) * rr, yy = by + Math.sin(a) * rr * 0.8;
-          if (t === 0) s.moveTo(xx, yy); else s.lineTo(xx, yy);
-        }
-        s.closePath(); s.fill();
-      }
-      s.fillStyle = "rgba(150,190,96,0.42)";
-      s.beginPath(); s.ellipse(-12, -26, 12, 5, -0.4, 0, 7); s.fill();
-      if (metBes) {
-        stip(-8, -20, 2, "#c8402f"); stip(4, -24, 2, "#c8402f"); stip(10, -12, 2, "#c8402f");
-      }
-    });
-  }
-
   function tekenBoom(d) {
-    s.drawImage(d.spr, d.x - BOOMX * d.g, d.y - BOOMY * d.g, BOOMB * d.g, BOOMH * d.g);
+    var b = d.spr.width * d.g, h = d.spr.height * d.g;
+    schaduw(d.x + b * 0.06, d.y + 2, b * 0.34, b * 0.1, 0.2);
+    s.drawImage(d.spr, d.x - b / 2, d.y - h + 5 * d.g, b, h);
   }
   function tekenStrunk(d) {
-    s.save(); s.translate(d.x, d.y); s.rotate(d.a);
-    s.drawImage(d.spr, -d.spr.width / 2, -d.spr.height + 14);
+    var bb = d.spr.width * d.g, hh = d.spr.height * d.g;
+    schaduw(d.x, d.y + 1, bb * 0.42, bb * 0.08, 0.2);
+    s.save();
+    s.translate(d.x, d.y);
+    s.rotate(d.a * 0.2);
+    var b = d.spr.width * d.g, h = d.spr.height * d.g;
+    s.drawImage(d.spr, -b / 2, -h + 4, b, h);
     s.restore();
   }
   function tekenRots(d) {
-    s.drawImage(d.spr, d.x - d.spr.width * d.g / 2, d.y - d.spr.height * d.g + 8 * d.g,
-      d.spr.width * d.g, d.spr.height * d.g);
+    var b = d.spr.width * d.g, h = d.spr.height * d.g;
+    schaduw(d.x, d.y + 1, b * 0.46, b * 0.15, 0.2);
+    s.drawImage(d.spr, d.x - b / 2, d.y - h + 3, b, h);
   }
   function tekenKlein(d) {
-    s.drawImage(d.spr, d.x - d.spr.width * d.g / 2, d.y - d.spr.height * d.g + 2,
-      d.spr.width * d.g, d.spr.height * d.g);
+    var b = d.spr.width * d.g, h = d.spr.height * d.g;
+    if (h > 30) schaduw(d.x, d.y + 1, b * 0.42, b * 0.13, 0.18);
+    s.drawImage(d.spr, d.x - b / 2, d.y - h + 2, b, h);
   }
 
   // ---------------------------------------------------------------- Tammi
-  // Tammi van de zijkant gezien (zo leest ze als een hond). Ze kijkt naar links
-  // of naar rechts; bij stilstaan blijft ze de laatst gekozen kant op kijken.
+  // Tammi is een echt beeld geworden. Ze loopt naar rechts; het snuffelbeeld kijkt
+  // de andere kant op, dus dat wordt gespiegeld als ze naar rechts kijkt.
+  var TAMMI_HOOG = 82;                     // hoe hoog Tammi in de wereld is
+
+  function tammiBeeld() {
+    return T.tammi.snuffel ? BEELDEN["tammi-snuffel"] : BEELDEN["tammi-loop"];
+  }
+
   function tekenTammi() {
     var t = T.tammi;
-    var loop = t.loop;
-    var kijk = t.kijk || 1;
-    var stap = t.vaart > 6 ? 1 : 0;
-    var loopf = stap ? loop : 0;
-    var M = DB < 620 ? 1.05 : 1.3;          // op een klein doek iets kleinere hond
+    var beeld = tammiBeeld();
+    if (!beeld) return;
+    var hoog = TAMMI_HOOG;
+    var b = beeld.width * (hoog / beeld.height), h = hoog;
+    var loop = t.loop, kijk = t.kijk || 1;
+    // het snuffelbeeld kijkt naar links, het loopbeeld naar rechts
+    var keer = (t.snuffel ? -1 : 1) * kijk;
+    var wip = (t.vaart > 6 ? Math.sin(loop * 1.5) * 1.8 : 0);
 
     s.save();
-    s.translate(t.x, t.y);
-    s.fillStyle = "rgba(25,45,15,0.28)";
-    s.beginPath(); s.ellipse(0, 1, 31 * M, 9 * M, 0, 0, 7); s.fill();
-    s.scale(kijk * M, M);
-    tekenHondLijf(loopf, stap, t.snuffel);
+    s.translate(t.x, t.y + wip);
+    s.fillStyle = "rgba(25,45,15,0.26)";
+    s.beginPath(); s.ellipse(0, 1, b * 0.34, b * 0.1, 0, 0, 7); s.fill();
+    if (keer < 0) s.scale(-1, 1);
+    s.drawImage(beeld, -b / 2, -h + 2, b, h);
     s.restore();
 
     // snuffelwolkjes bij de snuit
     if (t.snuffel) {
-      var nx = t.x + kijk * 44 * M, ny = t.y - 28 * M;
+      var nx = t.x + kijk * b * 0.34, ny = t.y - 8;
       for (var w = 0; w < 3; w++) {
         var f = (loop * 0.6 + w * 0.33) % 1;
         s.globalAlpha = (1 - f) * 0.6;
-        stip(nx + kijk * f * 20 * M + (w - 1) * 4, ny - f * 8 * M, (2.4 + f * 3.2) * M, "#eaf4ff");
+        stip(nx + kijk * f * 16 + (w - 1) * 4, ny - f * 7, 2.2 + f * 3, "#eaf4ff");
         s.globalAlpha = 1;
       }
     }
   }
 
-  // Het lijf van Tammi, los tekenbaar zodat het startscherm hetzelfde dier toont.
-  // Getekend met de neus naar rechts; de aanroeper draait of spiegelt zelf.
-  function tekenHondLijf(loopf, stap, snuffel) {
-    var GOUD = "#e3a25c", GOUD_D = "#cd8640", GOUD_L = "#f2c28c", CREME = "#fdf6ea";
-
-    // staart: pluim met een witte punt
-    var kwispel = Math.sin(loopf * 1.2) * (stap ? 0.5 : 0.28);
-    s.save();
-    s.translate(-21, -24); s.rotate(-2.3 + kwispel);
-    var tg = s.createLinearGradient(0, 0, 0, -30);
-    tg.addColorStop(0, GOUD_D); tg.addColorStop(0.55, GOUD); tg.addColorStop(1, CREME);
-    s.fillStyle = tg;
-    s.beginPath();
-    s.moveTo(-5, 0);
-    s.quadraticCurveTo(-10, -14, -3, -26);
-    s.quadraticCurveTo(1, -31, 5, -26);
-    s.quadraticCurveTo(10, -14, 5, 0);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(255,240,220,0.7)"; s.lineWidth = 1.2; s.lineCap = "round";
-    for (var q = 0; q < 4; q++) {
-      s.beginPath(); s.moveTo(-3 + q * 2.2, -6 - q * 4);
-      s.quadraticCurveTo(-6.5 + q * 2.4, -12 - q * 4, -3 + q * 2.2, -18 - q * 4); s.stroke();
-    }
-    s.restore();
-
-    // vier poten: de voorpoten zijn wit, de achterpoten goud met witte voetjes
-    var poten = [[13, Math.PI], [7, 0], [-11, 0], [-17, Math.PI]];
-    for (var p = 0; p < 4; p++) {
-      var ph = stap ? Math.sin(loopf * 1.6 + poten[p][1]) * 3.5 : 0;
-      var px = poten[p][0] + ph;
-      var voor = p < 2;
-      s.fillStyle = voor ? CREME : GOUD_L;
-      rond(px, -6, 4.6, 7.5, 4); s.fill();
-      s.fillStyle = voor ? "#f2e8d6" : "#e7b075";
-      rond(px + 0.6, -3, 3.7, 3, 3); s.fill();
-      s.strokeStyle = "rgba(170,140,100,0.45)"; s.lineWidth = 0.9;
-      s.beginPath(); s.moveTo(px - 2.4, -8.4); s.quadraticCurveTo(px, -9.8, px + 2.4, -8.4); s.stroke();
-    }
-
-    // lijf: goudbruin met een dikke witte bef
-    var lg = s.createRadialGradient(-2, -26, 4, -1, -18, 32);
-    lg.addColorStop(0, GOUD_L); lg.addColorStop(0.5, GOUD); lg.addColorStop(1, GOUD_D);
-    s.fillStyle = lg;
-    s.beginPath(); s.ellipse(0, -19, 23, 13.5, 0, 0, 7); s.fill();
-    s.strokeStyle = "rgba(140,90,40,0.35)"; s.lineWidth = 1.4;
-    s.beginPath(); s.ellipse(0, -19, 23, 13.5, 0, 0, 7); s.stroke();
-    s.strokeStyle = "rgba(255,240,210,0.5)"; s.lineWidth = 2.6; s.lineCap = "round";
-    s.beginPath(); s.moveTo(-19, -25); s.quadraticCurveTo(-6, -33, 11, -29); s.stroke();
-
-    // witte bef en borst
-    s.fillStyle = CREME;
-    s.beginPath();
-    s.moveTo(7, -31);
-    s.quadraticCurveTo(20, -27, 21, -15);
-    s.quadraticCurveTo(20, -3, 8, -4);
-    s.quadraticCurveTo(1, -12, 3, -25);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(205,185,155,0.6)"; s.lineWidth = 1.1; s.lineCap = "round";
-    for (var b2 = 0; b2 < 6; b2++) {
-      s.beginPath();
-      s.moveTo(9 + b2 * 1.6, -27 + b2 * 1.1);
-      s.quadraticCurveTo(18 + b2 * 0.5, -21 + b2 * 1.3, 16 + b2 * 0.7, -8 + b2 * 0.5);
-      s.stroke();
-    }
-
-    // vachtplukken op de rug
-    s.strokeStyle = "rgba(255,232,196,0.45)"; s.lineWidth = 1.5; s.lineCap = "round";
-    for (var v = 0; v < 5; v++) {
-      var vx = -17 + v * 7;
-      s.beginPath(); s.moveTo(vx, -28.5 + 1.2 * Math.sin(v * 1.3));
-      s.quadraticCurveTo(vx + 4, -32.4, vx + 8, -30.6); s.stroke();
-    }
-    s.strokeStyle = "rgba(160,105,50,0.35)"; s.lineWidth = 1.2;
-    for (var v2 = 0; v2 < 6; v2++) {
-      var wx = -17 + v2 * 5.4;
-      s.beginPath(); s.moveTo(wx, -8); s.quadraticCurveTo(wx + 1, -3, wx + 3, -1.5); s.stroke();
-    }
-
-    // kop
-    var kg = s.createRadialGradient(22, -36, 3, 24, -31, 18);
-    kg.addColorStop(0, GOUD_L); kg.addColorStop(1, GOUD_D);
-    s.fillStyle = kg;
-    s.beginPath(); s.arc(23, -31, 12, 0, 7); s.fill();
-    s.strokeStyle = "rgba(140,90,40,0.3)"; s.lineWidth = 1.3;
-    s.beginPath(); s.arc(23, -31, 12, 0, 7); s.stroke();
-    // de witte bles over het voorhoofd naar de snuit
-    s.fillStyle = CREME;
-    s.beginPath();
-    s.moveTo(27, -42.5);
-    s.quadraticCurveTo(35, -40, 40, -34);
-    s.quadraticCurveTo(35, -30, 26, -32.5);
-    s.quadraticCurveTo(24.5, -38, 27, -42.5);
-    s.closePath(); s.fill();
-
-    // oor: lange golvende lap langs de kop
-    var flap = stap ? Math.sin(loopf * 1.6) * 2.2 : 0;
-    var og = s.createLinearGradient(0, -46, 0, -18);
-    og.addColorStop(0, "#dd9a52"); og.addColorStop(1, "#c37c38");
-    s.fillStyle = og;
-    s.beginPath();
-    s.moveTo(20, -43);
-    s.quadraticCurveTo(9, -40, 7.5, -30 + flap);
-    s.quadraticCurveTo(7, -23 + flap, 12, -19 + flap);
-    s.quadraticCurveTo(15.5, -25 + flap, 17, -31);
-    s.quadraticCurveTo(18.5, -39, 22.5, -41);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(255,225,185,0.65)"; s.lineWidth = 1.3; s.lineCap = "round";
-    for (var e2 = 0; e2 < 5; e2++) {
-      s.beginPath();
-      s.moveTo(19 - e2 * 1.5, -40 + e2 * 1.4);
-      s.quadraticCurveTo(10 - e2 * 0.3, -33 + e2 * 2.2, 12.5 - e2 * 0.1, -22 + e2 * 0.7 + flap);
-      s.stroke();
-    }
-
-    // snuit, neus, bek en snorharen
-    s.fillStyle = CREME;
-    s.beginPath(); s.ellipse(35, -28, 10, 7.5, 0, 0, 7); s.fill();
-    s.strokeStyle = "rgba(200,175,140,0.5)"; s.lineWidth = 1.1;
-    s.beginPath(); s.ellipse(35, -28, 10, 7.5, 0, 0, 7); s.stroke();
-    stip(41.5, -30.5, 3.4, "#2e2622");
-    stip(40.5, -31.7, 1.2, "rgba(255,255,255,0.7)");
-    s.strokeStyle = "rgba(120,80,50,0.55)"; s.lineWidth = 1.1;
-    s.beginPath(); s.moveTo(39.5, -27.5); s.quadraticCurveTo(36, -24.6, 31.5, -25.6); s.stroke();
-    s.strokeStyle = "rgba(120,90,60,0.4)"; s.lineWidth = 0.8;
-    for (var sn = -1; sn <= 1; sn++) {
-      s.beginPath(); s.moveTo(38, -26 + sn * 1.4);
-      s.quadraticCurveTo(43, -25 + sn * 2.6, 46, -24.4 + sn * 3.3); s.stroke();
-    }
-
-    // groot, glanzend oog met wenkbrauwplukje
-    s.fillStyle = "#2b2119";
-    s.beginPath(); s.ellipse(28, -35, 3.1, 3.6, 0, 0, 7); s.fill();
-    stip(26.9, -36.7, 1.3, "rgba(255,255,255,0.95)");
-    stip(29.3, -33.9, 0.7, "rgba(255,255,255,0.5)");
-    s.strokeStyle = "rgba(150,95,45,0.8)"; s.lineWidth = 1.7; s.lineCap = "round";
-    s.beginPath(); s.moveTo(24.5, -40); s.quadraticCurveTo(27.5, -41.7, 30.5, -40.2); s.stroke();
-
-    // tong bij het rennen of snuffelen
-    if (stap || snuffel) {
-      s.fillStyle = "#e46a7e";
-      s.beginPath(); s.ellipse(38, -23, 2.6, 4.2, 0.2, 0, 7); s.fill();
-    }
-  }
-
   // ---------------------------------------------------------------- schatten
+  var SCHATBEELDEN = ["schat-bot", "schat-bal", "schat-speelgoed"];
+
   function tekenSchatVorm(x, y, soort, maat, inDoos) {
-    s.save(); s.translate(x, y); s.scale(maat, maat);
-    if (soort === 0) {                       // bot
-      s.fillStyle = inDoos ? "#f4efe4" : "#fbf6ec";
-      s.strokeStyle = "#d8cdb8"; s.lineWidth = 1.2;
-      s.beginPath();
-      s.moveTo(-11, 0); s.lineTo(9, 0); s.arc(9, -3, 3, 0, 7); s.arc(9, 3, 3, 0, 7);
-      s.arc(-11, 3, 3, 0, 7); s.arc(-11, -3, 3, 0, 7);
-      s.closePath(); s.fill(); s.stroke();
-    } else if (soort === 1) {                // bal
-      var bg = s.createRadialGradient(-4, -4, 1, 0, 0, 13);
-      bg.addColorStop(0, "#fff2b0"); bg.addColorStop(1, "#e0a12a");
-      s.fillStyle = bg; s.beginPath(); s.arc(0, 0, 13, 0, 7); s.fill();
-      s.strokeStyle = "rgba(150,90,10,0.5)"; s.lineWidth = 1.4;
-      s.beginPath(); s.arc(0, 0, 13, 0.6, 2.4); s.stroke();
-      s.beginPath(); s.arc(0, 0, 13, 3.8, 5.6); s.stroke();
-    } else {                                  // takje / bot met strik
-      s.strokeStyle = "#a8763c"; s.lineWidth = 4; s.lineCap = "round";
-      s.beginPath(); s.moveTo(-12, 4); s.quadraticCurveTo(0, -2, 12, 3); s.stroke();
-      s.fillStyle = "#8a5f2e";
-      s.beginPath(); s.arc(-13, 5, 3.4, 0, 7); s.fill();
-      s.beginPath(); s.arc(13, 4, 3.4, 0, 7); s.fill();
-    }
-    s.restore();
+    var beeld = BEELDEN[SCHATBEELDEN[soort % 3]];
+    if (!beeld) return;
+    var h = 30 * (maat || 1);
+    var b = h * (beeld.width / beeld.height);
+    s.drawImage(beeld, x - b / 2, y - h + 3, b, h);
   }
 
-  // Mayra: het meisje uit de paddestoelenkring. Ze staat rustig te wachten en
-  // zwaait even als Tammi langskomt.
-  // Mayra, naar het voorbeeld: lang steil blond haar, blauwe ogen, een groene
-  // gebreide trui onder een open donkerblauw fleecejasje, een wijdere spijkerbroek
-  // en lichte schoenen. Ze staat rustig rechtop met haar armen langs het lijf.
+  // Mayra is een echt beeld geworden, precies zoals op de voorbeeldfoto.
+  var MAYRA_HOOG = 172;                    // hoe hoog Mayra in de wereld is
+
   function tekenMeisje(m) {
+    var beeld = BEELDEN["mayra"];
+    if (!beeld) return;
+    var h = MAYRA_HOOG, b = h * (beeld.width / beeld.height);
+
     s.save();
     s.translate(m.x, m.y);
-    s.fillStyle = "rgba(25,45,20,0.24)";
-    s.beginPath(); s.ellipse(0, 0, 28, 9, 0, 0, 7); s.fill();
+    s.fillStyle = "rgba(25,45,20,0.22)";
+    s.beginPath(); s.ellipse(0, 0, b * 0.5, b * 0.16, 0, 0, 7); s.fill();
+    s.drawImage(beeld, -b / 2, -h + 2, b, h);
 
-    s.save();
-    s.translate(Math.sin(T.tijd * 2.2) * 1.1, 0);
-
-    // ---- benen: spijkerbroek die naar onderen uitwaaiert
-    var jeans = s.createLinearGradient(-18, 0, 18, 0);
-    jeans.addColorStop(0, "#3c5f8e"); jeans.addColorStop(0.45, "#527aa9"); jeans.addColorStop(1, "#345682");
-    s.fillStyle = jeans;
-    s.beginPath();
-    s.moveTo(-13, -78);
-    s.quadraticCurveTo(-15, -56, -12, -42);
-    s.quadraticCurveTo(-16, -28, -17, -15);
-    s.lineTo(-4, -15);
-    s.quadraticCurveTo(-6, -30, -4, -44);
-    s.quadraticCurveTo(-3, -60, -2, -78);
-    s.closePath(); s.fill();
-    s.beginPath();
-    s.moveTo(2, -78);
-    s.quadraticCurveTo(3, -60, 4, -44);
-    s.quadraticCurveTo(6, -30, 4, -15);
-    s.lineTo(17, -15);
-    s.quadraticCurveTo(16, -28, 12, -42);
-    s.quadraticCurveTo(15, -56, 13, -78);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(28,48,80,0.5)"; s.lineWidth = 1.1; s.lineCap = "round";
-    s.beginPath(); s.moveTo(-16, -18); s.lineTo(-5, -18); s.stroke();
-    s.beginPath(); s.moveTo(5, -18); s.lineTo(16, -18); s.stroke();
-    s.beginPath(); s.moveTo(-2, -78); s.quadraticCurveTo(-2.5, -68, -3, -58); s.stroke();
-    s.beginPath(); s.moveTo(2, -78); s.quadraticCurveTo(2.5, -68, 3, -58); s.stroke();
-
-    // ---- lichte gymschoenen
-    s.fillStyle = "#e6e1d6";
-    rond(-10, -8, 12, 6.5, 5); s.fill();
-    rond(10, -8, 12, 6.5, 5); s.fill();
-    s.fillStyle = "#c9c2b2";
-    rond(-10, -3, 12.5, 2.6, 3); s.fill();
-    rond(10, -3, 12.5, 2.6, 3); s.fill();
-    s.fillStyle = "rgba(255,255,255,0.75)";
-    rond(-10, -11.5, 9, 2.4, 3); s.fill();
-    rond(10, -11.5, 9, 2.4, 3); s.fill();
-
-    // ---- groene gebreide trui, zichtbaar tussen het open jasje
-    var gt = s.createLinearGradient(-12, 0, 12, 0);
-    gt.addColorStop(0, "#5d6e3f"); gt.addColorStop(0.5, "#7d8f52"); gt.addColorStop(1, "#586939");
-    s.fillStyle = gt;
-    s.beginPath();
-    s.moveTo(-12, -121); s.lineTo(12, -121);
-    s.quadraticCurveTo(11, -96, 10, -78);
-    s.lineTo(-10, -78);
-    s.quadraticCurveTo(-11, -96, -12, -121);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(46,56,30,0.32)"; s.lineWidth = 1;
-    for (var r2 = 0; r2 < 7; r2++) {
-      s.beginPath(); s.moveTo(-9 + r2 * 3, -119); s.lineTo(-8.4 + r2 * 3, -80); s.stroke();
-    }
-
-    // ---- donkerblauw fleecejasje, open aan de voorkant
-    var jg = s.createLinearGradient(-24, 0, 24, 0);
-    jg.addColorStop(0, "#1b2440"); jg.addColorStop(0.5, "#2b3659"); jg.addColorStop(1, "#182038");
-    s.fillStyle = jg;
-    s.beginPath();
-    s.moveTo(-13, -123);
-    s.quadraticCurveTo(-25, -116, -24, -95);
-    s.quadraticCurveTo(-23, -80, -21, -76);
-    s.lineTo(-7, -77);
-    s.lineTo(-8, -121);
-    s.closePath(); s.fill();
-    s.beginPath();
-    s.moveTo(13, -123);
-    s.quadraticCurveTo(25, -116, 24, -95);
-    s.quadraticCurveTo(23, -80, 21, -76);
-    s.lineTo(7, -77);
-    s.lineTo(8, -121);
-    s.closePath(); s.fill();
-    // donzige rand langs de buitenkant
-    s.strokeStyle = "#46547a"; s.lineWidth = 1.5; s.lineCap = "round";
-    var kant;
-    for (kant = 0; kant < 2; kant++) {
-      for (var f2 = 0; f2 < 20; f2++) {
-        var fa2 = kant === 0 ? Math.PI * (0.52 + f2 / 19 * 0.96) : Math.PI * (-0.48 + f2 / 19 * 0.96);
-        var fx2 = Math.cos(fa2) * 22, fy2 = -99 + Math.sin(fa2) * 24;
-        s.beginPath(); s.moveTo(fx2, fy2);
-        s.lineTo(fx2 * 1.07, fy2 + (Math.sin(fa2) > 0 ? 1.2 : -1.2)); s.stroke();
-      }
-    }
-    // rits langs de binnenranden
-    s.strokeStyle = "#727ea0"; s.lineWidth = 1.5;
-    s.beginPath(); s.moveTo(-6.5, -119); s.lineTo(-6, -78); s.stroke();
-    s.beginPath(); s.moveTo(6.5, -119); s.lineTo(6, -78); s.stroke();
-    // kraag
-    s.fillStyle = "#38446c";
-    s.beginPath();
-    s.moveTo(-12, -125); s.quadraticCurveTo(0, -114, 12, -125);
-    s.quadraticCurveTo(0, -130, -12, -125);
-    s.closePath(); s.fill();
-
-    // ---- onderarmen en handen, onder de mouwen vandaan
-    s.fillStyle = "#f4d0b2";
-    rond(-20, -78, 4.4, 9, 4); s.fill();
-    rond(20, -78, 4.4, 9, 4); s.fill();
-    stip(-20, -70, 5.4, "#f4d0b2");
-    stip(20, -70, 5.4, "#f4d0b2");
-    s.strokeStyle = "rgba(196,146,114,0.55)"; s.lineWidth = 1.1; s.lineCap = "round";
-    for (var hg = -1; hg <= 1; hg++) {
-      s.beginPath(); s.moveTo(-20 + hg * 1.6, -76);
-      s.quadraticCurveTo(-20.6 + hg * 1.6, -71, -20 + hg * 1.6, -67.5); s.stroke();
-      s.beginPath(); s.moveTo(20 + hg * 1.6, -76);
-      s.quadraticCurveTo(20.6 + hg * 1.6, -71, 20 + hg * 1.6, -67.5); s.stroke();
-    }
-
-    // ---- hals en hoofd
-    s.fillStyle = "#eec6a4";
-    rond(0, -124, 6, 7, 4); s.fill();
-    s.fillStyle = "#f7d9bd";
-    s.beginPath(); s.arc(0, -138, 15.5, 0, 7); s.fill();
-
-    // ---- lang steil haar met een scheiding in het midden
-    s.fillStyle = "#dcb85f";
-    s.beginPath();
-    s.moveTo(-15, -140);
-    s.quadraticCurveTo(-24, -120, -21, -96);
-    s.quadraticCurveTo(-20, -86, -17, -80);
-    s.lineTo(-8, -84);
-    s.quadraticCurveTo(-15, -102, -13, -130);
-    s.closePath(); s.fill();
-    s.beginPath();
-    s.moveTo(15, -140);
-    s.quadraticCurveTo(24, -120, 21, -96);
-    s.quadraticCurveTo(20, -86, 17, -80);
-    s.lineTo(8, -84);
-    s.quadraticCurveTo(15, -102, 13, -130);
-    s.closePath(); s.fill();
-    s.fillStyle = "#eac97a";
-    s.beginPath();
-    s.moveTo(-16, -137);
-    s.quadraticCurveTo(-17, -155, 0, -155);
-    s.quadraticCurveTo(17, -155, 16, -137);
-    s.quadraticCurveTo(12, -146, 0, -147);
-    s.quadraticCurveTo(-12, -146, -16, -137);
-    s.closePath(); s.fill();
-    s.strokeStyle = "rgba(188,152,78,0.8)"; s.lineWidth = 1.2;
-    s.beginPath(); s.moveTo(0, -154.5); s.lineTo(0, -146.5); s.stroke();
-    s.strokeStyle = "rgba(255,240,190,0.7)"; s.lineWidth = 2.6; s.lineCap = "round";
-    s.beginPath(); s.moveTo(-11, -149); s.quadraticCurveTo(-2, -155, 8, -150); s.stroke();
-    // lokken die recht voor de schouders langs vallen
-    s.fillStyle = "#e6c169";
-    s.beginPath();
-    s.moveTo(-14, -138); s.quadraticCurveTo(-19, -120, -18, -100);
-    s.quadraticCurveTo(-17, -88, -15, -82);
-    s.lineTo(-9, -84);
-    s.quadraticCurveTo(-12, -98, -11, -118);
-    s.quadraticCurveTo(-11, -130, -9, -137);
-    s.closePath(); s.fill();
-    s.beginPath();
-    s.moveTo(14, -138); s.quadraticCurveTo(19, -120, 18, -100);
-    s.quadraticCurveTo(17, -88, 15, -82);
-    s.lineTo(9, -84);
-    s.quadraticCurveTo(12, -98, 11, -118);
-    s.quadraticCurveTo(11, -130, 9, -137);
-    s.closePath(); s.fill();
-
-    // ---- gezicht
-    s.fillStyle = "#ffffff";
-    s.beginPath(); s.ellipse(-5.6, -139, 3.2, 3.8, 0, 0, 7); s.fill();
-    s.beginPath(); s.ellipse(5.6, -139, 3.2, 3.8, 0, 0, 7); s.fill();
-    s.fillStyle = "#4a86ad";
-    s.beginPath(); s.arc(-5.4, -138.6, 2.5, 0, 7); s.fill();
-    s.beginPath(); s.arc(5.8, -138.6, 2.5, 0, 7); s.fill();
-    stip(-5.2, -138.6, 1.35, "#1c2733");
-    stip(6, -138.6, 1.35, "#1c2733");
-    stip(-6.2, -139.6, 0.85, "rgba(255,255,255,0.95)");
-    stip(5.0, -139.6, 0.85, "rgba(255,255,255,0.95)");
-    s.strokeStyle = "#3a3128"; s.lineWidth = 1.3; s.lineCap = "round";
-    s.beginPath(); s.arc(-5.4, -139.2, 3.4, Math.PI * 1.08, Math.PI * 1.92); s.stroke();
-    s.beginPath(); s.arc(5.8, -139.2, 3.4, Math.PI * 1.08, Math.PI * 1.92); s.stroke();
-    s.strokeStyle = "#bb9155"; s.lineWidth = 1.5;
-    s.beginPath(); s.moveTo(-8.6, -145); s.quadraticCurveTo(-5.6, -146.8, -2.8, -145.4); s.stroke();
-    s.beginPath(); s.moveTo(8.6, -145); s.quadraticCurveTo(5.8, -146.8, 3.0, -145.4); s.stroke();
-    stip(-9, -133.6, 3, "rgba(238,150,140,0.32)");
-    stip(9, -133.6, 3, "rgba(238,150,140,0.32)");
-    s.strokeStyle = "rgba(202,154,120,0.75)"; s.lineWidth = 1.1;
-    s.beginPath(); s.moveTo(0.4, -136.6); s.quadraticCurveTo(1.6, -134.6, 0.2, -134.2); s.stroke();
-    // glimlach met een strook tanden
-    s.fillStyle = "#8e3f52";
-    s.beginPath();
-    s.moveTo(-3.6, -131.6);
-    s.quadraticCurveTo(0.4, -126.2, 4.4, -131.6);
-    s.quadraticCurveTo(0.4, -129.4, -3.6, -131.6);
-    s.closePath(); s.fill();
-    s.fillStyle = "#ffffff";
-    s.beginPath();
-    s.moveTo(-3.4, -131.5);
-    s.quadraticCurveTo(0.4, -129.3, 4.2, -131.5);
-    s.quadraticCurveTo(0.4, -130.2, -3.4, -131.5);
-    s.closePath(); s.fill();
-
-    s.restore();
-
-    // naamkaartje en praatwolkje
+    // naamkaartje
     s.fillStyle = "rgba(18,24,16,0.5)";
-    rond(0, -176, 31, 12, 8); s.fill();
-    tekst("Mayra", 0, -172, 13, "#fff6dc", 700, "center");
+    rond(0, -h - 22, 33, 13, 8); s.fill();
+    tekst("Mayra", 0, -h - 18, 14, "#fff6dc", 700, "center");
 
+    // praatwolkje als je haar net hebt ontmoet
     if (m.praat > 0) {
       s.globalAlpha = Math.min(1, m.praat);
       s.fillStyle = "rgba(255,255,246,0.96)";
-      rond(42, -216, 94, 22, 11); s.fill();
+      rond(b / 2 + 84, -h - 62, 94, 22, 11); s.fill();
       s.beginPath();
-      s.moveTo(6, -200); s.lineTo(-4, -190); s.lineTo(16, -193); s.closePath(); s.fill();
-      tekst("Dag Tammi! Ik wijs je de schatten.", 42, -209, 12, "#2c3a24", 600, "center");
+      s.moveTo(b / 2 + 6, -h - 46); s.lineTo(b / 2 - 4, -h - 36); s.lineTo(b / 2 + 14, -h - 39);
+      s.closePath(); s.fill();
+      tekst("Dag Tammi! Ik wijs je de schatten.", b / 2 + 84, -h - 55, 12, "#2c3a24", 600, "center");
       s.globalAlpha = 1;
     }
     s.restore();
@@ -1090,7 +550,7 @@
       }
       if (it.d) {
         var D = it.d;
-        var gr = (D.g || 1) * 250;
+        var gr = Math.max(260, D.spr.height * D.g);
         if (D.x < cx - gr || D.x > cx + DB + gr || D.y < cy - gr || D.y > cy + DH + gr) continue;
         if (D.t === "boom") tekenBoom(D);
         else if (D.t === "strunk") tekenStrunk(D);
@@ -1200,8 +660,8 @@
     var maat = Math.min(0.95, (DB - 64) / (m.schatten * 32));
     for (var i = 0; i < m.schatten; i++) {
       var op = i < T.gedaan;
-      s.globalAlpha = op ? 1 : 0.3;
-      tekenSchatVorm(34 + i * 32 * maat, 86, i % 3, 0.9 * maat, op);
+      s.globalAlpha = op ? 1 : 0.42;
+      tekenSchatVorm(36 + i * 32 * maat, 98, i % 3, 0.95 * maat, op);
       s.globalAlpha = 1;
     }
 
@@ -1305,17 +765,18 @@
     var kiesY = kiesHoogte();
     var beginY = Math.min(kiesY + 112, DH - 40);
 
-    // groot portret van Tammi, precies passend tussen de tekst en de keuzebalk
-    var bandBoven = ondY + 10, bandOnder = kiesY - 42;
-    var bandH = Math.max(60, bandOnder - bandBoven);
-    var pm = Math.max(0.8, Math.min(2.3, bandH / 70));
-    s.save();
-    s.translate(DB / 2, Math.round(bandBoven + 52 * pm + (bandH - 56 * pm) / 2));
-    s.scale(pm, pm);
-    s.fillStyle = "rgba(35,55,25,0.16)";
-    s.beginPath(); s.ellipse(2, 3, 34, 11, 0, 0, 7); s.fill();
-    tekenHondLijf(0, 0, false);
-    s.restore();
+    // groot portret van Tammi (vooraanzicht), passend tussen de tekst en de keuzebalk
+    var portret = BEELDEN["tammi-front"];
+    if (portret) {
+      var bandBoven = ondY + 12, bandOnder = kiesY - 44;
+      var bandH = Math.max(60, bandOnder - bandBoven);
+      var ph = Math.min(bandH, 200);
+      var pb = ph * (portret.width / portret.height);
+      var ppx = DB / 2, ppy = Math.round(bandBoven + (bandH + ph) / 2);
+      s.fillStyle = "rgba(35,55,25,0.16)";
+      s.beginPath(); s.ellipse(ppx, ppy + 2, pb * 0.32, pb * 0.09, 0, 0, 7); s.fill();
+      s.drawImage(portret, ppx - pb / 2, ppy - ph, pb, ph);
+    }
 
     tekstPassend("Tammi op missie", DB / 2, titelY, Math.min(52, DH * 0.09), "#20401f", 800, DB - 20);
     tekstPassend("Snuffel, graaf en vind alle schatten voordat de tijd om is", DB / 2, ondY, 15, "#3c5a37", 500, DB - 24);
@@ -1373,6 +834,16 @@
   function stap(nu) {
     var dt = Math.min(0.05, (nu - laatste) / 1000 || 0);
     laatste = nu;
+    if (!klaarMetLaden) {
+      s.setTransform(1, 0, 0, 1, 0, 0);
+      s.clearRect(0, 0, DB, DH);
+      var lb = s.createLinearGradient(0, 0, 0, DH);
+      lb.addColorStop(0, "#eaf6e2"); lb.addColorStop(1, "#cfe6c3");
+      s.fillStyle = lb; s.fillRect(0, 0, DB, DH);
+      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2, 20, "#20401f", 700, "center");
+      requestAnimationFrame(stap);
+      return;
+    }
     if (T.stand === "spelen" || T.stand === "gehaald") spelStap(dt);
     werkBij(dt);
     teken();
@@ -1583,6 +1054,7 @@
 
   // ---------------------------------------------------------------- start/verder
   function begin() {
+    if (!klaarMetLaden) return;
     T.score = 0; T.totaal = 0;
     maakMissie(T.gekozen);
   }

@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.3.2-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.4.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
@@ -22,7 +22,8 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
   het scherm, snuffelt naar geursporen (met de shift-toets) en graaft schatten op voordat de tijd om is.
   **250 missies in tien hoofdstukken**, die je op het startscherm zelf kiest. Rond missie 150 kom je
   Mayra tegen: ze wenst je succes, geeft 50 punten en 12 seconden extra tijd en wijst de schatten aan.
-  Met eigen tekenwerk, in het Nederlands.
+  Alles is in de 3D-filmpjesstijl van Toms voorbeeldfoto's: de twee personages, het hele bos, de
+  schatten en de bosgrond. In het Nederlands.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,

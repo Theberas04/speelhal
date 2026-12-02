@@ -39,3 +39,14 @@ geen merknamen van de originelen.
 Net als bij de rest van de Speelhal geldt: belooft een naam een bekende regel,
 dan speelt het spel die regel ook echt. Klopt een naam niet met wat er te bouwen
 viel, dan krijgt het spel een eerlijker naam.
+
+## Beelden van Tammi op missie
+
+De beelden in `games/tammi-op-missie/beelden/` zijn gemaakt met een beeldmodel
+(Google Gemini 3.1 Flash Image via OpenRouter), in de stijl van de twee
+voorbeeldrenders die Tom Werdens aanleverde. Per beeld is het onderwerp met een
+beschrijving en het voorbeeld als stijlreferentie aangeleverd. De roze
+achtergrond is er daarna met `scripts/maak-tammi-beelden.py` uitgehaald: roze
+wordt herkend aan meer blauw dan groen, waarna het vanaf de rand wordt
+weggelopen zodat kleding en vacht blijven staan. De beelden horen bij dit spel
+en zijn niet uit een bestaande bron overgenomen.
