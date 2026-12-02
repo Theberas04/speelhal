@@ -87,6 +87,34 @@ canvas {
 .klaar-melding { margin: .35rem 0 0; color: #ffd27a; font-weight: 700; min-height: 1.2em; }
 .klad { color: #c9dccf; font-size: .85rem; text-align: center; }
 .verborgen { display: none !important; }
+
+/* ---------- de spellen zelf in dezelfde stijl ---------- */
+/* Het doek van een spel: een scherm in een houten lijst met goudbeslag. */
+#vlak canvas {
+  border-radius: 18px;
+  border: 3px solid #d9b66a;
+  background: linear-gradient(180deg, #fffdf6, #f3e6c9);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, .45), inset 0 0 0 1px rgba(255, 255, 255, .45);
+}
+/* Het bord waar de stukken op liggen: room met een gouden rand en diepte. */
+#vlak .grid, #vlak .bord {
+  padding: .5rem;
+  border-radius: 18px;
+  border: 1px solid rgba(217, 182, 106, .9);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), 0 14px 28px rgba(0, 0, 0, .42);
+}
+/* Knoppen in een spel krijgen hetzelfde vlezige gevoel als de schil. */
+#vlak .knopje, #vlak button {
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 2px 0 rgba(0, 0, 0, .28), 0 6px 14px rgba(0, 0, 0, .25);
+  transition: transform .06s ease, filter .12s ease;
+}
+#vlak .knopje:active, #vlak button:active { transform: translateY(2px); }
+/* Vierkante blokjes (tegels, kaarten, cellen) van een spel krijgen ook diepte. */
+#vlak .tegel, #vlak .kaart, #vlak .cel, #vlak .vakje, #vlak .blokje {
+  border-radius: 10px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 3px 8px rgba(0, 0, 0, .3);
+}
 body.volledig .kopspel .uitleg { display: none; }
 body.volledig .vlak { padding: .3rem; }
 

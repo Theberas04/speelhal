@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.6.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.7.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
@@ -46,6 +46,12 @@ De hele site staat in de **3D-filmpjesstijl** van de tekeningen van Tammi op mis
 licht dat door het gebladerte valt, warme roomkleur en goud voor de panelen, en knoppen die eruitzien
 alsof je ze kunt vastpakken. Elk spel draait in een eigen kader, zodat het overal hetzelfde staat.
 
+Ook **de spellen zelf** staan in die stijl. Elk spel tekende zijn eigen vlakke kleuren (blauw, grijs,
+spierwit); een gedeelde stijllaag haalt elke kleur door dezelfde warme, diepe kleurtoon: licht wordt
+room, donker wordt warm bruin, blauw wordt petrol, groen wordt bosgroen. Het doek van een spel krijgt
+een houten lijst met goudbeslag, borden en tegels krijgen diepte. Zo staat elk spel in dezelfde wereld
+als de schil eromheen, zonder dat er ook maar één spel apart aangepast hoefde te worden.
+
 | Spellen rooster | Een spel spelen | Ranglijst |
 | --- | --- | --- |
 | ![Spellen](docs/speelhal-spellen.png) | ![Spelen](docs/speelhal-spelen.png) | ![Ranglijst](docs/speelhal-ranglijst.png) |
@@ -57,6 +63,10 @@ alsof je ze kunt vastpakken. Elk spel draait in een eigen kader, zodat het overa
 Een verzameling: eerst kiezen, dan spelen.
 
 ![Verzameling](docs/speelhal-verzameling.png)
+
+Zes spellen in dezelfde stijl:
+
+![Spellen in stijl](docs/speelhal-spellen-stijl.png)
 
 Een korte ronde door de site (rooster, een potje, de ranglijst, de voortgang, het beheer):
 **[docs/speelhal.mp4](docs/speelhal.mp4)**

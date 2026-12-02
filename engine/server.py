@@ -75,6 +75,7 @@ SPELPAGINA = """<!DOCTYPE html>
 <div class="vlak" id="vlak"></div>
 <script src="/speelhal-spel.js"></script>
 <script src="/schil.js"></script>
+<script src="/stijl.js"></script>
 <script src="/spel/{id}/spel.js?v={versie}"></script>
 </body>
 </html>
