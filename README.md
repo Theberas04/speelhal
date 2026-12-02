@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.2.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.3.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
@@ -19,8 +19,10 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
   speelt het die regel ook echt: legale zetten, schaakmat/pat, verplicht kleur bekennen, gedwongen
   zetten, precies één sudoku-oplossing. Alles is in het Nederlands.
 - **Tammi op missie**: het eigen zoekspel met de hond van Tom. Je loopt door een bos dat groter is dan
-  het scherm, snuffelt naar geursporen en graaft schatten op voordat de tijd om is. In drie missies,
-  met eigen tekenwerk.
+  het scherm, snuffelt naar geursporen (met de shift-toets) en graaft schatten op voordat de tijd om is.
+  **250 missies in tien hoofdstukken**, die je op het startscherm zelf kiest. Rond missie 150 kom je
+  Mayra tegen: ze wenst je succes, geeft 50 punten en 12 seconden extra tijd en wijst de schatten aan.
+  Met eigen tekenwerk, in het Nederlands.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,

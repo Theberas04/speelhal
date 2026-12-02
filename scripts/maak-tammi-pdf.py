@@ -39,6 +39,8 @@ def main():
     start = beeld(os.path.join(DOCS, "tammi-start.png"))
     spel = beeld(os.path.join(DOCS, "tammi-snuffelen.png"))
     schat = beeld(os.path.join(DOCS, "tammi-schat.png"))
+    mfoto = beeld(os.path.join(DOCS, "mayra-foto.jpg"))
+    mmayra = beeld(os.path.join(DOCS, "tammi-mayra.png"))
 
     html = """<!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><style>
@@ -53,6 +55,7 @@ def main():
   .omslag { display: flex; flex-direction: column; justify-content: center; text-align: center; }
   .foto { width: 150mm; height: 96mm; object-fit: cover; border-radius: 10px; margin: 0 auto 18px; display: block; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
   .shot { width: 100%; border: 2px solid #dfe4ee; border-radius: 8px; margin: 6px 0; }
+  .shot.portret { height: 108mm; object-fit: cover; object-position: 50% 22%; }
   .rast { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .kaart { background: #f4f6fb; border-radius: 8px; padding: 10px 12px; }
   .kaart b { color: #1b1f2a; }
@@ -64,7 +67,7 @@ def main():
 <section class="pagina omslag">
   <img class="foto" src="@@FOTO@@">
   <h1>Tammi op missie</h1>
-  <div class="lead">Een zoekspel waarin je met Tammi het bos in gaat om alle begraven schatten op te graven</div>
+  <div class="lead">Een zoekspel met 250 missies waarin je met Tammi het bos in gaat om alle begraven schatten op te graven</div>
   <p style="margin-top:22px"><b>Ontwerpvoorstel</b> -- gemaakt in opdracht van Tom Werdens, ter goedkeuring voordat
   het spel definitief in de Speelhal wordt gebouwd.</p>
 </section>
@@ -95,6 +98,15 @@ def main():
 </section>
 
 <section class="pagina">
+  <h1 style="font-size:24px">Mayra</h1>
+  @@MAYRA@@
+  <div class="rast">
+    <div><img class="shot portret" src="@@MFOTO@@"><p style="font-size:11px;color:#4a5262;text-align:center">Het voorbeeld: de foto waarop Mayra is gebaseerd</p></div>
+    <div><img class="shot" src="@@MMAYRA@@"><p style="font-size:11px;color:#4a5262;text-align:center">Mayra in het spel, met Tammi naast haar</p></div>
+  </div>
+</section>
+
+<section class="pagina">
   <h1 style="font-size:24px">Wat er nog bij kan</h1>
   @@IDEEEN@@
   @@KLAAR@@
@@ -110,25 +122,42 @@ def main():
                 "bos om te doorzoeken.")
     besturing = ("<h2>Zo speel je</h2><ul>"
                  "<li><b>Lopen</b> -- pijltjestoetsen of WASD; op een telefoon: vegen over het scherm.</li>"
-                 "<li><b>Snuffelen</b> -- houd de spatiebalk (of de SNUFFEL-knop) ingedrukt; waar een schat begraven "
-                 "ligt, verschijnt een warme gloed: hoe dichterbij, hoe warmer het licht.</li>"
+                 "<li><b>Snuffelen</b> -- houd de <b>Shift</b>-toets ingedrukt (of de SNUFFEL-knop); waar een schat "
+                 "begraven ligt, verschijnt een warme gloed: hoe dichterbij, hoe warmer het licht.</li>"
                  "<li><b>Graven</b> -- sta op de gloeiende plek en druk op E (of de GRAAF-knop); een balkje laat zien "
                  "hoe ver het graven is.</li></ul>")
     regels = blok("De spelregels", "Je wint een missie als je alle schatten hebt opgegraven voordat de klok op nul staat. "
                   "Lukt dat niet, dan begint dezelfde missie opnieuw. Er is geen levensmeter: het spel is rustig en "
                   "vergevingsgezind, want het is bedoeld als ontspannen zoekspel voor jong en oud.")
-    missies = ("<h2>De missies</h2><ul>"
-               "<li><b>1. Het mosbos</b> -- 5 schatten, 75 seconden.</li>"
-               "<li><b>2. De rotsenvallei</b> -- 6 schatten, 90 seconden.</li>"
-               "<li><b>3. Het oude woud</b> -- 8 schatten, 110 seconden.</li></ul>")
+    missies = ("<h2>De 250 missies</h2><p>Het spel heeft <b>250 missies in tien hoofdstukken van 25</b>. "
+               "Op het startscherm kies je zelf een missie: met de pijltjes links en rechts (één verder), omhoog en "
+               "omlaag (tien verder) of met een tik op de balk. Elk hoofdstuk begint rustig en wordt naar het einde toe "
+               "zwaarder: meer bomen, meer schatten en een groter bos, terwijl de tijd per schat krapper wordt.</p><ul>"
+               "<li><b>1. Het mosbos</b> -- 5 schatten, 85 seconden.</li>"
+               "<li><b>2. De varenvallei</b> -- 6 schatten, 100 seconden.</li>"
+               "<li><b>3. De rotsenpas</b> -- 7 schatten, 115 seconden.</li>"
+               "<li><b>4. Het dennenscherm</b> -- 8 schatten, 130 seconden.</li>"
+               "<li><b>5. De beekzoom</b> -- 9 schatten, 145 seconden.</li>"
+               "<li><b>6. Het nachtegalenbos</b> -- 10 schatten, 160 seconden.</li>"
+               "<li><b>7. De paddestoelenkring</b> -- 11 schatten, 175 seconden.</li>"
+               "<li><b>8. De oude eik</b> -- 12 schatten, 190 seconden.</li>"
+               "<li><b>9. De nevelvlakte</b> -- 13 schatten, 205 seconden.</li>"
+               "<li><b>10. Het hart van het woud</b> -- 15 schatten, 235 seconden.</li></ul>")
     score = ("<h2>De puntentelling</h2><ul>"
              "<li>Elke opgegraven schat: <b>100 punten</b> plus de resterende tijd.</li>"
              "<li>Alle schatten binnen de tijd: <b>bonus</b> van de overgebleven seconden.</li>"
+             "<li>Kom je Mayra tegen, dan krijg je <b>50 punten</b> en <b>12 seconden</b> extra tijd.</li>"
              "<li>De score komt in de gewone Speelhal-ranglijst, net als bij de andere spellen.</li></ul>")
     waarom = blok("Waarom dit spel in de Speelhal past", "Het spel volgt hetzelfde contract als de andere spellen: het "
                  "tekent zelf op een doek, werkt op een telefoon, heeft geen internet nodig en stuurt de score naar de "
                  "Speelhal. De naam <b>Tammi op missie</b> is de naam van de hond, en wat de naam belooft -- schatten "
                  "zoeken en opgraven met Tammi -- is precies wat het spel doet.")
+    mayra = blok("Wie is Mayra?", "Rond missie 150 staat er iemand in het bos: <b>Mayra</b>, een meisje met lang "
+                 "blond haar, een donker jasje en een schoudertas. Ze staat rustig te wachten en heet Tammi welkom. Kom "
+                 "je bij haar in de buurt, dan krijg je een duwtje in de rug: <b>50 punten en 12 seconden extra tijd</b>, "
+                 "en tien seconden lang wijst een gouden pijl je de weg naar de dichtstbijzijnde schat. Ze loopt mee in "
+                 "de missies 150 tot en met 175, in het hoofdstuk <b>De paddestoelenkring</b>. Op het startscherm staat "
+                 "bij die missies meteen: \u201cMayra loopt hier rond -- zoek haar op!\u201d.")
     ideeen = ("<h2>Extra's die er later bij kunnen</h2><ul>"
               "<li><b>Meer werelden</b> -- het strand (schelpjes), het park (ballen), het bos in de sneeuw (botjes).</li>"
               "<li><b>Een geurspoor</b> -- een warme spoorlijn op de grond dat je naar de schat leidt als je goed snuffelt.</li>"
@@ -140,7 +169,8 @@ def main():
              "(<code>games/tammi-op-missie/</code>), volgens hetzelfde contract als de andere spellen. Alles wat je in de "
              "beelden ziet, gebeurt echt: Tammi loopt door een bos dat groter is dan het scherm, snuffelt naar geursporen, "
              "graaft schatten op, de tijd loopt af en de score gaat naar de Speelhal. De video bij dit ontwerp is een "
-             "opname van het spel dat met toetsaanslagen is uitgespeeld.</p>")
+             "opname van het spel dat met toetsaanslagen is uitgespeeld. Het spel telt <b>250 missies in tien "
+             "hoofdstukken</b>, kiest zelf een missie op het startscherm, en rond missie 150 kom je Mayra tegen.</p>")
     slot = ("<div class=\"let-op\"><b>Ter goedkeuring:</b> klopt het idee, de naam en de uitstraling? Dan bouw ik dit "
             "spel volgens hetzelfde contract als de rest van de Speelhal, in het Nederlands, en zet ik het in de site. "
             "Wil je iets anders -- andere schatten, een andere hond, andere missies -- dan hoor ik het graag voordat ik "
@@ -149,7 +179,8 @@ def main():
         ("@@FOTO@@", foto), ("@@START@@", start), ("@@SPEL@@", spel), ("@@SCHAT@@", schat),
         ("@@IDEE@@", idee), ("@@DOEL@@", doel), ("@@BESTURING@@", besturing), ("@@REGELS@@", regels),
         ("@@MISSIES@@", missies), ("@@SCORE@@", score), ("@@WAAROM@@", waarom), ("@@IDEEEN@@", ideeen),
-        ("@@KLAAR@@", klaar), ("@@SLOT@@", slot)):
+        ("@@KLAAR@@", klaar), ("@@SLOT@@", slot), ("@@MAYRA@@", mayra),
+        ("@@MFOTO@@", mfoto), ("@@MMAYRA@@", mmayra)):
         html = html.replace(tok, val)
 
     with open(HTML_PAD, "w", encoding="utf-8") as f:

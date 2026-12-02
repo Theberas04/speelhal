@@ -8,14 +8,12 @@
 
   // Het spel past zich aan het scherm aan: op een telefoon tekenen we op een
   // kleiner doek, zodat de teksten en knoppen groot genoeg blijven om te lezen.
-  var DB = Math.max(320, Math.min(1000, Math.round((window.innerWidth || 960) - 40)));
-  var DH = Math.round(DB * 0.62);
-  if (window.innerHeight) {
-    // Op een telefoon krijgt het spel een hoge, smalle kijk: zo zie je meer bos
-    // en blijven de teksten op ware grootte leesbaar.
-    DH = Math.max(340, Math.min(620, window.innerHeight - 250));
-    if (DH < DB * 0.5) DH = Math.round(DB * 0.5);
-  }
+  // De schil laat een vast vak over; daarbinnen maken we het doek zo groot
+  // mogelijk, zodat de teksten op ware grootte leesbaar blijven.
+  var vakB = Math.round(vlak.clientWidth || window.innerWidth || 960);
+  var vakH = Math.round(vlak.clientHeight || 620);
+  var DB = Math.max(300, Math.min(1000, vakB - 16));
+  var DH = Math.max(360, Math.min(620, vakH - 16));
 
   var doek = document.createElement("canvas");
   doek.width = DB;
@@ -57,14 +55,45 @@
     s.textAlign = uitlijn || "left"; s.textBaseline = "alphabetic";
     s.fillStyle = kleur; s.fillText(t, x, y);
   }
+  function tekstPassend(t, x, y, maat, kleur, dik, maxBreedte) {
+    var mt = maat;
+    s.font = (dik || 600) + " " + mt + "px system-ui, Segoe UI, Roboto, sans-serif";
+    while (mt > 9 && s.measureText(t).width > maxBreedte) {
+      mt -= 1;
+      s.font = (dik || 600) + " " + mt + "px system-ui, Segoe UI, Roboto, sans-serif";
+    }
+    s.textAlign = "center"; s.textBaseline = "alphabetic";
+    s.fillStyle = kleur; s.fillText(t, x, y);
+  }
   function afstand(ax, ay, bx, by) { var dx = ax - bx, dy = ay - by; return Math.sqrt(dx * dx + dy * dy); }
 
   // ---------------------------------------------------------------- missies
-  var MISSIES = [
-    { naam: "Het mosbos", b: 1360, h: 980, schatten: 5, tijd: 75, bomen: 44, stronken: 8 },
-    { naam: "De rotsenvallei", b: 1560, h: 1120, schatten: 6, tijd: 90, bomen: 52, stronken: 7 },
-    { naam: "Het oude woud", b: 1760, h: 1240, schatten: 8, tijd: 110, bomen: 62, stronken: 11 }
+  // 250 missies in 10 hoofdstukken van 25. Elk hoofdstuk begint rustig en wordt
+  // naar het einde toe zwaarder: meer bos, meer schatten, meer bomen en meer
+  // zoektijd, maar de tijd per schat wordt krapper.
+  var HOOFDSTUKKEN = [
+    "Het mosbos", "De varenvallei", "De rotsenpas", "Het dennenscherm", "De beekzoom",
+    "Het nachtegalenbos", "De paddestoelenkring", "De oude eik", "De nevelvlakte", "Het hart van het woud"
   ];
+  var MISSIES = (function () {
+    var uit = [];
+    for (var i = 0; i < 250; i++) {
+      var hs = Math.floor(i / 25), nr = i % 25;
+      var t = hs / 10 + (nr / 24) * 0.1;                 // 0 helemaal makkelijk, 1 het lastigst
+      uit.push({
+        naam: HOOFDSTUKKEN[hs] + " " + (nr + 1),
+        hoofdstuk: hs,
+        b: Math.round(1200 + t * 1100),                  // wereldbreedte
+        h: Math.round(880 + t * 820),                    // wereldhoogte
+        bomen: Math.round(34 + t * 58),
+        stronken: Math.round(4 + t * 9),
+        schatten: Math.round(5 + t * 10),                // 5 tot 15 schatten
+        tijd: Math.round(85 + t * 150),                  // 85 tot 235 seconden
+        mayra: (i + 1 >= 150 && i + 1 <= 175)            // rond missie 150 loopt Mayra mee
+      });
+    }
+    return uit;
+  })();
 
   // ---------------------------------------------------------------- toestand
   var T = {
@@ -76,6 +105,7 @@
     schatten: [],
     tammi: { x: 0, y: 0, hoek: 0, kijk: 1, loop: 0, vaart: 0, snuffel: false, graaf: 0 },
     gedaan: 0,
+    gekozen: 0,             // welke missie op het startscherm gekozen is
     tijd: 0,
     score: 0,
     totaal: 0,
@@ -84,13 +114,27 @@
     sporen: [],
     cam: { x: 0, y: 0 },
     moten: [],
+    lagen: [],
+    meisje: null,          // Mayra, als ze in deze missie meeloopt
+    hint: 0,               // seconden dat Mayra de weg wijst
     schud: 0,
     tint: 0                // knippertijd na een vondst
   };
 
   var toetsen = {};
+  function kiesStap(n) {
+    var a = MISSIES.length;
+    T.gekozen = ((T.gekozen + n) % a + a) % a;
+  }
   document.addEventListener("keydown", function (e) {
-    toetsen[e.key.toLowerCase()] = true;
+    var k = e.key.toLowerCase();
+    toetsen[k] = true;
+    if (T.stand === "start") {
+      if (k === "arrowleft" || k === "a") { kiesStap(-1); return; }
+      if (k === "arrowright" || k === "d") { kiesStap(1); return; }
+      if (k === "arrowup" || k === "w") { kiesStap(-10); return; }
+      if (k === "arrowdown" || k === "s") { kiesStap(10); return; }
+    }
     if (e.key === " " || e.key === "Enter") {
       if (T.stand === "start") begin();
       else if (T.stand === "gehaald") volgende();
@@ -101,6 +145,7 @@
   // ---------------------------------------------------------------- de wereld
   function maakMissie(i) {
     var m = MISSIES[i];
+    T.gekozen = i;
     T.mi = i;
     T.wereld = { b: m.b, h: m.h };
     T.schatten = [];
@@ -131,6 +176,7 @@
     // decor: bomen, stronken, rotsen, varens, paddenstoelen, bloemen, bosjes.
     // De plaatjes worden één keer voorgerekend; daarna is het alleen nog neerzetten.
     T.decor = [];
+    var dicht = Math.round(m.b * m.h / 16000);      // hoeveel klein grut er staat
     var sprBoom = [], sprStrunk = [], sprRots = [], sprVaren = [], sprPad = [], sprBloem = [], sprBosje = [];
     for (var sb = 0; sb < 6; sb++) sprBoom.push(boomSprite(sb));
     for (var ss = 0; ss < 4; ss++) sprStrunk.push(strunkSprite(ss));
@@ -148,23 +194,23 @@
       T.decor.push({ t: "strunk", x: tussen(r, 90, m.b - 90), y: tussen(r, 90, m.h - 90),
         a: tussen(r, -1, 1), g: tussen(r, 0.8, 1.1), spr: kies(r, sprStrunk) });
     }
-    for (var ro = 0; ro < 10 + i * 3; ro++) {
+    for (var ro = 0; ro < Math.round(dicht / 6); ro++) {
       T.decor.push({ t: "rots", x: tussen(r, 60, m.b - 60), y: tussen(r, 60, m.h - 60),
         g: tussen(r, 0.6, 1.3), spr: kies(r, sprRots) });
     }
-    for (var va = 0; va < 90 + i * 25; va++) {
+    for (var va = 0; va < dicht; va++) {
       T.decor.push({ t: "varen", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
         g: tussen(r, 0.7, 1.2), spr: kies(r, sprVaren) });
     }
-    for (var pa = 0; pa < 34; pa++) {
+    for (var pa = 0; pa < Math.round(dicht / 3); pa++) {
       T.decor.push({ t: "paddestoel", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
         g: tussen(r, 0.7, 1.2), spr: kies(r, sprPad) });
     }
-    for (var bl = 0; bl < 70; bl++) {
+    for (var bl = 0; bl < Math.round(dicht / 1.5); bl++) {
       T.decor.push({ t: "bloem", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
         g: tussen(r, 0.7, 1.1), spr: kies(r, sprBloem) });
     }
-    for (var bo = 0; bo < 40; bo++) {
+    for (var bo = 0; bo < Math.round(dicht / 2.5); bo++) {
       T.decor.push({ t: "bosje", x: tussen(r, 20, m.b - 20), y: tussen(r, 20, m.h - 20),
         g: tussen(r, 0.7, 1.25), spr: kies(r, sprBosje) });
     }
@@ -178,6 +224,30 @@
     }
 
     T.bodem = maakBodem(i, r);
+
+    // Mayra staat ergens in het bos; kom je bij haar, dan wijst ze de schatten aan.
+    T.meisje = null;
+    T.hint = 0;
+    if (m.mayra) {
+      for (var poging = 0; poging < 40; poging++) {
+        var mx = tussen(r, 160, m.b - 160), my = tussen(r, 160, m.h - 160);
+        if (afstand(mx, my, T.tammi.x, T.tammi.y) < 300) continue;
+        if (afstand(mx, my, m.b / 2, m.h / 2) < 120) continue;
+        T.meisje = { x: mx, y: my, gehad: false, praat: 0 };
+        break;
+      }
+    }
+
+    // Alle sieraden en schatten staan al op volgorde van diepte. Die lijst maken we
+    // één keer; elke beeldronde hoeft er dan alleen nog maar doorheen gelopen te worden.
+    T.lagen = [];
+    for (var d3 = 0; d3 < T.decor.length; d3++) T.lagen.push({ y: T.decor[d3].y, d: T.decor[d3] });
+    for (var sc2 = 0; sc2 < T.schatten.length; sc2++) {
+      T.lagen.push({ y: T.schatten[sc2].y, schat: T.schatten[sc2] });
+    }
+    if (T.meisje) T.lagen.push({ y: T.meisje.y, meisje: T.meisje });
+    T.lagen.sort(function (a, b4) { return a.y - b4.y; });
+
     T.stand = "spelen";
     Speelhal.bezig(0);
   }
@@ -686,6 +756,120 @@
     s.restore();
   }
 
+  // Mayra: het meisje uit de paddestoelenkring. Ze staat rustig te wachten en
+  // zwaait even als Tammi langskomt.
+  function tekenMeisje(m) {
+    s.save();
+    s.translate(m.x, m.y);
+    s.fillStyle = "rgba(25,45,20,0.24)";
+    s.beginPath(); s.ellipse(0, 0, 25, 8.5, 0, 0, 7); s.fill();
+
+    s.save();
+    s.translate(Math.sin(T.tijd * 2.2) * 1.2, 0);
+
+    // benen in een spijkerbroek
+    s.fillStyle = "#2b3550";
+    s.beginPath();
+    s.moveTo(-13, -56); s.lineTo(0, -56);
+    s.quadraticCurveTo(1, -32, 0, -8); s.lineTo(-12, -8);
+    s.quadraticCurveTo(-14, -32, -13, -56); s.closePath(); s.fill();
+    s.beginPath();
+    s.moveTo(2, -56); s.lineTo(15, -56);
+    s.quadraticCurveTo(17, -32, 15, -8); s.lineTo(3, -8);
+    s.quadraticCurveTo(2, -32, 2, -56); s.closePath(); s.fill();
+
+    // gymschoenen
+    s.fillStyle = "#e8e0d0";
+    rond(-6, -6, 11, 5, 5); s.fill();
+    rond(9, -6, 12, 5, 5); s.fill();
+    s.fillStyle = "#cfc4ae";
+    rond(-6, -2, 11, 2.4, 3); s.fill();
+    rond(9, -2, 12, 2.4, 3); s.fill();
+
+    // donzig jasje
+    s.fillStyle = "#2a3348";
+    s.beginPath();
+    s.moveTo(-15, -54);
+    s.quadraticCurveTo(-21, -78, -13, -97);
+    s.quadraticCurveTo(0, -104, 13, -97);
+    s.quadraticCurveTo(21, -78, 15, -54);
+    s.closePath(); s.fill();
+    s.strokeStyle = "rgba(96,110,146,0.9)"; s.lineWidth = 1.5; s.lineCap = "round";
+    for (var f = 0; f < 18; f++) {
+      var fa = f / 18 * Math.PI * 2;
+      var fx = Math.cos(fa) * 15, fy = -76 + Math.sin(fa) * 22;
+      s.beginPath(); s.moveTo(fx, fy);
+      s.lineTo(fx + Math.cos(fa) * 3.4, fy + Math.sin(fa) * 3.4); s.stroke();
+    }
+
+    // groen shirtje bij de hals
+    s.fillStyle = "#707d4b";
+    s.beginPath(); s.ellipse(0, -97, 6.5, 5, 0, 0, 7); s.fill();
+
+    // schoudertas
+    s.strokeStyle = "#b0803f"; s.lineWidth = 4; s.lineCap = "round";
+    s.beginPath(); s.moveTo(-8, -93); s.lineTo(10, -58); s.stroke();
+    s.fillStyle = "#8a5f2e";
+    rond(11, -54, 8, 8, 4); s.fill();
+
+    // nek en hoofd
+    s.fillStyle = "#e8c4a2";
+    rond(0, -98, 5, 5, 3); s.fill();
+    s.fillStyle = "#f3d5ba";
+    s.beginPath(); s.arc(0, -110, 11.5, 0, 7); s.fill();
+
+    // lang blond haar, links en rechts langs het gezicht
+    s.fillStyle = "#e4c377";
+    s.beginPath();
+    s.moveTo(-11, -113);
+    s.quadraticCurveTo(-23, -105, -20, -78);
+    s.quadraticCurveTo(-18, -60, -14, -54);
+    s.lineTo(-6, -56);
+    s.quadraticCurveTo(-12, -76, -11, -101);
+    s.closePath(); s.fill();
+    s.beginPath(); s.arc(0, -112, 12.6, Math.PI * 0.92, Math.PI * 2.14); s.fill();
+    s.beginPath();
+    s.moveTo(2, -122);
+    s.quadraticCurveTo(16, -116, 15, -92);
+    s.quadraticCurveTo(14, -74, 11, -60);
+    s.lineTo(5, -62);
+    s.quadraticCurveTo(11, -80, 8, -102);
+    s.closePath(); s.fill();
+    s.strokeStyle = "#f0dc9c"; s.lineWidth = 1.4;
+    for (var h2 = 0; h2 < 5; h2++) {
+      s.beginPath();
+      s.moveTo(-15 + h2 * 2.4, -100 + h2 * 5);
+      s.quadraticCurveTo(-20 + h2 * 2.6, -84 + h2 * 4.6, -15 + h2 * 2.4, -70 + h2 * 4.2);
+      s.stroke();
+    }
+
+    // gezicht
+    stip(-3.6, -112, 1.5, "#3a2a20");
+    stip(4.6, -112, 1.5, "#3a2a20");
+    stip(-6.5, -107, 2.5, "rgba(230,138,128,0.35)");
+    stip(7.5, -107, 2.5, "rgba(230,138,128,0.35)");
+    s.strokeStyle = "rgba(126,72,62,0.85)"; s.lineWidth = 1.4; s.lineCap = "round";
+    s.beginPath(); s.arc(0.6, -108.5, 3.6, 0.25, Math.PI - 0.25); s.stroke();
+
+    s.restore();
+
+    // naamkaartje
+    s.fillStyle = "rgba(18,24,16,0.5)";
+    rond(0, -136, 30, 12, 8); s.fill();
+    tekst("Mayra", 0, -132, 13, "#fff6dc", 700, "center");
+
+    if (m.praat > 0) {
+      s.globalAlpha = Math.min(1, m.praat);
+      s.fillStyle = "rgba(255,255,246,0.96)";
+      rond(34, -186, 96, 22, 11); s.fill();
+      s.beginPath();
+      s.moveTo(4, -170); s.lineTo(-6, -160); s.lineTo(14, -163); s.closePath(); s.fill();
+      tekst("Dag Tammi! Ik wijs je de schatten.", 34, -179, 12, "#2c3a24", 600, "center");
+      s.globalAlpha = 1;
+    }
+    s.restore();
+  }
+
   function tekenGat(d) {
     var g = 1 + d.gat * 1.6;
     s.save(); s.translate(d.x, d.y);
@@ -749,35 +933,40 @@
       stip(K.x, K.y, K.r, "rgba(" + K.k + ",0.9)");
     }
 
-    // decor en spelers op volgorde van diepte
-    var tekenLijst = [];
-    for (var d2 = 0; d2 < T.decor.length; d2++) tekenLijst.push({ y: T.decor[d2].y, d: T.decor[d2] });
-    for (var sc = 0; sc < T.schatten.length; sc++) {
-      var S = T.schatten[sc];
-      if (!S.op) tekenLijst.push({ y: S.y, schat: S });
-    }
-    tekenLijst.push({ y: T.tammi.y, tammi: true });
-    tekenLijst.sort(function (a, b3) { return a.y - b3.y; });
-
-    for (var t2 = 0; t2 < tekenLijst.length; t2++) {
-      var it = tekenLijst[t2];
-      if (it.tammi) { tekenTammi(); continue; }
-      if (it.schat) {
-        var wig = Math.sin(T.tammi.loop * 2 + it.schat.wiebel) * 0.06;
-        s.save(); s.translate(it.schat.x, it.schat.y);
+    // decor, schatten en Tammi op volgorde van diepte. De lijst ligt al klaar; alleen
+    // Tammi schuift, dus zij wordt op de juiste plek tussen de rest geschoven. Wat
+    // buiten beeld staat slaan we over, zodat ook de grootste missie soepel blijft.
+    var tammiGehad = false;
+    for (var t2 = 0; t2 < T.lagen.length; t2++) {
+      var it = T.lagen[t2];
+      if (!tammiGehad && T.tammi.y <= it.y) { tekenTammi(); tammiGehad = true; }
+      if (it.meisje) {
+        if (it.meisje.x > cx - 160 && it.meisje.x < cx + DB + 160 &&
+            it.meisje.y > cy - 200 && it.meisje.y < cy + DH + 120) tekenMeisje(it.meisje);
+        continue;
+      }
+      if (it.d) {
+        var D = it.d;
+        var gr = (D.g || 1) * 250;
+        if (D.x < cx - gr || D.x > cx + DB + gr || D.y < cy - gr || D.y > cy + DH + gr) continue;
+        if (D.t === "boom") tekenBoom(D);
+        else if (D.t === "strunk") tekenStrunk(D);
+        else if (D.t === "rots") tekenRots(D);
+        else tekenKlein(D);
+      } else {
+        var SK = it.schat;
+        if (SK.x < cx - 60 || SK.x > cx + DB + 60 || SK.y < cy - 90 || SK.y > cy + DH + 60) continue;
+        s.save(); s.translate(SK.x, SK.y);
         s.fillStyle = "rgba(30,50,20,0.2)";
         s.beginPath(); s.ellipse(1, 3, 14, 6, 0, 0, 7); s.fill();
         s.restore();
-        tekenSchatVorm(it.schat.x, it.schat.y, it.schat.soort, 1, false);
-        if (wig > 0.05) { stip(it.schat.x - 10, it.schat.y - 10, 1.6, "rgba(255,255,255,0.65)"); }
-        continue;
+        tekenSchatVorm(SK.x, SK.y, SK.soort, 1, false);
+        if (Math.sin(T.tammi.loop * 2 + SK.wiebel) > 0.05) {
+          stip(SK.x - 10, SK.y - 10, 1.6, "rgba(255,255,255,0.65)");
+        }
       }
-      var D = it.d;
-      if (D.t === "boom") tekenBoom(D);
-      else if (D.t === "strunk") tekenStrunk(D);
-      else if (D.t === "rots") tekenRots(D);
-      else tekenKlein(D);
     }
+    if (!tammiGehad) tekenTammi();
 
     // vonken bij een vondst
     for (var vk = 0; vk < T.vonken.length; vk++) {
@@ -883,15 +1072,38 @@
       s.restore();
     }
 
-    // hint onderaan
-    tekst("Pijltjes of WASD: lopen   .   Spatie: snuffelen   .   E: graven", DB / 2, DH - 16, 13, "rgba(240,246,232,0.8)", 500, "center");
+    // hint onderaan (alleen als er ruimte voor is)
+    if (DH >= 430) tekstPassend("Pijltjes of WASD lopen  .  Shift snuffelen  .  E graven", DB / 2, DH - 6, 13, "rgba(240,246,232,0.85)", 500, DB - 16);
+
+    // Mayra's aanwijzer: een gouden pijl naar de dichtstbijzijnde schat
+    if (T.hint > 0) {
+      var dichtb = null, db2 = 1e9;
+      for (var hb = 0; hb < T.schatten.length; hb++) {
+        if (T.schatten[hb].op) continue;
+        var ab = afstand(T.tammi.x, T.tammi.y, T.schatten[hb].x, T.schatten[hb].y);
+        if (ab < db2) { db2 = ab; dichtb = T.schatten[hb]; }
+      }
+      if (dichtb) {
+        s.globalAlpha = Math.min(1, T.hint / 2);
+        s.save();
+        s.translate(DB / 2, 136);
+        s.rotate(Math.atan2(dichtb.y - T.tammi.y, dichtb.x - T.tammi.x));
+        s.fillStyle = "#ffd166";
+        s.beginPath(); s.moveTo(15, 0); s.lineTo(-9, -9); s.lineTo(-9, 9); s.closePath(); s.fill();
+        s.strokeStyle = "rgba(90,60,10,0.6)"; s.lineWidth = 1.4; s.stroke();
+        s.restore();
+        tekst("Mayra wijst: " + Math.round(db2 / 10) + " stappen", DB / 2, 162, 13, "#fff6dc", 700, "center");
+        s.globalAlpha = 1;
+      }
+    }
 
     // knoppen voor de telefoon
     tekenKnoppen();
   }
 
-  var knopSnuffel = { x: DB - 84, y: DH - 70, r: 42 };
-  var knopGraaf = { x: DB - 186, y: DH - 60, r: 35 };
+  var KR = DH < 440 ? 32 : 42;                 // knoppen kleiner op een kort doek
+  var knopSnuffel = { x: DB - 16 - KR, y: DH - 16 - KR, r: KR };
+  var knopGraaf = { x: Math.round(DB - 30 - KR * 3.1), y: Math.round(DH - 16 - KR * 0.86), r: Math.round(KR * 0.84) };
   function tekenKnoppen() {
     for (var i = 0; i < 2; i++) {
       var k = i === 0 ? knopSnuffel : knopGraaf;
@@ -929,8 +1141,12 @@
     }
   }
 
+  // Op het startscherm kies je zelf een missie: met de pijltjes, of met een tik op
+  // de balk. Alles wat je verder op het scherm aantikt begint meteen. De indeling
+  // schuift mee met de hoogte van het doek, zodat alles ook op een telefoon past.
+  function kiesHoogte() { return Math.round(DH * 0.62); }
+
   function tekenStart() {
-    // achtergrond met zachte boskleuren
     var bg = s.createLinearGradient(0, 0, 0, DH);
     bg.addColorStop(0, "#eaf6e2"); bg.addColorStop(1, "#cfe6c3");
     s.fillStyle = bg; s.fillRect(0, 0, DB, DH);
@@ -939,26 +1155,51 @@
       s.fillStyle = "rgba(60,110,60," + (0.06 + (i % 3) * 0.03) + ")";
       s.beginPath(); s.arc(x, yy, 90, Math.PI, 0); s.fill();
     }
-    // groot portret van Tammi
+
+    var m = MISSIES[T.gekozen];
+    var titelY = Math.round(DH * 0.14);
+    var ondY = titelY + 26;
+    var kiesY = kiesHoogte();
+    var beginY = Math.min(kiesY + 112, DH - 40);
+
+    // groot portret van Tammi, precies passend tussen de tekst en de keuzebalk
+    var bandBoven = ondY + 10, bandOnder = kiesY - 42;
+    var bandH = Math.max(60, bandOnder - bandBoven);
+    var pm = Math.max(0.8, Math.min(2.3, bandH / 70));
     s.save();
-    s.translate(DB / 2, 300); s.scale(2.3, 2.3);
+    s.translate(DB / 2, Math.round(bandBoven + 52 * pm + (bandH - 56 * pm) / 2));
+    s.scale(pm, pm);
     s.fillStyle = "rgba(35,55,25,0.16)";
-    s.beginPath(); s.ellipse(3, 26, 34, 12, 0, 0, 7); s.fill();
+    s.beginPath(); s.ellipse(2, 3, 34, 11, 0, 0, 7); s.fill();
     tekenHondLijf(0, 0, false);
     s.restore();
 
-    tekst("Tammi op missie", DB / 2, 92, 52, "#20401f", 800, "center");
-    tekst("Snuffel, graaf en vind alle schatten voordat de tijd om is", DB / 2, 126, 19, "#3c5a37", 500, "center");
+    tekstPassend("Tammi op missie", DB / 2, titelY, Math.min(52, DH * 0.09), "#20401f", 800, DB - 20);
+    tekstPassend("Snuffel, graaf en vind alle schatten voordat de tijd om is", DB / 2, ondY, 15, "#3c5a37", 500, DB - 24);
 
+    // missiekeuze
+    var halfB = Math.min(DB / 2 - 14, 190);
+    s.fillStyle = "rgba(255,255,255,0.82)";
+    rond(DB / 2, kiesY, halfB, 30, 14); s.fill();
+    tekst("<", DB / 2 - halfB + 20, kiesY + 9, 26, "#2e6b2a", 800, "center");
+    tekst(">", DB / 2 + halfB - 20, kiesY + 9, 26, "#2e6b2a", 800, "center");
+    tekst("Missie " + (T.gekozen + 1) + " van " + MISSIES.length, DB / 2, kiesY - 10, 13, "#5a7755", 600, "center");
+    tekstPassend(m.naam, DB / 2, kiesY + 17, Math.min(21, DB / 18), "#20401f", 800, halfB * 2 - 60);
+    tekst(m.schatten + " schatten  .  " + m.tijd + " seconden", DB / 2, kiesY + 44, 13, "#4c6a47", 500, "center");
+    if (m.mayra && kiesY + 64 < beginY - 16) {
+      tekst("Mayra loopt hier rond - zoek haar op!", DB / 2, kiesY + 64, 12.5, "#8a6a12", 700, "center");
+    }
+    if (kiesY + 84 < beginY - 16) {
+      tekst("pijltjes links en rechts kiezen, omhoog en omlaag tien verder", DB / 2, kiesY + 64 + (m.mayra ? 20 : 0), 12, "#6b8567", 500, "center");
+    }
+
+    // beginnen
     s.fillStyle = "#2e6b2a";
-    rond(DB / 2, 470, 108, 26, 14); s.fill();
-    tekst("Begin", DB / 2, 478, 20, "#fff", 700, "center");
-    tekst("of druk op de spatiebalk", DB / 2, 512, 14, "#4c6a47", 500, "center");
+    rond(DB / 2, beginY, 108, 26, 14); s.fill();
+    tekst("Begin", DB / 2, beginY + 8, 20, "#fff", 700, "center");
+    if (beginY + 40 < DH - 26) tekst("of druk op de spatiebalk", DB / 2, beginY + 40, 13, "#4c6a47", 500, "center");
 
-    tekst("Pijltjes of WASD: lopen   .   Spatie: snuffelen (gloed = dichtbij)   .   E: graven",
-      DB / 2, 552, 15, "#3c5a37", 500, "center");
-    tekst("Drie missies: Het mosbos, De rotsenvallei, Het oude woud",
-      DB / 2, 578, 14, "#5a7755", 500, "center");
+    tekstPassend("Pijltjes of WASD: lopen  .  Shift: snuffelen  .  E: graven", DB / 2, DH - 10, 13, "#3c5a37", 500, DB - 16);
   }
 
   function tekenGehaald() {
@@ -1009,7 +1250,7 @@
     if (toetsen["arrowdown"] || toetsen["s"]) dy += 1;
     if (T.stuur && T.stuur.aan) { dx += T.stuur.dx; dy += T.stuur.dy; }
     var len = Math.sqrt(dx * dx + dy * dy);
-    var snuffel = !!(toetsen[" "] || (T.stuur && T.stuur.snuffel));
+    var snuffel = !!(toetsen["shift"] || toetsen[" "] || (T.stuur && T.stuur.snuffel));
     var graag = !!(toetsen["e"] || (T.stuur && T.stuur.graaf));
     t.snuffel = snuffel && len < 0.1;
 
@@ -1109,6 +1350,22 @@
           kleur: wijd < 0.35 ? "#ffd166" : wijd < 0.7 ? "#cfe0bd" : "#cfe0ff" });
       }
     }
+    // Mayra tegenkomen: ze wijst tien seconden lang de schatten aan
+    if (T.meisje && !T.meisje.gehad && afstand(t.x, t.y, T.meisje.x, T.meisje.y) < 64) {
+      T.meisje.gehad = true;
+      T.meisje.praat = 6;
+      T.hint = 10;
+      T.score += 50;
+      T.tijd += 12;
+      T.tint = 1;
+      for (var vg = 0; vg < 26; vg++) {
+        var va = Math.random() * Math.PI * 2, vs = 40 + Math.random() * 150;
+        T.vonken.push({ x: T.meisje.x, y: T.meisje.y - 60, vx: Math.cos(va) * vs, vy: Math.sin(va) * vs - 60,
+          r: 1.4 + Math.random() * 1.8, leven: 1, kleur: vg % 3 ? "#ffd166" : "#fff4c2" });
+      }
+      Speelhal.bezig(T.totaal + T.score);
+    }
+    if (T.meisje && T.meisje.praat > 0) T.meisje.praat = Math.max(0, T.meisje.praat - dt);
   }
 
   function werkBij(dt) {
@@ -1141,6 +1398,7 @@
       if (MO2.x < -6) MO2.x = DB + 6;
       if (MO2.x > DB + 6) MO2.x = -6;
     }
+    if (T.hint > 0) T.hint = Math.max(0, T.hint - dt);
     if (T.schud > 0) T.schud = Math.max(0, T.schud - dt * 1.2);
     if (T.tint > 0) T.tint = Math.max(0, T.tint - dt * 1.1);
   }
@@ -1156,7 +1414,10 @@
   doek.addEventListener("pointerdown", function (e) {
     doek.setPointerCapture && doek.setPointerCapture(e.pointerId);
     var p = doekPunt(e);
-    if (T.stand === "start") { begin(); return; }
+    if (T.stand === "start") {
+      if (Math.abs(p.y - kiesHoogte()) < 34) { kiesStap(p.x < DB / 2 ? -1 : 1); return; }
+      begin(); return;
+    }
     if (T.stand === "gehaald") { volgende(); return; }
     if (T.stand === "afgelopen") { window.spelOpnieuw(); return; }
     if (knopGeraakt(knopSnuffel, p)) { T.stuur = { aan: false, snuffel: true }; return; }
@@ -1180,7 +1441,7 @@
   // ---------------------------------------------------------------- start/verder
   function begin() {
     T.score = 0; T.totaal = 0;
-    maakMissie(0);
+    maakMissie(T.gekozen);
   }
   function volgende() {
     if (T.mi >= MISSIES.length - 1) { window.spelOpnieuw(); return; }
@@ -1202,7 +1463,9 @@
   window.TammiOpname = {
     stand: function () { return T; },
     schatten: function () { return T.schatten; },
-    missie: function () { return MISSIES[T.mi]; }
+    missie: function () { return MISSIES[T.mi]; },
+    missies: function () { return MISSIES.length; },
+    zet: function (n) { T.gekozen = Math.max(0, Math.min(MISSIES.length - 1, n | 0)); }
   };
 
   laatste = performance.now();

@@ -71,7 +71,7 @@ SPELPAGINA = """<!DOCTYPE html>
 <div class="vlak" id="vlak"></div>
 <script src="/speelhal-spel.js"></script>
 <script src="/schil.js"></script>
-<script src="/spel/{id}/spel.js"></script>
+<script src="/spel/{id}/spel.js?v={versie}"></script>
 </body>
 </html>
 """
@@ -344,6 +344,7 @@ class Handler(BaseHTTPRequestHandler):
             uitleg=html.escape(spel.get("uitleg", "")),
             besturing=html.escape(besturing),
             id=html.escape(spel_id),
+            versie=html.escape(versie()),
         ).encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")

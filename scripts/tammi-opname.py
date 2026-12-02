@@ -63,13 +63,14 @@ TOETSEN = {
     "left": ("ArrowLeft", "ArrowLeft", 37), "right": ("ArrowRight", "ArrowRight", 39),
     "up": ("ArrowUp", "ArrowUp", 38), "down": ("ArrowDown", "ArrowDown", 40),
     "space": ("Space", " ", 32), "e": ("KeyE", "e", 69),
+    "shift": ("ShiftLeft", "Shift", 16),
 }
 
 
 def toets(naam, omlaag):
     code, sleutel, vk = TOETSEN[naam]
     b.call("Input.dispatchKeyEvent", type="keyDown" if omlaag else "keyUp", key=sleutel, code=code,
-           windowsVirtualKeyCode=vk, nativeVirtualKeyCode=vk,
+           windowsVirtualKeyCode=vk, nativeVirtualKeyCode=vk, modifiers=8 if naam == "shift" else 0,
            text=sleutel if (omlaag and naam in ("space", "e")) else "")
 
 
@@ -129,10 +130,10 @@ try:
         else:
             for k in list(vasthouden):
                 toets(k, False); vasthouden.discard(k)
-            toets("space", True)
+            toets("shift", True)
             for _i in range(6):
                 plaatje(); time.sleep(0.075)
-            toets("space", False)
+            toets("shift", False)
             b.schermafbeelding(os.path.join(DOCS, "tammi-snuffelen.png"))
             toets("e", True)
             for _i in range(30):
@@ -144,6 +145,17 @@ try:
             b.schermafbeelding(os.path.join(DOCS, "tammi-schat.png"))
             if stand()["stand"] == "gehaald":
                 break
+    # Mayra opzoeken in missie 150 en daar een beeld van maken
+    b.js("window.spelOpnieuw()")
+    time.sleep(0.5)
+    b.js("TammiOpname.zet(149)")
+    toets("space", True); time.sleep(0.08); toets("space", False)
+    time.sleep(1.0)
+    b.js("(function(){var T=TammiOpname.stand();if(T.meisje){T.tammi.x=T.meisje.x-46;T.tammi.y=T.meisje.y+16;T.tammi.kijk=1;}})()")
+    time.sleep(1.3)
+    b.schermafbeelding(os.path.join(DOCS, "tammi-mayra.png"))
+    print("Mayra-beeld gemaakt | hint:", b.js("TammiOpname.stand().hint"))
+
     for _i in range(24):
         plaatje(); time.sleep(0.08)
     print("frames:", frame, "| stand:", json.dumps(stand())[:220])
