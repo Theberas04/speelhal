@@ -5,7 +5,16 @@
   "use strict";
 
   var vlak = document.getElementById("vlak");
-  var DB = 960, DH = 600;
+
+  // Het spel past zich aan het scherm aan: op een telefoon tekenen we op een
+  // kleiner doek, zodat de teksten en knoppen groot genoeg blijven om te lezen.
+  var BESCHIKBAAR_B = Math.max(320, Math.min(1000, Math.round((window.innerWidth || 960) - 40)));
+  var DB = BESCHIKBAAR_B;
+  var DH = Math.round(DB * 0.625);
+  if (window.innerHeight && DH > window.innerHeight - 250) {
+    DH = Math.max(340, Math.round(window.innerHeight - 250));
+    DB = Math.round(DH / 0.625);
+  }
 
   var doek = document.createElement("canvas");
   doek.width = DB;

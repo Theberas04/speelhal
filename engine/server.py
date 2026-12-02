@@ -35,6 +35,12 @@ DATA = os.environ.get("SPEELHAL_DATA") or os.path.join(WORTEL, "data")
 DB_PAD = os.path.join(DATA, "speelhal.db")
 REPO = os.environ.get("SPEELHAL_REPO", "Theberas04/speelhal")
 POORT = int(os.environ.get("SPEELHAL_POORT", "8080"))
+
+# Korte, makkelijk te typen links naar een spel: /tammi komt uit bij het spel.
+KORTE_LINKS = {
+    "tammi": "tammi-op-missie",
+    "tammiopmissie": "tammi-op-missie",
+}
 SESSIE_DAGEN = 120
 NAAM_PATROON = re.compile(r"^[A-Za-z0-9._-]{3,24}$")
 SCORE_MAX = 10 ** 12
@@ -483,6 +489,15 @@ class Handler(BaseHTTPRequestHandler):
         if pad == "/api/beheer/spellen":
             self.eis_beheerder()
             return self.stuur_json({"spellen": lees_spellen()})
+
+        # ---- korte vaste links naar een spel (bijv. /tammi)
+        schoon = pad.strip("/").lower()
+        if schoon and "/" not in schoon and schoon in KORTE_LINKS:
+            self.send_response(302)
+            self.send_header("Location", "/spel/{}/".format(KORTE_LINKS[schoon]))
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
 
         # ---- statische bestanden
         if pad in ("/", "/index.html"):
