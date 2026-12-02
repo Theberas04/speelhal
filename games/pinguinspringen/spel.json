@@ -1,0 +1,12 @@
+{
+  "id": "pinguinspringen",
+  "naam": "Pinguïnspringen",
+  "soort": "arcade",
+  "icoon": "🐧",
+  "uitleg": "Spring van ijsschots naar ijsschots.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

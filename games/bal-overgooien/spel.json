@@ -1,0 +1,12 @@
+{
+  "id": "bal-overgooien",
+  "naam": "Bal overgooien",
+  "soort": "arcade",
+  "icoon": "🏐",
+  "uitleg": "Gooi de bal precies over.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

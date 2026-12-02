@@ -1,0 +1,11 @@
+{
+  "id": "ruimteschiprace",
+  "naam": "Ruimteschiprace",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Race door de asteroïdenvelden.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

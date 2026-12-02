@@ -1,0 +1,12 @@
+{
+  "id": "touwtjespringen",
+  "naam": "Touwtjespringen",
+  "soort": "arcade",
+  "icoon": "🪢",
+  "uitleg": "Spring over het draaiende touw.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dicteespel",
+  "naam": "Dicteespel",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Schrijf het woord over dat kort verschijnt.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

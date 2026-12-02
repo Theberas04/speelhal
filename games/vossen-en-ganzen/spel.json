@@ -1,0 +1,11 @@
+{
+  "id": "vossen-en-ganzen",
+  "naam": "Vossen en ganzen",
+  "soort": "bord",
+  "icoon": "🦊",
+  "uitleg": "Jaag de ganzen in de val als vos.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

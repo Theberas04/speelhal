@@ -1,0 +1,13 @@
+{
+  "id": "space-runner",
+  "naam": "Space Runner",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Ren door de ruimte en ontwijk de meteoren.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

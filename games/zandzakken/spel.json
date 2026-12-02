@@ -1,0 +1,11 @@
+{
+  "id": "zandzakken",
+  "naam": "Zandzakken",
+  "soort": "puzzel",
+  "icoon": "🪣",
+  "uitleg": "Verdeel het zand eerlijk over de zakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

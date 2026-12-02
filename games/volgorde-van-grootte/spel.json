@@ -1,0 +1,12 @@
+{
+  "id": "volgorde-van-grootte",
+  "naam": "Volgorde van grootte",
+  "soort": "puzzel",
+  "icoon": "📏",
+  "uitleg": "Zet de voorwerpen van klein naar groot.",
+  "besturing": [
+    "slepen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

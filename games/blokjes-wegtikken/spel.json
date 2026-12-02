@@ -1,0 +1,11 @@
+{
+  "id": "blokjes-wegtikken",
+  "naam": "Blokjes wegtikken",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Tik blokken weg tot er niets meer te kiezen is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

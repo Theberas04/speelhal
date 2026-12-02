@@ -1,0 +1,12 @@
+{
+  "id": "knikkeren-om-de-pot",
+  "naam": "Knikkeren om de pot",
+  "soort": "arcade",
+  "icoon": "🔵",
+  "uitleg": "Mik je knikkers zo dicht mogelijk bij de pot.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "biljart-potten",
+  "naam": "Biljart potten",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Pot de ballen met zo weinig stoten.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "twintig-vragen",
+  "naam": "Twintig vragen",
+  "soort": "denken",
+  "icoon": "🔍",
+  "uitleg": "Raad het voorwerp met maximaal twintig vragen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

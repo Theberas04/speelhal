@@ -1,0 +1,12 @@
+{
+  "id": "kubus-draaien",
+  "naam": "Kubus draaien",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Draai de kubus zodat alle zijden één kleur hebben.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

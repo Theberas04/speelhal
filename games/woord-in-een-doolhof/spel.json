@@ -1,0 +1,11 @@
+{
+  "id": "woord-in-een-doolhof",
+  "naam": "Woord in een doolhof",
+  "soort": "woord",
+  "icoon": "🌀",
+  "uitleg": "Vind de woorden langs de letters.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

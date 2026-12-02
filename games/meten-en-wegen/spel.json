@@ -1,0 +1,11 @@
+{
+  "id": "meten-en-wegen",
+  "naam": "Meten en wegen",
+  "soort": "getal",
+  "icoon": "📏",
+  "uitleg": "Kies de juiste maat bij het voorwerp.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

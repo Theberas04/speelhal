@@ -1,0 +1,11 @@
+{
+  "id": "dierenlegpuzzel",
+  "naam": "Dierenlegpuzzel",
+  "soort": "puzzel",
+  "icoon": "🐾",
+  "uitleg": "Leg de stukjes tot een dier.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

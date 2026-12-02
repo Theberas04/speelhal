@@ -1,0 +1,12 @@
+{
+  "id": "meervoudpuzzel",
+  "naam": "Meervoudpuzzel",
+  "soort": "woord",
+  "icoon": "📚",
+  "uitleg": "Maak van het woord het meervoud.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

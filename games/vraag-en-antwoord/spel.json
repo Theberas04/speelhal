@@ -1,0 +1,11 @@
+{
+  "id": "vraag-en-antwoord",
+  "naam": "Vraag en antwoord",
+  "soort": "denken",
+  "icoon": "❓",
+  "uitleg": "Beantwoord de quizvragen binnen de tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

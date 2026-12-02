@@ -1,0 +1,11 @@
+{
+  "id": "woordwest",
+  "naam": "Woordwest",
+  "soort": "puzzel",
+  "icoon": "🗺️",
+  "uitleg": "Zoek de woorden in het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "luchtbuks-mikken",
+  "naam": "Luchtbuks mikken",
+  "soort": "arcade",
+  "uitleg": "Mik en raak de roos."
+ },
+ {
+  "id": "boogschieten-op-afstand",
+  "naam": "Boogschieten op afstand",
+  "soort": "arcade",
+  "uitleg": "Schiet de pijl in de roos op elke afstand."
+ },
+ {
+  "id": "bmx-cross",
+  "naam": "BMX cross",
+  "soort": "arcade",
+  "uitleg": "Spring met de BMX over de heuvels."
+ },
+ {
+  "id": "ruimtehaven",
+  "naam": "Ruimtehaven",
+  "soort": "arcade",
+  "uitleg": "Begeleid de schepen naar de landingsbaan."
+ },
+ {
+  "id": "asteroidenveld",
+  "naam": "Asteroïdenveld",
+  "soort": "arcade",
+  "uitleg": "Schiet de rotsen kapot en ontwijk ze."
+ },
+ {
+  "id": "ruimteschiprace",
+  "naam": "Ruimteschiprace",
+  "soort": "arcade",
+  "uitleg": "Race door de asteroïdenvelden."
+ },
+ {
+  "id": "robots-in-de-fabriek",
+  "naam": "Robots in de fabriek",
+  "soort": "arcade",
+  "uitleg": "Ontwijk de robots en bereik de uitgang."
+ },
+ {
+  "id": "kernreactor",
+  "naam": "Kernreactor",
+  "soort": "arcade",
+  "uitleg": "Draai de knoppen en houd de reactor stabiel."
+ },
+ {
+  "id": "draden-ontwarren",
+  "naam": "Draden ontwarren",
+  "soort": "puzzel",
+  "uitleg": "Verbind de draden zonder ze te kruisen."
+ },
+ {
+  "id": "lampen-aansluiten",
+  "naam": "Lampen aansluiten",
+  "soort": "puzzel",
+  "uitleg": "Verbind de lampen met de stroombron."
+ },
+ {
+  "id": "waterleiding-leggen",
+  "naam": "Waterleiding leggen",
+  "soort": "puzzel",
+  "uitleg": "Leg de buizen zodat het water stroomt."
+ },
+ {
+  "id": "tandwielen-zetten",
+  "naam": "Tandwielen zetten",
+  "soort": "puzzel",
+  "uitleg": "Zet de tandwielen zodat het wiel draait."
+ },
+ {
+  "id": "kettingreactie-in-kleur",
+  "naam": "Kettingreactie in kleur",
+  "soort": "puzzel",
+  "uitleg": "Kies bollen en laat ze allemaal knallen."
+ },
+ {
+  "id": "blokkenpassen",
+  "naam": "Blokkenpassen",
+  "soort": "puzzel",
+  "uitleg": "Sleep de blokken op de juiste plek."
+ },
+ {
+  "id": "torentje-bouwen",
+  "naam": "Torentje bouwen",
+  "soort": "puzzel",
+  "uitleg": "Stapel de blokken zo hoog als kan."
+ },
+ {
+  "id": "kubus-draaien",
+  "naam": "Kubus draaien",
+  "soort": "puzzel",
+  "uitleg": "Draai de kubus zodat alle zijden één kleur hebben."
+ },
+ {
+  "id": "schaduwzoeker",
+  "naam": "Schaduwzoeker",
+  "soort": "puzzel",
+  "uitleg": "Zoek de schaduw die bij het plaatje hoort."
+ },
+ {
+  "id": "tangram-leggen",
+  "naam": "Tangram leggen",
+  "soort": "puzzel",
+  "uitleg": "Leg de figuren met de zeven stukken."
+ },
+ {
+  "id": "puzzel-op-een-rooster",
+  "naam": "Puzzel op een rooster",
+  "soort": "puzzel",
+  "uitleg": "Teken het voorbeeld na op het rooster."
+ },
+ {
+  "id": "volgorde-van-grootte",
+  "naam": "Volgorde van grootte",
+  "soort": "puzzel",
+  "uitleg": "Zet de voorwerpen van klein naar groot."
+ },
+ {
+  "id": "dierenlegpuzzel",
+  "naam": "Dierenlegpuzzel",
+  "soort": "puzzel",
+  "uitleg": "Leg de stukjes tot een dier."
+ },
+ {
+  "id": "woordgrafiek",
+  "naam": "Woordgrafiek",
+  "soort": "puzzel",
+  "uitleg": "Vul de vakjes met de juiste woorden."
+ },
+ {
+  "id": "alfabetpuzzel",
+  "naam": "Alfabetpuzzel",
+  "soort": "puzzel",
+  "uitleg": "Zet de letters in alfabetische volgorde."
+ },
+ {
+  "id": "getallenpiramide",
+  "naam": "Getallenpiramide",
+  "soort": "puzzel",
+  "uitleg": "Vul de piramide met de juiste sommen."
+ },
+ {
+  "id": "kruiswoordraadsel",
+  "naam": "Kruiswoordraadsel",
+  "soort": "puzzel",
+  "uitleg": "Vul de woorden in het rooster."
+ },
+ {
+  "id": "rebus-raden",
+  "naam": "Rebus raden",
+  "soort": "puzzel",
+  "uitleg": "Raad het woord uit de plaatjes."
+ },
+ {
+  "id": "morse-kraken",
+  "naam": "Morse kraken",
+  "soort": "puzzel",
+  "uitleg": "Vertaal de morsecode naar letters."
+ },
+ {
+  "id": "codeslot",
+  "naam": "Codeslot",
+  "soort": "puzzel",
+  "uitleg": "Kraak het cijferslot van de kluis."
+ },
+ {
+  "id": "doolhof-met-sleutel",
+  "naam": "Doolhof met sleutel",
+  "soort": "puzzel",
+  "uitleg": "Zoek de sleutel en open de deur."
+ },
+ {
+  "id": "doolhof-met-gaten",
+  "naam": "Doolhof met gaten",
+  "soort": "puzzel",
+  "uitleg": "Vind de weg zonder in het gat te vallen."
+ },
+ {
+  "id": "spiegelpuzzel",
+  "naam": "Spiegelpuzzel",
+  "soort": "puzzel",
+  "uitleg": "Zoek het spiegelbeeld van de figuur."
+ },
+ {
+  "id": "schaduwdoolhof",
+  "naam": "Schaduwdoolhof",
+  "soort": "puzzel",
+  "uitleg": "Volg de weg in het donker."
+ },
+ {
+  "id": "zwaartekrachtpuzzel",
+  "naam": "Zwaartekrachtpuzzel",
+  "soort": "puzzel",
+  "uitleg": "Laat de doos vallen en bereik het doel."
+ },
+ {
+  "id": "blokjes-wegtikken",
+  "naam": "Blokjes wegtikken",
+  "soort": "puzzel",
+  "uitleg": "Tik blokken weg tot er niets meer te kiezen is."
+ },
+ {
+  "id": "zevenpuzzel",
+  "naam": "Zevenpuzzel",
+  "soort": "puzzel",
+  "uitleg": "Leg alle stukken op de juiste plek."
+ },
+ {
+  "id": "puntsen-verbinden",
+  "naam": "Puntsen verbinden",
+  "soort": "puzzel",
+  "uitleg": "Verbind alle punten met één lijn."
+ },
+ {
+  "id": "een-lijn-trekken",
+  "naam": "Een lijn trekken",
+  "soort": "puzzel",
+  "uitleg": "Trek één lijn door alle vakjes."
+ },
+ {
+  "id": "woordwest",
+  "naam": "Woordwest",
+  "soort": "puzzel",
+  "uitleg": "Zoek de woorden in het rooster."
+ },
+ {
+  "id": "getallenraadsel",
+  "naam": "Getallenraadsel",
+  "soort": "denken",
+  "uitleg": "Los de rekenslang stap voor stap op."
+ },
+ {
+  "id": "waterpassen",
+  "naam": "Waterpassen",
+  "soort": "puzzel",
+  "uitleg": "Meet de waterstand en giet tot precies vol."
+ },
+ {
+  "id": "zandzakken",
+  "naam": "Zandzakken",
+  "soort": "puzzel",
+  "uitleg": "Verdeel het zand eerlijk over de zakken."
+ },
+ {
+  "id": "vraag-en-antwoord",
+  "naam": "Vraag en antwoord",
+  "soort": "denken",
+  "uitleg": "Beantwoord de quizvragen binnen de tijd."
+ },
+ {
+  "id": "snelle-quiz",
+  "naam": "Snelle quiz",
+  "soort": "denken",
+  "uitleg": "Kies het juiste antwoord zo snel als kan."
+ },
+ {
+  "id": "wie-ben-ik",
+  "naam": "Wie ben ik",
+  "soort": "denken",
+  "uitleg": "Stel vragen en raad wie of wat het is."
+ },
+ {
+  "id": "twintig-vragen",
+  "naam": "Twintig vragen",
+  "soort": "denken",
+  "uitleg": "Raad het voorwerp met maximaal twintig vragen."
+ }
+]

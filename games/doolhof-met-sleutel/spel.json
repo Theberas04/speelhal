@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-met-sleutel",
+  "naam": "Doolhof met sleutel",
+  "soort": "puzzel",
+  "icoon": "🗝️",
+  "uitleg": "Zoek de sleutel en open de deur.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

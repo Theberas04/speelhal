@@ -1,0 +1,12 @@
+{
+  "id": "klimtoren",
+  "naam": "Klimtoren",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Klim zo hoog mogelijk de toren op.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "waterleiding-leggen",
+  "naam": "Waterleiding leggen",
+  "soort": "puzzel",
+  "icoon": "🚰",
+  "uitleg": "Leg de buizen zodat het water stroomt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "grottenverkenner",
+  "naam": "Grottenverkenner",
+  "soort": "arcade",
+  "icoon": "🔦",
+  "uitleg": "Verken de grot met je zaklamp.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

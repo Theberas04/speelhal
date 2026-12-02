@@ -1,0 +1,12 @@
+{
+  "id": "tienertoefel",
+  "naam": "Tienertoefel",
+  "soort": "denken",
+  "icoon": "🎯",
+  "uitleg": "Raad het getal in tien beurten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

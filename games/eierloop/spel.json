@@ -1,0 +1,12 @@
+{
+  "id": "eierloop",
+  "naam": "Eierloop",
+  "soort": "arcade",
+  "icoon": "🥚",
+  "uitleg": "Loop met het ei op de lepel zonder te morsen.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

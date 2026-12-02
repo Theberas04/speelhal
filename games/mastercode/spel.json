@@ -1,0 +1,11 @@
+{
+  "id": "mastercode",
+  "naam": "Mastercode",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Kraak de kleurcode met feedback.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

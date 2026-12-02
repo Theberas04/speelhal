@@ -1,0 +1,11 @@
+{
+  "id": "liedje-raden",
+  "naam": "Liedje raden",
+  "soort": "denken",
+  "icoon": "🎵",
+  "uitleg": "Raad het liedje aan de eerste letters.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

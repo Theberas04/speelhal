@@ -1,0 +1,11 @@
+{
+  "id": "zevenpuzzel",
+  "naam": "Zevenpuzzel",
+  "soort": "puzzel",
+  "icoon": "7️⃣",
+  "uitleg": "Leg alle stukken op de juiste plek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "puntentikkertje",
+  "naam": "Puntentikkertje",
+  "soort": "arcade",
+  "icoon": "👆",
+  "uitleg": "Tik de vakjes aan in de juiste volgorde.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

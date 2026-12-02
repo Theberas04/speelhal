@@ -1,0 +1,11 @@
+{
+  "id": "klaverjassen-paar",
+  "naam": "Klaverjassen paar",
+  "soort": "kaart",
+  "icoon": "♣",
+  "uitleg": "Speel klaverjassen met een vaste maat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

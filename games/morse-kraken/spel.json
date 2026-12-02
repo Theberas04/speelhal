@@ -1,0 +1,11 @@
+{
+  "id": "morse-kraken",
+  "naam": "Morse kraken",
+  "soort": "puzzel",
+  "icoon": "📡",
+  "uitleg": "Vertaal de morsecode naar letters.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

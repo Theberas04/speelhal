@@ -1,0 +1,12 @@
+{
+  "id": "slangenkuil",
+  "naam": "Slangenkuil",
+  "soort": "arcade",
+  "icoon": "🐍",
+  "uitleg": "Ontwijk de slangen en verzamel eten.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

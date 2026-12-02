@@ -1,0 +1,11 @@
+{
+  "id": "vermenigvuldigingsbingo",
+  "naam": "Vermenigvuldigingsbingo",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Streep de juiste uitkomsten af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

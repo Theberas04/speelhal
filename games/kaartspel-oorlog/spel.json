@@ -1,0 +1,11 @@
+{
+  "id": "kaartspel-oorlog",
+  "naam": "Kaartspel oorlog",
+  "soort": "kaart",
+  "icoon": "⚔️",
+  "uitleg": "Speel oorlog en wint de kaarten van de ander.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

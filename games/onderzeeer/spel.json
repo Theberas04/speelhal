@@ -1,0 +1,12 @@
+{
+  "id": "onderzeeer",
+  "naam": "Onderzeeër",
+  "soort": "arcade",
+  "icoon": "⚓",
+  "uitleg": "Ontwijk de mijnen met de onderzeeër.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

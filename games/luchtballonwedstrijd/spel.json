@@ -1,0 +1,12 @@
+{
+  "id": "luchtballonwedstrijd",
+  "naam": "Luchtballonwedstrijd",
+  "soort": "arcade",
+  "icoon": "🎈",
+  "uitleg": "Zweef met de ballon door de ringen.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "balanceren-op-een-lijn",
+  "naam": "Balanceren op een lijn",
+  "soort": "arcade",
+  "icoon": "🤹",
+  "uitleg": "Houd de bal in balans op de lijn.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

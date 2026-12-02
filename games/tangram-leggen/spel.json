@@ -1,0 +1,12 @@
+{
+  "id": "tangram-leggen",
+  "naam": "Tangram leggen",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Leg de figuren met de zeven stukken.",
+  "besturing": [
+    "slepen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "luchtbuks-mikken",
+  "naam": "Luchtbuks mikken",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik en raak de roos.",
+  "besturing": [
+    "muis",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

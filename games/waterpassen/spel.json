@@ -1,0 +1,11 @@
+{
+  "id": "waterpassen",
+  "naam": "Waterpassen",
+  "soort": "puzzel",
+  "icoon": "🫗",
+  "uitleg": "Meet de waterstand en giet tot precies vol.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "vliegende-vogel",
+  "naam": "Vliegende vogel",
+  "soort": "arcade",
+  "icoon": "🐦",
+  "uitleg": "Fladder en blijf zo lang mogelijk in de lucht.",
+  "besturing": [
+    "tikken",
+    "toetsenbord",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

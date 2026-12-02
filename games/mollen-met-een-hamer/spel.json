@@ -1,0 +1,12 @@
+{
+  "id": "mollen-met-een-hamer",
+  "naam": "Mollen met een hamer",
+  "soort": "arcade",
+  "icoon": "🔨",
+  "uitleg": "Mept de mollen zo snel mogelijk.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

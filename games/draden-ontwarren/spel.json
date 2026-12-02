@@ -1,0 +1,12 @@
+{
+  "id": "draden-ontwarren",
+  "naam": "Draden ontwarren",
+  "soort": "puzzel",
+  "icoon": "🔌",
+  "uitleg": "Verbind de draden zonder ze te kruisen.",
+  "besturing": [
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

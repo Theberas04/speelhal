@@ -1,0 +1,11 @@
+{
+  "id": "hex-bord-groot",
+  "naam": "Hex-bord groot",
+  "soort": "bord",
+  "icoon": "🔷",
+  "uitleg": "Verbind je twee randen over het hexraster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

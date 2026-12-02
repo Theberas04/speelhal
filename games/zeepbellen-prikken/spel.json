@@ -1,0 +1,12 @@
+{
+  "id": "zeepbellen-prikken",
+  "naam": "Zeepbellen prikken",
+  "soort": "arcade",
+  "icoon": "🫧",
+  "uitleg": "Prik alle zeepbellen uiteen.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

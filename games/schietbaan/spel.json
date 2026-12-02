@@ -1,0 +1,12 @@
+{
+  "id": "schietbaan",
+  "naam": "Schietbaan",
+  "soort": "arcade",
+  "icoon": "🔫",
+  "uitleg": "Raak alle doelwitten voor de tijd om is.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "blokkenpassen",
+  "naam": "Blokkenpassen",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Sleep de blokken op de juiste plek.",
+  "besturing": [
+    "slepen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

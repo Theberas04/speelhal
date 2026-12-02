@@ -1,0 +1,11 @@
+{
+  "id": "kruiswoordraadsel",
+  "naam": "Kruiswoordraadsel",
+  "soort": "puzzel",
+  "icoon": "✏️",
+  "uitleg": "Vul de woorden in het rooster.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "boogschieten-op-afstand",
+  "naam": "Boogschieten op afstand",
+  "soort": "arcade",
+  "icoon": "🏹",
+  "uitleg": "Schiet de pijl in de roos op elke afstand.",
+  "besturing": [
+    "muis",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

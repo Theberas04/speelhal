@@ -1,0 +1,11 @@
+{
+  "id": "fanorona",
+  "naam": "Fanorona",
+  "soort": "bord",
+  "icoon": "⚔️",
+  "uitleg": "Speel fanorona en sla de stenen van de tegenstander.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

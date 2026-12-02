@@ -1,0 +1,11 @@
+{
+  "id": "emoji-puzzel",
+  "naam": "Emoji-puzzel",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Raad het spreekwoord uit de emoji's.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

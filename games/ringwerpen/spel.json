@@ -1,0 +1,12 @@
+{
+  "id": "ringwerpen",
+  "naam": "Ringwerpen",
+  "soort": "arcade",
+  "icoon": "💍",
+  "uitleg": "Gooi de ring om de fles.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

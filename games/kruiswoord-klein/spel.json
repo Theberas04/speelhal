@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-klein",
+  "naam": "Kruiswoord klein",
+  "soort": "woord",
+  "icoon": "📋",
+  "uitleg": "Vul de kleine kruiswoordpuzzel in.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "torentje-bouwen",
+  "naam": "Torentje bouwen",
+  "soort": "puzzel",
+  "icoon": "🏗️",
+  "uitleg": "Stapel de blokken zo hoog als kan.",
+  "besturing": [
+    "muis",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

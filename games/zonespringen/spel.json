@@ -1,0 +1,12 @@
+{
+  "id": "zonespringen",
+  "naam": "Zonespringen",
+  "soort": "arcade",
+  "icoon": "🦘",
+  "uitleg": "Spring van zone naar zone voor de tijd om is.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

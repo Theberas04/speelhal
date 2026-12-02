@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-op-een-rooster",
+  "naam": "Puzzel op een rooster",
+  "soort": "puzzel",
+  "icoon": "▦",
+  "uitleg": "Teken het voorbeeld na op het rooster.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

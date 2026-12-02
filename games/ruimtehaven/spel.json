@@ -1,0 +1,12 @@
+{
+  "id": "ruimtehaven",
+  "naam": "Ruimtehaven",
+  "soort": "arcade",
+  "icoon": "🛰️",
+  "uitleg": "Begeleid de schepen naar de landingsbaan.",
+  "besturing": [
+    "pijltjes",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

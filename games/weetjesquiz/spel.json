@@ -1,0 +1,11 @@
+{
+  "id": "weetjesquiz",
+  "naam": "Weetjesquiz",
+  "soort": "denken",
+  "icoon": "💡",
+  "uitleg": "Kies het juiste antwoord uit de weetjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

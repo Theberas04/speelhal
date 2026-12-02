@@ -1,0 +1,11 @@
+{
+  "id": "beroepen-raadsel",
+  "naam": "Beroepen raadsel",
+  "soort": "denken",
+  "icoon": "👷",
+  "uitleg": "Raad het beroep aan de omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

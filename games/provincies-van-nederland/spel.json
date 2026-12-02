@@ -1,0 +1,11 @@
+{
+  "id": "provincies-van-nederland",
+  "naam": "Provincies van Nederland",
+  "soort": "denken",
+  "icoon": "🗺️",
+  "uitleg": "Noem de Nederlandse provincies op de kaart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

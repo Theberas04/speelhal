@@ -1,0 +1,12 @@
+{
+  "id": "woordslang",
+  "naam": "Woordslang",
+  "soort": "woord",
+  "icoon": "🐍",
+  "uitleg": "Maak de langste slangenketting van woorden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

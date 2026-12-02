@@ -1,0 +1,12 @@
+{
+  "id": "waterglijden",
+  "naam": "Waterglijden",
+  "soort": "arcade",
+  "icoon": "🌊",
+  "uitleg": "Glijd over het water en ontwijk de obstakels.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

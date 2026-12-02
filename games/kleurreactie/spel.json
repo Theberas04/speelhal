@@ -1,0 +1,12 @@
+{
+  "id": "kleurreactie",
+  "naam": "Kleurreactie",
+  "soort": "arcade",
+  "icoon": "🎨",
+  "uitleg": "Tik alleen op de vakjes met de juiste kleur.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

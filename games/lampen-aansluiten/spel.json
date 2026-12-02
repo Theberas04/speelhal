@@ -1,0 +1,11 @@
+{
+  "id": "lampen-aansluiten",
+  "naam": "Lampen aansluiten",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Verbind de lampen met de stroombron.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

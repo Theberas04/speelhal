@@ -1,0 +1,11 @@
+{
+  "id": "alfabetpuzzel",
+  "naam": "Alfabetpuzzel",
+  "soort": "puzzel",
+  "icoon": "🔡",
+  "uitleg": "Zet de letters in alfabetische volgorde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

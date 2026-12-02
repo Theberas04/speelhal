@@ -1,0 +1,12 @@
+{
+  "id": "bmx-cross",
+  "naam": "BMX cross",
+  "soort": "arcade",
+  "icoon": "🚲",
+  "uitleg": "Spring met de BMX over de heuvels.",
+  "besturing": [
+    "pijltjes",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

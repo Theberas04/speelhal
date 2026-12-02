@@ -1,0 +1,11 @@
+{
+  "id": "rivieren-en-zeeen",
+  "naam": "Rivieren en zeeën",
+  "soort": "denken",
+  "icoon": "🌊",
+  "uitleg": "Noem de rivier of zee op de kaart.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

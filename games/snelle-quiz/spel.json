@@ -1,0 +1,11 @@
+{
+  "id": "snelle-quiz",
+  "naam": "Snelle quiz",
+  "soort": "denken",
+  "icoon": "⚡",
+  "uitleg": "Kies het juiste antwoord zo snel als kan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

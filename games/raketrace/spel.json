@@ -1,0 +1,13 @@
+{
+  "id": "raketrace",
+  "naam": "Raketrace",
+  "soort": "arcade",
+  "icoon": "🛸",
+  "uitleg": "Vlieg de raket door de asteroïden.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

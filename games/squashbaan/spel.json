@@ -1,0 +1,12 @@
+{
+  "id": "squashbaan",
+  "naam": "Squashbaan",
+  "soort": "arcade",
+  "icoon": "🥎",
+  "uitleg": "Kaats de bal tegen de muur.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

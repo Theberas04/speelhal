@@ -1,0 +1,12 @@
+{
+  "id": "spellingsrace",
+  "naam": "Spellingsrace",
+  "soort": "woord",
+  "icoon": "✍️",
+  "uitleg": "Typ de woorden foutloos zo snel als kan.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

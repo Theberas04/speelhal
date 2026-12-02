@@ -1,0 +1,12 @@
+{
+  "id": "lavaontwijker",
+  "naam": "Lavaontwijker",
+  "soort": "arcade",
+  "icoon": "🌋",
+  "uitleg": "Spring over de lava zonder te vallen.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

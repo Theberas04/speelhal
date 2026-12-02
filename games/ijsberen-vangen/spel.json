@@ -1,0 +1,12 @@
+{
+  "id": "ijsberen-vangen",
+  "naam": "IJsberen vangen",
+  "soort": "arcade",
+  "icoon": "🐻‍❄️",
+  "uitleg": "Vang de ijsberen op het ijs.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

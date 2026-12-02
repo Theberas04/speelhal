@@ -1,0 +1,272 @@
+[
+ {
+  "id": "landenquiz-europa",
+  "naam": "Landenquiz Europa",
+  "soort": "denken",
+  "uitleg": "Noem het land bij de omschrijving."
+ },
+ {
+  "id": "hoofdsteden-van-de-wereld",
+  "naam": "Hoofdsteden van de wereld",
+  "soort": "denken",
+  "uitleg": "Kies de hoofdstad bij elk land."
+ },
+ {
+  "id": "vlaggen-van-europa",
+  "naam": "Vlaggen van Europa",
+  "soort": "denken",
+  "uitleg": "Herken de vlaggen van Europa."
+ },
+ {
+  "id": "rivieren-en-zeeen",
+  "naam": "Rivieren en zeeën",
+  "soort": "denken",
+  "uitleg": "Noem de rivier of zee op de kaart."
+ },
+ {
+  "id": "provincies-van-nederland",
+  "naam": "Provincies van Nederland",
+  "soort": "denken",
+  "uitleg": "Noem de Nederlandse provincies op de kaart."
+ },
+ {
+  "id": "beroepen-raadsel",
+  "naam": "Beroepen raadsel",
+  "soort": "denken",
+  "uitleg": "Raad het beroep aan de omschrijving."
+ },
+ {
+  "id": "dierenraadsel",
+  "naam": "Dierenraadsel",
+  "soort": "denken",
+  "uitleg": "Raad het dier aan de aanwijzingen."
+ },
+ {
+  "id": "weetjesquiz",
+  "naam": "Weetjesquiz",
+  "soort": "denken",
+  "uitleg": "Kies het juiste antwoord uit de weetjes."
+ },
+ {
+  "id": "film-raden",
+  "naam": "Film raden",
+  "soort": "denken",
+  "uitleg": "Raad de film aan de omschrijving."
+ },
+ {
+  "id": "liedje-raden",
+  "naam": "Liedje raden",
+  "soort": "denken",
+  "uitleg": "Raad het liedje aan de eerste letters."
+ },
+ {
+  "id": "emoji-puzzel",
+  "naam": "Emoji-puzzel",
+  "soort": "denken",
+  "uitleg": "Raad het spreekwoord uit de emoji's."
+ },
+ {
+  "id": "tienertoefel",
+  "naam": "Tienertoefel",
+  "soort": "denken",
+  "uitleg": "Raad het getal in tien beurten."
+ },
+ {
+  "id": "bulls-en-cows",
+  "naam": "Bulls en cows",
+  "soort": "denken",
+  "uitleg": "Raad de cijfercode met hints over juiste plekken."
+ },
+ {
+  "id": "mastercode",
+  "naam": "Mastercode",
+  "soort": "denken",
+  "uitleg": "Kraak de kleurcode met feedback."
+ },
+ {
+  "id": "tafelrace",
+  "naam": "Tafelrace",
+  "soort": "getal",
+  "uitleg": "Los de tafelsommen zo snel mogelijk op."
+ },
+ {
+  "id": "meten-en-wegen",
+  "naam": "Meten en wegen",
+  "soort": "getal",
+  "uitleg": "Kies de juiste maat bij het voorwerp."
+ },
+ {
+  "id": "rekendoolhof",
+  "naam": "Rekendoolhof",
+  "soort": "getal",
+  "uitleg": "Loop het doolhof af met de juiste sommen."
+ },
+ {
+  "id": "vermenigvuldigingsbingo",
+  "naam": "Vermenigvuldigingsbingo",
+  "soort": "getal",
+  "uitleg": "Streep de juiste uitkomsten af."
+ },
+ {
+  "id": "dammen-met-tien-stukken",
+  "naam": "Dammen met tien stukken",
+  "soort": "bord",
+  "uitleg": "Speel dammen op een tienstukken-bord."
+ },
+ {
+  "id": "fanorona",
+  "naam": "Fanorona",
+  "soort": "bord",
+  "uitleg": "Speel fanorona en sla de stenen van de tegenstander."
+ },
+ {
+  "id": "vossen-en-ganzen",
+  "naam": "Vossen en ganzen",
+  "soort": "bord",
+  "uitleg": "Jaag de ganzen in de val als vos."
+ },
+ {
+  "id": "doorgang",
+  "naam": "Doorgang",
+  "soort": "bord",
+  "uitleg": "Blokkeer de doorgang van je tegenstander."
+ },
+ {
+  "id": "amazonenschaken",
+  "naam": "Amazonenschaken",
+  "soort": "bord",
+  "uitleg": "Zet de amazones schaakmat."
+ },
+ {
+  "id": "hex-bord-groot",
+  "naam": "Hex-bord groot",
+  "soort": "bord",
+  "uitleg": "Verbind je twee randen over het hexraster."
+ },
+ {
+  "id": "veroveraars",
+  "naam": "Veroveraars",
+  "soort": "bord",
+  "uitleg": "Verover het bord door slim te zetten."
+ },
+ {
+  "id": "bordspel-afrika",
+  "naam": "Bordspel Afrika",
+  "soort": "bord",
+  "uitleg": "Speel een Afrikaans bollen- en zaaispel."
+ },
+ {
+  "id": "tafelvoetbal-bord",
+  "naam": "Tafelvoetbal-bord",
+  "soort": "bord",
+  "uitleg": "Speel tafelvoetbal op een klein bord."
+ },
+ {
+  "id": "kaartpuntje",
+  "naam": "Kaartpuntje",
+  "soort": "kaart",
+  "uitleg": "Verzamel zoveel mogelijk kaartpunten."
+ },
+ {
+  "id": "duits-klaverjassen",
+  "naam": "Duits klaverjassen",
+  "soort": "kaart",
+  "uitleg": "Speel een Duits kaartspel tegen de computer."
+ },
+ {
+  "id": "bonken",
+  "naam": "Bonken",
+  "soort": "kaart",
+  "uitleg": "Speel bonken en haal zo weinig slagen."
+ },
+ {
+  "id": "hartenjagen-met-troef",
+  "naam": "Hartenjagen met troef",
+  "soort": "kaart",
+  "uitleg": "Ontwijk de strafpunten in dit kaartspel."
+ },
+ {
+  "id": "klaverjassen-paar",
+  "naam": "Klaverjassen paar",
+  "soort": "kaart",
+  "uitleg": "Speel klaverjassen met een vaste maat."
+ },
+ {
+  "id": "kaartspel-oorlog",
+  "naam": "Kaartspel oorlog",
+  "soort": "kaart",
+  "uitleg": "Speel oorlog en wint de kaarten van de ander."
+ },
+ {
+  "id": "woordpuzzel-bouwen",
+  "naam": "Woordpuzzel bouwen",
+  "soort": "woord",
+  "uitleg": "Bouw woorden uit de gegeven letters."
+ },
+ {
+  "id": "puzzelwoord",
+  "naam": "Puzzelwoord",
+  "soort": "woord",
+  "uitleg": "Vind het woord dat tussen de letters verstopt zit."
+ },
+ {
+  "id": "galgenraden",
+  "naam": "Galgenraden",
+  "soort": "woord",
+  "uitleg": "Raad het woord letter voor letter."
+ },
+ {
+  "id": "woordslang",
+  "naam": "Woordslang",
+  "soort": "woord",
+  "uitleg": "Maak de langste slangenketting van woorden."
+ },
+ {
+  "id": "woord-in-een-doolhof",
+  "naam": "Woord in een doolhof",
+  "soort": "woord",
+  "uitleg": "Vind de woorden langs de letters."
+ },
+ {
+  "id": "tegenovergestelde",
+  "naam": "Tegenovergestelde",
+  "soort": "woord",
+  "uitleg": "Kies het tegengestelde woord."
+ },
+ {
+  "id": "meervoudpuzzel",
+  "naam": "Meervoudpuzzel",
+  "soort": "woord",
+  "uitleg": "Maak van het woord het meervoud."
+ },
+ {
+  "id": "verleden-tijd",
+  "naam": "Verleden tijd",
+  "soort": "woord",
+  "uitleg": "Zet het werkwoord in de verleden tijd."
+ },
+ {
+  "id": "spellingsrace",
+  "naam": "Spellingsrace",
+  "soort": "woord",
+  "uitleg": "Typ de woorden foutloos zo snel als kan."
+ },
+ {
+  "id": "dicteespel",
+  "naam": "Dicteespel",
+  "soort": "woord",
+  "uitleg": "Schrijf het woord over dat kort verschijnt."
+ },
+ {
+  "id": "rijmraadsel",
+  "naam": "Rijmraadsel",
+  "soort": "woord",
+  "uitleg": "Raad het woord dat rijmt."
+ },
+ {
+  "id": "kruiswoord-klein",
+  "naam": "Kruiswoord klein",
+  "soort": "woord",
+  "uitleg": "Vul de kleine kruiswoordpuzzel in."
+ }
+]

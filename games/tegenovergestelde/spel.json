@@ -1,0 +1,11 @@
+{
+  "id": "tegenovergestelde",
+  "naam": "Tegenovergestelde",
+  "soort": "woord",
+  "icoon": "↔️",
+  "uitleg": "Kies het tegengestelde woord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

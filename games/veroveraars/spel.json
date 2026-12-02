@@ -1,0 +1,11 @@
+{
+  "id": "veroveraars",
+  "naam": "Veroveraars",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Verover het bord door slim te zetten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

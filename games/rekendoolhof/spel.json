@@ -1,0 +1,11 @@
+{
+  "id": "rekendoolhof",
+  "naam": "Rekendoolhof",
+  "soort": "getal",
+  "icoon": "🌀",
+  "uitleg": "Loop het doolhof af met de juiste sommen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

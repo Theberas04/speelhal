@@ -1,0 +1,12 @@
+{
+  "id": "snelklikken",
+  "naam": "Snelklikken",
+  "soort": "arcade",
+  "icoon": "🖱️",
+  "uitleg": "Klik zo vaak mogelijk in tien seconden.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

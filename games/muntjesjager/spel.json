@@ -1,0 +1,12 @@
+{
+  "id": "muntjesjager",
+  "naam": "Muntjesjager",
+  "soort": "arcade",
+  "icoon": "🪙",
+  "uitleg": "Verzamel munten in een doolhof vol spoken.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

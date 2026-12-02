@@ -1,0 +1,11 @@
+{
+  "id": "doorgang",
+  "naam": "Doorgang",
+  "soort": "bord",
+  "icoon": "🚧",
+  "uitleg": "Blokkeer de doorgang van je tegenstander.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

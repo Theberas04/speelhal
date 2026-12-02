@@ -1,0 +1,11 @@
+{
+  "id": "bordspel-afrika",
+  "naam": "Bordspel Afrika",
+  "soort": "bord",
+  "icoon": "🪀",
+  "uitleg": "Speel een Afrikaans bollen- en zaaispel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

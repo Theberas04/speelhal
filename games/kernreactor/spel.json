@@ -1,0 +1,12 @@
+{
+  "id": "kernreactor",
+  "naam": "Kernreactor",
+  "soort": "arcade",
+  "icoon": "⚛️",
+  "uitleg": "Draai de knoppen en houd de reactor stabiel.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

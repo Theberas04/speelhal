@@ -1,0 +1,11 @@
+{
+  "id": "tafelrace",
+  "naam": "Tafelrace",
+  "soort": "getal",
+  "icoon": "⚡",
+  "uitleg": "Los de tafelsommen zo snel mogelijk op.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

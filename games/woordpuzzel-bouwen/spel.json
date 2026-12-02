@@ -1,0 +1,12 @@
+{
+  "id": "woordpuzzel-bouwen",
+  "naam": "Woordpuzzel bouwen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Bouw woorden uit de gegeven letters.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

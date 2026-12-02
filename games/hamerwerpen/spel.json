@@ -1,0 +1,12 @@
+{
+  "id": "hamerwerpen",
+  "naam": "Hamerwerpen",
+  "soort": "arcade",
+  "icoon": "⚒️",
+  "uitleg": "Zwaai de hamer en raak het doel.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

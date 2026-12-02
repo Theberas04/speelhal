@@ -1,0 +1,12 @@
+{
+  "id": "boomstammen",
+  "naam": "Boomstammen",
+  "soort": "arcade",
+  "icoon": "🪓",
+  "uitleg": "Kap de boom en ontwijk de takken.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

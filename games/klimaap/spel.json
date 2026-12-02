@@ -1,0 +1,12 @@
+{
+  "id": "klimaap",
+  "naam": "Klimaap",
+  "soort": "arcade",
+  "icoon": "🐒",
+  "uitleg": "Slinger van liaan naar liaan.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

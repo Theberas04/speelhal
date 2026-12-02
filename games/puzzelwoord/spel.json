@@ -1,0 +1,11 @@
+{
+  "id": "puzzelwoord",
+  "naam": "Puzzelwoord",
+  "soort": "woord",
+  "icoon": "🔎",
+  "uitleg": "Vind het woord dat tussen de letters verstopt zit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

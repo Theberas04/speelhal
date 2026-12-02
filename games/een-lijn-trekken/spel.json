@@ -1,0 +1,12 @@
+{
+  "id": "een-lijn-trekken",
+  "naam": "Een lijn trekken",
+  "soort": "puzzel",
+  "icoon": "➰",
+  "uitleg": "Trek één lijn door alle vakjes.",
+  "besturing": [
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

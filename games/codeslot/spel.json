@@ -1,0 +1,11 @@
+{
+  "id": "codeslot",
+  "naam": "Codeslot",
+  "soort": "puzzel",
+  "icoon": "🔒",
+  "uitleg": "Kraak het cijferslot van de kluis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

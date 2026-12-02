@@ -1,0 +1,11 @@
+{
+  "id": "schaduwzoeker",
+  "naam": "Schaduwzoeker",
+  "soort": "puzzel",
+  "icoon": "👤",
+  "uitleg": "Zoek de schaduw die bij het plaatje hoort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

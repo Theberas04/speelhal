@@ -1,0 +1,11 @@
+{
+  "id": "getallenpiramide",
+  "naam": "Getallenpiramide",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Vul de piramide met de juiste sommen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nachtrace",
+  "naam": "Nachtrace",
+  "soort": "arcade",
+  "icoon": "🚗",
+  "uitleg": "Rijd door de nacht en ontwijk het verkeer.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

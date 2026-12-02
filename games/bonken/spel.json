@@ -1,0 +1,11 @@
+{
+  "id": "bonken",
+  "naam": "Bonken",
+  "soort": "kaart",
+  "icoon": "🂡",
+  "uitleg": "Speel bonken en haal zo weinig slagen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "vliegende-vogel",
+  "naam": "Vliegende vogel",
+  "soort": "arcade",
+  "uitleg": "Fladder en blijf zo lang mogelijk in de lucht."
+ },
+ {
+  "id": "muntjesjager",
+  "naam": "Muntjesjager",
+  "soort": "arcade",
+  "uitleg": "Verzamel munten in een doolhof vol spoken."
+ },
+ {
+  "id": "space-runner",
+  "naam": "Space Runner",
+  "soort": "arcade",
+  "uitleg": "Ren door de ruimte en ontwijk de meteoren."
+ },
+ {
+  "id": "nachtrace",
+  "naam": "Nachtrace",
+  "soort": "arcade",
+  "uitleg": "Rijd door de nacht en ontwijk het verkeer."
+ },
+ {
+  "id": "waterglijden",
+  "naam": "Waterglijden",
+  "soort": "arcade",
+  "uitleg": "Glijd over het water en ontwijk de obstakels."
+ },
+ {
+  "id": "klimtoren",
+  "naam": "Klimtoren",
+  "soort": "arcade",
+  "uitleg": "Klim zo hoog mogelijk de toren op."
+ },
+ {
+  "id": "zonespringen",
+  "naam": "Zonespringen",
+  "soort": "arcade",
+  "uitleg": "Spring van zone naar zone voor de tijd om is."
+ },
+ {
+  "id": "balanceren-op-een-lijn",
+  "naam": "Balanceren op een lijn",
+  "soort": "arcade",
+  "uitleg": "Houd de bal in balans op de lijn."
+ },
+ {
+  "id": "puntentikkertje",
+  "naam": "Puntentikkertje",
+  "soort": "arcade",
+  "uitleg": "Tik de vakjes aan in de juiste volgorde."
+ },
+ {
+  "id": "draaiend-rad",
+  "naam": "Draaiend rad",
+  "soort": "arcade",
+  "uitleg": "Stop het draaiende rad op het juiste vak."
+ },
+ {
+  "id": "kleurreactie",
+  "naam": "Kleurreactie",
+  "soort": "arcade",
+  "uitleg": "Tik alleen op de vakjes met de juiste kleur."
+ },
+ {
+  "id": "snelklikken",
+  "naam": "Snelklikken",
+  "soort": "arcade",
+  "uitleg": "Klik zo vaak mogelijk in tien seconden."
+ },
+ {
+  "id": "vang-de-muis",
+  "naam": "Vang de muis",
+  "soort": "arcade",
+  "uitleg": "Tik de muis voordat hij wegduikt."
+ },
+ {
+  "id": "mollen-met-een-hamer",
+  "naam": "Mollen met een hamer",
+  "soort": "arcade",
+  "uitleg": "Mept de mollen zo snel mogelijk."
+ },
+ {
+  "id": "schietbaan",
+  "naam": "Schietbaan",
+  "soort": "arcade",
+  "uitleg": "Raak alle doelwitten voor de tijd om is."
+ },
+ {
+  "id": "kanonschot",
+  "naam": "Kanonschot",
+  "soort": "arcade",
+  "uitleg": "Mik het kanon en raak het kasteel."
+ },
+ {
+  "id": "boomstammen",
+  "naam": "Boomstammen",
+  "soort": "arcade",
+  "uitleg": "Kap de boom en ontwijk de takken."
+ },
+ {
+  "id": "klimaap",
+  "naam": "Klimaap",
+  "soort": "arcade",
+  "uitleg": "Slinger van liaan naar liaan."
+ },
+ {
+  "id": "slangenkuil",
+  "naam": "Slangenkuil",
+  "soort": "arcade",
+  "uitleg": "Ontwijk de slangen en verzamel eten."
+ },
+ {
+  "id": "lavaontwijker",
+  "naam": "Lavaontwijker",
+  "soort": "arcade",
+  "uitleg": "Spring over de lava zonder te vallen."
+ },
+ {
+  "id": "raketrace",
+  "naam": "Raketrace",
+  "soort": "arcade",
+  "uitleg": "Vlieg de raket door de asteroïden."
+ },
+ {
+  "id": "onderzeeer",
+  "naam": "Onderzeeër",
+  "soort": "arcade",
+  "uitleg": "Ontwijk de mijnen met de onderzeeër."
+ },
+ {
+  "id": "pinguinspringen",
+  "naam": "Pinguïnspringen",
+  "soort": "arcade",
+  "uitleg": "Spring van ijsschots naar ijsschots."
+ },
+ {
+  "id": "sneeuwmannen-bouwen",
+  "naam": "Sneeuwmannen bouwen",
+  "soort": "arcade",
+  "uitleg": "Rol de sneeuwbal en bouw de sneeuwman."
+ },
+ {
+  "id": "vliegtuigrace",
+  "naam": "Vliegtuigrace",
+  "soort": "arcade",
+  "uitleg": "Vlieg door de ringen en ontwijk de wolken."
+ },
+ {
+  "id": "zeepbellen-prikken",
+  "naam": "Zeepbellen prikken",
+  "soort": "arcade",
+  "uitleg": "Prik alle zeepbellen uiteen."
+ },
+ {
+  "id": "vlotvaart",
+  "naam": "Vlotvaart",
+  "soort": "arcade",
+  "uitleg": "Stuur het vlot over de rivier."
+ },
+ {
+  "id": "gouddelver",
+  "naam": "Gouddelver",
+  "soort": "arcade",
+  "uitleg": "Graaf naar goud en ontwijk de rotsen."
+ },
+ {
+  "id": "grottenverkenner",
+  "naam": "Grottenverkenner",
+  "soort": "arcade",
+  "uitleg": "Verken de grot met je zaklamp."
+ },
+ {
+  "id": "luchtballonwedstrijd",
+  "naam": "Luchtballonwedstrijd",
+  "soort": "arcade",
+  "uitleg": "Zweef met de ballon door de ringen."
+ },
+ {
+  "id": "ijsberen-vangen",
+  "naam": "IJsberen vangen",
+  "soort": "arcade",
+  "uitleg": "Vang de ijsberen op het ijs."
+ },
+ {
+  "id": "knikkeren-om-de-pot",
+  "naam": "Knikkeren om de pot",
+  "soort": "arcade",
+  "uitleg": "Mik je knikkers zo dicht mogelijk bij de pot."
+ },
+ {
+  "id": "blikgooien-op-stapel",
+  "naam": "Blikgooien op stapel",
+  "soort": "arcade",
+  "uitleg": "Gooi de ballen en raak de blikken toren."
+ },
+ {
+  "id": "ringwerpen",
+  "naam": "Ringwerpen",
+  "soort": "arcade",
+  "uitleg": "Gooi de ring om de fles."
+ },
+ {
+  "id": "hamerwerpen",
+  "naam": "Hamerwerpen",
+  "soort": "arcade",
+  "uitleg": "Zwaai de hamer en raak het doel."
+ },
+ {
+  "id": "hoepel-draaien",
+  "naam": "Hoepel draaien",
+  "soort": "arcade",
+  "uitleg": "Houd de hoepel zo lang mogelijk draaiend."
+ },
+ {
+  "id": "touwtjespringen",
+  "naam": "Touwtjespringen",
+  "soort": "arcade",
+  "uitleg": "Spring over het draaiende touw."
+ },
+ {
+  "id": "zaklopen",
+  "naam": "Zaklopen",
+  "soort": "arcade",
+  "uitleg": "Ren in de zak naar de finish."
+ },
+ {
+  "id": "eierloop",
+  "naam": "Eierloop",
+  "soort": "arcade",
+  "uitleg": "Loop met het ei op de lepel zonder te morsen."
+ },
+ {
+  "id": "bal-overgooien",
+  "naam": "Bal overgooien",
+  "soort": "arcade",
+  "uitleg": "Gooi de bal precies over."
+ },
+ {
+  "id": "tennisslag",
+  "naam": "Tennisslag",
+  "soort": "arcade",
+  "uitleg": "Kaats de bal over het net."
+ },
+ {
+  "id": "squashbaan",
+  "naam": "Squashbaan",
+  "soort": "arcade",
+  "uitleg": "Kaats de bal tegen de muur."
+ },
+ {
+  "id": "biljart-potten",
+  "naam": "Biljart potten",
+  "soort": "arcade",
+  "uitleg": "Pot de ballen met zo weinig stoten."
+ },
+ {
+  "id": "darten-op-dubbel",
+  "naam": "Darten op dubbel",
+  "soort": "arcade",
+  "uitleg": "Mik de dubbele vakken raak."
+ },
+ {
+  "id": "penalty-reeks",
+  "naam": "Penalty reeks",
+  "soort": "arcade",
+  "uitleg": "Schiet vijf penalty's langs de keeper."
+ }
+]

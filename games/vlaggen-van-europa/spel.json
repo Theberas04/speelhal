@@ -1,0 +1,11 @@
+{
+  "id": "vlaggen-van-europa",
+  "naam": "Vlaggen van Europa",
+  "soort": "denken",
+  "icoon": "🏳️",
+  "uitleg": "Herken de vlaggen van Europa.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

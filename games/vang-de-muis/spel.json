@@ -1,0 +1,12 @@
+{
+  "id": "vang-de-muis",
+  "naam": "Vang de muis",
+  "soort": "arcade",
+  "icoon": "🐭",
+  "uitleg": "Tik de muis voordat hij wegduikt.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

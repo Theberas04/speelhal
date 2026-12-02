@@ -1,0 +1,11 @@
+{
+  "id": "amazonenschaken",
+  "naam": "Amazonenschaken",
+  "soort": "bord",
+  "icoon": "👑",
+  "uitleg": "Zet de amazones schaakmat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

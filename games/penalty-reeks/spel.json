@@ -1,0 +1,12 @@
+{
+  "id": "penalty-reeks",
+  "naam": "Penalty reeks",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Schiet vijf penalty's langs de keeper.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

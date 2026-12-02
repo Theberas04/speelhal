@@ -1,0 +1,12 @@
+{
+  "id": "darten-op-dubbel",
+  "naam": "Darten op dubbel",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik de dubbele vakken raak.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

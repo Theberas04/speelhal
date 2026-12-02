@@ -1,0 +1,12 @@
+{
+  "id": "kanonschot",
+  "naam": "Kanonschot",
+  "soort": "arcade",
+  "icoon": "💥",
+  "uitleg": "Mik het kanon en raak het kasteel.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

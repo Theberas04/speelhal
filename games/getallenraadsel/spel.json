@@ -1,0 +1,11 @@
+{
+  "id": "getallenraadsel",
+  "naam": "Getallenraadsel",
+  "soort": "denken",
+  "icoon": "➗",
+  "uitleg": "Los de rekenslang stap voor stap op.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

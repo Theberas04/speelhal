@@ -1,0 +1,12 @@
+{
+  "id": "bulls-en-cows",
+  "naam": "Bulls en cows",
+  "soort": "denken",
+  "icoon": "🐄",
+  "uitleg": "Raad de cijfercode met hints over juiste plekken.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

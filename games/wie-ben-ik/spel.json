@@ -1,0 +1,11 @@
+{
+  "id": "wie-ben-ik",
+  "naam": "Wie ben ik",
+  "soort": "denken",
+  "icoon": "🙋",
+  "uitleg": "Stel vragen en raad wie of wat het is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

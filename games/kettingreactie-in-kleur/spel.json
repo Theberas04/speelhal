@@ -1,0 +1,11 @@
+{
+  "id": "kettingreactie-in-kleur",
+  "naam": "Kettingreactie in kleur",
+  "soort": "puzzel",
+  "icoon": "🎆",
+  "uitleg": "Kies bollen en laat ze allemaal knallen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kaartpuntje",
+  "naam": "Kaartpuntje",
+  "soort": "kaart",
+  "icoon": "🔴",
+  "uitleg": "Verzamel zoveel mogelijk kaartpunten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

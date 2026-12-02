@@ -1,0 +1,12 @@
+{
+  "id": "asteroidenveld",
+  "naam": "Asteroïdenveld",
+  "soort": "arcade",
+  "icoon": "☄️",
+  "uitleg": "Schiet de rotsen kapot en ontwijk ze.",
+  "besturing": [
+    "pijltjes",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

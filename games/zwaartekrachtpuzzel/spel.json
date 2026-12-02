@@ -1,0 +1,11 @@
+{
+  "id": "zwaartekrachtpuzzel",
+  "naam": "Zwaartekrachtpuzzel",
+  "soort": "puzzel",
+  "icoon": "⬇️",
+  "uitleg": "Laat de doos vallen en bereik het doel.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "zetten"
+}

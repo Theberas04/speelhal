@@ -1,0 +1,11 @@
+{
+  "id": "landenquiz-europa",
+  "naam": "Landenquiz Europa",
+  "soort": "denken",
+  "icoon": "🧭",
+  "uitleg": "Noem het land bij de omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

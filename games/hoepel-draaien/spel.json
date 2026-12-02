@@ -1,0 +1,12 @@
+{
+  "id": "hoepel-draaien",
+  "naam": "Hoepel draaien",
+  "soort": "arcade",
+  "icoon": "⭕",
+  "uitleg": "Houd de hoepel zo lang mogelijk draaiend.",
+  "besturing": [
+    "tikken",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

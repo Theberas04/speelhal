@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-met-gaten",
+  "naam": "Doolhof met gaten",
+  "soort": "puzzel",
+  "icoon": "🕳️",
+  "uitleg": "Vind de weg zonder in het gat te vallen.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

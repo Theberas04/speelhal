@@ -1,0 +1,11 @@
+{
+  "id": "hoofdsteden-van-de-wereld",
+  "naam": "Hoofdsteden van de wereld",
+  "soort": "denken",
+  "icoon": "🌍",
+  "uitleg": "Kies de hoofdstad bij elk land.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

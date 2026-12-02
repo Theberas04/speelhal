@@ -1,0 +1,12 @@
+{
+  "id": "puntsen-verbinden",
+  "naam": "Puntsen verbinden",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Verbind alle punten met één lijn.",
+  "besturing": [
+    "vegen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

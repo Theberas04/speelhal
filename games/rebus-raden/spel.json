@@ -1,0 +1,11 @@
+{
+  "id": "rebus-raden",
+  "naam": "Rebus raden",
+  "soort": "puzzel",
+  "icoon": "🖼️",
+  "uitleg": "Raad het woord uit de plaatjes.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

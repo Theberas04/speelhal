@@ -1,0 +1,11 @@
+{
+  "id": "spiegelpuzzel",
+  "naam": "Spiegelpuzzel",
+  "soort": "puzzel",
+  "icoon": "🪞",
+  "uitleg": "Zoek het spiegelbeeld van de figuur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

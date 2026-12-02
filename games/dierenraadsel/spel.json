@@ -1,0 +1,11 @@
+{
+  "id": "dierenraadsel",
+  "naam": "Dierenraadsel",
+  "soort": "denken",
+  "icoon": "🐾",
+  "uitleg": "Raad het dier aan de aanwijzingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

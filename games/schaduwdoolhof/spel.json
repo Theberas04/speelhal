@@ -1,0 +1,11 @@
+{
+  "id": "schaduwdoolhof",
+  "naam": "Schaduwdoolhof",
+  "soort": "puzzel",
+  "icoon": "🕯️",
+  "uitleg": "Volg de weg in het donker.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

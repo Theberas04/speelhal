@@ -1,0 +1,12 @@
+{
+  "id": "sneeuwmannen-bouwen",
+  "naam": "Sneeuwmannen bouwen",
+  "soort": "arcade",
+  "icoon": "⛄",
+  "uitleg": "Rol de sneeuwbal en bouw de sneeuwman.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

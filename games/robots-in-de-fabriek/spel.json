@@ -1,0 +1,11 @@
+{
+  "id": "robots-in-de-fabriek",
+  "naam": "Robots in de fabriek",
+  "soort": "arcade",
+  "icoon": "🤖",
+  "uitleg": "Ontwijk de robots en bereik de uitgang.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

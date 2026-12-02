@@ -1,0 +1,11 @@
+{
+  "id": "dammen-met-tien-stukken",
+  "naam": "Dammen met tien stukken",
+  "soort": "bord",
+  "icoon": "⚪",
+  "uitleg": "Speel dammen op een tienstukken-bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

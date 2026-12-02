@@ -1,0 +1,11 @@
+{
+  "id": "tandwielen-zetten",
+  "naam": "Tandwielen zetten",
+  "soort": "puzzel",
+  "icoon": "⚙️",
+  "uitleg": "Zet de tandwielen zodat het wiel draait.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

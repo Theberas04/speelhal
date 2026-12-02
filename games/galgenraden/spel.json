@@ -1,0 +1,11 @@
+{
+  "id": "galgenraden",
+  "naam": "Galgenraden",
+  "soort": "woord",
+  "icoon": "🪢",
+  "uitleg": "Raad het woord letter voor letter.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

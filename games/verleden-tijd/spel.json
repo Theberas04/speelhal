@@ -1,0 +1,12 @@
+{
+  "id": "verleden-tijd",
+  "naam": "Verleden tijd",
+  "soort": "woord",
+  "icoon": "⏳",
+  "uitleg": "Zet het werkwoord in de verleden tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

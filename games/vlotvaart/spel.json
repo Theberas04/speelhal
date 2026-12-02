@@ -1,0 +1,12 @@
+{
+  "id": "vlotvaart",
+  "naam": "Vlotvaart",
+  "soort": "arcade",
+  "icoon": "🛶",
+  "uitleg": "Stuur het vlot over de rivier.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

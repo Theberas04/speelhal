@@ -1,0 +1,11 @@
+{
+  "id": "tafelvoetbal-bord",
+  "naam": "Tafelvoetbal-bord",
+  "soort": "bord",
+  "icoon": "⚽",
+  "uitleg": "Speel tafelvoetbal op een klein bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

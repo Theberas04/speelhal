@@ -1,0 +1,12 @@
+{
+  "id": "tennisslag",
+  "naam": "Tennisslag",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "Kaats de bal over het net.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

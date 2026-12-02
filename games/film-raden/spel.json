@@ -1,0 +1,11 @@
+{
+  "id": "film-raden",
+  "naam": "Film raden",
+  "soort": "denken",
+  "icoon": "🎬",
+  "uitleg": "Raad de film aan de omschrijving.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

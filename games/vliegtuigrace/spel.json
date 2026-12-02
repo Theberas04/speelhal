@@ -1,0 +1,13 @@
+{
+  "id": "vliegtuigrace",
+  "naam": "Vliegtuigrace",
+  "soort": "arcade",
+  "icoon": "✈️",
+  "uitleg": "Vlieg door de ringen en ontwijk de wolken.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

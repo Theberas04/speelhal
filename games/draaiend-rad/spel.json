@@ -1,0 +1,12 @@
+{
+  "id": "draaiend-rad",
+  "naam": "Draaiend rad",
+  "soort": "arcade",
+  "icoon": "🎡",
+  "uitleg": "Stop het draaiende rad op het juiste vak.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

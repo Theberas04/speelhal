@@ -1,0 +1,11 @@
+{
+  "id": "rijmraadsel",
+  "naam": "Rijmraadsel",
+  "soort": "woord",
+  "icoon": "🎶",
+  "uitleg": "Raad het woord dat rijmt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

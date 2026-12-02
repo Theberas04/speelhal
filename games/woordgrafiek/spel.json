@@ -1,0 +1,11 @@
+{
+  "id": "woordgrafiek",
+  "naam": "Woordgrafiek",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "Vul de vakjes met de juiste woorden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "duits-klaverjassen",
+  "naam": "Duits klaverjassen",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Speel een Duits kaartspel tegen de computer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "blikgooien-op-stapel",
+  "naam": "Blikgooien op stapel",
+  "soort": "arcade",
+  "icoon": "🥫",
+  "uitleg": "Gooi de ballen en raak de blikken toren.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

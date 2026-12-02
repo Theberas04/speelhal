@@ -1,0 +1,12 @@
+{
+  "id": "gouddelver",
+  "naam": "Gouddelver",
+  "soort": "arcade",
+  "icoon": "💰",
+  "uitleg": "Graaf naar goud en ontwijk de rotsen.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

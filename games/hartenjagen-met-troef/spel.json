@@ -1,0 +1,11 @@
+{
+  "id": "hartenjagen-met-troef",
+  "naam": "Hartenjagen met troef",
+  "soort": "kaart",
+  "icoon": "♥",
+  "uitleg": "Ontwijk de strafpunten in dit kaartspel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}
