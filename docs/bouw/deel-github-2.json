@@ -1,0 +1,394 @@
+[
+ {
+  "id": "legpuzzel",
+  "naam": "Legpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Sleep de stukjes naar de juiste plek.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "tegelkunst",
+  "naam": "Tegelkunst",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Leg de tegels zodat de afbeelding klopt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "blokkenbouwpuzzel",
+  "naam": "Blokkenbouwpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Trek blokken weg zonder de toren te laten vallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kettingreactie",
+  "naam": "Kettingreactie",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Kies bollen en laat ze allemaal knallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kleurenmatch",
+  "naam": "Kleurenmatch",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Verbind gelijke stippen met lijnen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zwaartekrachtbal",
+  "naam": "Zwaartekrachtbal",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de bal rollen en bereik de uitgang.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "schattenjacht",
+  "naam": "Schattenjacht",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de schat met aanwijzingen op de kaart.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "doolhof-voor-de-tijd",
+  "naam": "Doolhof voor de tijd",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Vind de uitgang van het doolhof voor de tijd om is.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "stroomkring",
+  "naam": "Stroomkring",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Verbind de draden tot de lamp brandt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "woordpuzzelblokken",
+  "naam": "Woordpuzzelblokken",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif letters tot er woorden ontstaan.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "piramidepuzzel",
+  "naam": "Piramidepuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Leg de kaarten af op de piramide.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vormenzoeker",
+  "naam": "Vormenzoeker",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de vorm die er niet tussen hoort.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "dierenblokjes",
+  "naam": "Dierenblokjes",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Sleep de blokjes zodat alle dieren passen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "magisch-cijferblok",
+  "naam": "Magisch cijferblok",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Vul het blok zodat elke rij gelijk is.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "bullen-en-koeien",
+  "naam": "Bullen en koeien",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raad de cijfercode met juiste plek en juiste cijfer.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "codekraker",
+  "naam": "Codekraker",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Kraak de geheime code met hints.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "landen-raden",
+  "naam": "Landen raden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raad het land aan de hand van aanwijzingen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vlaggen-raden",
+  "naam": "Vlaggen raden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het land bij de vlag.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "emoji-uitbeelden",
+  "naam": "Emoji uitbeelden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raad welk spreekwoord of woord de emoji's uitbeelden.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "set-vinden",
+  "naam": "Set vinden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek drie kaarten met dezelfde eigenschap.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "bekerspel",
+  "naam": "Bekerspel",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Volg het bekertje met de bal eronder.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "toverbol",
+  "naam": "Toverbol",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Stel een vraag en schud de toverbol.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "waarheid-of-durven",
+  "naam": "Waarheid of durven",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Kies een vraag of een opdracht.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kleurgeheugen",
+  "naam": "Kleurgeheugen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud welk vakje welke kleur had.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "volgordegeheugen",
+  "naam": "Volgordegeheugen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de volgorde van de lichtjes.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "digitaal-huisdier",
+  "naam": "Digitaal huisdier",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zorg voor je virtuele huisdier.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "winkel-bedienen",
+  "naam": "Winkel bedienen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Bedien de klanten zo snel als je kunt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kookwedstrijd",
+  "naam": "Kookwedstrijd",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Maak het recept op tijd klaar.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vier-op-een-rij-extra",
+  "naam": "Vier op een rij extra",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak als eerste vier op een rij op een groot bord.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "raketlanding",
+  "naam": "Raketlanding",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land de raket zachtjes op het platform.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "balanstrap",
+  "naam": "Balanstrap",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de plank in balans zo lang als je kunt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zweefparachute",
+  "naam": "Zweefparachute",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zweef naar beneden en ontwijk de vogels.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "sneeuwballengevecht",
+  "naam": "Sneeuwballengevecht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi sneeuwballen naar de tegenstander.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "bellenknaller",
+  "naam": "Bellenknaller",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Knal de bellen die opstijgen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "watermeloen-splitsen",
+  "naam": "Watermeloen splitsen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Splits de watermeloenen met de muis.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "eendjes-vangen",
+  "naam": "Eendjes vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de eendjes in het water.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "blikgooien-op-een-toren",
+  "naam": "Blikgooien op een toren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi de ballen en raak de blikken toren.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "ijshoorntje-stapelen",
+  "naam": "IJshoorntje stapelen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Stapel de bolletjes in het hoorntje.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vlotten-bouwen",
+  "naam": "Vlotten bouwen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Bouw een vlot dat blijft drijven.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "brug-bouwen",
+  "naam": "Brug bouwen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Bouw een brug waar de auto overheen kan.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "ringenvlucht",
+  "naam": "Ringenvlucht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg met het vliegtuigje door de ringen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kleurenrad",
+  "naam": "Kleurenrad",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stop het rad op de juiste kleur.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vallende-sterren-vangen",
+  "naam": "Vallende sterren vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de vallende sterren voor ze de grond raken.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "meteorenjacht",
+  "naam": "Meteorenjacht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de meteoren kapot voor ze inslaan.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "blokjespad-leggen",
+  "naam": "Blokjespad leggen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Leg het pad van blokjes naar de finish.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kleurencodes",
+  "naam": "Kleurencodes",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Kraak de kleurencode met hints.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "dierenraden",
+  "naam": "Dierenraden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raad het dier aan de hand van aanwijzingen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "muziekraden",
+  "naam": "Muziekraden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Raad het liedje aan de beschrijving.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "rekentorens",
+  "naam": "Rekentorens",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Stapel de blokken met de juiste uitkomst op elkaar.",
+  "bron": "herkenbaar browserspel"
+ }
+]

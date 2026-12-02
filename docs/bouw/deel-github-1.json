@@ -1,0 +1,394 @@
+[
+ {
+  "id": "boze-vogels",
+  "naam": "Boze vogels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Katapulteer vogels en laat de biggetjes omvallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "spring-omhoog",
+  "naam": "Spring omhoog",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klim van platform naar platform zo hoog als je kunt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kikker-oversteken",
+  "naam": "Kikker oversteken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Help de kikker over de weg en de rivier.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "fladderen",
+  "naam": "Fladderen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Fladder tussen de buizen door.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "fruit-snijden",
+  "naam": "Fruit snijden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Snijd het fruit door en ontwijk de bommen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "bubbelschieten",
+  "naam": "Bubbelschieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet bubbels en knal drie of meer dezelfde weg.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "snoepjes-rijgen",
+  "naam": "Snoepjes rijgen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Wissel snoepjes en maak rijen van drie.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "touw-doorknippen",
+  "naam": "Touw doorknippen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Knip het touw zodat het snoepje bij de kikker komt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "slijmgroei",
+  "naam": "Slijmgroei",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Eet bolletjes en groei zo groot als je kunt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "gatenkikker",
+  "naam": "Gatenkikker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring van gat naar gat en eet kleinere kikkers.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "helixsprong",
+  "naam": "Helixsprong",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de bal door de draaiende torens vallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "torenstapel",
+  "naam": "Torenstapel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stapel de blokken op het juiste moment.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "houthakker",
+  "naam": "Houthakker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hak de boom om en mik op de takken.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "vissen-naar-de-bodem",
+  "naam": "Vissen naar de bodem",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat je haakje zakken en vang de vissen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "heuvelklimmer",
+  "naam": "Heuvelklimmer",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Rijd de heuvels op zonder om te vallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "treinontwijker",
+  "naam": "Treinontwijker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ontwijk de treinen en verzamel munten.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "pianotegels",
+  "naam": "Pianotegels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik de zwarte tegels op de maat.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "ninjasprong",
+  "naam": "Ninjasprong",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring van muur naar muur als ninja.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "stokheld",
+  "naam": "Stokheld",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de held met een stok over de gaten stappen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zwaardvechten",
+  "naam": "Zwaardvechten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vecht met je zwaard tegen de tegenstander.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zombiejacht",
+  "naam": "Zombiejacht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de zombies van je af.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "wormenloopgraaf",
+  "naam": "Wormenloopgraaf",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Graaf met de worm en ontwijk de bommen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "eendenjacht",
+  "naam": "Eendenjacht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik en schiet de eenden uit de lucht.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "mollenmeppen",
+  "naam": "Mollenmeppen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik de mollen die uit de gaten komen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "luchthockey",
+  "naam": "Luchthockey",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif de puck in het doel van de tegenstander.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "flipperkast",
+  "naam": "Flipperkast",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de bal in het spel met de flippers.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "minigolf",
+  "naam": "Minigolf",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sla de bal met zo weinig slagen in het putje.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "strafschoppen",
+  "naam": "Strafschoppen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de penalty's langs de keeper.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "basketbal-gooien",
+  "naam": "Basketbal gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de bal door de ring.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "draaischijf",
+  "naam": "Draaischijf",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de spinner zo lang mogelijk draaien.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "tekenbord",
+  "naam": "Tekenbord",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Teken met twee knoppen en gum het bord leeg.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "drumstel",
+  "naam": "Drumstel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik de trommels op het ritme.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "escape-room",
+  "naam": "Escape room",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Vind de aanwijzingen en ontsnap uit de kamer.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "grijpmachine",
+  "naam": "Grijpmachine",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de grijper zakken en pak de knuffels.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "sneltypen",
+  "naam": "Sneltypen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Typ de woorden zo snel en netjes als je kunt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "slangenrace",
+  "naam": "Slangenrace",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Loods de slak naar de finish.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "platformloper",
+  "naam": "Platformloper",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Loop en spring over de vijanden naar de finish.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "maanlander",
+  "naam": "Maanlander",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land de maanlander zachtjes.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "ruimtedrijver",
+  "naam": "Ruimtedrijver",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zweef door de ruimte en ontwijk de brokken.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zandtetris",
+  "naam": "Zandtetris",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Laat het zand zakken en vul de rij.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "stoplicht",
+  "naam": "Stoplicht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Beweeg alleen als het licht groen is.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "kleurenwissel",
+  "naam": "Kleurenwissel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Wissel van kleur en ontwijk de blokken.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "water-sorteren",
+  "naam": "Water sorteren",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Giet water over tot elke buis één kleur heeft.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "ballen-sorteren",
+  "naam": "Ballen sorteren",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Sorteer de gekleurde ballen in de juiste buizen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "zeshoek-samenvoegen",
+  "naam": "Zeshoek samenvoegen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Voeg gelijke zeshoeken samen tot grotere.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "blokken-samenvoegen",
+  "naam": "Blokken samenvoegen",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Laat gelijke blokken samenvallen.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "laserdoolhof",
+  "naam": "Laserdoolhof",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Leg spiegels zodat de laser het doel raakt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "buizen-verbinden",
+  "naam": "Buizen verbinden",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Draai de buizen zodat het water doorstroomt.",
+  "bron": "herkenbaar browserspel"
+ },
+ {
+  "id": "verbind-de-paren",
+  "naam": "Verbind de paren",
+  "soort": "puzzel",
+  "scoreSoort": "punten",
+  "uitleg": "Trek lijnen tussen de paren zonder te kruisen.",
+  "bron": "herkenbaar browserspel"
+ }
+]
