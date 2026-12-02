@@ -1,0 +1,12 @@
+{
+  "id": "pingpong-met-twee-ballen",
+  "naam": "Pingpong met twee ballen",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Dubbel zo hectisch.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

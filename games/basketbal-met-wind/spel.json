@@ -1,0 +1,13 @@
+{
+  "id": "basketbal-met-wind",
+  "naam": "Basketbal met wind",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "De wind duwt mee.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

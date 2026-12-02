@@ -1,0 +1,11 @@
+{
+  "id": "triviant-lite",
+  "naam": "Triviant-lite",
+  "soort": "bord",
+  "icoon": "❓",
+  "uitleg": "Vragen uit zes vakken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

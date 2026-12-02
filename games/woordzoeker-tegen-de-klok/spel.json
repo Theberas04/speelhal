@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-tegen-de-klok",
+  "naam": "Woordzoeker tegen de klok",
+  "soort": "woord",
+  "icoon": "⏱️",
+  "uitleg": "Alles binnen drie minuten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

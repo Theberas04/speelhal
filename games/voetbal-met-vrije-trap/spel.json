@@ -1,0 +1,13 @@
+{
+  "id": "voetbal-met-vrije-trap",
+  "naam": "Voetbal met vrije trap",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Over de muur heen.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

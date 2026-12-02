@@ -1,0 +1,13 @@
+{
+  "id": "skateboarden",
+  "naam": "Skateboarden",
+  "soort": "arcade",
+  "icoon": "🛹",
+  "uitleg": "Trucs maken en niet vallen.",
+  "besturing": [
+    "spatie",
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

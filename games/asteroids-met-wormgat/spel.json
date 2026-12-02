@@ -1,0 +1,12 @@
+{
+  "id": "asteroids-met-wormgat",
+  "naam": "Asteroids met wormgat",
+  "soort": "arcade",
+  "icoon": "🌀",
+  "uitleg": "Zoef naar de andere kant via de blauwe wormgaten.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

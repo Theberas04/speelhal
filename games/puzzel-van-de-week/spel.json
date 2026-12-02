@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-van-de-week",
+  "naam": "Puzzel van de week",
+  "soort": "puzzel",
+  "icoon": "🗓️",
+  "uitleg": "Elke week één grote puzzel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

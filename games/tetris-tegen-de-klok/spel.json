@@ -1,0 +1,12 @@
+{
+  "id": "tetris-tegen-de-klok",
+  "naam": "Tetris tegen de klok",
+  "soort": "arcade",
+  "icoon": "⏱️",
+  "uitleg": "Twee minuten, zoveel rijen als je kunt.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "tijd"
+}

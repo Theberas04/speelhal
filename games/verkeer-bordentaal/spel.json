@@ -1,0 +1,12 @@
+{
+  "id": "verkeer-bordentaal",
+  "naam": "Verkeer: bordentaal",
+  "soort": "woord",
+  "icoon": "🚦",
+  "uitleg": "Wat betekent dit bord?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

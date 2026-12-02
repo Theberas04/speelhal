@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-muziekinstrumenten",
+  "naam": "Memory met muziekinstrumenten",
+  "soort": "puzzel",
+  "icoon": "🎵",
+  "uitleg": "Van harp tot trommel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

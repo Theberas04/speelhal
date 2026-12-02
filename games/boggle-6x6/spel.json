@@ -1,0 +1,11 @@
+{
+  "id": "boggle-6x6",
+  "naam": "Boggle 6×6",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Zesendertig letters.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

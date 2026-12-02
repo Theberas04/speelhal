@@ -1,0 +1,11 @@
+{
+  "id": "patience-spinnenweb",
+  "naam": "Patience: Spinnenweb",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Willekeurige beginstand.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

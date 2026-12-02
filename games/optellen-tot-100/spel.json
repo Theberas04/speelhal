@@ -1,0 +1,12 @@
+{
+  "id": "optellen-tot-100",
+  "naam": "Optellen tot 100",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Kleine sommen, veel herhaling.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-snelheid",
+  "naam": "Omrekenen snelheid",
+  "soort": "getal",
+  "icoon": "🚗",
+  "uitleg": "Kilometer per uur.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

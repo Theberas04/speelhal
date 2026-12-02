@@ -1,0 +1,11 @@
+{
+  "id": "patience-king-albert",
+  "naam": "Patience: King Albert",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Negentien stapels en één doel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "boogschieten-met-wind",
+  "naam": "Boogschieten met wind",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Reken met de wind.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

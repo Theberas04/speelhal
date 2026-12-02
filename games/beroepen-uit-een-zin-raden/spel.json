@@ -1,0 +1,11 @@
+{
+  "id": "beroepen-uit-een-zin-raden",
+  "naam": "Beroepen: uit een zin raden",
+  "soort": "woord",
+  "icoon": "👨",
+  "uitleg": "Wat doet deze persoon?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

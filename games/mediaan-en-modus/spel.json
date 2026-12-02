@@ -1,0 +1,12 @@
+{
+  "id": "mediaan-en-modus",
+  "naam": "Mediaan en modus",
+  "soort": "getal",
+  "icoon": "📈",
+  "uitleg": "De middelste en de meest voorkomende.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

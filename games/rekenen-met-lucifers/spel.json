@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-met-lucifers",
+  "naam": "Rekenen met lucifers",
+  "soort": "denken",
+  "icoon": "🔥",
+  "uitleg": "Maak de som kloppend.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

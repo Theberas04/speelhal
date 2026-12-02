@@ -1,0 +1,12 @@
+{
+  "id": "pingpong-met-versnelling",
+  "naam": "Pingpong met versnelling",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Elke slag sneller.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

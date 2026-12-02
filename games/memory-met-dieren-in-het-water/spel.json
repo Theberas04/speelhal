@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-dieren-in-het-water",
+  "naam": "Memory met dieren in het water",
+  "soort": "puzzel",
+  "icoon": "🐟",
+  "uitleg": "Vissen en kikkers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

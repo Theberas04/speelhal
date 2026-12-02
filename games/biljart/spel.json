@@ -1,0 +1,12 @@
+{
+  "id": "biljart",
+  "naam": "Biljart",
+  "soort": "arcade",
+  "icoon": "🎱",
+  "uitleg": "Stoot de ballen in de gaten.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

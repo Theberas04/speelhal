@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-cijfers",
+  "naam": "Simon met cijfers",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Onthoud de getallenreeks.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

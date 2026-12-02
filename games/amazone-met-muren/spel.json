@@ -1,0 +1,11 @@
+{
+  "id": "amazone-met-muren",
+  "naam": "Amazone met muren",
+  "soort": "bord",
+  "icoon": "👑",
+  "uitleg": "Elke zet blokkeert een vakje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pingpong-met-vier-plankjes",
+  "naam": "Pingpong met vier plankjes",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Van alle kanten.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

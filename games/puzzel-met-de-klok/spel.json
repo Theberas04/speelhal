@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-klok",
+  "naam": "Puzzel met de klok",
+  "soort": "denken",
+  "icoon": "🕑",
+  "uitleg": "Wanneer staan de wijzers gelijk?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-tijd",
+  "naam": "Omrekenen tijd",
+  "soort": "getal",
+  "icoon": "⏱",
+  "uitleg": "Seconden, minuten, uren.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

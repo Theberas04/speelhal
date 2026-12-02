@@ -1,0 +1,11 @@
+{
+  "id": "domino-met-blokkeren",
+  "naam": "Domino met blokkeren",
+  "soort": "kaart",
+  "icoon": "🂴",
+  "uitleg": "Aanleggen én tegenhouden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

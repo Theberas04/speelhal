@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-9",
+  "naam": "Tafel van 9",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 9.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tetris-met-bommen",
+  "naam": "Tetris met bommen",
+  "soort": "arcade",
+  "icoon": "💥",
+  "uitleg": "Soms valt er een bom die een gat slaat in de stapel.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

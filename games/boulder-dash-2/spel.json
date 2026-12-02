@@ -1,0 +1,12 @@
+{
+  "id": "boulder-dash-2",
+  "naam": "Boulder Dash",
+  "soort": "arcade",
+  "icoon": "💎",
+  "uitleg": "Stenen rollen en diamanten rapen. Haal de uitgang.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

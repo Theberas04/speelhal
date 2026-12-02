@@ -1,0 +1,11 @@
+{
+  "id": "kaartenhuis-bouwen",
+  "naam": "Kaartenhuis bouwen",
+  "soort": "bord",
+  "icoon": "🃏",
+  "uitleg": "Hoe hoog kom je?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

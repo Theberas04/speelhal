@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-kleurenreeks",
+  "naam": "Geheugen: kleurenreeks",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Welke kleur kwam eerst?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

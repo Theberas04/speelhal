@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-zwaartekracht",
+  "naam": "Puzzel met zwaartekracht",
+  "soort": "puzzel",
+  "icoon": "🌍",
+  "uitleg": "Alles valt naar beneden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

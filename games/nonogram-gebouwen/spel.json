@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-gebouwen",
+  "naam": "Nonogram-gebouwen",
+  "soort": "puzzel",
+  "icoon": "🏢",
+  "uitleg": "Van molen tot flatgebouw.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kansen-met-dobbelstenen",
+  "naam": "Kansen met dobbelstenen",
+  "soort": "getal",
+  "icoon": "🎲",
+  "uitleg": "Zes kanten.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

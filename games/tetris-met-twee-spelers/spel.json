@@ -1,0 +1,12 @@
+{
+  "id": "tetris-met-twee-spelers",
+  "naam": "Tetris met twee spelers",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Wie het langst overleeft. Twee borden, één toetsenbord.",
+  "besturing": [
+    "wasd",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "delen-zonder-rest",
+  "naam": "Delen zonder rest",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Precies uitkomen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "arrow-sudoku",
+  "naam": "Arrow sudoku",
+  "soort": "puzzel",
+  "icoon": "🎯",
+  "uitleg": "Pijlen met een som.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "klimmen-met-grepen",
+  "naam": "Klimmen met grepen",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Zoek de beste route.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

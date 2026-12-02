@@ -1,0 +1,11 @@
+{
+  "id": "vormenpuzzel-in-de-ruimte",
+  "naam": "Vormenpuzzel in de ruimte",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Bouw het blok passend.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

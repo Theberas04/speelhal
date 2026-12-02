@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-sterke-werkwoorden",
+  "naam": "Taalquiz: sterke werkwoorden",
+  "soort": "woord",
+  "icoon": "💪",
+  "uitleg": "Loop, liep, gelopen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

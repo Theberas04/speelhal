@@ -1,0 +1,11 @@
+{
+  "id": "schuifpuzzel-met-tekens",
+  "naam": "Schuifpuzzel met tekens",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "Cijfers en letters door elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

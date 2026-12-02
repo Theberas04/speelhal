@@ -1,0 +1,12 @@
+{
+  "id": "arukone-groot",
+  "naam": "Arukone groot",
+  "soort": "puzzel",
+  "icoon": "🔗",
+  "uitleg": "Veel getallen verbinden.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

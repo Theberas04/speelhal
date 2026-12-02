@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-groenten",
+  "naam": "Woordzoeker: groenten",
+  "soort": "woord",
+  "icoon": "🥕",
+  "uitleg": "Alles wat groen is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

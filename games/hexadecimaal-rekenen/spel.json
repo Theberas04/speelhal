@@ -1,0 +1,12 @@
+{
+  "id": "hexadecimaal-rekenen",
+  "naam": "Hexadecimaal rekenen",
+  "soort": "getal",
+  "icoon": "💻",
+  "uitleg": "Tot F.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

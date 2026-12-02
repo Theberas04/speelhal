@@ -1,0 +1,11 @@
+{
+  "id": "domino-puzzel",
+  "naam": "Domino-puzzel",
+  "soort": "puzzel",
+  "icoon": "🁫",
+  "uitleg": "Alle sommen moeten kloppen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

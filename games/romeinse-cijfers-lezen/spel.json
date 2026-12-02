@@ -1,0 +1,12 @@
+{
+  "id": "romeinse-cijfers-lezen",
+  "naam": "Romeinse cijfers lezen",
+  "soort": "getal",
+  "icoon": "🏛",
+  "uitleg": "Van I tot M.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

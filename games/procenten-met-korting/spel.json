@@ -1,0 +1,12 @@
+{
+  "id": "procenten-met-korting",
+  "naam": "Procenten met korting",
+  "soort": "getal",
+  "icoon": "🏷",
+  "uitleg": "Wat betaal je echt?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

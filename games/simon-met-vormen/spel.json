@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-vormen",
+  "naam": "Simon met vormen",
+  "soort": "denken",
+  "icoon": "🔷",
+  "uitleg": "Vierkant, driehoek, cirkel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

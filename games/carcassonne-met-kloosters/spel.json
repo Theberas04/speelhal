@@ -1,0 +1,11 @@
+{
+  "id": "carcassonne-met-kloosters",
+  "naam": "Carcassonne met kloosters",
+  "soort": "bord",
+  "icoon": "🏰",
+  "uitleg": "Tegels leggen en tellen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

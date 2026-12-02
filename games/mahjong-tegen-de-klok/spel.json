@@ -1,0 +1,11 @@
+{
+  "id": "mahjong-tegen-de-klok",
+  "naam": "Mahjong tegen de klok",
+  "soort": "kaart",
+  "icoon": "🕑",
+  "uitleg": "Alles binnen vijf minuten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

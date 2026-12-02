@@ -1,0 +1,13 @@
+{
+  "id": "digger-2",
+  "naam": "Digger",
+  "soort": "arcade",
+  "icoon": "⛏️",
+  "uitleg": "Graven en stenen ontwijken. Raap alle diamanten.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

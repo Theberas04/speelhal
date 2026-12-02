@@ -1,0 +1,12 @@
+{
+  "id": "springkussen",
+  "naam": "Springkussen",
+  "soort": "arcade",
+  "icoon": "🟠",
+  "uitleg": "Zo hoog mogelijk.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

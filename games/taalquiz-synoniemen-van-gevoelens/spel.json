@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-synoniemen-van-gevoelens",
+  "naam": "Taalquiz: synoniemen van gevoelens",
+  "soort": "woord",
+  "icoon": "😊",
+  "uitleg": "Blij, verdrietig, boos.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

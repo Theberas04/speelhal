@@ -1,0 +1,12 @@
+{
+  "id": "zeepkistenrace",
+  "naam": "Zeepkistenrace",
+  "soort": "arcade",
+  "icoon": "🛴",
+  "uitleg": "Bergaf, bochtjes nemen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

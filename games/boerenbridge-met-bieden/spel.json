@@ -1,0 +1,11 @@
+{
+  "id": "boerenbridge-met-bieden",
+  "naam": "Boerenbridge met bieden",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "Bied precies wat je haalt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

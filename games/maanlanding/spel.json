@@ -1,0 +1,12 @@
+{
+  "id": "maanlanding",
+  "naam": "Maanlanding",
+  "soort": "arcade",
+  "icoon": "🌙",
+  "uitleg": "Land zachtjes.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

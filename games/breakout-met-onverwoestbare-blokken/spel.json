@@ -1,0 +1,12 @@
+{
+  "id": "breakout-met-onverwoestbare-blokken",
+  "naam": "Breakout met onverwoestbare blokken",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Die grijze blokken kun je niet stukmaken; ontwijk ze.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

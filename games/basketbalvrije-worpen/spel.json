@@ -1,0 +1,13 @@
+{
+  "id": "basketbalvrije-worpen",
+  "naam": "Basketbalvrije worpen",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Tien keer mikken.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-sprookjes",
+  "naam": "Memory met sprookjes",
+  "soort": "puzzel",
+  "icoon": "🏰",
+  "uitleg": "Wie hoort bij welk verhaal?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "yahtzee-met-bonus",
+  "naam": "Yahtzee met bonus",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Streef naar 63 punten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

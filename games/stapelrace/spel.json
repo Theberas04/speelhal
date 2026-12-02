@@ -1,0 +1,12 @@
+{
+  "id": "stapelrace",
+  "naam": "Stapelrace",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Zo hoog mogelijk in korte tijd.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

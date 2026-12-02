@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-25x25",
+  "naam": "Nonogram 25×25",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Groot werk voor een lange avond.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

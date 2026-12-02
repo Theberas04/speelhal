@@ -1,0 +1,11 @@
+{
+  "id": "klaverjassen-met-troefkeuze",
+  "naam": "Klaverjassen met troefkeuze",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "Kies je troefkleur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

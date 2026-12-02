@@ -1,0 +1,12 @@
+{
+  "id": "zin-in-stukjes",
+  "naam": "Zin in stukjes",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Zet de zin weer in elkaar. Klik de woorden in de juiste volgorde.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "tijd"
+}

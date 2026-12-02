@@ -1,0 +1,12 @@
+{
+  "id": "medeklinkers-zoeken",
+  "naam": "Medeklinkers zoeken",
+  "soort": "woord",
+  "icoon": "🅱️",
+  "uitleg": "Hoeveel medeklinkers zitten erin?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

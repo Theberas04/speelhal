@@ -1,0 +1,11 @@
+{
+  "id": "monopoly-met-straten",
+  "naam": "Monopoly met straten",
+  "soort": "bord",
+  "icoon": "🏦",
+  "uitleg": "Handelen met de bank.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

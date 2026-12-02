@@ -1,0 +1,12 @@
+{
+  "id": "ijshockey-met-keeper",
+  "naam": "IJshockey met keeper",
+  "soort": "arcade",
+  "icoon": "🏒",
+  "uitleg": "Snel schieten.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

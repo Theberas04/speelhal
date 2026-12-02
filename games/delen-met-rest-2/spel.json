@@ -1,0 +1,12 @@
+{
+  "id": "delen-met-rest-2",
+  "naam": "Delen met rest",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Hoeveel blijft er over?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

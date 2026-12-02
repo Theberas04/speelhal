@@ -1,0 +1,13 @@
+{
+  "id": "space-invaders-van-twee-kanten",
+  "naam": "Space Invaders van twee kanten",
+  "soort": "arcade",
+  "icoon": "🛸",
+  "uitleg": "Ook van onderen: schiet op en neer met spatie en Z.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

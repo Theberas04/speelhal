@@ -1,0 +1,12 @@
+{
+  "id": "runner-met-obstakels-van-boven",
+  "naam": "Runner met obstakels van boven",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Ook opletten wat er valt.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

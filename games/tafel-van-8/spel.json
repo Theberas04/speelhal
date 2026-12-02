@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-8",
+  "naam": "Tafel van 8",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 8.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

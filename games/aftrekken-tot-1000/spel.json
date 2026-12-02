@@ -1,0 +1,12 @@
+{
+  "id": "aftrekken-tot-1000",
+  "naam": "Aftrekken tot 1000",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Ook lenen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

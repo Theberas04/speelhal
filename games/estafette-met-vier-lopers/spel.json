@@ -1,0 +1,12 @@
+{
+  "id": "estafette-met-vier-lopers",
+  "naam": "Estafette met vier lopers",
+  "soort": "arcade",
+  "icoon": "🏅",
+  "uitleg": "Geef het stokje op tijd door.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

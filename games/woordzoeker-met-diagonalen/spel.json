@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-diagonalen",
+  "naam": "Woordzoeker met diagonalen",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Alles staat schuin.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

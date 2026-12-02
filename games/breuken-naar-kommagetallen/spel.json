@@ -1,0 +1,12 @@
+{
+  "id": "breuken-naar-kommagetallen",
+  "naam": "Breuken naar kommagetallen",
+  "soort": "getal",
+  "icoon": "½",
+  "uitleg": "Van een kwart naar 0,25.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

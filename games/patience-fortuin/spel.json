@@ -1,0 +1,11 @@
+{
+  "id": "patience-fortuin",
+  "naam": "Patience: Fortuin",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Geluk en geduld.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

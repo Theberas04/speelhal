@@ -1,0 +1,13 @@
+{
+  "id": "puzzel-met-een-geheim",
+  "naam": "Puzzel met een geheim",
+  "soort": "puzzel",
+  "icoon": "🔍",
+  "uitleg": "Onderweg kom je letters tegen die samen een woord vormen.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

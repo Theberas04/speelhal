@@ -1,0 +1,12 @@
+{
+  "id": "zweefvliegen-met-thermiek",
+  "naam": "Zweefvliegen met thermiek",
+  "soort": "arcade",
+  "icoon": "🛩",
+  "uitleg": "Zoek de opwaartse lucht.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

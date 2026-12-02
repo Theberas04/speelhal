@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-verkeersborden",
+  "naam": "Memory met verkeersborden",
+  "soort": "puzzel",
+  "icoon": "🚸",
+  "uitleg": "Weet je wat ze betekenen?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "patience-klondike-groot",
+  "naam": "Patience: Klondike groot",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Met twee jokers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

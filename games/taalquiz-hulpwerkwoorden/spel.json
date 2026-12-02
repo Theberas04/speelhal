@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-hulpwerkwoorden",
+  "naam": "Taalquiz: hulpwerkwoorden",
+  "soort": "woord",
+  "icoon": "🤝",
+  "uitleg": "Hebben, zijn, worden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

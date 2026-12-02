@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-veerboot",
+  "naam": "Puzzel met de veerboot",
+  "soort": "denken",
+  "icoon": "⛴️",
+  "uitleg": "Hoe vaak moet hij heen en weer?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

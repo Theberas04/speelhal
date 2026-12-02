@@ -1,0 +1,12 @@
+{
+  "id": "skien-met-poortjes",
+  "naam": "Skien met poortjes",
+  "soort": "arcade",
+  "icoon": "⛷",
+  "uitleg": "Neem alle poortjes mee.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

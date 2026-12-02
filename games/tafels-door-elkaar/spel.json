@@ -1,0 +1,12 @@
+{
+  "id": "tafels-door-elkaar",
+  "naam": "Tafels door elkaar",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Alles door elkaar, onder tijdsdruk.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

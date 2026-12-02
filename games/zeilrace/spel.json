@@ -1,0 +1,12 @@
+{
+  "id": "zeilrace",
+  "naam": "Zeilrace",
+  "soort": "arcade",
+  "icoon": "⛵",
+  "uitleg": "Gebruik de wind.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

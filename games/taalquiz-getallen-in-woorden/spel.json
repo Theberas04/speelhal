@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-getallen-in-woorden",
+  "naam": "Taalquiz: getallen in woorden",
+  "soort": "woord",
+  "icoon": "🔢",
+  "uitleg": "Schrijf het getal uit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "klinkers-zoeken",
+  "naam": "Klinkers zoeken",
+  "soort": "woord",
+  "icoon": "🅰️",
+  "uitleg": "Hoeveel klinkers (a, e, i, o, u) zitten erin?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

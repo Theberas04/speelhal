@@ -1,0 +1,11 @@
+{
+  "id": "dammen-met-blokkades",
+  "naam": "Dammen met blokkades",
+  "soort": "bord",
+  "icoon": "🚧",
+  "uitleg": "Ga staan waar de ander moet slaan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

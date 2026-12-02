@@ -1,0 +1,11 @@
+{
+  "id": "schuifpuzzel-6x6",
+  "naam": "Schuifpuzzel 6×6",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Zes bij zes: flink schuiven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

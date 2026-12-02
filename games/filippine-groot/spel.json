@@ -1,0 +1,11 @@
+{
+  "id": "filippine-groot",
+  "naam": "Filippine groot",
+  "soort": "puzzel",
+  "icoon": "🔎",
+  "uitleg": "Veel letters zelf te vinden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

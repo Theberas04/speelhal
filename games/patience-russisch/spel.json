@@ -1,0 +1,11 @@
+{
+  "id": "patience-russisch",
+  "naam": "Patience: Russisch",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Snel en lastig.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

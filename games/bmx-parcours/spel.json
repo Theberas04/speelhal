@@ -1,0 +1,12 @@
+{
+  "id": "bmx-parcours",
+  "naam": "BMX-parcours",
+  "soort": "arcade",
+  "icoon": "🚲",
+  "uitleg": "Neem alle heuvels.",
+  "besturing": [
+    "spatie",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

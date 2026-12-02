@@ -1,0 +1,12 @@
+{
+  "id": "tennis-met-timing",
+  "naam": "Tennis met timing",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "Raak de bal op het juiste moment.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

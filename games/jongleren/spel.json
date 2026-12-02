@@ -1,0 +1,12 @@
+{
+  "id": "jongleren",
+  "naam": "Jongleren",
+  "soort": "arcade",
+  "icoon": "🤹",
+  "uitleg": "Houd de ballen in de lucht.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

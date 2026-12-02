@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-5",
+  "naam": "Tafel van 5",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 5.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

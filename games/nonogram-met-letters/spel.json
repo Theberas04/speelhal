@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-met-letters",
+  "naam": "Nonogram met letters",
+  "soort": "puzzel",
+  "icoon": "🔤",
+  "uitleg": "De oplossing spelt een woord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

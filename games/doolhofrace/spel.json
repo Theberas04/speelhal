@@ -1,0 +1,11 @@
+{
+  "id": "doolhofrace",
+  "naam": "Doolhofrace",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Vind de uitgang het snelst.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

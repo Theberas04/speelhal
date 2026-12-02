@@ -1,0 +1,12 @@
+{
+  "id": "dieren-geluiden",
+  "naam": "Dieren: geluiden",
+  "soort": "woord",
+  "icoon": "🔊",
+  "uitleg": "Hoe klinkt het dier? Kies het juiste dier.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

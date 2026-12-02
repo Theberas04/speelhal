@@ -1,0 +1,11 @@
+{
+  "id": "logiquiz-met-beroepen",
+  "naam": "Logiquiz met beroepen",
+  "soort": "denken",
+  "icoon": "👷",
+  "uitleg": "Wie doet wat?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

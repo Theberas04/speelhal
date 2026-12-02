@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-woorden-met-g-of-ch",
+  "naam": "Taalquiz: woorden met g of ch",
+  "soort": "woord",
+  "icoon": "👅",
+  "uitleg": "Ligt of licht?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

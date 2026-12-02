@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-tien-woorden",
+  "naam": "Woordzoeker met tien woorden",
+  "soort": "woord",
+  "icoon": "🔍",
+  "uitleg": "Klein en fijn.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

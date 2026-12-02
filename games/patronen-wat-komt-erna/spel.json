@@ -1,0 +1,12 @@
+{
+  "id": "patronen-wat-komt-erna",
+  "naam": "Patronen: wat komt erna?",
+  "soort": "denken",
+  "icoon": "🔁",
+  "uitleg": "Zet de reeks voort.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

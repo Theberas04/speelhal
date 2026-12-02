@@ -1,0 +1,11 @@
+{
+  "id": "torens-van-hanoi-groot",
+  "naam": "Torens van Hanoi groot",
+  "soort": "puzzel",
+  "icoon": "🗼",
+  "uitleg": "Zeven schijven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

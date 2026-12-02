@@ -1,0 +1,12 @@
+{
+  "id": "simon-achterstevoren",
+  "naam": "Simon achterstevoren",
+  "soort": "denken",
+  "icoon": "⏪",
+  "uitleg": "Doe de reeks omgekeerd na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

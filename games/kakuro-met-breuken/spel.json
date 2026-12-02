@@ -1,0 +1,11 @@
+{
+  "id": "kakuro-met-breuken",
+  "naam": "Kakuro met breuken",
+  "soort": "puzzel",
+  "icoon": "➗",
+  "uitleg": "Ook delen en vermenigvuldigen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

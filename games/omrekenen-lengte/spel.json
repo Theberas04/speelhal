@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-lengte",
+  "naam": "Omrekenen lengte",
+  "soort": "getal",
+  "icoon": "📏",
+  "uitleg": "Van millimeter tot kilometer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

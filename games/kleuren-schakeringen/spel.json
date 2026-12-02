@@ -1,0 +1,12 @@
+{
+  "id": "kleuren-schakeringen",
+  "naam": "Kleuren: schakeringen",
+  "soort": "woord",
+  "icoon": "🎨",
+  "uitleg": "Welke kleur is dit precies? Kijk naar het vlak.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

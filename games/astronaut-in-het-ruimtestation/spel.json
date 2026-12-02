@@ -1,0 +1,11 @@
+{
+  "id": "astronaut-in-het-ruimtestation",
+  "naam": "Astronaut in het ruimtestation",
+  "soort": "arcade",
+  "icoon": "👨‍🚀",
+  "uitleg": "Repareer alles op tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

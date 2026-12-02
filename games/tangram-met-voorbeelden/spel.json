@@ -1,0 +1,12 @@
+{
+  "id": "tangram-met-voorbeelden",
+  "naam": "Tangram met voorbeelden",
+  "soort": "puzzel",
+  "icoon": "📐",
+  "uitleg": "Honderd figuren om na te leggen.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tapa",
+  "naam": "Tapa",
+  "soort": "puzzel",
+  "icoon": "🈁",
+  "uitleg": "Zwarte vakjes met aanwijzingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

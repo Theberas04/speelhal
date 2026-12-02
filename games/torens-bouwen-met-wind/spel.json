@@ -1,0 +1,12 @@
+{
+  "id": "torens-bouwen-met-wind",
+  "naam": "Torens bouwen met wind",
+  "soort": "arcade",
+  "icoon": "🏗️",
+  "uitleg": "Houd rekening met de wind.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

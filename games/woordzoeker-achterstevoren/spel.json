@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-achterstevoren",
+  "naam": "Woordzoeker achterstevoren",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Woorden staan omgekeerd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

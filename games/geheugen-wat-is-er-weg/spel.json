@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-wat-is-er-weg",
+  "naam": "Geheugen: wat is er weg?",
+  "soort": "denken",
+  "icoon": "➖",
+  "uitleg": "Wat ontbreekt er?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

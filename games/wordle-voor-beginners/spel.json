@@ -1,0 +1,11 @@
+{
+  "id": "wordle-voor-beginners",
+  "naam": "Wordle voor beginners",
+  "soort": "woord",
+  "icoon": "🟩",
+  "uitleg": "Met een letter cadeau.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kwartet-met-thema",
+  "naam": "Kwartet met thema",
+  "soort": "kaart",
+  "icoon": "🂱",
+  "uitleg": "Dieren, landen of beroepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

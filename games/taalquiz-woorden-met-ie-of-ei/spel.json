@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-woorden-met-ie-of-ei",
+  "naam": "Taalquiz: woorden met ie of ei",
+  "soort": "woord",
+  "icoon": "👁",
+  "uitleg": "De bekende valkuil.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

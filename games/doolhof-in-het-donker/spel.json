@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-in-het-donker",
+  "naam": "Doolhof in het donker",
+  "soort": "puzzel",
+  "icoon": "🔦",
+  "uitleg": "Je ziet alleen wat dichtbij is.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

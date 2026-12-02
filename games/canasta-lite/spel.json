@@ -1,0 +1,11 @@
+{
+  "id": "canasta-lite",
+  "naam": "Canasta-lite",
+  "soort": "kaart",
+  "icoon": "🃂",
+  "uitleg": "Zeven kaarten op een rij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

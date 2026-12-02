@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-groenten",
+  "naam": "Memory met groenten",
+  "soort": "puzzel",
+  "icoon": "🥕",
+  "uitleg": "Alles wat groeit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

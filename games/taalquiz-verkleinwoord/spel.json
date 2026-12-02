@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-verkleinwoord",
+  "naam": "Taalquiz: verkleinwoord",
+  "soort": "woord",
+  "icoon": "🐣",
+  "uitleg": "Maak het klein.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

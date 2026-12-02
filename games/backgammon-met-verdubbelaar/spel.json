@@ -1,0 +1,11 @@
+{
+  "id": "backgammon-met-verdubbelaar",
+  "naam": "Backgammon met verdubbelaar",
+  "soort": "bord",
+  "icoon": "🎲",
+  "uitleg": "Zet de inzet op het spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-reeks-van-tien",
+  "naam": "Geheugen: reeks van tien",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Nu tien.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

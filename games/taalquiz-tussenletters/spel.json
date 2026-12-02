@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-tussenletters",
+  "naam": "Taalquiz: tussenletters",
+  "soort": "woord",
+  "icoon": "🧵",
+  "uitleg": "Hondenbelasting of hondbelasting?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

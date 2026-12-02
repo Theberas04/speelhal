@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-werkwoord-vervoegen",
+  "naam": "Taalquiz: werkwoord vervoegen",
+  "soort": "woord",
+  "icoon": "📖",
+  "uitleg": "Ik, jij, wij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

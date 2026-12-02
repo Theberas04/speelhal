@@ -1,0 +1,11 @@
+{
+  "id": "quoridor-met-muren",
+  "naam": "Quoridor met muren",
+  "soort": "bord",
+  "icoon": "🧱",
+  "uitleg": "Tien muren om te verdedigen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-namen",
+  "naam": "Woordzoeker met namen",
+  "soort": "woord",
+  "icoon": "👧",
+  "uitleg": "Jongens- en meisjesnamen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

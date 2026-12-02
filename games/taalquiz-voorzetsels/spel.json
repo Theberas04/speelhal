@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-voorzetsels",
+  "naam": "Taalquiz: voorzetsels",
+  "soort": "woord",
+  "icoon": "📍",
+  "uitleg": "In, op, achter, naast.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

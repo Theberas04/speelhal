@@ -1,0 +1,11 @@
+{
+  "id": "yajilin-groot",
+  "naam": "Yajilin groot",
+  "soort": "puzzel",
+  "icoon": "🔸",
+  "uitleg": "Lange lus met veel pijlen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

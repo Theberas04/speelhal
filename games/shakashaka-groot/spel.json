@@ -1,0 +1,11 @@
+{
+  "id": "shakashaka-groot",
+  "naam": "Shakashaka groot",
+  "soort": "puzzel",
+  "icoon": "🔺",
+  "uitleg": "Veel driehoeken vouwen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

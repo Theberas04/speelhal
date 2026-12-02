@@ -1,0 +1,11 @@
+{
+  "id": "vier-op-een-rij-met-blokkade",
+  "naam": "Vier op een rij met blokkade",
+  "soort": "bord",
+  "icoon": "🔴",
+  "uitleg": "Er staat een steen in de weg.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

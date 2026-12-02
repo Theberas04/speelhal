@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-de-ontdekking",
+  "naam": "Schaakpuzzel: de ontdekking",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Val aan door weg te gaan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

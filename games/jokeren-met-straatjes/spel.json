@@ -1,0 +1,11 @@
+{
+  "id": "jokeren-met-straatjes",
+  "naam": "Jokeren met straatjes",
+  "soort": "kaart",
+  "icoon": "🃑",
+  "uitleg": "Reeksen van vijf.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

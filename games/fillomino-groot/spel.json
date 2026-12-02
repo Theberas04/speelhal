@@ -1,0 +1,13 @@
+{
+  "id": "fillomino-groot",
+  "naam": "Fillomino groot",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Grote gebieden van gelijke grootte.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-gewichten-en-schalen",
+  "naam": "Puzzel met gewichten en schalen",
+  "soort": "denken",
+  "icoon": "⚖️",
+  "uitleg": "Vind het gewicht van elk blok.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

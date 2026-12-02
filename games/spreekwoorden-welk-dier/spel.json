@@ -1,0 +1,11 @@
+{
+  "id": "spreekwoorden-welk-dier",
+  "naam": "Spreekwoorden: welk dier?",
+  "soort": "woord",
+  "icoon": "🐾",
+  "uitleg": "Vul het dier in.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "priemgetallen-tot-100",
+  "naam": "Priemgetallen tot 100",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Welke zijn het?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

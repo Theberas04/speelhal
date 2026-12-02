@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-sport",
+  "naam": "Woordzoeker: sport",
+  "soort": "woord",
+  "icoon": "⚽",
+  "uitleg": "Alles wat je doet.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

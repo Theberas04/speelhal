@@ -1,0 +1,12 @@
+{
+  "id": "raketlancering",
+  "naam": "Raketlancering",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Stijg op zonder te ontploffen.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

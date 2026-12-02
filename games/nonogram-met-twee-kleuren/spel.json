@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-met-twee-kleuren",
+  "naam": "Nonogram met twee kleuren",
+  "soort": "puzzel",
+  "icoon": "🟥",
+  "uitleg": "Beperkt palet, extra regels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

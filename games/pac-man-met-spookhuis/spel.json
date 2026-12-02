@@ -1,0 +1,12 @@
+{
+  "id": "pac-man-met-spookhuis",
+  "naam": "Pac-Man met spookhuis",
+  "soort": "arcade",
+  "icoon": "🟡",
+  "uitleg": "Waar de spoken geboren worden. Een extra spook komt erbij.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

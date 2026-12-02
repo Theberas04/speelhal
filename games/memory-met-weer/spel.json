@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-weer",
+  "naam": "Memory met weer",
+  "soort": "puzzel",
+  "icoon": "🌦️",
+  "uitleg": "Zon, wolk, regen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "kropki-met-breuken",
+  "naam": "Kropki met breuken",
+  "soort": "puzzel",
+  "icoon": "⚫",
+  "uitleg": "Ook delingen en vermenigvuldigingen.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

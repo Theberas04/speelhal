@@ -1,0 +1,11 @@
+{
+  "id": "molenspel-met-vliegen",
+  "naam": "Molenspel met vliegen",
+  "soort": "bord",
+  "icoon": "⭕",
+  "uitleg": "Schijven die mogen springen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

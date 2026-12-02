@@ -1,0 +1,12 @@
+{
+  "id": "tabellen-lezen",
+  "naam": "Tabellen lezen",
+  "soort": "getal",
+  "icoon": "📋",
+  "uitleg": "Zoek de juiste waarde.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

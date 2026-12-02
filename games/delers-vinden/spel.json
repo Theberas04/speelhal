@@ -1,0 +1,12 @@
+{
+  "id": "delers-vinden",
+  "naam": "Delers vinden",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Welke getallen passen erin?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

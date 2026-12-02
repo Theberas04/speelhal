@@ -1,0 +1,12 @@
+{
+  "id": "knikkeren",
+  "naam": "Knikkeren",
+  "soort": "arcade",
+  "icoon": "🔵",
+  "uitleg": "Mik de knikkers uit het vak.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

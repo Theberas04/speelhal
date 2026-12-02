@@ -1,0 +1,12 @@
+{
+  "id": "patronen-getallen-met-sprongen",
+  "naam": "Patronen: getallen met sprongen",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Ontdek de regel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

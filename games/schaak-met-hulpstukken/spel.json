@@ -1,0 +1,11 @@
+{
+  "id": "schaak-met-hulpstukken",
+  "naam": "Schaak met hulpstukken",
+  "soort": "bord",
+  "icoon": "♟️",
+  "uitleg": "Extra stukken erbij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

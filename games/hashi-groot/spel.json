@@ -1,0 +1,11 @@
+{
+  "id": "hashi-groot",
+  "naam": "Hashi groot",
+  "soort": "puzzel",
+  "icoon": "🌉",
+  "uitleg": "Bruggen bouwen op een groot bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

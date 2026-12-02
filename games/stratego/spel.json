@@ -1,0 +1,11 @@
+{
+  "id": "stratego",
+  "naam": "Stratego",
+  "soort": "bord",
+  "icoon": "🚩",
+  "uitleg": "Verover de vlag.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

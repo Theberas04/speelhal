@@ -1,0 +1,12 @@
+{
+  "id": "touwtrekken",
+  "naam": "Touwtrekken",
+  "soort": "arcade",
+  "icoon": "🔗",
+  "uitleg": "Tik op het juiste ritme.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-kaartspel-onthouden",
+  "naam": "Geheugen: kaartspel onthouden",
+  "soort": "denken",
+  "icoon": "🃏",
+  "uitleg": "Onthoud waar de kaarten liggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

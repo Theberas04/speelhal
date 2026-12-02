@@ -1,0 +1,12 @@
+{
+  "id": "cryptogram-met-hints",
+  "naam": "Cryptogram met hints",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Letters die je cadeau krijgt.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

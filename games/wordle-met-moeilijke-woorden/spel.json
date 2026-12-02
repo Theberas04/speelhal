@@ -1,0 +1,11 @@
+{
+  "id": "wordle-met-moeilijke-woorden",
+  "naam": "Wordle met moeilijke woorden",
+  "soort": "woord",
+  "icoon": "🟨",
+  "uitleg": "Zeldzame woorden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

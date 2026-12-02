@@ -1,0 +1,12 @@
+{
+  "id": "trampoline-met-salto-s",
+  "naam": "Trampoline met salto's",
+  "soort": "arcade",
+  "icoon": "🤸",
+  "uitleg": "Draai rondjes in de lucht.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

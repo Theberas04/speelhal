@@ -1,0 +1,12 @@
+{
+  "id": "kansen-met-een-munt",
+  "naam": "Kansen met een munt",
+  "soort": "getal",
+  "icoon": "🪙",
+  "uitleg": "Kop of munt.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

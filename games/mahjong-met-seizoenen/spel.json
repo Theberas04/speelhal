@@ -1,0 +1,11 @@
+{
+  "id": "mahjong-met-seizoenen",
+  "naam": "Mahjong met seizoenen",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Extra steentjes die je kunt wegspelen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

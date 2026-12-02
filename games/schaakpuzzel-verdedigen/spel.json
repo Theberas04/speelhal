@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-verdedigen",
+  "naam": "Schaakpuzzel: verdedigen",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Vind de enige redding.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

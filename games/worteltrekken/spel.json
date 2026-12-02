@@ -1,0 +1,12 @@
+{
+  "id": "worteltrekken",
+  "naam": "Worteltrekken",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Van 144 naar 12.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

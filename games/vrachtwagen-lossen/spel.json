@@ -1,0 +1,12 @@
+{
+  "id": "vrachtwagen-lossen",
+  "naam": "Vrachtwagen lossen",
+  "soort": "arcade",
+  "icoon": "📦",
+  "uitleg": "Ruim de kratten op.",
+  "besturing": [
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "zetten"
+}

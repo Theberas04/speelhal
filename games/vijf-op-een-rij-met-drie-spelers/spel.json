@@ -1,0 +1,11 @@
+{
+  "id": "vijf-op-een-rij-met-drie-spelers",
+  "naam": "Vijf op een rij met drie spelers",
+  "soort": "bord",
+  "icoon": "🟣",
+  "uitleg": "Met zijn drieën op één bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

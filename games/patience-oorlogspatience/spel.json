@@ -1,0 +1,11 @@
+{
+  "id": "patience-oorlogspatience",
+  "naam": "Patience: Oorlogspatience",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Twee dekken, veel stapels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

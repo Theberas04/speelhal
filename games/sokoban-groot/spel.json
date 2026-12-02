@@ -1,0 +1,13 @@
+{
+  "id": "sokoban-groot",
+  "naam": "Sokoban groot",
+  "soort": "puzzel",
+  "icoon": "📦",
+  "uitleg": "Meer kisten, meer hoeken.",
+  "besturing": [
+    "pijltjes",
+    "toetsenbord",
+    "vegen"
+  ],
+  "scoreSoort": "zetten"
+}

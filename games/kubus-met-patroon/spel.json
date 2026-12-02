@@ -1,0 +1,11 @@
+{
+  "id": "kubus-met-patroon",
+  "naam": "Kubus met patroon",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Geen kleur per kant, maar een tekening.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

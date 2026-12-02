@@ -1,0 +1,11 @@
+{
+  "id": "patience-napoleon",
+  "naam": "Patience: Napoleon",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Voor de liefhebber.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

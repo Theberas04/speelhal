@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-bloemen",
+  "naam": "Woordzoeker: bloemen",
+  "soort": "woord",
+  "icoon": "🌸",
+  "uitleg": "Alles wat bloeit.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ontbinden-in-priemfactoren",
+  "naam": "Ontbinden in priemfactoren",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Schrijf als product.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

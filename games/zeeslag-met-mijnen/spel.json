@@ -1,0 +1,11 @@
+{
+  "id": "zeeslag-met-mijnen",
+  "naam": "Zeeslag met mijnen",
+  "soort": "bord",
+  "icoon": "💣",
+  "uitleg": "Vakken waar je niet mag schieten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

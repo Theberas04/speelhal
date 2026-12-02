@@ -1,0 +1,96 @@
+// Geheugen: reeks van vijf: onthoud de reeks.
+(function () {
+  "use strict";
+  var vlak = document.getElementById("vlak");
+  var SYMBOLEN = ["🐶","🐱","🐭","🐹","🐰","🦊","🐻","🐼","🐨","🐯","🦁","🐮","🐷","🐸","🐔","🐧"];
+  var LENGTE = 5;
+  var toonVak = document.createElement("div");
+  toonVak.style.cssText = "display:flex;justify-content:center;align-items:center;gap:8px;min-height:80px;";
+  vlak.appendChild(toonVak);
+  var regel = document.createElement("p");
+  regel.className = "klad";
+  vlak.appendChild(regel);
+  var kiesVak = document.createElement("div");
+  kiesVak.style.cssText = "display:grid;grid-template-columns:repeat(5,68px);gap:8px;justify-content:center;margin-top:10px;";
+  vlak.appendChild(kiesVak);
+  var reeks, stand, score, klaarV;
+
+  function schud(l) {
+    for (var i = l.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = l[i]; l[i] = l[j]; l[j] = t;
+    }
+    return l;
+  }
+  function blok(tekst, kleur) {
+    var d = document.createElement("div");
+    d.style.cssText = "width:64px;height:64px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;" +
+      "border-radius:12px;background:" + (kleur || "#eef1f9") + ";";
+    d.innerHTML = tekst;
+    return d;
+  }
+  function nieuw() {
+    klaarV = false; stand = 0; score = 0;
+    var pool = schud(SYMBOLEN.slice());
+    reeks = [];
+    for (var i = 0; i < LENGTE; i++) reeks.push(pool[i % pool.length]);
+    kiesVak.innerHTML = ""; toonVak.innerHTML = "";
+    regel.textContent = "Kijk goed...";
+    Speelhal.bezig(0);
+    toonReeks();
+  }
+  function toonReeks() {
+    var i = 0;
+    (function stap() {
+      if (klaarV) return;
+      toonVak.innerHTML = "";
+      if (i >= reeks.length) { setTimeout(kies, 350); return; }
+      toonVak.appendChild(blok(reeks[i], "#fff"));
+      i++;
+      setTimeout(stap, 550);
+    })();
+  }
+  function uniekeSym() {
+    var uit = [];
+    reeks.forEach(function (s) { if (uit.indexOf(s) < 0) uit.push(s); });
+    return uit;
+  }
+  function kies() {
+    if (klaarV) return;
+    stand = 0;
+    regel.textContent = "Klik de reeks in de juiste volgorde. Goed: " + score;
+    var opts = uniekeSym();
+    var overige = SYMBOLEN.filter(function (s) { return opts.indexOf(s) < 0; });
+    overige = schud(overige).slice(0, Math.max(0, 9 - opts.length));
+    opts = schud(opts.concat(overige));
+    kiesVak.innerHTML = "";
+    opts.forEach(function (s) {
+      var knop = document.createElement("button");
+      knop.type = "button"; knop.className = "knopje";
+      knop.style.cssText = "width:68px;height:68px;font-size:1.9rem;border-radius:12px;";
+      knop.innerHTML = s;
+      knop.addEventListener("click", function () { klik(s, knop); });
+      kiesVak.appendChild(knop);
+    });
+  }
+  function klik(s, knop) {
+    if (klaarV) return;
+    if (s === reeks[stand]) {
+      stand++; score += 1; Speelhal.bezig(score);
+      knop.style.background = "#cdebd6";
+      if (stand >= reeks.length) { klaarV = true; einde(true); }
+    } else {
+      knop.style.background = "#f6c9c9";
+      klaarV = true;
+      einde(false);
+    }
+  }
+  function einde(win) {
+    regel.textContent = win ? "Hele reeks goed! " + score + " van " + reeks.length + "." :
+      "Mis. Je had " + score + " van " + reeks.length + " goed.";
+    Speelhal.klaar({ score: score, tijdMs: null, gewonnen: win,
+      detail: score + " van " + reeks.length + " goed" });
+  }
+  window.spelOpnieuw = nieuw;
+  nieuw();
+})();

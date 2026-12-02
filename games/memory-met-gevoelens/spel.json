@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-gevoelens",
+  "naam": "Memory met gevoelens",
+  "soort": "puzzel",
+  "icoon": "😊",
+  "uitleg": "Blije en boze gezichtjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

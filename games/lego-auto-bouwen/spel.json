@@ -1,0 +1,11 @@
+{
+  "id": "lego-auto-bouwen",
+  "naam": "Lego-auto bouwen",
+  "soort": "denken",
+  "icoon": "🧩",
+  "uitleg": "Kies de juiste onderdelen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

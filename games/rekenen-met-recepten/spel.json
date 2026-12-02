@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-recepten",
+  "naam": "Rekenen met recepten",
+  "soort": "getal",
+  "icoon": "🍳",
+  "uitleg": "Voor zes personen in plaats van twee.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

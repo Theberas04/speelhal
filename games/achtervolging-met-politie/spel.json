@@ -1,0 +1,11 @@
+{
+  "id": "achtervolging-met-politie",
+  "naam": "Achtervolging met politie",
+  "soort": "arcade",
+  "icoon": "🚓",
+  "uitleg": "Blijf uit de buurt.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

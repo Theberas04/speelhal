@@ -1,0 +1,11 @@
+{
+  "id": "chinese-dammen-groot",
+  "naam": "Chinese dammen groot",
+  "soort": "bord",
+  "icoon": "⭐",
+  "uitleg": "Zeshoekig bord, ver springen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

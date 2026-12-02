@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-vier-kleuren",
+  "naam": "Simon met vier kleuren",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "De klassieker.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

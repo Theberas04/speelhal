@@ -1,0 +1,11 @@
+{
+  "id": "kubuspuzzel-4x4",
+  "naam": "Kubuspuzzel 4×4",
+  "soort": "puzzel",
+  "icoon": "🟦",
+  "uitleg": "De wraak van de kubus.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

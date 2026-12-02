@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-7x7",
+  "naam": "Sudoku 7×7",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Zeven bij zeven, blokken van 3 en 4.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

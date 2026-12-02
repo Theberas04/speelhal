@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-11",
+  "naam": "Tafel van 11",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 11.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

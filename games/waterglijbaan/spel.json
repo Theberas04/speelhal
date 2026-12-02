@@ -1,0 +1,11 @@
+{
+  "id": "waterglijbaan",
+  "naam": "Waterglijbaan",
+  "soort": "arcade",
+  "icoon": "💦",
+  "uitleg": "Blijf in de baan.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

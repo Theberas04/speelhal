@@ -1,0 +1,12 @@
+{
+  "id": "blokkenpuzzel-met-gewichten",
+  "naam": "Blokkenpuzzel met gewichten",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "Elk blok heeft een gewicht.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

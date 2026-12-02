@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-kleur-en-vorm-tegelijk",
+  "naam": "Geheugen: kleur en vorm tegelijk",
+  "soort": "denken",
+  "icoon": "🔷",
+  "uitleg": "Twee dingen onthouden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

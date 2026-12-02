@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-leestekens",
+  "naam": "Taalquiz: leestekens",
+  "soort": "woord",
+  "icoon": "💬",
+  "uitleg": "Waar horen de komma's?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

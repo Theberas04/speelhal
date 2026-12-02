@@ -1,0 +1,13 @@
+{
+  "id": "ruimteschietspel-met-upgrades",
+  "naam": "Ruimteschietspel met upgrades",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Beter geschut per level.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

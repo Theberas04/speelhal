@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-waternamen",
+  "naam": "Woordzoeker: waternamen",
+  "soort": "woord",
+  "icoon": "🌊",
+  "uitleg": "Rivieren en meren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

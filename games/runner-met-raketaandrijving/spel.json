@@ -1,0 +1,11 @@
+{
+  "id": "runner-met-raketaandrijving",
+  "naam": "Runner met raketaandrijving",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Even omhoog vliegen.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

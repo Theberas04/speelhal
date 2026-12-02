@@ -1,0 +1,12 @@
+{
+  "id": "frogger-met-verkeer",
+  "naam": "Frogger met verkeer",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Drukke weg, drukke rivier. Spring naar de overkant.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-pionpromotie",
+  "naam": "Schaakpuzzel: pionpromotie",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Haal de dame.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

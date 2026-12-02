@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-inhoud",
+  "naam": "Omrekenen inhoud",
+  "soort": "getal",
+  "icoon": "🥤",
+  "uitleg": "Van milliliter tot liter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

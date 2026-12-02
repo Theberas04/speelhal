@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-spiegels",
+  "naam": "Puzzel met spiegels",
+  "soort": "puzzel",
+  "icoon": "🪞",
+  "uitleg": "Laat het licht alle doelen raken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

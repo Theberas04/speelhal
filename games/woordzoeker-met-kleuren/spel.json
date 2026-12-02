@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-kleuren",
+  "naam": "Woordzoeker met kleuren",
+  "soort": "woord",
+  "icoon": "🌈",
+  "uitleg": "Kleuren erbij zoeken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

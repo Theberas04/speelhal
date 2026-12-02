@@ -1,0 +1,11 @@
+{
+  "id": "zevenen",
+  "naam": "Zevenen",
+  "soort": "kaart",
+  "icoon": "7️",
+  "uitleg": "Alles met zevens.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

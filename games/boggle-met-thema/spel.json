@@ -1,0 +1,11 @@
+{
+  "id": "boggle-met-thema",
+  "naam": "Boggle met thema",
+  "soort": "woord",
+  "icoon": "🎨",
+  "uitleg": "Alle woorden uit één hoek.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

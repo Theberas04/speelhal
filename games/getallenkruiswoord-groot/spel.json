@@ -1,0 +1,12 @@
+{
+  "id": "getallenkruiswoord-groot",
+  "naam": "Getallenkruiswoord groot",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Lange getallen, veel kruisjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

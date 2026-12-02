@@ -1,0 +1,12 @@
+{
+  "id": "kleiduiven-schieten",
+  "naam": "Kleiduiven schieten",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik vooruit.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

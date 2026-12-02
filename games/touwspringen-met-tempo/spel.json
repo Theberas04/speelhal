@@ -1,0 +1,12 @@
+{
+  "id": "touwspringen-met-tempo",
+  "naam": "Touwspringen met tempo",
+  "soort": "arcade",
+  "icoon": "🤸",
+  "uitleg": "Hoe langer, hoe sneller.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

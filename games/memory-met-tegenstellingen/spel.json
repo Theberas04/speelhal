@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-tegenstellingen",
+  "naam": "Memory met tegenstellingen",
+  "soort": "denken",
+  "icoon": "↔️",
+  "uitleg": "Groot bij klein.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-loperparen",
+  "naam": "Schaakpuzzel: loperparen",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Twee lopers tegen een koning.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

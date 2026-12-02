@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-met-oneven-vakken",
+  "naam": "Sudoku met oneven vakken",
+  "soort": "puzzel",
+  "icoon": "🔵",
+  "uitleg": "Alleen oneven cijfers in de grijze vakken.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-spreekwoorden",
+  "naam": "Woordzoeker met spreekwoorden",
+  "soort": "woord",
+  "icoon": "🗣️",
+  "uitleg": "Losse woorden uit gezegdes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

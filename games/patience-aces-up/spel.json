@@ -1,0 +1,11 @@
+{
+  "id": "patience-aces-up",
+  "naam": "Patience: Aces Up",
+  "soort": "kaart",
+  "icoon": "🂡",
+  "uitleg": "Ruim op met de azen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

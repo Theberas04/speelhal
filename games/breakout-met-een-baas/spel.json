@@ -1,0 +1,12 @@
+{
+  "id": "breakout-met-een-baas",
+  "naam": "Breakout met een baas",
+  "soort": "arcade",
+  "icoon": "👾",
+  "uitleg": "Elke tien levels wacht een baas met veel levens.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

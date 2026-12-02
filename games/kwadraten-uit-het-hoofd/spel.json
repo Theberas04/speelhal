@@ -1,0 +1,12 @@
+{
+  "id": "kwadraten-uit-het-hoofd",
+  "naam": "Kwadraten uit het hoofd",
+  "soort": "getal",
+  "icoon": "🔲",
+  "uitleg": "Tot 25 in ieder geval.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

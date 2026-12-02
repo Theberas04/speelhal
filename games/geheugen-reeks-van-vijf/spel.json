@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-reeks-van-vijf",
+  "naam": "Geheugen: reeks van vijf",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Onthoud vijf dingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

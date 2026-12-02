@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-lift",
+  "naam": "Puzzel met de lift",
+  "soort": "denken",
+  "icoon": "🛗",
+  "uitleg": "Wie stapt waar in en uit?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

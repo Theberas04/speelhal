@@ -1,0 +1,12 @@
+{
+  "id": "weer-wolken-en-wind",
+  "naam": "Weer: wolken en wind",
+  "soort": "woord",
+  "icoon": "🌦️",
+  "uitleg": "Hoe heet het? Kies het juiste weerwoord.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

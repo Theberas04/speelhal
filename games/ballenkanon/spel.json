@@ -1,0 +1,11 @@
+{
+  "id": "ballenkanon",
+  "naam": "Ballenkanon",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Schiet zoveel mogelijk ballen op tijd.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

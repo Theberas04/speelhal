@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-met-sleutels-en-deuren",
+  "naam": "Doolhof met sleutels en deuren",
+  "soort": "puzzel",
+  "icoon": "🗝️",
+  "uitleg": "Eerst zoeken, dan pas verder.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

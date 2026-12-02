@@ -1,1919 +1,470 @@
 [
  {
-  "nummer": 2868,
-  "id": "lettergrepen-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: de herfst",
-  "soort": "woord",
+  "nummer": 1419,
+  "id": "nonogram-15x15-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 15x15: een boot",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit de herfst in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een boot tevoorschijn komt."
  },
  {
-  "nummer": 2869,
-  "id": "rijmwoorden-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema de herfst die op elkaar rijmen."
- },
- {
-  "nummer": 2870,
-  "id": "spelling-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Spelling: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema de herfst."
- },
- {
-  "nummer": 2871,
-  "id": "dictee-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Dictee: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over de herfst goed over dat je hoort."
- },
- {
-  "nummer": 2872,
-  "id": "woorden-sorteren-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: de herfst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit de herfst naar de juiste groep."
- },
- {
-  "nummer": 2873,
-  "id": "zinnen-maken-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema de herfst."
- },
- {
-  "nummer": 2874,
-  "id": "quiz-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Quiz: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over de herfst."
- },
- {
-  "nummer": 2875,
-  "id": "bingo-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Bingo: de herfst",
-  "soort": "woord",
+  "nummer": 1420,
+  "id": "mens-erger-je-niet",
+  "groep": "Kaart en bord",
+  "naam": "Mens erger je niet",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema de herfst."
+  "uitleg": "Bordspel: mens erger je niet -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2876,
-  "id": "letters-rapen-de-herfst",
+  "nummer": 1421,
+  "id": "woorden-sorteren-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: de herfst",
+  "naam": "Woorden sorteren: beroepen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit beroepen naar de juiste groep."
+ },
+ {
+  "nummer": 1422,
+  "id": "schaapjes-hoeden",
+  "groep": "Arcade en reflex",
+  "naam": "Schaapjes hoeden",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de herfst."
+  "uitleg": "Houd de kudde bij elkaar."
  },
  {
-  "nummer": 2877,
-  "id": "woorden-van-vijf-letters-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: de herfst",
-  "soort": "woord",
+  "nummer": 1423,
+  "id": "rekenen-schatten-hoe-groot-iets-is",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: schatten hoe groot iets is",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de herfst."
+  "uitleg": "Rekenspel met schatten hoe groot iets is: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2878,
-  "id": "woorden-aanvullen-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: de herfst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit de herfst."
- },
- {
-  "nummer": 2879,
-  "id": "wat-hoort-er-niet-bij-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van de herfst past."
- },
- {
-  "nummer": 2880,
-  "id": "woordentrap-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: de herfst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit de herfst die steeds een letter langer worden."
- },
- {
-  "nummer": 2881,
-  "id": "raad-het-woord-met-plaatjes-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: de herfst",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit de herfst aan de hand van tekeningen."
- },
- {
-  "nummer": 2882,
-  "id": "verbind-de-woorden-de-herfst",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: de herfst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit de herfst met de juiste omschrijving."
- },
- {
-  "nummer": 2883,
-  "id": "woordzoeker-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema de lente in een letterrooster."
- },
- {
-  "nummer": 2884,
-  "id": "woordzoeker-groot-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over de lente."
- },
- {
-  "nummer": 2885,
-  "id": "woordzoeker-met-geheimen-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over de lente waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2886,
-  "id": "galgje-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Galgje: de lente",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema de lente letter voor letter."
- },
- {
-  "nummer": 2887,
-  "id": "galgje-met-hints-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: de lente",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over de lente, met een hint bij elke fout."
- },
- {
-  "nummer": 2888,
-  "id": "anagrammen-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema de lente weer goed."
- },
- {
-  "nummer": 2889,
-  "id": "kruiswoordpuzzel-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema de lente in het rooster."
- },
- {
-  "nummer": 2890,
-  "id": "woordladder-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: de lente",
-  "soort": "woord",
+  "nummer": 1424,
+  "id": "memory-met-woorden-schoolspullen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: schoolspullen",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit de lente bij het andere."
+  "uitleg": "Zoek de woorden uit het thema schoolspullen bij elkaar."
  },
  {
-  "nummer": 2891,
-  "id": "lettergrepen-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: de lente",
-  "soort": "woord",
+  "nummer": 1425,
+  "id": "nonogram-15x15-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 15x15: een vogel",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit de lente in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een vogel tevoorschijn komt."
  },
  {
-  "nummer": 2892,
-  "id": "rijmwoorden-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema de lente die op elkaar rijmen."
- },
- {
-  "nummer": 2893,
-  "id": "spelling-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Spelling: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema de lente."
- },
- {
-  "nummer": 2894,
-  "id": "dictee-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Dictee: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over de lente goed over dat je hoort."
- },
- {
-  "nummer": 2895,
-  "id": "woorden-sorteren-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit de lente naar de juiste groep."
- },
- {
-  "nummer": 2896,
-  "id": "zinnen-maken-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema de lente."
- },
- {
-  "nummer": 2897,
-  "id": "quiz-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Quiz: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over de lente."
- },
- {
-  "nummer": 2898,
-  "id": "bingo-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Bingo: de lente",
-  "soort": "woord",
+  "nummer": 1426,
+  "id": "ganzenbord",
+  "groep": "Kaart en bord",
+  "naam": "Ganzenbord",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema de lente."
+  "uitleg": "Bordspel: ganzenbord -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2899,
-  "id": "letters-rapen-de-lente",
+  "nummer": 1427,
+  "id": "zinnen-maken-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: de lente",
+  "naam": "Zinnen maken: beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de lente."
+  "uitleg": "Maak zinnen met de woorden uit het thema beroepen."
  },
  {
-  "nummer": 2900,
-  "id": "woorden-van-vijf-letters-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: de lente",
-  "soort": "woord",
+  "nummer": 1428,
+  "id": "bijtjes-naar-de-korf",
+  "groep": "Arcade en reflex",
+  "naam": "Bijtjes naar de korf",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de lente."
+  "uitleg": "Breng de bijtjes thuis."
  },
  {
-  "nummer": 2901,
-  "id": "woorden-aanvullen-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: de lente",
-  "soort": "woord",
+  "nummer": 1429,
+  "id": "sommenrace-schatten-hoe-groot-iets-is",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: schatten hoe groot iets is",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit de lente."
+  "uitleg": "Race tegen de klok met sommen over schatten hoe groot iets is."
  },
  {
-  "nummer": 2902,
-  "id": "wat-hoort-er-niet-bij-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van de lente past."
- },
- {
-  "nummer": 2903,
-  "id": "woordentrap-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: de lente",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit de lente die steeds een letter langer worden."
- },
- {
-  "nummer": 2904,
-  "id": "raad-het-woord-met-plaatjes-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: de lente",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit de lente aan de hand van tekeningen."
- },
- {
-  "nummer": 2905,
-  "id": "verbind-de-woorden-de-lente",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: de lente",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit de lente met de juiste omschrijving."
- },
- {
-  "nummer": 2906,
-  "id": "woordzoeker-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema huisdieren in een letterrooster."
- },
- {
-  "nummer": 2907,
-  "id": "woordzoeker-groot-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over huisdieren."
- },
- {
-  "nummer": 2908,
-  "id": "woordzoeker-met-geheimen-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over huisdieren waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2909,
-  "id": "galgje-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema huisdieren letter voor letter."
- },
- {
-  "nummer": 2910,
-  "id": "galgje-met-hints-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over huisdieren, met een hint bij elke fout."
- },
- {
-  "nummer": 2911,
-  "id": "anagrammen-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema huisdieren weer goed."
- },
- {
-  "nummer": 2912,
-  "id": "kruiswoordpuzzel-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema huisdieren in het rooster."
- },
- {
-  "nummer": 2913,
-  "id": "woordladder-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: huisdieren",
-  "soort": "woord",
+  "nummer": 1430,
+  "id": "memory-in-het-donker-schoolspullen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: schoolspullen",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit huisdieren bij het andere."
+  "uitleg": "Memory over schoolspullen waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2914,
-  "id": "lettergrepen-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: huisdieren",
-  "soort": "woord",
+  "nummer": 1431,
+  "id": "nonogram-15x15-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 15x15: een appel",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit huisdieren in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een appel tevoorschijn komt."
  },
  {
-  "nummer": 2915,
-  "id": "rijmwoorden-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema huisdieren die op elkaar rijmen."
- },
- {
-  "nummer": 2916,
-  "id": "spelling-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Spelling: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema huisdieren."
- },
- {
-  "nummer": 2917,
-  "id": "dictee-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Dictee: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over huisdieren goed over dat je hoort."
- },
- {
-  "nummer": 2918,
-  "id": "woorden-sorteren-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit huisdieren naar de juiste groep."
- },
- {
-  "nummer": 2919,
-  "id": "zinnen-maken-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema huisdieren."
- },
- {
-  "nummer": 2920,
-  "id": "quiz-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Quiz: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over huisdieren."
- },
- {
-  "nummer": 2921,
-  "id": "bingo-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Bingo: huisdieren",
-  "soort": "woord",
+  "nummer": 1432,
+  "id": "slangen-en-ladders",
+  "groep": "Kaart en bord",
+  "naam": "Slangen en ladders",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema huisdieren."
+  "uitleg": "Bordspel: slangen en ladders -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2922,
-  "id": "letters-rapen-huisdieren",
+  "nummer": 1433,
+  "id": "quiz-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: huisdieren",
+  "naam": "Quiz: beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit huisdieren."
+  "uitleg": "Tien meerkeuzevragen over beroepen."
  },
  {
-  "nummer": 2923,
-  "id": "woorden-van-vijf-letters-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: huisdieren",
-  "soort": "woord",
+  "nummer": 1434,
+  "id": "mieren-opruimen",
+  "groep": "Arcade en reflex",
+  "naam": "Mieren opruimen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema huisdieren."
+  "uitleg": "Verzamel de kruimels."
  },
  {
-  "nummer": 2924,
-  "id": "woorden-aanvullen-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit huisdieren."
- },
- {
-  "nummer": 2925,
-  "id": "wat-hoort-er-niet-bij-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? huisdieren",
-  "soort": "woord",
+  "nummer": 1435,
+  "id": "rekenen-getallenlijn",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: getallenlijn",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van huisdieren past."
+  "uitleg": "Rekenspel met getallenlijn: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2926,
-  "id": "woordentrap-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit huisdieren die steeds een letter langer worden."
- },
- {
-  "nummer": 2927,
-  "id": "raad-het-woord-met-plaatjes-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit huisdieren aan de hand van tekeningen."
- },
- {
-  "nummer": 2928,
-  "id": "verbind-de-woorden-huisdieren",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: huisdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit huisdieren met de juiste omschrijving."
- },
- {
-  "nummer": 2929,
-  "id": "woordzoeker-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema boerderijdieren in een letterrooster."
- },
- {
-  "nummer": 2930,
-  "id": "woordzoeker-groot-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over boerderijdieren."
- },
- {
-  "nummer": 2931,
-  "id": "woordzoeker-met-geheimen-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over boerderijdieren waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2932,
-  "id": "galgje-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema boerderijdieren letter voor letter."
- },
- {
-  "nummer": 2933,
-  "id": "galgje-met-hints-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over boerderijdieren, met een hint bij elke fout."
- },
- {
-  "nummer": 2934,
-  "id": "anagrammen-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema boerderijdieren weer goed."
- },
- {
-  "nummer": 2935,
-  "id": "kruiswoordpuzzel-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema boerderijdieren in het rooster."
- },
- {
-  "nummer": 2936,
-  "id": "woordladder-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: boerderijdieren",
-  "soort": "woord",
+  "nummer": 1436,
+  "id": "memory-groot-schoolspullen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: schoolspullen",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit boerderijdieren bij het andere."
+  "uitleg": "Memory over schoolspullen met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2937,
-  "id": "lettergrepen-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: boerderijdieren",
-  "soort": "woord",
+  "nummer": 1437,
+  "id": "nonogram-20x20-een-huis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een huis",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit boerderijdieren in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een huis tevoorschijn komt."
  },
  {
-  "nummer": 2938,
-  "id": "rijmwoorden-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema boerderijdieren die op elkaar rijmen."
+  "nummer": 1438,
+  "id": "schaakvariant-doorgeefschaak",
+  "groep": "Kaart en bord",
+  "naam": "Schaakvariant: doorgeefschaak",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: schaakvariant: doorgeefschaak -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2939,
-  "id": "spelling-boerderijdieren",
+  "nummer": 1439,
+  "id": "bingo-beroepen",
   "groep": "Woord en taal",
-  "naam": "Spelling: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema boerderijdieren."
- },
- {
-  "nummer": 2940,
-  "id": "dictee-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Dictee: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over boerderijdieren goed over dat je hoort."
- },
- {
-  "nummer": 2941,
-  "id": "woorden-sorteren-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit boerderijdieren naar de juiste groep."
- },
- {
-  "nummer": 2942,
-  "id": "zinnen-maken-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema boerderijdieren."
- },
- {
-  "nummer": 2943,
-  "id": "quiz-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Quiz: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over boerderijdieren."
- },
- {
-  "nummer": 2944,
-  "id": "bingo-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Bingo: boerderijdieren",
+  "naam": "Bingo: beroepen",
   "soort": "woord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema boerderijdieren."
+  "uitleg": "Speel bingo met woorden uit het thema beroepen."
  },
  {
-  "nummer": 2945,
-  "id": "letters-rapen-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Letters rapen: boerderijdieren",
-  "soort": "woord",
+  "nummer": 1440,
+  "id": "boodschappen-dragen",
+  "groep": "Arcade en reflex",
+  "naam": "Boodschappen dragen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit boerderijdieren."
+  "uitleg": "Balanceer de boodschappen naar huis."
  },
  {
-  "nummer": 2946,
-  "id": "woorden-van-vijf-letters-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema boerderijdieren."
- },
- {
-  "nummer": 2947,
-  "id": "woorden-aanvullen-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: boerderijdieren",
-  "soort": "woord",
+  "nummer": 1441,
+  "id": "sommenrace-getallenlijn",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: getallenlijn",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit boerderijdieren."
+  "uitleg": "Race tegen de klok met sommen over getallenlijn."
  },
  {
-  "nummer": 2948,
-  "id": "wat-hoort-er-niet-bij-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van boerderijdieren past."
- },
- {
-  "nummer": 2949,
-  "id": "woordentrap-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit boerderijdieren die steeds een letter langer worden."
- },
- {
-  "nummer": 2950,
-  "id": "raad-het-woord-met-plaatjes-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit boerderijdieren aan de hand van tekeningen."
- },
- {
-  "nummer": 2951,
-  "id": "verbind-de-woorden-boerderijdieren",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: boerderijdieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit boerderijdieren met de juiste omschrijving."
- },
- {
-  "nummer": 2952,
-  "id": "woordzoeker-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema wilde dieren in een letterrooster."
- },
- {
-  "nummer": 2953,
-  "id": "woordzoeker-groot-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over wilde dieren."
- },
- {
-  "nummer": 2954,
-  "id": "woordzoeker-met-geheimen-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over wilde dieren waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2955,
-  "id": "galgje-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema wilde dieren letter voor letter."
- },
- {
-  "nummer": 2956,
-  "id": "galgje-met-hints-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over wilde dieren, met een hint bij elke fout."
- },
- {
-  "nummer": 2957,
-  "id": "anagrammen-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema wilde dieren weer goed."
- },
- {
-  "nummer": 2958,
-  "id": "kruiswoordpuzzel-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema wilde dieren in het rooster."
- },
- {
-  "nummer": 2959,
-  "id": "woordladder-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: wilde dieren",
-  "soort": "woord",
+  "nummer": 1442,
+  "id": "memory-met-woorden-de-keuken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de keuken",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit wilde dieren bij het andere."
+  "uitleg": "Zoek de woorden uit het thema de keuken bij elkaar."
  },
  {
-  "nummer": 2960,
-  "id": "lettergrepen-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: wilde dieren",
-  "soort": "woord",
+  "nummer": 1443,
+  "id": "nonogram-20x20-een-kat",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een kat",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit wilde dieren in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een kat tevoorschijn komt."
  },
  {
-  "nummer": 2961,
-  "id": "rijmwoorden-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema wilde dieren die op elkaar rijmen."
- },
- {
-  "nummer": 2962,
-  "id": "spelling-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Spelling: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema wilde dieren."
- },
- {
-  "nummer": 2963,
-  "id": "dictee-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Dictee: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over wilde dieren goed over dat je hoort."
- },
- {
-  "nummer": 2964,
-  "id": "woorden-sorteren-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit wilde dieren naar de juiste groep."
- },
- {
-  "nummer": 2965,
-  "id": "zinnen-maken-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema wilde dieren."
- },
- {
-  "nummer": 2966,
-  "id": "quiz-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Quiz: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over wilde dieren."
- },
- {
-  "nummer": 2967,
-  "id": "bingo-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Bingo: wilde dieren",
-  "soort": "woord",
+  "nummer": 1444,
+  "id": "schaken-met-handicap",
+  "groep": "Kaart en bord",
+  "naam": "Schaken met handicap",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema wilde dieren."
+  "uitleg": "Bordspel: schaken met handicap -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2968,
-  "id": "letters-rapen-wilde-dieren",
+  "nummer": 1445,
+  "id": "letters-rapen-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: wilde dieren",
+  "naam": "Letters rapen: beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit wilde dieren."
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit beroepen."
  },
  {
-  "nummer": 2969,
-  "id": "woorden-van-vijf-letters-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: wilde dieren",
-  "soort": "woord",
+  "nummer": 1446,
+  "id": "stapelen-zonder-vallen",
+  "groep": "Arcade en reflex",
+  "naam": "Stapelen zonder vallen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema wilde dieren."
+  "uitleg": "Stapel de blokken zo hoog je kunt."
  },
  {
-  "nummer": 2970,
-  "id": "woorden-aanvullen-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit wilde dieren."
- },
- {
-  "nummer": 2971,
-  "id": "wat-hoort-er-niet-bij-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? wilde dieren",
-  "soort": "woord",
+  "nummer": 1447,
+  "id": "rekenen-gemiddelde-uitrekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: gemiddelde uitrekenen",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van wilde dieren past."
+  "uitleg": "Rekenspel met gemiddelde uitrekenen: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2972,
-  "id": "woordentrap-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit wilde dieren die steeds een letter langer worden."
- },
- {
-  "nummer": 2973,
-  "id": "raad-het-woord-met-plaatjes-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit wilde dieren aan de hand van tekeningen."
- },
- {
-  "nummer": 2974,
-  "id": "verbind-de-woorden-wilde-dieren",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: wilde dieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit wilde dieren met de juiste omschrijving."
- },
- {
-  "nummer": 2975,
-  "id": "woordzoeker-groot-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over vogels."
- },
- {
-  "nummer": 2976,
-  "id": "woordzoeker-met-geheimen-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over vogels waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2977,
-  "id": "galgje-vogels",
-  "groep": "Woord en taal",
-  "naam": "Galgje: vogels",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema vogels letter voor letter."
- },
- {
-  "nummer": 2978,
-  "id": "galgje-met-hints-vogels",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: vogels",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over vogels, met een hint bij elke fout."
- },
- {
-  "nummer": 2979,
-  "id": "anagrammen-vogels",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema vogels weer goed."
- },
- {
-  "nummer": 2980,
-  "id": "kruiswoordpuzzel-vogels",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema vogels in het rooster."
- },
- {
-  "nummer": 2981,
-  "id": "woordladder-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: vogels",
-  "soort": "woord",
+  "nummer": 1448,
+  "id": "memory-in-het-donker-de-keuken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de keuken",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit vogels bij het andere."
+  "uitleg": "Memory over de keuken waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2982,
-  "id": "lettergrepen-vogels",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: vogels",
-  "soort": "woord",
+  "nummer": 1449,
+  "id": "nonogram-20x20-een-hart",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een hart",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit vogels in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een hart tevoorschijn komt."
  },
  {
-  "nummer": 2983,
-  "id": "rijmwoorden-vogels",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema vogels die op elkaar rijmen."
- },
- {
-  "nummer": 2984,
-  "id": "spelling-vogels",
-  "groep": "Woord en taal",
-  "naam": "Spelling: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema vogels."
- },
- {
-  "nummer": 2985,
-  "id": "dictee-vogels",
-  "groep": "Woord en taal",
-  "naam": "Dictee: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over vogels goed over dat je hoort."
- },
- {
-  "nummer": 2986,
-  "id": "woorden-sorteren-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit vogels naar de juiste groep."
- },
- {
-  "nummer": 2987,
-  "id": "zinnen-maken-vogels",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema vogels."
- },
- {
-  "nummer": 2988,
-  "id": "quiz-vogels",
-  "groep": "Woord en taal",
-  "naam": "Quiz: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over vogels."
- },
- {
-  "nummer": 2989,
-  "id": "bingo-vogels",
-  "groep": "Woord en taal",
-  "naam": "Bingo: vogels",
-  "soort": "woord",
+  "nummer": 1450,
+  "id": "ludo",
+  "groep": "Kaart en bord",
+  "naam": "Ludo",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema vogels."
+  "uitleg": "Bordspel: ludo -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2990,
-  "id": "letters-rapen-vogels",
+  "nummer": 1451,
+  "id": "woorden-van-vijf-letters-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: vogels",
+  "naam": "Woorden van vijf letters: beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vogels."
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema beroepen."
  },
  {
-  "nummer": 2991,
-  "id": "woorden-van-vijf-letters-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: vogels",
-  "soort": "woord",
+  "nummer": 1452,
+  "id": "torens-bouwen-onder-tijdsdruk",
+  "groep": "Arcade en reflex",
+  "naam": "Torens bouwen onder tijdsdruk",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vogels."
+  "uitleg": "Bouw hoger dan de tegenstander."
  },
  {
-  "nummer": 2992,
-  "id": "woorden-aanvullen-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: vogels",
-  "soort": "woord",
+  "nummer": 1453,
+  "id": "sommenrace-gemiddelde-uitrekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: gemiddelde uitrekenen",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit vogels."
+  "uitleg": "Race tegen de klok met sommen over gemiddelde uitrekenen."
  },
  {
-  "nummer": 2993,
-  "id": "wat-hoort-er-niet-bij-vogels",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van vogels past."
- },
- {
-  "nummer": 2994,
-  "id": "woordentrap-vogels",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: vogels",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit vogels die steeds een letter langer worden."
- },
- {
-  "nummer": 2995,
-  "id": "raad-het-woord-met-plaatjes-vogels",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: vogels",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit vogels aan de hand van tekeningen."
- },
- {
-  "nummer": 2996,
-  "id": "verbind-de-woorden-vogels",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: vogels",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit vogels met de juiste omschrijving."
- },
- {
-  "nummer": 2997,
-  "id": "woordzoeker-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema vissen in een letterrooster."
- },
- {
-  "nummer": 2998,
-  "id": "woordzoeker-groot-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over vissen."
- },
- {
-  "nummer": 2999,
-  "id": "woordzoeker-met-geheimen-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over vissen waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 3000,
-  "id": "galgje-vissen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: vissen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema vissen letter voor letter."
- },
- {
-  "nummer": 3001,
-  "id": "galgje-met-hints-vissen",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: vissen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over vissen, met een hint bij elke fout."
- },
- {
-  "nummer": 3002,
-  "id": "anagrammen-vissen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema vissen weer goed."
- },
- {
-  "nummer": 3003,
-  "id": "kruiswoordpuzzel-vissen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema vissen in het rooster."
- },
- {
-  "nummer": 3004,
-  "id": "woordladder-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: vissen",
-  "soort": "woord",
+  "nummer": 1454,
+  "id": "memory-groot-de-keuken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de keuken",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit vissen bij het andere."
+  "uitleg": "Memory over de keuken met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 3005,
-  "id": "lettergrepen-vissen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: vissen",
-  "soort": "woord",
+  "nummer": 1455,
+  "id": "nonogram-20x20-een-raket",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een raket",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit vissen in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een raket tevoorschijn komt."
  },
  {
-  "nummer": 3006,
-  "id": "rijmwoorden-vissen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema vissen die op elkaar rijmen."
- },
- {
-  "nummer": 3007,
-  "id": "spelling-vissen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema vissen."
- },
- {
-  "nummer": 3008,
-  "id": "dictee-vissen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over vissen goed over dat je hoort."
- },
- {
-  "nummer": 3009,
-  "id": "woorden-sorteren-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit vissen naar de juiste groep."
- },
- {
-  "nummer": 3010,
-  "id": "zinnen-maken-vissen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema vissen."
- },
- {
-  "nummer": 3011,
-  "id": "quiz-vissen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over vissen."
- },
- {
-  "nummer": 3012,
-  "id": "bingo-vissen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: vissen",
-  "soort": "woord",
+  "nummer": 1456,
+  "id": "molen-nine-men-s-morris",
+  "groep": "Kaart en bord",
+  "naam": "Molen (nine men's morris)",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema vissen."
+  "uitleg": "Bordspel: molen (nine men's morris) -- speel het uit tegen de computer."
  },
  {
-  "nummer": 3013,
-  "id": "letters-rapen-vissen",
+  "nummer": 1457,
+  "id": "woorden-aanvullen-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: vissen",
+  "naam": "Woorden aanvullen: beroepen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit beroepen."
+ },
+ {
+  "nummer": 1458,
+  "id": "glazen-vullen",
+  "groep": "Arcade en reflex",
+  "naam": "Glazen vullen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vissen."
+  "uitleg": "Vul elk glas precies tot de streep."
  },
  {
-  "nummer": 3014,
-  "id": "woorden-van-vijf-letters-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: vissen",
-  "soort": "woord",
+  "nummer": 1459,
+  "id": "rekenen-kwadraatgetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: kwadraatgetallen",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vissen."
+  "uitleg": "Rekenspel met kwadraatgetallen: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 3015,
-  "id": "woorden-aanvullen-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit vissen."
- },
- {
-  "nummer": 3016,
-  "id": "wat-hoort-er-niet-bij-vissen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van vissen past."
- },
- {
-  "nummer": 3017,
-  "id": "woordentrap-vissen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: vissen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit vissen die steeds een letter langer worden."
- },
- {
-  "nummer": 3018,
-  "id": "raad-het-woord-met-plaatjes-vissen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: vissen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit vissen aan de hand van tekeningen."
- },
- {
-  "nummer": 3019,
-  "id": "verbind-de-woorden-vissen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: vissen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit vissen met de juiste omschrijving."
- },
- {
-  "nummer": 3020,
-  "id": "woordzoeker-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema insecten in een letterrooster."
- },
- {
-  "nummer": 3021,
-  "id": "woordzoeker-groot-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over insecten."
- },
- {
-  "nummer": 3022,
-  "id": "woordzoeker-met-geheimen-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over insecten waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 3023,
-  "id": "galgje-insecten",
-  "groep": "Woord en taal",
-  "naam": "Galgje: insecten",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema insecten letter voor letter."
- },
- {
-  "nummer": 3024,
-  "id": "galgje-met-hints-insecten",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: insecten",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over insecten, met een hint bij elke fout."
- },
- {
-  "nummer": 3025,
-  "id": "anagrammen-insecten",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema insecten weer goed."
- },
- {
-  "nummer": 3026,
-  "id": "kruiswoordpuzzel-insecten",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema insecten in het rooster."
- },
- {
-  "nummer": 3027,
-  "id": "woordladder-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: insecten",
-  "soort": "woord",
+  "nummer": 1460,
+  "id": "memory-met-woorden-de-ruimte",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de ruimte",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit insecten bij het andere."
+  "uitleg": "Zoek de woorden uit het thema de ruimte bij elkaar."
  },
  {
-  "nummer": 3028,
-  "id": "lettergrepen-insecten",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: insecten",
-  "soort": "woord",
+  "nummer": 1461,
+  "id": "nonogram-20x20-een-bloem",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een bloem",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit insecten in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een bloem tevoorschijn komt."
  },
  {
-  "nummer": 3029,
-  "id": "rijmwoorden-insecten",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema insecten die op elkaar rijmen."
- },
- {
-  "nummer": 3030,
-  "id": "spelling-insecten",
-  "groep": "Woord en taal",
-  "naam": "Spelling: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema insecten."
- },
- {
-  "nummer": 3031,
-  "id": "dictee-insecten",
-  "groep": "Woord en taal",
-  "naam": "Dictee: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over insecten goed over dat je hoort."
- },
- {
-  "nummer": 3032,
-  "id": "woorden-sorteren-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit insecten naar de juiste groep."
- },
- {
-  "nummer": 3033,
-  "id": "zinnen-maken-insecten",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema insecten."
- },
- {
-  "nummer": 3034,
-  "id": "quiz-insecten",
-  "groep": "Woord en taal",
-  "naam": "Quiz: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over insecten."
- },
- {
-  "nummer": 3035,
-  "id": "bingo-insecten",
-  "groep": "Woord en taal",
-  "naam": "Bingo: insecten",
-  "soort": "woord",
+  "nummer": 1462,
+  "id": "twaalf-molens",
+  "groep": "Kaart en bord",
+  "naam": "Twaalf-molens",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema insecten."
+  "uitleg": "Bordspel: twaalf-molens -- speel het uit tegen de computer."
  },
  {
-  "nummer": 3036,
-  "id": "letters-rapen-insecten",
+  "nummer": 1463,
+  "id": "wat-hoort-er-niet-bij-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: insecten",
+  "naam": "Wat hoort er niet bij? beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit insecten."
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van beroepen past."
  },
  {
-  "nummer": 3037,
-  "id": "woorden-van-vijf-letters-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: insecten",
-  "soort": "woord",
+  "nummer": 1464,
+  "id": "water-overgieten",
+  "groep": "Arcade en reflex",
+  "naam": "Water overgieten",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema insecten."
+  "uitleg": "Giet het water zonder te morsen."
  },
  {
-  "nummer": 3038,
-  "id": "woorden-aanvullen-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: insecten",
-  "soort": "woord",
+  "nummer": 1465,
+  "id": "sommenrace-kwadraatgetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: kwadraatgetallen",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit insecten."
+  "uitleg": "Race tegen de klok met sommen over kwadraatgetallen."
  },
  {
-  "nummer": 3039,
-  "id": "wat-hoort-er-niet-bij-insecten",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van insecten past."
- },
- {
-  "nummer": 3040,
-  "id": "woordentrap-insecten",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: insecten",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit insecten die steeds een letter langer worden."
- },
- {
-  "nummer": 3041,
-  "id": "raad-het-woord-met-plaatjes-insecten",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: insecten",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit insecten aan de hand van tekeningen."
- },
- {
-  "nummer": 3042,
-  "id": "verbind-de-woorden-insecten",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: insecten",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit insecten met de juiste omschrijving."
- },
- {
-  "nummer": 3043,
-  "id": "woordzoeker-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema reptielen in een letterrooster."
- },
- {
-  "nummer": 3044,
-  "id": "woordzoeker-groot-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over reptielen."
- },
- {
-  "nummer": 3045,
-  "id": "woordzoeker-met-geheimen-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over reptielen waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 3046,
-  "id": "galgje-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: reptielen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema reptielen letter voor letter."
- },
- {
-  "nummer": 3047,
-  "id": "galgje-met-hints-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: reptielen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over reptielen, met een hint bij elke fout."
- },
- {
-  "nummer": 3048,
-  "id": "anagrammen-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema reptielen weer goed."
- },
- {
-  "nummer": 3049,
-  "id": "kruiswoordpuzzel-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema reptielen in het rooster."
- },
- {
-  "nummer": 3050,
-  "id": "woordladder-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: reptielen",
-  "soort": "woord",
+  "nummer": 1466,
+  "id": "memory-in-het-donker-de-ruimte",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de ruimte",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit reptielen bij het andere."
+  "uitleg": "Memory over de ruimte waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 3051,
-  "id": "lettergrepen-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: reptielen",
-  "soort": "woord",
+  "nummer": 1467,
+  "id": "nonogram-20x20-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een boot",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit reptielen in de juiste lettergrepen."
+  "uitleg": "Een groot nonogram waarin een boot tevoorschijn komt."
  },
  {
-  "nummer": 3052,
-  "id": "rijmwoorden-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema reptielen die op elkaar rijmen."
- },
- {
-  "nummer": 3053,
-  "id": "spelling-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema reptielen."
- },
- {
-  "nummer": 3054,
-  "id": "dictee-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over reptielen goed over dat je hoort."
- },
- {
-  "nummer": 3055,
-  "id": "woorden-sorteren-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit reptielen naar de juiste groep."
- },
- {
-  "nummer": 3056,
-  "id": "zinnen-maken-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema reptielen."
- },
- {
-  "nummer": 3057,
-  "id": "quiz-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over reptielen."
- },
- {
-  "nummer": 3058,
-  "id": "bingo-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: reptielen",
-  "soort": "woord",
+  "nummer": 1468,
+  "id": "vos-en-ganzen",
+  "groep": "Kaart en bord",
+  "naam": "Vos en ganzen",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema reptielen."
+  "uitleg": "Bordspel: vos en ganzen -- speel het uit tegen de computer."
  },
  {
-  "nummer": 3059,
-  "id": "letters-rapen-reptielen",
+  "nummer": 1469,
+  "id": "woordentrap-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: reptielen",
+  "naam": "Woordentrap: beroepen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reptielen."
+  "uitleg": "Maak woorden uit beroepen die steeds een letter langer worden."
  },
  {
-  "nummer": 3060,
-  "id": "woorden-van-vijf-letters-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: reptielen",
-  "soort": "woord",
+  "nummer": 1470,
+  "id": "ballonnen-doorprikken",
+  "groep": "Arcade en reflex",
+  "naam": "Ballonnen doorprikken",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema reptielen."
- },
- {
-  "nummer": 3061,
-  "id": "woorden-aanvullen-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit reptielen."
- },
- {
-  "nummer": 3062,
-  "id": "wat-hoort-er-niet-bij-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van reptielen past."
- },
- {
-  "nummer": 3063,
-  "id": "woordentrap-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: reptielen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit reptielen die steeds een letter langer worden."
- },
- {
-  "nummer": 3064,
-  "id": "raad-het-woord-met-plaatjes-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: reptielen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit reptielen aan de hand van tekeningen."
- },
- {
-  "nummer": 3065,
-  "id": "verbind-de-woorden-reptielen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: reptielen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit reptielen met de juiste omschrijving."
- },
- {
-  "nummer": 3066,
-  "id": "woordzoeker-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema zeedieren in een letterrooster."
- },
- {
-  "nummer": 3067,
-  "id": "woordzoeker-groot-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over zeedieren."
- },
- {
-  "nummer": 3068,
-  "id": "woordzoeker-met-geheimen-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over zeedieren waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 3069,
-  "id": "galgje-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema zeedieren letter voor letter."
- },
- {
-  "nummer": 3070,
-  "id": "galgje-met-hints-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over zeedieren, met een hint bij elke fout."
- },
- {
-  "nummer": 3071,
-  "id": "anagrammen-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema zeedieren weer goed."
- },
- {
-  "nummer": 3072,
-  "id": "kruiswoordpuzzel-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema zeedieren in het rooster."
- },
- {
-  "nummer": 3073,
-  "id": "woordladder-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit zeedieren bij het andere."
- },
- {
-  "nummer": 3074,
-  "id": "lettergrepen-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit zeedieren in de juiste lettergrepen."
- },
- {
-  "nummer": 3075,
-  "id": "rijmwoorden-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema zeedieren die op elkaar rijmen."
- },
- {
-  "nummer": 3076,
-  "id": "spelling-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Spelling: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema zeedieren."
- },
- {
-  "nummer": 3077,
-  "id": "dictee-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Dictee: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over zeedieren goed over dat je hoort."
- },
- {
-  "nummer": 3078,
-  "id": "woorden-sorteren-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit zeedieren naar de juiste groep."
- },
- {
-  "nummer": 3079,
-  "id": "zinnen-maken-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema zeedieren."
- },
- {
-  "nummer": 3080,
-  "id": "quiz-zeedieren",
-  "groep": "Woord en taal",
-  "naam": "Quiz: zeedieren",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over zeedieren."
+  "uitleg": "Knal ze allemaal voor de tijd om is."
  }
 ]

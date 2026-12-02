@@ -1,0 +1,12 @@
+{
+  "id": "keuken-kookwoorden",
+  "naam": "Keuken: kookwoorden",
+  "soort": "woord",
+  "icoon": "🍳",
+  "uitleg": "Wat betekent het kookwoord?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

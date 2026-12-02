@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-wat-is-erbij-gekomen",
+  "naam": "Geheugen: wat is erbij gekomen?",
+  "soort": "denken",
+  "icoon": "➕",
+  "uitleg": "Zoek het nieuwe voorwerp.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

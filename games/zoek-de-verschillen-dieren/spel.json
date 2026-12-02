@@ -1,0 +1,12 @@
+{
+  "id": "zoek-de-verschillen-dieren",
+  "naam": "Zoek de verschillen: dieren",
+  "soort": "puzzel",
+  "icoon": "🐄",
+  "uitleg": "Tien verschillen in de wei.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-fruit",
+  "naam": "Memory met fruit",
+  "soort": "puzzel",
+  "icoon": "🍎",
+  "uitleg": "Alles wat zoet is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

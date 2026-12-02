@@ -1,0 +1,12 @@
+{
+  "id": "getallen-op-volgorde-zetten",
+  "naam": "Getallen op volgorde zetten",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Klein naar groot, snel.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

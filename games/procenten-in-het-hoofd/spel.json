@@ -1,0 +1,12 @@
+{
+  "id": "procenten-in-het-hoofd",
+  "naam": "Procenten in het hoofd",
+  "soort": "getal",
+  "icoon": "％",
+  "uitleg": "Tien, twintig, vijfentwintig procent.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

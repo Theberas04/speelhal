@@ -1,0 +1,11 @@
+{
+  "id": "magisch-vierkant-5x5",
+  "naam": "Magisch vierkant 5×5",
+  "soort": "puzzel",
+  "icoon": "✨",
+  "uitleg": "Som 65 in elke richting.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

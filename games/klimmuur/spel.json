@@ -1,0 +1,11 @@
+{
+  "id": "klimmuur",
+  "naam": "Klimmuur",
+  "soort": "arcade",
+  "icoon": "🧗",
+  "uitleg": "Bovenaan zien te komen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

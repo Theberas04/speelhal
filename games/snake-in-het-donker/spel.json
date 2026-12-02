@@ -1,0 +1,12 @@
+{
+  "id": "snake-in-het-donker",
+  "naam": "Snake in het donker",
+  "soort": "arcade",
+  "icoon": "🌑",
+  "uitleg": "Je ziet alleen een stukje rond je kop.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

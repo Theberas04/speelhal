@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-20x20",
+  "naam": "Woordzoeker 20×20",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Groot rooster, veel woorden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

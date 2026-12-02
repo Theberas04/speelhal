@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-met-even-vakken",
+  "naam": "Sudoku met even vakken",
+  "soort": "puzzel",
+  "icoon": "🟢",
+  "uitleg": "Alleen even cijfers in de grijze vakken.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

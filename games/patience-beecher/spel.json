@@ -1,0 +1,11 @@
+{
+  "id": "patience-beecher",
+  "naam": "Patience: Beecher",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Twee dekken, eigen tempo.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

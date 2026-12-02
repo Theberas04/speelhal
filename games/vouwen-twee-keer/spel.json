@@ -1,0 +1,12 @@
+{
+  "id": "vouwen-twee-keer",
+  "naam": "Vouwen: twee keer",
+  "soort": "denken",
+  "icoon": "📄",
+  "uitleg": "Dubbele vouw.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

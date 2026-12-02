@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-met-tips",
+  "naam": "Sudoku met tips",
+  "soort": "puzzel",
+  "icoon": "💡",
+  "uitleg": "Het spel wijst de volgende logische stap aan.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

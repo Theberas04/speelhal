@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-kleding",
+  "naam": "Woordzoeker: kleding",
+  "soort": "woord",
+  "icoon": "👕",
+  "uitleg": "Van sok tot jas.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

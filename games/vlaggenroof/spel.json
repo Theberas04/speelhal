@@ -1,0 +1,11 @@
+{
+  "id": "vlaggenroof",
+  "naam": "Vlaggenroof",
+  "soort": "arcade",
+  "icoon": "🚩",
+  "uitleg": "Pak de vlag en kom terug.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "gewonnen"
+}

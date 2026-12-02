@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-geluid",
+  "naam": "Simon met geluid",
+  "soort": "denken",
+  "icoon": "🔊",
+  "uitleg": "Alleen horen, niet zien.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

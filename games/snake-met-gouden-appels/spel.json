@@ -1,0 +1,12 @@
+{
+  "id": "snake-met-gouden-appels",
+  "naam": "Snake met gouden appels",
+  "soort": "arcade",
+  "icoon": "🍎",
+  "uitleg": "Soms verschijnt een gouden appel voor extra punten.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

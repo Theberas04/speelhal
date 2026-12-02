@@ -1,0 +1,11 @@
+{
+  "id": "zebra-puzzel-groot",
+  "naam": "Zebra-puzzel groot",
+  "soort": "denken",
+  "icoon": "🦓",
+  "uitleg": "Zes personen, zes huizen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

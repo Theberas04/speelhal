@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-met-thema",
+  "naam": "Kruiswoord met thema",
+  "soort": "puzzel",
+  "icoon": "📝",
+  "uitleg": "Alles uit één onderwerp.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

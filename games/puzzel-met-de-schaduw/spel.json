@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-schaduw",
+  "naam": "Puzzel met de schaduw",
+  "soort": "denken",
+  "icoon": "🌞",
+  "uitleg": "Hoe laat is het?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

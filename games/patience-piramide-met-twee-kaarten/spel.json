@@ -1,0 +1,11 @@
+{
+  "id": "patience-piramide-met-twee-kaarten",
+  "naam": "Patience: Piramide met twee kaarten",
+  "soort": "kaart",
+  "icoon": "🔺",
+  "uitleg": "Tel door tot dertien.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

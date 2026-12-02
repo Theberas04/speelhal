@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-samenstellingen-met-streepje",
+  "naam": "Taalquiz: samenstellingen met streepje",
+  "soort": "woord",
+  "icoon": "✂",
+  "uitleg": "Niet-bestaand of niet bestaand?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

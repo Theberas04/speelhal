@@ -1,0 +1,13 @@
+{
+  "id": "renban-sudoku",
+  "naam": "Renban sudoku",
+  "soort": "puzzel",
+  "icoon": "📏",
+  "uitleg": "Opeenvolgende reeksen in één vakje.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

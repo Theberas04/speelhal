@@ -1,0 +1,11 @@
+{
+  "id": "beroepen-vroeger-en-nu",
+  "naam": "Beroepen: vroeger en nu",
+  "soort": "woord",
+  "icoon": "🏛",
+  "uitleg": "Oude beroepen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

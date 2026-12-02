@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-geld-2",
+  "naam": "Rekenen met geld",
+  "soort": "getal",
+  "icoon": "💶",
+  "uitleg": "Betalen en teruggeven.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

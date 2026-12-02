@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-getallenreeks",
+  "naam": "Geheugen: getallenreeks",
+  "soort": "denken",
+  "icoon": "🔢",
+  "uitleg": "Zeg de getallen na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

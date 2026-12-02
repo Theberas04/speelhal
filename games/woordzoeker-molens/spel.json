@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-molens",
+  "naam": "Woordzoeker: molens",
+  "soort": "woord",
+  "icoon": "🏡",
+  "uitleg": "Alle soorten molens.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

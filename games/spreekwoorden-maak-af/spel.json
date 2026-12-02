@@ -1,0 +1,11 @@
+{
+  "id": "spreekwoorden-maak-af",
+  "naam": "Spreekwoorden: maak af",
+  "soort": "woord",
+  "icoon": "💬",
+  "uitleg": "Het bekende vervolg.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "thermo-sudoku",
+  "naam": "Thermo sudoku",
+  "soort": "puzzel",
+  "icoon": "🌡",
+  "uitleg": "Warmtemeters die oplopen.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tafeltennis",
+  "naam": "Tafeltennis",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Snel en klein.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

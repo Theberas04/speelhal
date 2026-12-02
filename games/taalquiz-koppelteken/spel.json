@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-koppelteken",
+  "naam": "Taalquiz: koppelteken",
+  "soort": "woord",
+  "icoon": "➖",
+  "uitleg": "Wanneer een streepje?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

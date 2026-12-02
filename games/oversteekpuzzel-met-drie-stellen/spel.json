@@ -1,0 +1,11 @@
+{
+  "id": "oversteekpuzzel-met-drie-stellen",
+  "naam": "Oversteekpuzzel met drie stellen",
+  "soort": "puzzel",
+  "icoon": "🛶",
+  "uitleg": "Drie stellen over de rivier.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

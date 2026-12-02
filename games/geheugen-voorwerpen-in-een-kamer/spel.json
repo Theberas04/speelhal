@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-voorwerpen-in-een-kamer",
+  "naam": "Geheugen: voorwerpen in een kamer",
+  "soort": "denken",
+  "icoon": "🏠",
+  "uitleg": "Wat lag waar?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

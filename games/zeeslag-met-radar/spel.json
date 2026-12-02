@@ -1,0 +1,11 @@
+{
+  "id": "zeeslag-met-radar",
+  "naam": "Zeeslag met radar",
+  "soort": "bord",
+  "icoon": "📡",
+  "uitleg": "Je ziet maar één plek per keer.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

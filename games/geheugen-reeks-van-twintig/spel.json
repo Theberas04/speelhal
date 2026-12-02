@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-reeks-van-twintig",
+  "naam": "Geheugen: reeks van twintig",
+  "soort": "denken",
+  "icoon": "🧠",
+  "uitleg": "Voor de durvers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rummy",
+  "naam": "Rummy",
+  "soort": "kaart",
+  "icoon": "🃋",
+  "uitleg": "Leg rijtjes en setjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pingpong-in-het-donker",
+  "naam": "Pingpong in het donker",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Alleen de bal licht op.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

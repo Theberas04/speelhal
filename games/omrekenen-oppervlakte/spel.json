@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-oppervlakte",
+  "naam": "Omrekenen oppervlakte",
+  "soort": "getal",
+  "icoon": "📐",
+  "uitleg": "Van vierkante centimeter tot hectare.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

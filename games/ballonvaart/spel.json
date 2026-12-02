@@ -1,0 +1,12 @@
+{
+  "id": "ballonvaart",
+  "naam": "Ballonvaart",
+  "soort": "arcade",
+  "icoon": "🎈",
+  "uitleg": "Blijf zweven en ontwijk de vogels.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

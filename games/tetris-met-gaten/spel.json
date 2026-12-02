@@ -1,0 +1,12 @@
+{
+  "id": "tetris-met-gaten",
+  "naam": "Tetris met gaten",
+  "soort": "arcade",
+  "icoon": "🧱",
+  "uitleg": "Extra gaten in de stapel. Ruim de rijen op.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rodelen",
+  "naam": "Rodelen",
+  "soort": "arcade",
+  "icoon": "🛷",
+  "uitleg": "Snel de baan af.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

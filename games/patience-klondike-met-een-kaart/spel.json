@@ -1,0 +1,11 @@
+{
+  "id": "patience-klondike-met-een-kaart",
+  "naam": "Patience: Klondike met één kaart",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "De makkelijkste variant.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

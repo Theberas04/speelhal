@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-trappen-van-vergelijking",
+  "naam": "Taalquiz: trappen van vergelijking",
+  "soort": "woord",
+  "icoon": "📈",
+  "uitleg": "Goed, beter, best.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

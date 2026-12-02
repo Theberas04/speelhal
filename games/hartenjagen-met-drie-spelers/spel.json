@@ -1,0 +1,11 @@
+{
+  "id": "hartenjagen-met-drie-spelers",
+  "naam": "Hartenjagen met drie spelers",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "Met zijn drieën.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

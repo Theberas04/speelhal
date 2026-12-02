@@ -1,0 +1,12 @@
+{
+  "id": "procenten-met-btw",
+  "naam": "Procenten met btw",
+  "soort": "getal",
+  "icoon": "🧾",
+  "uitleg": "Reken terug.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

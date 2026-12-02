@@ -1,0 +1,11 @@
+{
+  "id": "patience-oplopend",
+  "naam": "Patience: Oplopend",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Van zeven naar aas.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-torens",
+  "naam": "Sudoku-torens",
+  "soort": "puzzel",
+  "icoon": "🏰",
+  "uitleg": "Zichtlijnen van buitenaf.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

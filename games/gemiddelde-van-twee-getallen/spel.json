@@ -1,0 +1,12 @@
+{
+  "id": "gemiddelde-van-twee-getallen",
+  "naam": "Gemiddelde van twee getallen",
+  "soort": "getal",
+  "icoon": "📊",
+  "uitleg": "Het midden vinden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

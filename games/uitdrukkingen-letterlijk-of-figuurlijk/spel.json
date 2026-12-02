@@ -1,0 +1,11 @@
+{
+  "id": "uitdrukkingen-letterlijk-of-figuurlijk",
+  "naam": "Uitdrukkingen: letterlijk of figuurlijk",
+  "soort": "woord",
+  "icoon": "🗣",
+  "uitleg": "Denk aan de betekenis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

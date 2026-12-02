@@ -1,0 +1,11 @@
+{
+  "id": "gezegdes-rijmend-afmaken",
+  "naam": "Gezegdes: rijmend afmaken",
+  "soort": "woord",
+  "icoon": "🎯",
+  "uitleg": "Rijm helpt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

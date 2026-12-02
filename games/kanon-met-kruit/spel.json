@@ -1,0 +1,12 @@
+{
+  "id": "kanon-met-kruit",
+  "naam": "Kanon met kruit",
+  "soort": "arcade",
+  "icoon": "💥",
+  "uitleg": "Laad niet te veel.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

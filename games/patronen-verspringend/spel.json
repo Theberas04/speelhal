@@ -1,0 +1,12 @@
+{
+  "id": "patronen-verspringend",
+  "naam": "Patronen: verspringend",
+  "soort": "denken",
+  "icoon": "📈",
+  "uitleg": "Elke stap anders.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

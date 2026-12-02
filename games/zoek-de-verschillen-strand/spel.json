@@ -1,0 +1,12 @@
+{
+  "id": "zoek-de-verschillen-strand",
+  "naam": "Zoek de verschillen: strand",
+  "soort": "puzzel",
+  "icoon": "🏖️",
+  "uitleg": "Tien verschillen op het zand.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-hoofdsteden",
+  "naam": "Woordzoeker: hoofdsteden",
+  "soort": "woord",
+  "icoon": "🏛",
+  "uitleg": "Van Brussel tot Warschau.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

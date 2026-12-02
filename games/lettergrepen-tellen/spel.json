@@ -1,0 +1,12 @@
+{
+  "id": "lettergrepen-tellen",
+  "naam": "Lettergrepen tellen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Hoeveel lettergrepen heeft het woord?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

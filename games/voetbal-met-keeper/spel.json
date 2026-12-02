@@ -1,0 +1,12 @@
+{
+  "id": "voetbal-met-keeper",
+  "naam": "Voetbal met keeper",
+  "soort": "arcade",
+  "icoon": "⚽",
+  "uitleg": "Mik langs de keeper.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "verstoppertje-zoeken",
+  "naam": "Verstoppertje zoeken",
+  "soort": "arcade",
+  "icoon": "🔍",
+  "uitleg": "Vind iedereen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pionnenrace-op-het-schaakbord",
+  "naam": "Pionnenrace op het schaakbord",
+  "soort": "bord",
+  "icoon": "🏁",
+  "uitleg": "Wie het eerst de overkant haalt.",
+  "besturing": [
+    "pijltjestoetsen",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

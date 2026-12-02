@@ -1,0 +1,13 @@
+{
+  "id": "boksen-met-timing",
+  "naam": "Boksen met timing",
+  "soort": "arcade",
+  "icoon": "🥊",
+  "uitleg": "Ontwijk en sla terug.",
+  "besturing": [
+    "spatie",
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

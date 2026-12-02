@@ -1,0 +1,11 @@
+{
+  "id": "hex-11x11",
+  "naam": "Hex 11×11",
+  "soort": "bord",
+  "icoon": "⬡",
+  "uitleg": "Het klassieke verbindingsspel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

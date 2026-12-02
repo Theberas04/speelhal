@@ -1,0 +1,12 @@
+{
+  "id": "squash",
+  "naam": "Squash",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "De muur als tegenstander.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

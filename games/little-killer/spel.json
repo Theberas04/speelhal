@@ -1,0 +1,13 @@
+{
+  "id": "little-killer",
+  "naam": "Little Killer",
+  "soort": "puzzel",
+  "icoon": "🧮",
+  "uitleg": "De som staat buiten het bord.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "halma-met-springen",
+  "naam": "Halma met springen",
+  "soort": "bord",
+  "icoon": "🔷",
+  "uitleg": "Spring over alles heen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

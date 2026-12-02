@@ -1,0 +1,11 @@
+{
+  "id": "levensweg",
+  "naam": "Levensweg",
+  "soort": "bord",
+  "icoon": "🚗",
+  "uitleg": "Wie eindigt het beste?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

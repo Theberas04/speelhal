@@ -1,0 +1,11 @@
+{
+  "id": "kuromasu-groot",
+  "naam": "Kuromasu groot",
+  "soort": "puzzel",
+  "icoon": "🔎",
+  "uitleg": "Lange zichtlijnen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

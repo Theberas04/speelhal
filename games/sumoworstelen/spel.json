@@ -1,0 +1,12 @@
+{
+  "id": "sumoworstelen",
+  "naam": "Sumoworstelen",
+  "soort": "arcade",
+  "icoon": "🥋",
+  "uitleg": "Duw de ander uit de ring.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "schatten-van-aantallen",
+  "naam": "Schatten van aantallen",
+  "soort": "getal",
+  "icoon": "🔮",
+  "uitleg": "Hoeveel ongeveer?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

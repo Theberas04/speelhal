@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-werkwoorden",
+  "naam": "Woordzoeker met werkwoorden",
+  "soort": "woord",
+  "icoon": "🏃",
+  "uitleg": "Allemaal werkwoorden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

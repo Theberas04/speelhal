@@ -1,0 +1,11 @@
+{
+  "id": "ganzenbord-met-tegenslagen",
+  "naam": "Ganzenbord met tegenslagen",
+  "soort": "bord",
+  "icoon": "🪿",
+  "uitleg": "Terug naar af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

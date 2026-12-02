@@ -1,0 +1,12 @@
+{
+  "id": "zoek-de-verschillen-stad",
+  "naam": "Zoek de verschillen: stad",
+  "soort": "puzzel",
+  "icoon": "🏙️",
+  "uitleg": "Tien verschillen op straat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd",
+  "kleur": "#2563eb"
+}

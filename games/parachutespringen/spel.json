@@ -1,0 +1,12 @@
+{
+  "id": "parachutespringen",
+  "naam": "Parachutespringen",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Land precies op het doel.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

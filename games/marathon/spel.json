@@ -1,0 +1,11 @@
+{
+  "id": "marathon",
+  "naam": "Marathon",
+  "soort": "arcade",
+  "icoon": "🏃‍♀️",
+  "uitleg": "Houd het tempo vol.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

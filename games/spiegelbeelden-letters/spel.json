@@ -1,0 +1,12 @@
+{
+  "id": "spiegelbeelden-letters",
+  "naam": "Spiegelbeelden: letters",
+  "soort": "denken",
+  "icoon": "🅰️",
+  "uitleg": "Welke letter is gespiegeld?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

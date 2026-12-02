@@ -1,0 +1,11 @@
+{
+  "id": "luciferspuzzel-groot",
+  "naam": "Luciferspuzzel groot",
+  "soort": "puzzel",
+  "icoon": "🔥",
+  "uitleg": "Verplaats twee lucifers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

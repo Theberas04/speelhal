@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-voetbalclubs",
+  "naam": "Memory met voetbalclubs",
+  "soort": "puzzel",
+  "icoon": "⚽",
+  "uitleg": "Paren van clubs.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

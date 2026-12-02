@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-5x5",
+  "naam": "Sudoku 5×5",
+  "soort": "puzzel",
+  "icoon": "🧩",
+  "uitleg": "Vijf bij vijf met blokken van 2 en 3.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

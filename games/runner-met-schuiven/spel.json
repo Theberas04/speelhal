@@ -1,0 +1,11 @@
+{
+  "id": "runner-met-schuiven",
+  "naam": "Runner met schuiven",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Springen en glijden.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

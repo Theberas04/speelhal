@@ -1,0 +1,13 @@
+{
+  "id": "rush-hour-moeilijk",
+  "naam": "Rush Hour moeilijk",
+  "soort": "puzzel",
+  "icoon": "🚗",
+  "uitleg": "Veel blokken, weinig ruimte.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "zetten"
+}

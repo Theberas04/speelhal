@@ -1,0 +1,12 @@
+{
+  "id": "spiegelbeelden-figuren",
+  "naam": "Spiegelbeelden: figuren",
+  "soort": "denken",
+  "icoon": "🪞",
+  "uitleg": "Zoek de echte spiegelversie.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

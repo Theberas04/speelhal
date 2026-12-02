@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-in-het-donker",
+  "naam": "Sudoku in het donker",
+  "soort": "puzzel",
+  "icoon": "🌙",
+  "uitleg": "Zwarte achtergrond, rustig voor de ogen.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

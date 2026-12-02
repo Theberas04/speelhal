@@ -1,0 +1,12 @@
+{
+  "id": "dieren-groepen",
+  "naam": "Dieren: groepen",
+  "soort": "woord",
+  "icoon": "🐝",
+  "uitleg": "Hoe heet een groep bij elkaar horende dieren?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

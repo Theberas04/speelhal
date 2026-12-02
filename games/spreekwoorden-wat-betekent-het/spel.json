@@ -1,0 +1,11 @@
+{
+  "id": "spreekwoorden-wat-betekent-het",
+  "naam": "Spreekwoorden: wat betekent het?",
+  "soort": "woord",
+  "icoon": "🤔",
+  "uitleg": "Kies de juiste uitleg.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

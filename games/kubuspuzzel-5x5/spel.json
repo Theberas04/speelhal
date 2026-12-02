@@ -1,0 +1,11 @@
+{
+  "id": "kubuspuzzel-5x5",
+  "naam": "Kubuspuzzel 5×5",
+  "soort": "puzzel",
+  "icoon": "🟪",
+  "uitleg": "Voor de doorgewinterde draaier.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "kakuro-12x12",
+  "naam": "Kakuro 12×12",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Groot en pittig.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "parkeerpuzzel",
+  "naam": "Parkeerpuzzel",
+  "soort": "arcade",
+  "icoon": "🅿️",
+  "uitleg": "Schuif de auto's eruit.",
+  "besturing": [
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "zetten"
+}

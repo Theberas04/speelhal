@@ -1,0 +1,11 @@
+{
+  "id": "ridder-en-schurk",
+  "naam": "Ridder en schurk",
+  "soort": "denken",
+  "icoon": "🛡",
+  "uitleg": "Wie liegt er altijd?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

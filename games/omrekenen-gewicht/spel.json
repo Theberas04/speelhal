@@ -1,0 +1,12 @@
+{
+  "id": "omrekenen-gewicht",
+  "naam": "Omrekenen gewicht",
+  "soort": "getal",
+  "icoon": "⚖",
+  "uitleg": "Van gram tot ton.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

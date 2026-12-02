@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-beroepen",
+  "naam": "Memory met beroepen",
+  "soort": "puzzel",
+  "icoon": "👷",
+  "uitleg": "Van bakker tot piloot.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

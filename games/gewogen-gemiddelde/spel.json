@@ -1,0 +1,12 @@
+{
+  "id": "gewogen-gemiddelde",
+  "naam": "Gewogen gemiddelde",
+  "soort": "getal",
+  "icoon": "⚖",
+  "uitleg": "Met weging.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

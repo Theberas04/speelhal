@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-voor-kinderen",
+  "naam": "Sudoku voor kinderen",
+  "soort": "puzzel",
+  "icoon": "👶",
+  "uitleg": "Met plaatjes in plaats van cijfers.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

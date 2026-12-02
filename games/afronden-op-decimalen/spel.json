@@ -1,0 +1,12 @@
+{
+  "id": "afronden-op-decimalen",
+  "naam": "Afronden op decimalen",
+  "soort": "getal",
+  "icoon": "🔢",
+  "uitleg": "Twee cijfers achter de komma.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

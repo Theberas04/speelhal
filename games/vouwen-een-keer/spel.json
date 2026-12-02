@@ -1,0 +1,12 @@
+{
+  "id": "vouwen-een-keer",
+  "naam": "Vouwen: één keer",
+  "soort": "denken",
+  "icoon": "📄",
+  "uitleg": "Wat zie je door het gat?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

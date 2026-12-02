@@ -1,0 +1,11 @@
+{
+  "id": "cluedo-met-drie-verdachten",
+  "naam": "Cluedo met drie verdachten",
+  "soort": "bord",
+  "icoon": "🔍",
+  "uitleg": "Kortere potjes.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

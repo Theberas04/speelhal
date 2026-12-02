@@ -1,0 +1,12 @@
+{
+  "id": "puzzel-met-het-touw",
+  "naam": "Puzzel met het touw",
+  "soort": "denken",
+  "icoon": "🪢",
+  "uitleg": "Hoe lang is het touw?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

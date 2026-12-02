@@ -1,0 +1,11 @@
+{
+  "id": "nurikabe-groot",
+  "naam": "Nurikabe groot",
+  "soort": "puzzel",
+  "icoon": "🏝",
+  "uitleg": "Twintig bij twintig eilanden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

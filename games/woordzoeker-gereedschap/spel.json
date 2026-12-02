@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-gereedschap",
+  "naam": "Woordzoeker: gereedschap",
+  "soort": "woord",
+  "icoon": "🔧",
+  "uitleg": "Alles uit de schuur.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

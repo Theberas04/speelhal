@@ -1,0 +1,11 @@
+{
+  "id": "blokus-met-alle-stukken",
+  "naam": "Blokus met alle stukken",
+  "soort": "bord",
+  "icoon": "🟥",
+  "uitleg": "Zo groot mogelijk leggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

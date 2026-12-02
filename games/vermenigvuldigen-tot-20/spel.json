@@ -1,0 +1,12 @@
+{
+  "id": "vermenigvuldigen-tot-20",
+  "naam": "Vermenigvuldigen tot 20",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Getallen boven de tien.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

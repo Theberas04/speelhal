@@ -1,0 +1,12 @@
+{
+  "id": "roeiwedstrijd",
+  "naam": "Roeiwedstrijd",
+  "soort": "arcade",
+  "icoon": "🚣",
+  "uitleg": "Houd het ritme vast.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

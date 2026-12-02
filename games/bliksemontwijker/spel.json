@@ -1,0 +1,11 @@
+{
+  "id": "bliksemontwijker",
+  "naam": "Bliksemontwijker",
+  "soort": "arcade",
+  "icoon": "⚡",
+  "uitleg": "Wijk uit voor de bliksem.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

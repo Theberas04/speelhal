@@ -1,0 +1,12 @@
+{
+  "id": "patronen-grafisch",
+  "naam": "Patronen: grafisch",
+  "soort": "denken",
+  "icoon": "⬛",
+  "uitleg": "Welke vorm past erin?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

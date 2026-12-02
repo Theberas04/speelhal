@@ -1,0 +1,11 @@
+{
+  "id": "doolhof-van-de-dag",
+  "naam": "Doolhof van de dag",
+  "soort": "puzzel",
+  "icoon": "📅",
+  "uitleg": "Elke dag een nieuw doolhof.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

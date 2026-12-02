@@ -1,0 +1,11 @@
+{
+  "id": "wordle-met-zes-letters-2",
+  "naam": "Wordle met zes letters",
+  "soort": "woord",
+  "icoon": "🟦",
+  "uitleg": "Langer woord, even wennen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "zetten"
+}

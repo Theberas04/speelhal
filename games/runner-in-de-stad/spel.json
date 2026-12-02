@@ -1,0 +1,11 @@
+{
+  "id": "runner-in-de-stad",
+  "naam": "Runner in de stad",
+  "soort": "arcade",
+  "icoon": "🏙",
+  "uitleg": "Over daken en door steegjes.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

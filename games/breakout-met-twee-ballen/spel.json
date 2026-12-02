@@ -1,0 +1,12 @@
+{
+  "id": "breakout-met-twee-ballen",
+  "naam": "Breakout met twee ballen",
+  "soort": "arcade",
+  "icoon": "🎾",
+  "uitleg": "Twee keer zo druk: stuur twee ballen tegelijk.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

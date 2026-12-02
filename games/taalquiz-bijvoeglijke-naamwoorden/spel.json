@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-bijvoeglijke-naamwoorden",
+  "naam": "Taalquiz: bijvoeglijke naamwoorden",
+  "soort": "woord",
+  "icoon": "🎨",
+  "uitleg": "Hoe is het?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

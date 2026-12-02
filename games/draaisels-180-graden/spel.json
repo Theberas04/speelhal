@@ -1,0 +1,12 @@
+{
+  "id": "draaisels-180-graden",
+  "naam": "Draaisels: 180 graden",
+  "soort": "denken",
+  "icoon": "🔃",
+  "uitleg": "Half rond.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

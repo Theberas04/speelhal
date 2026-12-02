@@ -1,0 +1,13 @@
+{
+  "id": "kropki",
+  "naam": "Kropki",
+  "soort": "puzzel",
+  "icoon": "⚫",
+  "uitleg": "Stippen tussen de vakjes.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

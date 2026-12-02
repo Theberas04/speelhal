@@ -1,0 +1,12 @@
+{
+  "id": "kleinste-gemene-veelvoud-2",
+  "naam": "Kleinste gemene veelvoud",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Wanneer lopen ze samen?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "basketbal-met-zwaartekracht",
+  "naam": "Basketbal met zwaartekracht",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Mik met de boog.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

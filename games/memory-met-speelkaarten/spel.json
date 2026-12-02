@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-speelkaarten",
+  "naam": "Memory met speelkaarten",
+  "soort": "kaart",
+  "icoon": "🧠",
+  "uitleg": "Onthoud waar de kaarten liggen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

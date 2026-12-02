@@ -1,0 +1,12 @@
+{
+  "id": "pentomino-6x10",
+  "naam": "Pentomino 6×10",
+  "soort": "puzzel",
+  "icoon": "🧱",
+  "uitleg": "De klassieke rechthoek.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

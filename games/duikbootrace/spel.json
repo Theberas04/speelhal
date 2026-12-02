@@ -1,0 +1,11 @@
+{
+  "id": "duikbootrace",
+  "naam": "Duikbootrace",
+  "soort": "arcade",
+  "icoon": "🚢",
+  "uitleg": "Onder water, tussen de rotsen.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lingo-met-hints",
+  "naam": "Lingo met hints",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Letters bijkopen.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

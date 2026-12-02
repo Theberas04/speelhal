@@ -1,0 +1,11 @@
+{
+  "id": "honderdzevenen",
+  "naam": "Honderdzevenen",
+  "soort": "kaart",
+  "icoon": "💯",
+  "uitleg": "Tel tot 107.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

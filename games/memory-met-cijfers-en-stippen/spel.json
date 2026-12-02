@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-cijfers-en-stippen",
+  "naam": "Memory met cijfers en stippen",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Tellen en matchen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

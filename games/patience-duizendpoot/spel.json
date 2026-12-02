@@ -1,0 +1,11 @@
+{
+  "id": "patience-duizendpoot",
+  "naam": "Patience: Duizendpoot",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Alles op volgorde zien te krijgen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

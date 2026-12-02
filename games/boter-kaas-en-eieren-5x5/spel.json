@@ -1,0 +1,11 @@
+{
+  "id": "boter-kaas-en-eieren-5x5",
+  "naam": "Boter-kaas-en-eieren 5×5",
+  "soort": "bord",
+  "icoon": "❌",
+  "uitleg": "Vijf op een rij op een groot bord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

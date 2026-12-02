@@ -1,0 +1,12 @@
+{
+  "id": "shikaku-groot",
+  "naam": "Shikaku groot",
+  "soort": "puzzel",
+  "icoon": "📐",
+  "uitleg": "Groot bord, veel rechthoeken.",
+  "besturing": [
+    "muis",
+    "vegen"
+  ],
+  "scoreSoort": "tijd"
+}

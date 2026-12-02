@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-fruit",
+  "naam": "Woordzoeker: fruit",
+  "soort": "woord",
+  "icoon": "🍎",
+  "uitleg": "Alles wat zoet is.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

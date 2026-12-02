@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-dorpen",
+  "naam": "Woordzoeker: dorpen",
+  "soort": "woord",
+  "icoon": "🏡",
+  "uitleg": "Van Bathmen tot Zutphen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

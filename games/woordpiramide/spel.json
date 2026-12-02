@@ -1,0 +1,12 @@
+{
+  "id": "woordpiramide",
+  "naam": "Woordpiramide",
+  "soort": "woord",
+  "icoon": "🔺",
+  "uitleg": "Elk woord één letter langer. Kies het juiste woord bij elke trede.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

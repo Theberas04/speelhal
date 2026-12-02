@@ -1,0 +1,13 @@
+{
+  "id": "kakuro-6x6",
+  "naam": "Kakuro 6×6",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Klein sommenkruiswoord.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

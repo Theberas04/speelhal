@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-hoofdletters",
+  "naam": "Taalquiz: hoofdletters",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Wat schrijf je groot?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

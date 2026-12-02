@@ -1,0 +1,11 @@
+{
+  "id": "dobbelpoker-met-drie-worpen",
+  "naam": "Dobbelpoker met drie worpen",
+  "soort": "kaart",
+  "icoon": "🎯",
+  "uitleg": "Drie worpen per beurt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

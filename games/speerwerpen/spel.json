@@ -1,0 +1,12 @@
+{
+  "id": "speerwerpen",
+  "naam": "Speerwerpen",
+  "soort": "arcade",
+  "icoon": "🤾",
+  "uitleg": "Mik en zwaai.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

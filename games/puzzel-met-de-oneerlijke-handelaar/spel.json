@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-oneerlijke-handelaar",
+  "naam": "Puzzel met de oneerlijke handelaar",
+  "soort": "denken",
+  "icoon": "🕵️",
+  "uitleg": "Wie bedriegt er?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-expert",
+  "naam": "Sudoku-expert",
+  "soort": "puzzel",
+  "icoon": "🧠",
+  "uitleg": "Alleen met de zwaarste technieken op te lossen.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

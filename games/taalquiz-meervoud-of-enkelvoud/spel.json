@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-meervoud-of-enkelvoud",
+  "naam": "Taalquiz: meervoud of enkelvoud",
+  "soort": "woord",
+  "icoon": "📚",
+  "uitleg": "Kies de juiste vorm.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "waarheidsraadsel",
+  "naam": "Waarheidsraadsel",
+  "soort": "denken",
+  "icoon": "🗣",
+  "uitleg": "Eén liegt, één spreekt de waarheid.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

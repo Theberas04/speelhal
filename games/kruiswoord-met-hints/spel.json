@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-met-hints",
+  "naam": "Kruiswoord met hints",
+  "soort": "puzzel",
+  "icoon": "📝",
+  "uitleg": "Hulp bij de lastige woorden.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

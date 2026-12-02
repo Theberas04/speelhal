@@ -1,0 +1,12 @@
+{
+  "id": "afronden-op-tientallen",
+  "naam": "Afronden op tientallen",
+  "soort": "getal",
+  "icoon": "🔟",
+  "uitleg": "Het dichtstbijzijnde tiental.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

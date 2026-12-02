@@ -1,0 +1,12 @@
+{
+  "id": "farkle-met-risico",
+  "naam": "Farkle met risico",
+  "soort": "kaart",
+  "icoon": "🎲",
+  "uitleg": "Stop op tijd.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

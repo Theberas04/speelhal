@@ -1,0 +1,12 @@
+{
+  "id": "grafieken-lezen",
+  "naam": "Grafieken lezen",
+  "soort": "getal",
+  "icoon": "📊",
+  "uitleg": "Wat zie je in de grafiek?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

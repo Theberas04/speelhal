@@ -1,0 +1,13 @@
+{
+  "id": "frisbee-gooien",
+  "naam": "Frisbee gooien",
+  "soort": "arcade",
+  "icoon": "🥏",
+  "uitleg": "Laat hem precies landen.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

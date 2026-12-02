@@ -1,0 +1,12 @@
+{
+  "id": "zoek-de-verschillen-huis",
+  "naam": "Zoek de verschillen: huis",
+  "soort": "puzzel",
+  "icoon": "🏠",
+  "uitleg": "Tien verschillen in een huis.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd",
+  "kleur": "#2563eb"
+}

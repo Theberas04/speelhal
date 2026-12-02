@@ -1,0 +1,11 @@
+{
+  "id": "patience-canfield-met-hulpstapel",
+  "naam": "Patience: Canfield met hulpstapel",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Een extra stapel helpt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

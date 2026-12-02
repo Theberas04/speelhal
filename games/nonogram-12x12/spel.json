@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-12x12",
+  "naam": "Nonogram 12×12",
+  "soort": "puzzel",
+  "icoon": "🟨",
+  "uitleg": "Prettig tussendoortje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

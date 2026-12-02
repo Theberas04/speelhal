@@ -1,0 +1,12 @@
+{
+  "id": "vissen-met-geduld",
+  "naam": "Vissen met geduld",
+  "soort": "arcade",
+  "icoon": "🎣",
+  "uitleg": "Wacht op de juiste ruk.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

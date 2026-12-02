@@ -1,0 +1,11 @@
+{
+  "id": "tikkertje-met-obstakels",
+  "naam": "Tikkertje met obstakels",
+  "soort": "arcade",
+  "icoon": "🏃",
+  "uitleg": "Blijf uit handen.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

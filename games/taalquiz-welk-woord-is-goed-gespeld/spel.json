@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-welk-woord-is-goed-gespeld",
+  "naam": "Taalquiz: welk woord is goed gespeld?",
+  "soort": "woord",
+  "icoon": "📝",
+  "uitleg": "Twee woorden, één is goed.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "antoniemen-2",
+  "naam": "Antoniemen",
+  "soort": "woord",
+  "icoon": "⇔",
+  "uitleg": "Kies het tegenovergestelde.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

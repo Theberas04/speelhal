@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-aan-elkaar-of-los",
+  "naam": "Taalquiz: aan elkaar of los",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "Groene thee of groenetee?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

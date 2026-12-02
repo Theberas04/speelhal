@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-afkortingen",
+  "naam": "Taalquiz: afkortingen",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Wat betekent bijv.?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

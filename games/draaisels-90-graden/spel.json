@@ -1,0 +1,12 @@
+{
+  "id": "draaisels-90-graden",
+  "naam": "Draaisels: 90 graden",
+  "soort": "denken",
+  "icoon": "🔄",
+  "uitleg": "Hoe ziet het er gedraaid uit?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

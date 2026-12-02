@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-7",
+  "naam": "Tafel van 7",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 7.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

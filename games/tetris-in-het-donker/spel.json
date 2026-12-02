@@ -1,0 +1,12 @@
+{
+  "id": "tetris-in-het-donker",
+  "naam": "Tetris in het donker",
+  "soort": "arcade",
+  "icoon": "🌚",
+  "uitleg": "Alleen het onderste stuk van de stapel is zichtbaar.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

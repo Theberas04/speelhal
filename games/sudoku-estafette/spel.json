@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-estafette",
+  "naam": "Sudoku-estafette",
+  "soort": "puzzel",
+  "icoon": "🏁",
+  "uitleg": "Elke ronde een andere moeilijkheid.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

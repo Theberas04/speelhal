@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-twee-reeksen",
+  "naam": "Simon met twee reeksen",
+  "soort": "denken",
+  "icoon": "🔀",
+  "uitleg": "Twee door elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

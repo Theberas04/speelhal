@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-sommen",
+  "naam": "Memory met sommen",
+  "soort": "denken",
+  "icoon": "➕",
+  "uitleg": "Zoek de som bij het antwoord.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

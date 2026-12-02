@@ -1,0 +1,11 @@
+{
+  "id": "zevensprong-groot",
+  "naam": "Zevensprong groot",
+  "soort": "puzzel",
+  "icoon": "🦘",
+  "uitleg": "Groter bord, meer stappen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

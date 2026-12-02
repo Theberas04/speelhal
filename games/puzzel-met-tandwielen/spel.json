@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-tandwielen",
+  "naam": "Puzzel met tandwielen",
+  "soort": "puzzel",
+  "icoon": "⚙️",
+  "uitleg": "Laat ze de juiste kant op draaien.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

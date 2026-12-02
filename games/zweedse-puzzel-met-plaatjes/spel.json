@@ -1,0 +1,12 @@
+{
+  "id": "zweedse-puzzel-met-plaatjes",
+  "naam": "Zweedse puzzel met plaatjes",
+  "soort": "puzzel",
+  "icoon": "🖼️",
+  "uitleg": "Met afbeeldingen als aanwijzing.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

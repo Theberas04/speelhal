@@ -1,0 +1,13 @@
+{
+  "id": "vliegtuigje-gooien",
+  "naam": "Vliegtuigje gooien",
+  "soort": "arcade",
+  "icoon": "✈",
+  "uitleg": "Zover mogelijk.",
+  "besturing": [
+    "spatie",
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "punten"
+}

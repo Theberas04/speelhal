@@ -1,0 +1,12 @@
+{
+  "id": "frogger-met-stapelen",
+  "naam": "Frogger met stapelen",
+  "soort": "arcade",
+  "icoon": "🐸",
+  "uitleg": "Spring op de ruggen van andere kikkers over het water.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

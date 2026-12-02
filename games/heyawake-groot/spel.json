@@ -1,0 +1,11 @@
+{
+  "id": "heyawake-groot",
+  "naam": "Heyawake groot",
+  "soort": "puzzel",
+  "icoon": "🏚",
+  "uitleg": "Veel kamers, veel regels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

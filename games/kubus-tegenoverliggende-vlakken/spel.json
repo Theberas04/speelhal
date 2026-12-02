@@ -1,0 +1,12 @@
+{
+  "id": "kubus-tegenoverliggende-vlakken",
+  "naam": "Kubus: tegenoverliggende vlakken",
+  "soort": "denken",
+  "icoon": "🧊",
+  "uitleg": "Wat ligt tegenover elkaar?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

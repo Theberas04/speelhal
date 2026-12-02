@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-wisselgeld",
+  "naam": "Rekenen met wisselgeld",
+  "soort": "getal",
+  "icoon": "💰",
+  "uitleg": "Wat krijg je terug?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

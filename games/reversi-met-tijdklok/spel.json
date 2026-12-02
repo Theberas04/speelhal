@@ -1,0 +1,11 @@
+{
+  "id": "reversi-met-tijdklok",
+  "naam": "Reversi met tijdklok",
+  "soort": "bord",
+  "icoon": "🕐",
+  "uitleg": "Denk niet te lang na.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

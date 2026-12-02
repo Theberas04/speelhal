@@ -1,0 +1,12 @@
+{
+  "id": "kubus-welke-uitslag",
+  "naam": "Kubus: welke uitslag?",
+  "soort": "denken",
+  "icoon": "🧊",
+  "uitleg": "Welke past bij de kubus?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

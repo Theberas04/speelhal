@@ -1,0 +1,11 @@
+{
+  "id": "vloeistofpuzzel-groot",
+  "naam": "Vloeistofpuzzel groot",
+  "soort": "puzzel",
+  "icoon": "🧪",
+  "uitleg": "Meer kleuren, minder ruimte.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

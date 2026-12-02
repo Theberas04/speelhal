@@ -1,0 +1,12 @@
+{
+  "id": "hordelopen",
+  "naam": "Hordelopen",
+  "soort": "arcade",
+  "icoon": "🏃‍♂️",
+  "uitleg": "Spring over alles heen.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "tijd"
+}

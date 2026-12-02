@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-met-twee-thema-s",
+  "naam": "Woordzoeker met twee thema's",
+  "soort": "woord",
+  "icoon": "🔠",
+  "uitleg": "Twee onderwerpen door elkaar.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

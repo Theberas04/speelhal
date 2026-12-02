@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-voegwoorden",
+  "naam": "Taalquiz: voegwoorden",
+  "soort": "woord",
+  "icoon": "🔗",
+  "uitleg": "En, maar, want, omdat.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

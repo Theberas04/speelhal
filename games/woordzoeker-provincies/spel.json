@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-provincies",
+  "naam": "Woordzoeker: provincies",
+  "soort": "woord",
+  "icoon": "🗺",
+  "uitleg": "Alle twaalf.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

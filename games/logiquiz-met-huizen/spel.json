@@ -1,0 +1,11 @@
+{
+  "id": "logiquiz-met-huizen",
+  "naam": "Logiquiz met huizen",
+  "soort": "denken",
+  "icoon": "🏠",
+  "uitleg": "Wie woont waar?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

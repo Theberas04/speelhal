@@ -1,0 +1,11 @@
+{
+  "id": "lingo-met-zeven-letters",
+  "naam": "Lingo met zeven letters",
+  "soort": "woord",
+  "icoon": "🔤",
+  "uitleg": "Extra lang.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

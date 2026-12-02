@@ -1,0 +1,12 @@
+{
+  "id": "wonen-huiswoorden",
+  "naam": "Wonen: huiswoorden",
+  "soort": "woord",
+  "icoon": "🏠",
+  "uitleg": "Van zolder tot kelder. Wat hoort bij elkaar?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

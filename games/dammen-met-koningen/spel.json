@@ -1,0 +1,11 @@
+{
+  "id": "dammen-met-koningen",
+  "naam": "Dammen met koningen",
+  "soort": "bord",
+  "icoon": "⚫",
+  "uitleg": "Verplicht slaan, dubbel slaan.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

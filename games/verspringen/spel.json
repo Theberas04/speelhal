@@ -1,0 +1,12 @@
+{
+  "id": "verspringen",
+  "naam": "Verspringen",
+  "soort": "arcade",
+  "icoon": "🦘",
+  "uitleg": "Neem een goede afzet.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

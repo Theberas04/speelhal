@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-woorden-in-thema",
+  "naam": "Geheugen: woorden in thema",
+  "soort": "denken",
+  "icoon": "🐾",
+  "uitleg": "Onthoud de dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "zwemmen-met-hindernissen",
+  "naam": "Zwemmen met hindernissen",
+  "soort": "arcade",
+  "icoon": "🏊",
+  "uitleg": "Tussen de boeien door.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

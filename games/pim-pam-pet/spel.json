@@ -1,0 +1,11 @@
+{
+  "id": "pim-pam-pet",
+  "naam": "Pim-pam-pet",
+  "soort": "bord",
+  "icoon": "✏️",
+  "uitleg": "Snel woorden bedenken.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

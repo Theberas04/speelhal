@@ -1,0 +1,11 @@
+{
+  "id": "pesten-met-stapels",
+  "naam": "Pesten met stapels",
+  "soort": "kaart",
+  "icoon": "🂠",
+  "uitleg": "Twee spelers tegelijk.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

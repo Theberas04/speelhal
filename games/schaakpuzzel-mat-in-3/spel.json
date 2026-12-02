@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-mat-in-3",
+  "naam": "Schaakpuzzel: mat in 3",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Drie zetten vooruit denken.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

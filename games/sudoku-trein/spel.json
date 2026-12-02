@@ -1,0 +1,11 @@
+{
+  "id": "sudoku-trein",
+  "naam": "Sudoku-trein",
+  "soort": "puzzel",
+  "icoon": "🚆",
+  "uitleg": "Elke wagon een eigen vakje.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

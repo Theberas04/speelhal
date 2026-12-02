@@ -1,0 +1,11 @@
+{
+  "id": "water-en-emmer",
+  "naam": "Water en emmer",
+  "soort": "denken",
+  "icoon": "💧",
+  "uitleg": "Meet precies vier liter af.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

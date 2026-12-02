@@ -1,0 +1,12 @@
+{
+  "id": "tafelvoetbal",
+  "naam": "Tafelvoetbal",
+  "soort": "bord",
+  "icoon": "⚽",
+  "uitleg": "Draaien en schieten.",
+  "besturing": [
+    "muis",
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "gewonnen"
+}

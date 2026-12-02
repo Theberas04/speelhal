@@ -1,0 +1,12 @@
+{
+  "id": "snake-met-portalen",
+  "naam": "Snake met portalen",
+  "soort": "arcade",
+  "icoon": "🌀",
+  "uitleg": "Door de rand er weer in. De slang verdwijnt links en komt rechts terug.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

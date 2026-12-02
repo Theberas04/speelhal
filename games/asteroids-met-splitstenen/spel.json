@@ -1,0 +1,12 @@
+{
+  "id": "asteroids-met-splitstenen",
+  "naam": "Asteroids met splitstenen",
+  "soort": "arcade",
+  "icoon": "☄️",
+  "uitleg": "Grote stenen splitsen. Draai met de pijltjes, stuw met omhoog.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

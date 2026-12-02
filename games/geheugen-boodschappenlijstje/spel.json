@@ -1,0 +1,12 @@
+{
+  "id": "geheugen-boodschappenlijstje",
+  "naam": "Geheugen: boodschappenlijstje",
+  "soort": "denken",
+  "icoon": "🛒",
+  "uitleg": "Wat moest er gekocht worden?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

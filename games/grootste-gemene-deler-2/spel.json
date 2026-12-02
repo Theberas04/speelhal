@@ -1,0 +1,12 @@
+{
+  "id": "grootste-gemene-deler-2",
+  "naam": "Grootste gemene deler",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Wat past in beide?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

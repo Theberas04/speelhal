@@ -1,0 +1,12 @@
+{
+  "id": "robot-programmeren",
+  "naam": "Robot programmeren",
+  "soort": "denken",
+  "icoon": "🤖",
+  "uitleg": "Zet de commando's in de juiste volgorde.",
+  "besturing": [
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

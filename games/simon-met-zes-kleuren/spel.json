@@ -1,0 +1,12 @@
+{
+  "id": "simon-met-zes-kleuren",
+  "naam": "Simon met zes kleuren",
+  "soort": "denken",
+  "icoon": "🎨",
+  "uitleg": "Lastiger te onderscheiden.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

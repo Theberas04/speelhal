@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-vervoer",
+  "naam": "Memory met vervoer",
+  "soort": "puzzel",
+  "icoon": "🚗",
+  "uitleg": "Van fiets tot raket.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

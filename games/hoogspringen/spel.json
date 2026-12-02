@@ -1,0 +1,12 @@
+{
+  "id": "hoogspringen",
+  "naam": "Hoogspringen",
+  "soort": "arcade",
+  "icoon": "⬆️",
+  "uitleg": "Steeds hoger.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

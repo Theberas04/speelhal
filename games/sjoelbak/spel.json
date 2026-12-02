@@ -1,0 +1,12 @@
+{
+  "id": "sjoelbak",
+  "naam": "Sjoelbak",
+  "soort": "bord",
+  "icoon": "🎯",
+  "uitleg": "Schuif de stenen in de vakken.",
+  "besturing": [
+    "muis",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

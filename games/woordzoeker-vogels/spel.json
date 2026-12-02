@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-vogels",
+  "naam": "Woordzoeker: vogels",
+  "soort": "woord",
+  "icoon": "🦅",
+  "uitleg": "Alles wat vliegt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

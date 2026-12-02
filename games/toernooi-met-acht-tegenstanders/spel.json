@@ -1,0 +1,12 @@
+{
+  "id": "toernooi-met-acht-tegenstanders",
+  "naam": "Toernooi met acht tegenstanders",
+  "soort": "arcade",
+  "icoon": "🏆",
+  "uitleg": "Knock-out tot de finale.",
+  "besturing": [
+    "spatie",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

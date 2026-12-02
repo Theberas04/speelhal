@@ -1,0 +1,12 @@
+{
+  "id": "cryptogram-groot",
+  "naam": "Cryptogram groot",
+  "soort": "puzzel",
+  "icoon": "🔢",
+  "uitleg": "Lange zinnen met cijfers.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

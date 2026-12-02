@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-woorden-met-au-of-ou",
+  "naam": "Taalquiz: woorden met au of ou",
+  "soort": "woord",
+  "icoon": "🌲",
+  "uitleg": "Lauw of flauw?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

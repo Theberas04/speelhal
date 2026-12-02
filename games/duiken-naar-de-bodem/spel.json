@@ -1,0 +1,11 @@
+{
+  "id": "duiken-naar-de-bodem",
+  "naam": "Duiken naar de bodem",
+  "soort": "arcade",
+  "icoon": "🤿",
+  "uitleg": "Hoe diep kom je?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

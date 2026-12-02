@@ -1,0 +1,12 @@
+{
+  "id": "pac-man-met-gangen",
+  "naam": "Pac-Man met gangen",
+  "soort": "arcade",
+  "icoon": "🟡",
+  "uitleg": "Doolhof met doodlopende stukken. Eet alle puntjes.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

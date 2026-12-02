@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-water-en-vuur",
+  "naam": "Puzzel met water en vuur",
+  "soort": "puzzel",
+  "icoon": "🔥",
+  "uitleg": "Ontwijk wat pijn doet.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "snake-met-snelheidskeuze",
+  "naam": "Snake met snelheidskeuze",
+  "soort": "arcade",
+  "icoon": "🐍",
+  "uitleg": "Kies je eigen tempo. Stuur de slang naar de appels.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

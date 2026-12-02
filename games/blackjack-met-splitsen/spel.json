@@ -1,0 +1,11 @@
+{
+  "id": "blackjack-met-splitsen",
+  "naam": "Blackjack met splitsen",
+  "soort": "kaart",
+  "icoon": "🂴",
+  "uitleg": "Splits je kaarten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

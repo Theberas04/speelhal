@@ -1,0 +1,11 @@
+{
+  "id": "woordzoeker-vervoer",
+  "naam": "Woordzoeker: vervoer",
+  "soort": "woord",
+  "icoon": "🚗",
+  "uitleg": "Van fiets tot vliegtuig.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

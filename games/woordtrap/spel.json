@@ -1,0 +1,12 @@
+{
+  "id": "woordtrap",
+  "naam": "Woordtrap",
+  "soort": "woord",
+  "icoon": "🪜",
+  "uitleg": "Van onder naar boven: elk woord één letter langer.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

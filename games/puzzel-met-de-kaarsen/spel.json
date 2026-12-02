@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-kaarsen",
+  "naam": "Puzzel met de kaarsen",
+  "soort": "denken",
+  "icoon": "🕯️",
+  "uitleg": "Hoe lang branden ze?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

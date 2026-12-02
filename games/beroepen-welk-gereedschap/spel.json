@@ -1,0 +1,11 @@
+{
+  "id": "beroepen-welk-gereedschap",
+  "naam": "Beroepen: welk gereedschap?",
+  "soort": "woord",
+  "icoon": "🛠",
+  "uitleg": "Bij welk beroep hoort het?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tafels-van-twee-kanten",
+  "naam": "Tafels van twee kanten",
+  "soort": "getal",
+  "icoon": "➗",
+  "uitleg": "Ook 56 gedeeld door 7.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

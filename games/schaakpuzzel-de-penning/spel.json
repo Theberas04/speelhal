@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-de-penning",
+  "naam": "Schaakpuzzel: de penning",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Zet een stuk vast.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

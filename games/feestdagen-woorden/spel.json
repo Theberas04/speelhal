@@ -1,0 +1,12 @@
+{
+  "id": "feestdagen-woorden",
+  "naam": "Feestdagen: woorden",
+  "soort": "woord",
+  "icoon": "🎉",
+  "uitleg": "Bij welke dag hoort het?",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

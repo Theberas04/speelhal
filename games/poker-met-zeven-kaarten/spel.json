@@ -1,0 +1,11 @@
+{
+  "id": "poker-met-zeven-kaarten",
+  "naam": "Poker met zeven kaarten",
+  "soort": "kaart",
+  "icoon": "🂰",
+  "uitleg": "Kies de beste vijf.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

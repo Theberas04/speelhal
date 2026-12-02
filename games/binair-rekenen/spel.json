@@ -1,0 +1,12 @@
+{
+  "id": "binair-rekenen",
+  "naam": "Binair rekenen",
+  "soort": "getal",
+  "icoon": "💻",
+  "uitleg": "Alleen nullen en enen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

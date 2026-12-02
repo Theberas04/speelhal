@@ -1,0 +1,11 @@
+{
+  "id": "rikken",
+  "naam": "Rikken",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "Twee tegen twee, met troef.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

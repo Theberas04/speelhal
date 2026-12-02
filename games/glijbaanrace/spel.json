@@ -1,0 +1,11 @@
+{
+  "id": "glijbaanrace",
+  "naam": "Glijbaanrace",
+  "soort": "arcade",
+  "icoon": "🛝",
+  "uitleg": "Wie het eerst beneden is.",
+  "besturing": [
+    "pijltjestoetsen"
+  ],
+  "scoreSoort": "tijd"
+}

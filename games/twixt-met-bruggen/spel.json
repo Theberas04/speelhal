@@ -1,0 +1,11 @@
+{
+  "id": "twixt-met-bruggen",
+  "naam": "Twixt met bruggen",
+  "soort": "bord",
+  "icoon": "🌉",
+  "uitleg": "Bouw over de gaten heen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

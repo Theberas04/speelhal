@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-het-offer",
+  "naam": "Schaakpuzzel: het offer",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Vind het offer dat wint.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

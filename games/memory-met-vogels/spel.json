@@ -1,0 +1,11 @@
+{
+  "id": "memory-met-vogels",
+  "naam": "Memory met vogels",
+  "soort": "puzzel",
+  "icoon": "🦅",
+  "uitleg": "Alles wat vliegt.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

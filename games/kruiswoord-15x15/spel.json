@@ -1,0 +1,12 @@
+{
+  "id": "kruiswoord-15x15",
+  "naam": "Kruiswoord 15×15",
+  "soort": "puzzel",
+  "icoon": "📝",
+  "uitleg": "Een flink kruiswoord.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

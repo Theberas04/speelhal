@@ -1,0 +1,11 @@
+{
+  "id": "mikado",
+  "naam": "Mikado",
+  "soort": "bord",
+  "icoon": "🥢",
+  "uitleg": "Trek een stokje zonder te bewegen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

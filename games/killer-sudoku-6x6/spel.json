@@ -1,0 +1,13 @@
+{
+  "id": "killer-sudoku-6x6",
+  "naam": "Killer sudoku 6×6",
+  "soort": "puzzel",
+  "icoon": "🔪",
+  "uitleg": "Kleine killer voor beginners.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

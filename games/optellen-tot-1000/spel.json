@@ -1,0 +1,12 @@
+{
+  "id": "optellen-tot-1000",
+  "naam": "Optellen tot 1000",
+  "soort": "getal",
+  "icoon": "➕",
+  "uitleg": "Iets meer werk.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

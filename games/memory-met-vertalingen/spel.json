@@ -1,0 +1,12 @@
+{
+  "id": "memory-met-vertalingen",
+  "naam": "Memory met vertalingen",
+  "soort": "denken",
+  "icoon": "🔤",
+  "uitleg": "Nederlands bij Engels.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten",
+  "kleur": "#2563eb"
+}

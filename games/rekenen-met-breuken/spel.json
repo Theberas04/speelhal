@@ -1,0 +1,12 @@
+{
+  "id": "rekenen-met-breuken",
+  "naam": "Rekenen met breuken",
+  "soort": "getal",
+  "icoon": "½",
+  "uitleg": "Optellen en vereenvoudigen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tegels-verbinden-met-bochten",
+  "naam": "Tegels verbinden met bochten",
+  "soort": "kaart",
+  "icoon": "🔗",
+  "uitleg": "Maximaal twee bochten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

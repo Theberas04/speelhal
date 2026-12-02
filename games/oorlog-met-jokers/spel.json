@@ -1,0 +1,11 @@
+{
+  "id": "oorlog-met-jokers",
+  "naam": "Oorlog met jokers",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Jokers winnen alles.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

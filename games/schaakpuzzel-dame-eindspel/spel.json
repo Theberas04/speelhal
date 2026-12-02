@@ -1,0 +1,11 @@
+{
+  "id": "schaakpuzzel-dame-eindspel",
+  "naam": "Schaakpuzzel: dame-eindspel",
+  "soort": "denken",
+  "icoon": "♟️",
+  "uitleg": "Mat in het eindspel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

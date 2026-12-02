@@ -1,0 +1,12 @@
+{
+  "id": "dieren-mannetje-vrouwtje-jong",
+  "naam": "Dieren: mannetje, vrouwtje, jong",
+  "soort": "woord",
+  "icoon": "🐔",
+  "uitleg": "Hoe heten ze? Kies het juiste woord.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

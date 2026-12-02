@@ -1,0 +1,12 @@
+{
+  "id": "patronen-in-een-matrix",
+  "naam": "Patronen: in een matrix",
+  "soort": "denken",
+  "icoon": "🔲",
+  "uitleg": "Rijen en kolommen samen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten",
+  "kleur": "#2563eb"
+}

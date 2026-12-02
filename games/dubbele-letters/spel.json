@@ -1,0 +1,12 @@
+{
+  "id": "dubbele-letters",
+  "naam": "Dubbele letters",
+  "soort": "woord",
+  "icoon": "🔡",
+  "uitleg": "Zoek het woord met een dubbele letter.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

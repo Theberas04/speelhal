@@ -1,0 +1,11 @@
+{
+  "id": "lingo-in-twee-teams",
+  "naam": "Lingo in twee teams",
+  "soort": "woord",
+  "icoon": "👥",
+  "uitleg": "Om de beurt raden.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "gewonnen"
+}

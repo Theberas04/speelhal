@@ -1,0 +1,12 @@
+{
+  "id": "snake-met-gif",
+  "naam": "Snake met gif",
+  "soort": "arcade",
+  "icoon": "☠️",
+  "uitleg": "Niet alles is goed: eet geen paarse driehoek!",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

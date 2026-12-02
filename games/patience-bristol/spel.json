@@ -1,0 +1,11 @@
+{
+  "id": "patience-bristol",
+  "naam": "Patience: Bristol",
+  "soort": "kaart",
+  "icoon": "🃏",
+  "uitleg": "Alles open, veel schuiven.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

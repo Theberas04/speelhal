@@ -1,0 +1,12 @@
+{
+  "id": "tafel-van-6",
+  "naam": "Tafel van 6",
+  "soort": "getal",
+  "icoon": "✖️",
+  "uitleg": "Tien sommen uit de tafel van 6.",
+  "besturing": [
+    "toetsenbord",
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "mijnenveld-in-de-ruimte",
+  "naam": "Mijnenveld in de ruimte",
+  "soort": "arcade",
+  "icoon": "🚀",
+  "uitleg": "Vlieg voorzichtig: ontwijk de rode mijnen en haal de groene rand.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

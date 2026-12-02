@@ -1,0 +1,13 @@
+{
+  "id": "sudoku-samen",
+  "naam": "Sudoku samen",
+  "soort": "puzzel",
+  "icoon": "🤝",
+  "uitleg": "Twee spelers om de beurt op één bord.",
+  "besturing": [
+    "muis",
+    "toetsenbord",
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

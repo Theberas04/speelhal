@@ -1,0 +1,11 @@
+{
+  "id": "pijlenpuzzel-groot",
+  "naam": "Pijlenpuzzel groot",
+  "soort": "puzzel",
+  "icoon": "➡️",
+  "uitleg": "Veel pijlen, één oplossing.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

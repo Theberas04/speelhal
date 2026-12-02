@@ -1,0 +1,12 @@
+{
+  "id": "katapult-met-mikken",
+  "naam": "Katapult met mikken",
+  "soort": "arcade",
+  "icoon": "🎯",
+  "uitleg": "Slingeren precies goed.",
+  "besturing": [
+    "spatie",
+    "tikken"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sudoku-met-kleuren",
+  "naam": "Sudoku met kleuren",
+  "soort": "puzzel",
+  "icoon": "🎨",
+  "uitleg": "Kleurvlakken die je moet vullen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "tijd"
+}

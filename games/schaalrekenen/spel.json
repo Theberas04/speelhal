@@ -1,0 +1,12 @@
+{
+  "id": "schaalrekenen",
+  "naam": "Schaalrekenen",
+  "soort": "getal",
+  "icoon": "🗺",
+  "uitleg": "Van kaart naar werkelijkheid.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

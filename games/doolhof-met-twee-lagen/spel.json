@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-met-twee-lagen",
+  "naam": "Doolhof met twee lagen",
+  "soort": "puzzel",
+  "icoon": "🌀",
+  "uitleg": "De ene laag beïnvloedt de andere.",
+  "besturing": [
+    "pijltjes",
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

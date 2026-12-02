@@ -1,0 +1,11 @@
+{
+  "id": "nonogram-dieren",
+  "naam": "Nonogram-dieren",
+  "soort": "puzzel",
+  "icoon": "🐶",
+  "uitleg": "Alle plaatjes zijn dieren.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

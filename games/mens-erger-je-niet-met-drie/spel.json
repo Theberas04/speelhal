@@ -1,0 +1,11 @@
+{
+  "id": "mens-erger-je-niet-met-drie",
+  "naam": "Mens erger je niet met drie",
+  "soort": "bord",
+  "icoon": "🔵",
+  "uitleg": "Drie computers.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

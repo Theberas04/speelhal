@@ -1,0 +1,11 @@
+{
+  "id": "ruitenjagen",
+  "naam": "Ruitenjagen",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "Vermijd de ruiten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

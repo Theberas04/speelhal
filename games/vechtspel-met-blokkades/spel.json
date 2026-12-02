@@ -1,0 +1,13 @@
+{
+  "id": "vechtspel-met-blokkades",
+  "naam": "Vechtspel met blokkades",
+  "soort": "arcade",
+  "icoon": "🥊",
+  "uitleg": "Verdedigen en aanvallen.",
+  "besturing": [
+    "spatie",
+    "pijltjestoetsen",
+    "muis"
+  ],
+  "scoreSoort": "gewonnen"
+}

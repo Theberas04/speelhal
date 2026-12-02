@@ -1,0 +1,12 @@
+{
+  "id": "pac-man-met-power-ups",
+  "naam": "Pac-Man met power-ups",
+  "soort": "arcade",
+  "icoon": "🟡",
+  "uitleg": "Meer dan alleen de puntjes: eet de grote bollen en jaag op de spoken.",
+  "besturing": [
+    "pijltjestoetsen",
+    "wasd"
+  ],
+  "scoreSoort": "punten"
+}

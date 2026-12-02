@@ -1,0 +1,12 @@
+{
+  "id": "space-invaders-met-schilden",
+  "naam": "Space Invaders met schilden",
+  "soort": "arcade",
+  "icoon": "🛸",
+  "uitleg": "Je kunt je verschuilen achter de groene schilden.",
+  "besturing": [
+    "pijltjestoetsen",
+    "spatie"
+  ],
+  "scoreSoort": "punten"
+}

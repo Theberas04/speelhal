@@ -1,0 +1,11 @@
+{
+  "id": "hoger-lager-met-inzet",
+  "naam": "Hoger-lager met inzet",
+  "soort": "kaart",
+  "icoon": "📈",
+  "uitleg": "Waag je erop of niet?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

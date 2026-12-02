@@ -1,0 +1,11 @@
+{
+  "id": "puzzel-met-de-trap",
+  "naam": "Puzzel met de trap",
+  "soort": "denken",
+  "icoon": "🪜",
+  "uitleg": "Hoeveel treden telt de trap?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "zetten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "schoppenjagen",
+  "naam": "Schoppenjagen",
+  "soort": "kaart",
+  "icoon": "🃁",
+  "uitleg": "De lastigste kaarten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aftrekken-tot-100",
+  "naam": "Aftrekken tot 100",
+  "soort": "getal",
+  "icoon": "➖",
+  "uitleg": "Terugtellen.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "buizenpuzzel-met-afsluiters",
+  "naam": "Buizenpuzzel met afsluiters",
+  "soort": "puzzel",
+  "icoon": "🚰",
+  "uitleg": "Kranen die open en dicht moeten.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

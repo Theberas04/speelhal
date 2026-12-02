@@ -1,0 +1,11 @@
+{
+  "id": "boggle-met-zelfstandige-naamwoorden",
+  "naam": "Boggle met zelfstandige naamwoorden",
+  "soort": "woord",
+  "icoon": "📦",
+  "uitleg": "Alleen dingen.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

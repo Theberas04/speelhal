@@ -1,0 +1,12 @@
+{
+  "id": "verhoudingen",
+  "naam": "Verhoudingen",
+  "soort": "getal",
+  "icoon": "⚖",
+  "uitleg": "Deel in de juiste verhouding.",
+  "besturing": [
+    "muis",
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

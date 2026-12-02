@@ -1,0 +1,11 @@
+{
+  "id": "taalquiz-woorden-met-ij-of-ei",
+  "naam": "Taalquiz: woorden met ij of ei",
+  "soort": "woord",
+  "icoon": "💡",
+  "uitleg": "Rijm of rijm?",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}
