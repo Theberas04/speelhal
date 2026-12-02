@@ -41,6 +41,8 @@ def main():
     schat = beeld(os.path.join(DOCS, "tammi-schat.png"))
     mfoto = beeld(os.path.join(DOCS, "mayra-foto.jpg"))
     mmayra = beeld(os.path.join(DOCS, "tammi-mayra.png"))
+    vtammi = beeld(os.path.join(DOCS, "voorbeeld-tammi.png"))
+    vmayra = beeld(os.path.join(DOCS, "voorbeeld-mayra.png"))
 
     html = """<!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><style>
@@ -95,6 +97,18 @@ def main():
   <p style="font-size:11px;color:#4a5262;text-align:center">Tammi graaft een schat op: de teller staat op 1/5 en de score loopt op</p>
   <div class="let-op">Bij dit ontwerp hoort ook een <b>korte video</b> van het spel in beweging (meegeleverd als
   <code>tammi.mp4</code>). Daarin is te zien hoe Tammi loopt, snuffelt, graaft en een schat opgraaft.</div>
+</section>
+
+<section class="pagina">
+  <h1 style="font-size:24px">Naar jouw voorbeelden</h1>
+  <p class="lead">Zo zien Tammi en Mayra eruit sinds de hertekening, naast de voorbeelden die je stuurde.</p>
+  <div class="rast">
+    <div><img class="shot" src="@@VTAMMI@@" style="height:70mm;object-fit:contain;background:#f4f6fb"><p style="font-size:11px;color:#4a5262;text-align:center">Jouw voorbeeld van Tammi</p></div>
+    <div><img class="shot" src="@@VMAYRA@@" style="height:70mm;object-fit:contain;background:#f4f6fb"><p style="font-size:11px;color:#4a5262;text-align:center">Jouw voorbeeld van Mayra</p></div>
+  </div>
+  <img class="shot" src="@@TAMMIGROOT@@">
+  <p style="font-size:11px;color:#4a5262;text-align:center">Tammi in het spel: goudwitte vacht, witte bles, lange golvende oren, groot glanzend oog en een pluimstaart met witte punt</p>
+  <p style="font-size:11px;color:#4a5262;text-align:center">Mayra in het spel: lang steil blond haar, blauwe ogen, groene trui in een open donkerblauw fleecejasje, wijdere spijkerbroek en lichte schoenen</p>
 </section>
 
 <section class="pagina">
@@ -153,7 +167,8 @@ def main():
                  "Speelhal. De naam <b>Tammi op missie</b> is de naam van de hond, en wat de naam belooft -- schatten "
                  "zoeken en opgraven met Tammi -- is precies wat het spel doet.")
     mayra = blok("Wie is Mayra?", "Rond missie 150 staat er iemand in het bos: <b>Mayra</b>, een meisje met lang "
-                 "blond haar, een donker jasje en een schoudertas. Ze staat rustig te wachten en heet Tammi welkom. Kom "
+                 "steil blond haar, blauwe ogen, een groene gebreide trui onder een open donkerblauw fleecejasje en een "
+                 "wijde spijkerbroek. Ze staat rustig te wachten en heet Tammi welkom. Kom "
                  "je bij haar in de buurt, dan krijg je een duwtje in de rug: <b>50 punten en 12 seconden extra tijd</b>, "
                  "en tien seconden lang wijst een gouden pijl je de weg naar de dichtstbijzijnde schat. Ze loopt mee in "
                  "de missies 150 tot en met 175, in het hoofdstuk <b>De paddestoelenkring</b>. Op het startscherm staat "
@@ -180,7 +195,8 @@ def main():
         ("@@IDEE@@", idee), ("@@DOEL@@", doel), ("@@BESTURING@@", besturing), ("@@REGELS@@", regels),
         ("@@MISSIES@@", missies), ("@@SCORE@@", score), ("@@WAAROM@@", waarom), ("@@IDEEEN@@", ideeen),
         ("@@KLAAR@@", klaar), ("@@SLOT@@", slot), ("@@MAYRA@@", mayra),
-        ("@@MFOTO@@", mfoto), ("@@MMAYRA@@", mmayra)):
+        ("@@MFOTO@@", mfoto), ("@@MMAYRA@@", mmayra), ("@@VTAMMI@@", vtammi), ("@@VMAYRA@@", vmayra),
+        ("@@TAMMIGROOT@@", mmayra)):
         html = html.replace(tok, val)
 
     with open(HTML_PAD, "w", encoding="utf-8") as f:
