@@ -1,0 +1,12 @@
+{
+  "id": "mahjong-basis",
+  "naam": "Mahjong",
+  "soort": "kaart",
+  "icoon": "🀄",
+  "uitleg": "Speel mahjong uit tegen de computer.",
+  "besturing": [
+    "muis",
+    "aanraken"
+  ],
+  "scoreSoort": "gewonnen"
+}

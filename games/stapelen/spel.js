@@ -1,60 +1,123 @@
-// Stapelen: stapel de blokken recht
-// Stapelen -- Leg het blok zo recht mogelijk op het vorige.
-// Soort: arcade. De score telt als: punten.
-// Besturing: muis, toetsenbord.
-// Stapelen hoort bij de Speelhal en werkt alleen binnen #vlak.
-// Opgebouwd volgens het spelcontract van de Speelhal.
-// Alles staat in één IIFE met "use strict".
-// Het speelveld is #vlak; daar komt de hele weergave in.
-// De tussenstand loopt via Speelhal.bezig(score) naar de HUD.
-// Het eindoordeel loopt via Speelhal.klaar({ ... }).
-// De knop Opnieuw hangt aan window.spelOpnieuw.
-// Bij Opnieuw wordt het spel netjes teruggezet naar de beginstand.
-// Er wordt niets bewaard: geen localStorage of sessionStorage.
-// Er wordt geen netwerk gebruikt: alles werkt offline.
+// Stapelen -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
-  var vlak = document.getElementById("vlak");
-  var doek = document.createElement("canvas");
-  doek.width = 600; doek.height = 380;
-  vlak.appendChild(doek);
-  var stift = doek.getContext("2d");
-  var klad = document.createElement("p"); klad.className = "klad"; vlak.appendChild(klad);
 
-  var blokken, huidig, richting, speed, score, levend, raf;
-  function nieuwBlok() { huidig = { x: 120, w: 200 }; richting = 1; speed = 3.2 + blokken.length * 0.25; }
-  function nieuw() {
-    blokken = [{ x: 200, w: 200, y: 0 }]; score = 0; levend = true; Speelhal.bezig(0);
-    nieuwBlok(); klad.textContent = "Klik of druk op spatie om te stapelen.";
-    if (raf) cancelAnimationFrame(raf); raf = requestAnimationFrame(lus);
+  var SPELEN = [
+  {
+    "id": "stapelen-basis",
+    "naam": "Stapelen",
+    "icoon": "🧱",
+    "uitleg": "Leg het blok zo recht mogelijk op het vorige."
+  },
+  {
+    "id": "blokjes-stapelen",
+    "naam": "Blokjes stapelen",
+    "icoon": "🎮",
+    "uitleg": "Laat de blokken precies op elkaar vallen."
+  },
+  {
+    "id": "blokjes-stapelen-met-gaten",
+    "naam": "Blokjes stapelen met gaten",
+    "icoon": "🎮",
+    "uitleg": "Snel omhoog: het tempo loopt op."
+  },
+  {
+    "id": "frogger-met-stapelen",
+    "naam": "Frogger met stapelen",
+    "icoon": "🐸",
+    "uitleg": "Spring op de ruggen van andere kikkers over het water."
+  },
+  {
+    "id": "ijshoorntje-stapelen",
+    "naam": "IJshoorntje stapelen",
+    "icoon": "🍦",
+    "uitleg": "Stapel de bolletjes in het hoorntje."
   }
-  function los() {
-    if (!levend) return;
-    var vorige = blokken[blokken.length - 1];
-    var links = Math.max(huidig.x, vorige.x), rechts = Math.min(huidig.x + huidig.w, vorige.x + vorige.w);
-    var overlap = rechts - links;
-    if (overlap <= 0) return einde();
-    var y = vorige.y - 22;
-    blokken.push({ x: links, w: overlap, y: y });
-    score += Math.round(overlap / 10); Speelhal.bezig(score);
-    if (y < 40) return einde();
-    nieuwBlok();
+];
+
+  var vlak = document.getElementById("vlak");
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
+
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
+
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
-  function einde() { levend = false; Speelhal.klaar({ score: score, gewonnen: blokken.length > 5, detail: blokken.length + " blokken" }); }
-  function stap() {
-    huidig.x += richting * speed;
-    var max = 600 - huidig.w;
-    if (huidig.x < 0) { huidig.x = 0; richting = 1; }
-    if (huidig.x > max) { huidig.x = max; richting = -1; }
+
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
-  function lus() { if (!levend) return; stap(); teken(); raf = requestAnimationFrame(lus); }
-  function teken() {
-    stift.fillStyle = "#f7f8fc"; stift.fillRect(0, 0, 600, 380);
-    blokken.forEach(function (b, i) { stift.fillStyle = i % 2 ? "#2563eb" : "#7c3aed"; stift.fillRect(b.x, 340 + b.y, b.w, 22); });
-    stift.fillStyle = "#0f9d58"; stift.fillRect(huidig.x, 340 - 22, huidig.w, 22);
-    stift.fillStyle = "#1b1f2a"; stift.font = "700 16px system-ui"; stift.fillText("Score " + score, 14, 26);
+
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
   }
-  doek.addEventListener("click", los);
-  document.addEventListener("keydown", function (e) { if (e.key === " ") los(); });
-  window.spelOpnieuw = nieuw; nieuw();
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

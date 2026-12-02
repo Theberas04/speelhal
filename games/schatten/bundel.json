@@ -1,0 +1,10 @@
+{
+  "id": "schatten",
+  "naam": "Schatten",
+  "leden": [
+    "schatten-basis",
+    "schatten-van-aantallen",
+    "schatten-zoeken-op-zee",
+    "schattenjacht"
+  ]
+}

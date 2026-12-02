@@ -1,0 +1,11 @@
+{
+  "id": "pac-man",
+  "naam": "Pac-Man",
+  "leden": [
+    "ms-pac-man-lite",
+    "pac-man-met-power-ups",
+    "pac-man-met-gangen",
+    "pac-man-met-spookhuis",
+    "pac-man-lite"
+  ]
+}

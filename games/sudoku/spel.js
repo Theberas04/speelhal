@@ -8,6 +8,270 @@
 
   var SPELEN = [
   {
+    "id": "arrow-sudoku",
+    "naam": "Arrow sudoku",
+    "icoon": "🎯",
+    "uitleg": "Pijlen met een som."
+  },
+  {
+    "id": "arrow-sudoku-9x9",
+    "naam": "Arrow sudoku 9x9",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: de pijlsom wijst naar het vakje met de uitkomst."
+  },
+  {
+    "id": "hyper-sudoku",
+    "naam": "Hyper sudoku",
+    "icoon": "🟪",
+    "uitleg": "Extra gekleurde vakken met eigen getallen."
+  },
+  {
+    "id": "renban-sudoku",
+    "naam": "Renban sudoku",
+    "icoon": "📏",
+    "uitleg": "Opeenvolgende reeksen in één vakje."
+  },
+  {
+    "id": "samurai-sudoku",
+    "naam": "Samurai sudoku",
+    "icoon": "⚔️",
+    "uitleg": "Vijf sudoku's die elkaar overlappen."
+  },
+  {
+    "id": "sudoku-x",
+    "naam": "Sudoku X",
+    "icoon": "❌",
+    "uitleg": "Beide diagonalen én de blokken."
+  },
+  {
+    "id": "sudoku-x-voor-gevorderden",
+    "naam": "Sudoku X voor gevorderden",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: beide diagonalen tellen mee."
+  },
+  {
+    "id": "sudoku-estafette-2",
+    "naam": "Sudoku estafette",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: na elk goed cijfer gaat de beurt naar de ander."
+  },
+  {
+    "id": "sudoku-in-het-donker",
+    "naam": "Sudoku in het donker",
+    "icoon": "🌙",
+    "uitleg": "Zwarte achtergrond, rustig voor de ogen."
+  },
+  {
+    "id": "sudoku-met-groter-dan-tekens",
+    "naam": "Sudoku met 'groter dan'-tekens",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: de tekens zeggen welk vakje groter is."
+  },
+  {
+    "id": "sudoku-met-alleen-letters",
+    "naam": "Sudoku met alleen letters",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: de cijfers zijn letters geworden."
+  },
+  {
+    "id": "sudoku-met-dubbele-blokken",
+    "naam": "Sudoku met dubbele blokken",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: blokken van een ongebruikelijke vorm."
+  },
+  {
+    "id": "sudoku-met-een-eigen-regeltje",
+    "naam": "Sudoku met een eigen regeltje",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: de variant waarin je zelf een extra regel kiest."
+  },
+  {
+    "id": "sudoku-met-even-vakjes",
+    "naam": "Sudoku met even vakjes",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een even cijfer."
+  },
+  {
+    "id": "sudoku-met-even-vakken",
+    "naam": "Sudoku met even vakken",
+    "icoon": "🟢",
+    "uitleg": "Alleen even cijfers in de grijze vakken."
+  },
+  {
+    "id": "sudoku-met-extra-diagonaal",
+    "naam": "Sudoku met extra diagonaal",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: naast rijen en kolommen telt ook een diagonaal mee."
+  },
+  {
+    "id": "sudoku-met-groot-en-klein",
+    "naam": "Sudoku met groot en klein",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: in elk blok staan de cijfers in oplopende volgorde."
+  },
+  {
+    "id": "sudoku-met-muren",
+    "naam": "Sudoku met muren",
+    "icoon": "🧱",
+    "uitleg": "Sudoku-variant: een muur betekent: geen gelijke cijfers aan weerszijden."
+  },
+  {
+    "id": "sudoku-met-oneven-vakjes",
+    "naam": "Sudoku met oneven vakjes",
+    "icoon": "⬛",
+    "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een oneven cijfer."
+  },
+  {
+    "id": "sudoku-met-oneven-vakken",
+    "naam": "Sudoku met oneven vakken",
+    "icoon": "🔵",
+    "uitleg": "Alleen oneven cijfers in de grijze vakken."
+  },
+  {
+    "id": "sudoku-met-ongelijke-blokken",
+    "naam": "Sudoku met ongelijke blokken",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: de blokken zijn geen vierkanten."
+  },
+  {
+    "id": "sudoku-met-optellen",
+    "naam": "Sudoku met optellen",
+    "icoon": "➕",
+    "uitleg": "Sudoku-variant: de blokken moeten ook een som kloppen."
+  },
+  {
+    "id": "sudoku-met-paren",
+    "naam": "Sudoku met paren",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: aangrenzende paren hebben een vaste verhouding."
+  },
+  {
+    "id": "sudoku-met-pijlen",
+    "naam": "Sudoku met pijlen",
+    "icoon": "➡️",
+    "uitleg": "Sudoku-variant: een pijl geeft aan waar de som heen wijst."
+  },
+  {
+    "id": "sudoku-met-sommen-sanmo",
+    "naam": "Sudoku met sommen (Sanmo)",
+    "icoon": "➕",
+    "uitleg": "Vul sommen in het rooster in."
+  },
+  {
+    "id": "sudoku-met-somstreepjes",
+    "naam": "Sudoku met somstreepjes",
+    "icoon": "➗",
+    "uitleg": "Sudoku-variant: zoals sudoku met verschil, maar dan met grotere stappen."
+  },
+  {
+    "id": "sudoku-met-thermometers",
+    "naam": "Sudoku met thermometers",
+    "icoon": "🌡️",
+    "uitleg": "Sudoku-variant: langs een thermometer loopt het cijfer op."
+  },
+  {
+    "id": "sudoku-met-tussenpozen",
+    "naam": "Sudoku met tussenpozen",
+    "icoon": "📏",
+    "uitleg": "Sudoku-variant: tussen twee aangrenzende cijfers zit een vast verschil."
+  },
+  {
+    "id": "sudoku-met-vermenigvuldigen",
+    "naam": "Sudoku met vermenigvuldigen",
+    "icoon": "✖️",
+    "uitleg": "Sudoku-variant: de blokken moeten ook een product kloppen."
+  },
+  {
+    "id": "sudoku-met-verschil",
+    "naam": "Sudoku met verschil",
+    "icoon": "↔️",
+    "uitleg": "Sudoku-variant: vakjes met een streepje verschillen precies een."
+  },
+  {
+    "id": "sudoku-samen",
+    "naam": "Sudoku samen",
+    "icoon": "🤝",
+    "uitleg": "Twee spelers om de beurt op één bord."
+  },
+  {
+    "id": "sudoku-samen-oplossen",
+    "naam": "Sudoku samen oplossen",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: het rooster los je met zijn tweeën op, om de beurt een cijfer."
+  },
+  {
+    "id": "sudoku-tegen-de-klok",
+    "naam": "Sudoku tegen de klok",
+    "icoon": "⏱️",
+    "uitleg": "Tien minuten voor een hele sudoku."
+  },
+  {
+    "id": "sudoku-van-4x4-voor-beginners",
+    "naam": "Sudoku van 4x4 voor beginners",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: hulpvakjes maken het instappen makkelijk."
+  },
+  {
+    "id": "sudoku-van-cijfers-onthouden",
+    "naam": "Sudoku van cijfers onthouden",
+    "icoon": "🔢",
+    "uitleg": "Onthoud een rooster en vul het na."
+  },
+  {
+    "id": "sudoku-van-de-dag",
+    "naam": "Sudoku van de dag",
+    "icoon": "📅",
+    "uitleg": "Elke dag één."
+  },
+  {
+    "id": "sudoku-voor-kinderen",
+    "naam": "Sudoku voor kinderen",
+    "icoon": "👶",
+    "uitleg": "Met plaatjes in plaats van cijfers."
+  },
+  {
+    "id": "sudoku-estafette",
+    "naam": "Sudoku-estafette",
+    "icoon": "🏁",
+    "uitleg": "Elke ronde een andere moeilijkheid."
+  },
+  {
+    "id": "sudoku-expert",
+    "naam": "Sudoku-expert",
+    "icoon": "🧠",
+    "uitleg": "Alleen met de zwaarste technieken op te lossen."
+  },
+  {
+    "id": "sudoku-expert-zonder-hulpvakjes",
+    "naam": "Sudoku-expert zonder hulpvakjes",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: een rooster met zo weinig aanwijzingen als mogelijk."
+  },
+  {
+    "id": "sudoku-torens",
+    "naam": "Sudoku-torens",
+    "icoon": "🏰",
+    "uitleg": "Zichtlijnen van buitenaf."
+  },
+  {
+    "id": "sudoku-trein",
+    "naam": "Sudoku-trein",
+    "icoon": "🚆",
+    "uitleg": "Elke wagon een eigen vakje."
+  },
+  {
+    "id": "thermo-sudoku",
+    "naam": "Thermo sudoku",
+    "icoon": "🌡",
+    "uitleg": "Warmtemeters die oplopen."
+  },
+  {
+    "id": "thermo-sudoku-9x9",
+    "naam": "Thermo sudoku 9x9",
+    "icoon": "🧩",
+    "uitleg": "Sudoku-variant: thermometers lopen op van bol naar punt."
+  },
+  {
     "id": "sudoku-10x10",
     "naam": "Sudoku 10×10",
     "icoon": "🧮",

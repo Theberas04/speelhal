@@ -1,0 +1,11 @@
+{
+  "id": "woorden",
+  "naam": "Woorden",
+  "soort": "woord",
+  "icoon": "🏡",
+  "uitleg": "Alle 17 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

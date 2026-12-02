@@ -2,8 +2,8 @@
   "id": "sudoku",
   "naam": "Sudoku",
   "soort": "puzzel",
-  "icoon": "🧮",
-  "uitleg": "Alle 11 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "icoon": "🎯",
+  "uitleg": "Alle 55 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
     "muis"
   ],

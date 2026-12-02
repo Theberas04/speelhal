@@ -2,6 +2,7 @@
   "id": "hex",
   "naam": "Hex",
   "leden": [
+    "hex-bord-groot",
     "hex-basis",
     "hex-11x11",
     "hex-7x7",

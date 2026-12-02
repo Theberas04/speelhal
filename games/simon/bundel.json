@@ -1,0 +1,16 @@
+{
+  "id": "simon",
+  "naam": "Simon",
+  "leden": [
+    "simon-basis",
+    "simon-achterstevoren",
+    "simon-met-cijfers",
+    "simon-met-geluid",
+    "simon-met-kleuren-en-tonen",
+    "simon-met-tonen-2",
+    "simon-met-twee-reeksen",
+    "simon-met-vier-kleuren",
+    "simon-met-vormen",
+    "simon-met-zes-kleuren"
+  ]
+}

@@ -3,9 +3,8 @@
   "naam": "Darten",
   "soort": "arcade",
   "icoon": "🎯",
-  "uitleg": "Mik op de roos.",
+  "uitleg": "Alle 8 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "spatie",
     "muis"
   ],
   "scoreSoort": "punten"

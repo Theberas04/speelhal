@@ -8,6 +8,24 @@
 
   var SPELEN = [
   {
+    "id": "kakuro-met-breuken",
+    "naam": "Kakuro met breuken",
+    "icoon": "➗",
+    "uitleg": "Ook delen en vermenigvuldigen."
+  },
+  {
+    "id": "kakuro-met-drie-cijfers",
+    "naam": "Kakuro met drie cijfers",
+    "icoon": "🧮",
+    "uitleg": "Kruiswoord met sommen, maar dan korter."
+  },
+  {
+    "id": "kakuro-met-grote-getallen",
+    "naam": "Kakuro met grote getallen",
+    "icoon": "🎲",
+    "uitleg": "Sommen van drie cijfers per vakje."
+  },
+  {
     "id": "kakuro-12x12",
     "naam": "Kakuro 12×12",
     "icoon": "🔢",

@@ -1,11 +1,11 @@
 {
   "id": "rekenen",
   "naam": "Rekenen",
-  "soort": "denken",
+  "soort": "getal",
   "icoon": "🧮",
-  "uitleg": "Sommen die steeds moeilijker worden. Zestig seconden; goed antwoord is punten, fout kost er een.",
+  "uitleg": "Alle 59 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "toetsenbord"
+    "muis"
   ],
   "scoreSoort": "punten"
 }

@@ -1,0 +1,14 @@
+{
+  "id": "schieten",
+  "naam": "Schieten",
+  "leden": [
+    "asteroiden-kapotschieten",
+    "boogschieten",
+    "boogschieten-op-afstand",
+    "bubbelschieten",
+    "doelwit-schieten",
+    "eendjes-schieten-kermis",
+    "kleiduiven-schieten",
+    "vliegtuigjes-neerschieten-klassiek"
+  ]
+}

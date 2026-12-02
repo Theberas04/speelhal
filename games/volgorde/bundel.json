@@ -1,0 +1,11 @@
+{
+  "id": "volgorde",
+  "naam": "Volgorde",
+  "leden": [
+    "volgorde-raden",
+    "volgorde-van-gebeurtenissen",
+    "volgorde-van-grootte",
+    "volgordelijke-reeksen",
+    "volgordepuzzel"
+  ]
+}

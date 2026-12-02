@@ -1,0 +1,11 @@
+{
+  "id": "basketbal",
+  "naam": "Basketbal",
+  "leden": [
+    "basketbal-gooien",
+    "basketbal-met-zwaartekracht",
+    "basketbal-mikken",
+    "basketbal-schieten",
+    "basketbalvrije-worpen"
+  ]
+}

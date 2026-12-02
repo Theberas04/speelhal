@@ -1,0 +1,11 @@
+{
+  "id": "domino",
+  "naam": "Domino",
+  "leden": [
+    "domino-basis",
+    "domino-met-blokkeren",
+    "domino-puzzel",
+    "dominoblokken-leggen",
+    "kaartdomino"
+  ]
+}

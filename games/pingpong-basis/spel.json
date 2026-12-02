@@ -1,0 +1,12 @@
+{
+  "id": "pingpong-basis",
+  "naam": "Pingpong",
+  "soort": "arcade",
+  "icoon": "🏓",
+  "uitleg": "Kaats de bal langs de computer. Wie het eerst vijf punten heeft, wint.",
+  "besturing": [
+    "muis",
+    "pijltjes"
+  ],
+  "scoreSoort": "punten"
+}

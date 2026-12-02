@@ -1,0 +1,10 @@
+{
+  "id": "ruimteschietspel",
+  "naam": "Ruimteschietspel",
+  "leden": [
+    "ruimteschietspel-basis",
+    "ruimteschietspel-met-baasgevecht",
+    "ruimteschietspel-met-levels",
+    "ruimteschietspel-met-upgrades"
+  ]
+}

@@ -3,10 +3,9 @@
   "naam": "Pingpong",
   "soort": "arcade",
   "icoon": "🏓",
-  "uitleg": "Kaats de bal langs de computer. Wie het eerst vijf punten heeft, wint.",
+  "uitleg": "Alle 5 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "muis",
-    "pijltjes"
+    "muis"
   ],
-  "scoreSoort": "punten"
+  "scoreSoort": "gewonnen"
 }

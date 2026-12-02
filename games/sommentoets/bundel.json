@@ -1,0 +1,30 @@
+{
+  "id": "sommentoets",
+  "naam": "Sommentoets",
+  "leden": [
+    "sommentoets-alle-bewerkingen",
+    "sommentoets-breuken",
+    "sommentoets-cijferen",
+    "sommentoets-deel",
+    "sommentoets-geld",
+    "sommentoets-gemiddelden",
+    "sommentoets-gewicht",
+    "sommentoets-grote-getallen",
+    "sommentoets-keer",
+    "sommentoets-keer-en-deel",
+    "sommentoets-kommagetallen",
+    "sommentoets-lengte",
+    "sommentoets-liters",
+    "sommentoets-min",
+    "sommentoets-negatieve-getallen",
+    "sommentoets-omtrek",
+    "sommentoets-oppervlakte",
+    "sommentoets-plus",
+    "sommentoets-plus-en-min",
+    "sommentoets-procenten",
+    "sommentoets-schaal",
+    "sommentoets-schatten",
+    "sommentoets-tijd",
+    "sommentoets-verhoudingen"
+  ]
+}

@@ -2,6 +2,7 @@
   "id": "rijmwoorden",
   "naam": "Rijmwoorden",
   "leden": [
+    "rijmwoorden-maken",
     "rijmwoorden-zoeken",
     "rijmwoorden-autosport",
     "rijmwoorden-balsporten",

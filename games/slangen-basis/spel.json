@@ -1,0 +1,13 @@
+{
+  "id": "slangen-basis",
+  "naam": "Slangen",
+  "soort": "arcade",
+  "icoon": "🐍",
+  "uitleg": "Stuur de slang naar de appels. Elke appel maakt hem langer; tegen jezelf of de rand is af.",
+  "besturing": [
+    "pijltjestoetsen",
+    "WASD",
+    "vegen"
+  ],
+  "scoreSoort": "punten"
+}

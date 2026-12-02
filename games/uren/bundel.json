@@ -1,0 +1,12 @@
+{
+  "id": "uren",
+  "naam": "Uren",
+  "leden": [
+    "kleuren-schakeringen",
+    "quoridor-met-muren",
+    "reactie-met-kleuren",
+    "reactiespel-kleuren",
+    "slangen-met-muren",
+    "spiegelbeelden-figuren"
+  ]
+}

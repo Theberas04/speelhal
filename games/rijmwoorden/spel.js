@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "rijmwoorden-maken",
+    "naam": "Rijmwoorden maken",
+    "icoon": "🎵",
+    "uitleg": "Hoeveel rijm vind je?"
+  },
+  {
     "id": "rijmwoorden-zoeken",
     "naam": "Rijmwoorden zoeken",
     "icoon": "🎶",

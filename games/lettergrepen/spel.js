@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "lettergrepen-scheiden",
+    "naam": "Lettergrepen scheiden",
+    "icoon": "🧱",
+    "uitleg": "Hoe verdeel je het woord? Kies de juiste splitsing."
+  },
+  {
     "id": "lettergrepen-tellen",
     "naam": "Lettergrepen tellen",
     "icoon": "🔤",

@@ -1,66 +1,135 @@
+// Darten -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
-  // Darten: twee keer mikken (horizontaal, dan verticaal) en gooien.
+
+  var SPELEN = [
+  {
+    "id": "darten-basis",
+    "naam": "Darten",
+    "icoon": "🎯",
+    "uitleg": "Mik op de roos."
+  },
+  {
+    "id": "darten-op-de-roos",
+    "naam": "Darten op de roos",
+    "icoon": "🎯",
+    "uitleg": "Mik op de roos."
+  },
+  {
+    "id": "darten-op-dubbel",
+    "naam": "Darten op dubbel",
+    "icoon": "🎯",
+    "uitleg": "Mik de dubbele vakken raak."
+  },
+  {
+    "id": "darten-op-het-bord",
+    "naam": "Darten op het bord",
+    "icoon": "🎯",
+    "uitleg": "Mik precies op de vakken."
+  },
+  {
+    "id": "darten-301",
+    "naam": "Darten: 301",
+    "icoon": "🎯",
+    "uitleg": "Speel darten: 301 uit tegen de computer."
+  },
+  {
+    "id": "darten-501",
+    "naam": "Darten: 501",
+    "icoon": "🎯",
+    "uitleg": "Speel darten: 501 uit tegen de computer."
+  },
+  {
+    "id": "darten-cricket",
+    "naam": "Darten: cricket",
+    "icoon": "🎯",
+    "uitleg": "Speel darten: cricket uit tegen de computer."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var B = 640, H = 440;
-  var c = document.createElement("canvas");
-  c.width = B; c.height = H;
-  vlak.appendChild(c);
-  var ctx = c.getContext("2d");
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  klad.textContent = "Spatie of klik: eerst het vizier horizontaal, dan verticaal vastzetten.";
-  vlak.appendChild(klad);
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  var cx, cy, fase, richting, score, worpen, klaar, raf, tik;
-  var MX = B / 2, MY = H / 2;
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function nieuw() {
-    cx = 0; cy = 0; fase = "horizontaal"; richting = 1; score = 0; worpen = 10; klaar = false; tik = 0;
-    Speelhal.bezig(0);
-    if (raf) cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(lus);
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
-  function actie() {
-    if (klaar) return;
-    if (fase === "horizontaal") fase = "verticaal";
-    else if (fase === "verticaal") { gooi(); }
-  }
-  function gooi() {
-    var afstand = Math.hypot(cx, cy);
-    var straal = 180;
-    var punten = afstand > straal ? 0 : afstand < 26 ? 50 : afstand < 80 ? 30 : afstand < 130 ? 20 : 10;
-    score += punten;
-    Speelhal.bezig(score);
-    worpen--;
-    if (worpen <= 0) { klaar = true; Speelhal.klaar({ score: score, zetten: 10, gewonnen: score >= 250, detail: score + " punten met tien pijlen" }); return; }
-    fase = "horizontaal"; cx = 0; cy = 0; richting = 1;
-  }
-  c.addEventListener("click", actie);
-  c.addEventListener("touchstart", function (e) { actie(); e.preventDefault(); }, { passive: false });
-  document.addEventListener("keydown", function (e) { if (e.key === " ") actie(); });
 
-  function lus() {
-    if (klaar) return;
-    tik++;
-    if (fase === "horizontaal") { cx += 4 * richting; if (cx > 180 || cx < -180) richting = -richting; }
-    else if (fase === "verticaal") { cy += 4 * richting; if (cy > 180 || cy < -180) richting = -richting; }
-
-    ctx.fillStyle = "#eaf4ff"; ctx.fillRect(0, 0, B, H);
-    ctx.fillStyle = "#f8fafc"; ctx.beginPath(); ctx.arc(MX, MY, 190, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#0f9d58"; ctx.beginPath(); ctx.arc(MX, MY, 180, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#f8fafc"; ctx.beginPath(); ctx.arc(MX, MY, 130, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#0f9d58"; ctx.beginPath(); ctx.arc(MX, MY, 80, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#dc2626"; ctx.beginPath(); ctx.arc(MX, MY, 26, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#dc2626"; ctx.beginPath(); ctx.arc(MX, MY, 12, 0, Math.PI * 2); ctx.fill();
-    ctx.strokeStyle = "#1b1f2a"; ctx.lineWidth = 2;
-    var px = MX + cx, py = MY + cy;
-    if (fase === "verticaal") px = MX + cx, py = MY + cy;
-    ctx.beginPath(); ctx.moveTo(px - 16, py); ctx.lineTo(px + 16, py); ctx.moveTo(px, py - 16); ctx.lineTo(px, py + 16); ctx.stroke();
-    ctx.fillStyle = "#1b1f2a"; ctx.font = "bold 18px system-ui, sans-serif";
-    ctx.fillText("Score " + score + "   Pijlen over " + worpen, 16, 30);
-    raf = requestAnimationFrame(lus);
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
-  window.spelOpnieuw = nieuw;
-  nieuw();
+
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

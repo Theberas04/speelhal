@@ -35,12 +35,30 @@ PRETTIER = {
     "8x8": "8×8", "9x9": "9×9",
 }
 MIN_LEDEN = 4
+# Woorden die geen spelnaam zijn: maten, aantallen, manieren en genres. Zonder
+# deze lijst zou "bordspel-dammen" bij bordspel komen en niet bij dammen.
+STOPWOORDEN = set("""met van in op de het en tot bij aan uit voor naar zonder tegen per om te als dan
+die dat deze dit er is zijn word wordt kan kun moet mag heeft hebben hoe wat wie waar welk welke
+welke hoeveel raad raadt raden kies kiezen zoek zoeken kijk kijken maak maken doe doen zet zetten
+vul vullen klik klikken sleep slepen oefen oefenen leer leren speel spelen help helpen gebruik
+gebruiken win verlies start stop ga gaan kom komen geef geven neem nemen leg leggen pak pakken
+gooi gooien tel tellen vind vinden zie zien blijf blijven
+bord bordspel bordspellen spel spelletje spellen puzzel puzzels variant varianten
+groot grote klein kleine extra nog meer minder heel zeer super mini midden drie twee vier vijf tien
+twintig snel snelle langzaam langzame makkelijk makkelijke moeilijk moeilijke expert basis klassiek
+klassieke simpel simpele moeilijkste donker donkere licht lichte dag nacht ochtend avond kleur kleuren
+thema themas tips hints hulp hulpjes hulpstukken niveau niveaus level levels ronde rondes deel serie
+reeks editie versie spelers speler twee-spelers een-speler samen alleen tegen de klok tijd punten
+munten geld-geld munten score scores stap stappen zet zetten beurt beurten kaart kaarten tegel tegels
+blok blokken vak vakken cel cellen rij rijen kolom kolommen diagonaal diagonaal-lijnen lijn lijnen
+eerste tweede derde laatste volgende vorige nieuw nieuwe oud oude lang kort hoog laag breed smal
+""".split())
 # Woorden die geen thema zijn maar bij de spelnaam horen.
 GEEN_THEMA = {"getallen"}
 # Een stam die op zo'n woord eindigt is geen spelnaam ("memory met", "tafel van").
 VERBINDERS = {"met", "van", "in", "op", "de", "het", "en", "tot", "bij", "aan", "uit", "voor", "naar"}
 # Een enkele familie waar de stam alleen niet mooi leest.
-NAAM_OVERRIDE = {"tafel": "Tafels oefenen"}
+NAAM_OVERRIDE = {"tafel": "Tafels oefenen", "pac-man": "Pac-Man"}
 
 
 def lees_spellen():
@@ -110,6 +128,43 @@ def mooi(tekst):
         woorden.append(PRETTIER.get(woord, woord))
     uit = " ".join(woorden)
     return uit[:1].upper() + uit[1:]
+
+
+def bevat(naam, kern):
+    """Komt het kernwoord als los stuk (of losse stukken) in de naam voor?"""
+    delen = naam.split("-")
+    stuk = kern.split("-")
+    for i in range(len(delen) - len(stuk) + 1):
+        if delen[i:i + len(stuk)] == stuk:
+            return True
+    # Aan elkaar geschreven varianten: schaakpuzzels hoort bij schaak, molenspel
+    # bij molen. Alleen bij woorden van vier letters of meer, anders zou "space"
+    # bij "pac" horen.
+    if len(stuk) == 1 and len(kern) >= 4:
+        for d in delen:
+            if d.startswith(kern) or d.endswith(kern):
+                return True
+    return False
+
+
+def goede_stam(stam):
+    """Een stam van alleen verbindings- of vulwoorden is geen spelnaam ("met")."""
+    return any(d not in STOPWOORDEN and d not in VERBINDERS for d in stam.split("-"))
+
+
+def kernwoorden(ids, themas):
+    """Stukjes van een of twee woorden die bij veel spellen de spelnaam zijn."""
+    tel = {}
+    for i in ids:
+        delen = i.split("-")
+        for n in (2, 1):
+            for k in range(len(delen) - n + 1):
+                kern = "-".join(delen[k:k + n])
+                if (kern in themas or kern in STOPWOORDEN or kern.isdigit()
+                        or MATEN.match(kern) or MATEN2.match(kern)):
+                    continue
+                tel[kern] = tel.get(kern, 0) + 1
+    return {k: c for k, c in tel.items() if c >= MIN_LEDEN}
 
 
 KOP = """// {naam} -- alle varianten bij elkaar in één spel.
@@ -218,7 +273,7 @@ def schrijf_bundel(stam, leden, verzameling_id, droog):
     for lid in leden:
         score[lid["scoreSoort"]] = score.get(lid["scoreSoort"], 0) + 1
     scoresoort = max(score, key=lambda k: score[k])
-    naam = mooi(stam).replace(" In ", " in ").replace(" Van ", " van ").replace(" Op ", " op ").replace(" Het ", " het ").replace(" De ", " de ").replace(" En ", " en ")
+    naam = NAAM_OVERRIDE.get(stam) or mooi(stam).replace(" In ", " in ").replace(" Van ", " van ").replace(" Op ", " op ").replace(" Het ", " het ").replace(" De ", " de ").replace(" En ", " en ")
     spel = {
         "id": verzameling_id,
         "naam": naam,
@@ -263,8 +318,39 @@ def main():
         stam, staart = splits(spel["id"], themas)
         per_stam.setdefault(stam, []).append((spel, staart))
 
-    families = [(s, l) for s, l in per_stam.items() if len(l) >= MIN_LEDEN]
+    families = [(s, l) for s, l in per_stam.items() if len(l) >= MIN_LEDEN and goede_stam(s)]
     families.sort(key=lambda x: -len(x[1]))
+
+    # Wat hier nog niet in een familie zit, hoort er vaak toch bij: "killer-sudoku"
+    # is ook sudoku en "arrow-sudoku" ook. En spellen die bijna hetzelfde heten maar
+    # geen lange reeks maten hebben (pac-man, dammen, doolhof, schaak) vormen samen
+    # een nieuwe familie op hun kernwoord.
+    stammen = {s: list(l) for s, l in families}
+    in_familie = {spel["id"] for _, l in families for spel, _ in l}
+    rest = [s for s in zonder_bundel if s["id"] not in in_familie]
+    los = []
+    for spel in rest:
+        passend = [s for s in stammen if bevat(spel["id"], s)]
+        if passend:
+            beste = sorted(passend, key=lambda s: (-len(s.split("-")), -len(stammen[s])))[0]
+            stammen[beste].append((spel, []))
+        else:
+            los.append(spel)
+    if los:
+        kernen = kernwoorden([s["id"] for s in los], themas)
+        per_kern = {}
+        for spel in los:
+            kandidaten = [k for k in kernen if bevat(spel["id"], k)]
+            if not kandidaten:
+                continue
+            beste = sorted(kandidaten, key=lambda k: (-kernen[k], -len(k.split("-"))))[0]
+            per_kern.setdefault(beste, []).append((spel, []))
+        for kern, koppels in per_kern.items():
+            if len(koppels) >= MIN_LEDEN and kern not in stammen and goede_stam(kern):
+                stammen[kern] = koppels
+    families = [(s, l) for s, l in stammen.items() if len(l) >= MIN_LEDEN and goede_stam(s)]
+    families.sort(key=lambda x: -len(x[1]))
+
     print("{} verzamelingen, samen {} spellen van de {}".format(
         len(families), sum(len(l) for _, l in families), len(spellen)))
 

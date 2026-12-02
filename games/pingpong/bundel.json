@@ -1,0 +1,10 @@
+{
+  "id": "pingpong",
+  "naam": "Pingpong",
+  "leden": [
+    "pingpong-basis",
+    "pingpong-met-power-ups",
+    "pingpong-met-versnelling",
+    "pingpong-met-vier-plankjes"
+  ]
+}

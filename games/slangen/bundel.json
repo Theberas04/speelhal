@@ -1,0 +1,10 @@
+{
+  "id": "slangen",
+  "naam": "Slangen",
+  "leden": [
+    "slangen-basis",
+    "slangen-en-ladders",
+    "slangenkuil",
+    "slangenrace"
+  ]
+}

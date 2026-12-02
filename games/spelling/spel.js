@@ -8,6 +8,24 @@
 
   var SPELEN = [
   {
+    "id": "spelling-d-of-t",
+    "naam": "Spelling: d of t",
+    "icoon": "📝",
+    "uitleg": "De eeuwige twijfel: kies de juiste spelling."
+  },
+  {
+    "id": "spelling-leenwoorden",
+    "naam": "Spelling: leenwoorden",
+    "icoon": "🌐",
+    "uitleg": "Bureau of buro? Kies de juiste spelling."
+  },
+  {
+    "id": "spellingsrace",
+    "naam": "Spellingsrace",
+    "icoon": "✍️",
+    "uitleg": "Typ de woorden foutloos zo snel als kan."
+  },
+  {
     "id": "spelling-autosport",
     "naam": "Spelling: autosport",
     "icoon": "✅",

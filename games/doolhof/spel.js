@@ -1,99 +1,375 @@
-// Doolhof: vind de weg door het doolhof.
+// Doolhof -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "doolhof-basis",
+    "naam": "Doolhof",
+    "icoon": "🧭",
+    "uitleg": "De weg naar de uitgang vinden."
+  },
+  {
+    "id": "doolhof-in-beweging",
+    "naam": "Doolhof in beweging",
+    "icoon": "🧭",
+    "uitleg": "Een muren-doolhof waarvan de muren schuiven."
+  },
+  {
+    "id": "doolhof-in-het-donker",
+    "naam": "Doolhof in het donker",
+    "icoon": "🔦",
+    "uitleg": "Je ziet alleen wat dichtbij is."
+  },
+  {
+    "id": "doolhof-in-je-hoofd",
+    "naam": "Doolhof in je hoofd",
+    "icoon": "🧭",
+    "uitleg": "Teken de route uit je geheugen na."
+  },
+  {
+    "id": "doolhof-met-gaten",
+    "naam": "Doolhof met gaten",
+    "icoon": "🕳️",
+    "uitleg": "Vind de weg zonder in het gat te vallen."
+  },
+  {
+    "id": "doolhof-met-sleutel",
+    "naam": "Doolhof met sleutel",
+    "icoon": "🗝️",
+    "uitleg": "Zoek de sleutel en open de deur."
+  },
+  {
+    "id": "doolhof-met-sleutels",
+    "naam": "Doolhof met sleutels",
+    "icoon": "🗝",
+    "uitleg": "Eerst sleutels, dan de uitgang."
+  },
+  {
+    "id": "doolhof-met-sleutels-en-deuren",
+    "naam": "Doolhof met sleutels en deuren",
+    "icoon": "🗝️",
+    "uitleg": "Eerst zoeken, dan pas verder."
+  },
+  {
+    "id": "doolhof-met-sleutels-bos",
+    "naam": "Doolhof met sleutels: bos",
+    "icoon": "🌲",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema bos."
+  },
+  {
+    "id": "doolhof-met-sleutels-de-ruimte",
+    "naam": "Doolhof met sleutels: de ruimte",
+    "icoon": "🚀",
+    "uitleg": "Een doolhof in het thema de ruimte waarin je eerst alle sleutels moet vinden en dan de uitgang."
+  },
+  {
+    "id": "doolhof-met-sleutels-dierenpark",
+    "naam": "Doolhof met sleutels: dierenpark",
+    "icoon": "🧭",
+    "uitleg": "Een doolhof in het thema dierenpark waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-doolhof-met-deuren",
+    "naam": "Doolhof met sleutels: doolhof met deuren",
+    "icoon": "🧭",
+    "uitleg": "Een doolhof in het thema doolhof met deuren waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-grot",
+    "naam": "Doolhof met sleutels: grot",
+    "icoon": "🕳️",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema grot."
+  },
+  {
+    "id": "doolhof-met-sleutels-kasteel",
+    "naam": "Doolhof met sleutels: kasteel",
+    "icoon": "🏰",
+    "uitleg": "Een doolhof in het thema kasteel waarin je eerst alle sleutels moet vinden en dan de uitgang."
+  },
+  {
+    "id": "doolhof-met-sleutels-mijn",
+    "naam": "Doolhof met sleutels: mijn",
+    "icoon": "🧭",
+    "uitleg": "Een doolhof in het thema mijn waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-nacht",
+    "naam": "Doolhof met sleutels: nacht",
+    "icoon": "🧭",
+    "uitleg": "Een doolhof in het thema nacht waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-onder-water",
+    "naam": "Doolhof met sleutels: onder water",
+    "icoon": "🌊",
+    "uitleg": "Een doolhof in het thema onder water waarin je eerst alle sleutels moet vinden en dan de uitgang."
+  },
+  {
+    "id": "doolhof-met-sleutels-school",
+    "naam": "Doolhof met sleutels: school",
+    "icoon": "🏫",
+    "uitleg": "Een doolhof in het thema school waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-sneeuw",
+    "naam": "Doolhof met sleutels: sneeuw",
+    "icoon": "❄️",
+    "uitleg": "Een doolhof in het thema sneeuw waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-spookhuis",
+    "naam": "Doolhof met sleutels: spookhuis",
+    "icoon": "👻",
+    "uitleg": "Een doolhof in het thema spookhuis waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-stad",
+    "naam": "Doolhof met sleutels: stad",
+    "icoon": "🏙️",
+    "uitleg": "Een doolhof in het thema stad waarin je eerst alle sleutels moet vinden en dan de uitgang."
+  },
+  {
+    "id": "doolhof-met-sleutels-tuin",
+    "naam": "Doolhof met sleutels: tuin",
+    "icoon": "🌷",
+    "uitleg": "Een doolhof in het thema tuin waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-woestijn",
+    "naam": "Doolhof met sleutels: woestijn",
+    "icoon": "🏜️",
+    "uitleg": "Een doolhof in het thema woestijn waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-sleutels-wolken",
+    "naam": "Doolhof met sleutels: wolken",
+    "icoon": "🧭",
+    "uitleg": "Een doolhof in het thema wolken waarin je eerst de sleutel moet vinden."
+  },
+  {
+    "id": "doolhof-met-twee-lagen",
+    "naam": "Doolhof met twee lagen",
+    "icoon": "🌀",
+    "uitleg": "De ene laag beïnvloedt de andere."
+  },
+  {
+    "id": "doolhof-van-de-dag",
+    "naam": "Doolhof van de dag",
+    "icoon": "📅",
+    "uitleg": "Elke dag een nieuw doolhof."
+  },
+  {
+    "id": "doolhof-voor-de-tijd",
+    "naam": "Doolhof voor de tijd",
+    "icoon": "🌀",
+    "uitleg": "Vind de uitgang van het doolhof voor de tijd om is."
+  },
+  {
+    "id": "doolhof-bos",
+    "naam": "Doolhof: bos",
+    "icoon": "🌲",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema bos."
+  },
+  {
+    "id": "doolhof-de-ruimte",
+    "naam": "Doolhof: de ruimte",
+    "icoon": "🚀",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema de ruimte."
+  },
+  {
+    "id": "doolhof-dierenpark",
+    "naam": "Doolhof: dierenpark",
+    "icoon": "🦒",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema dierenpark."
+  },
+  {
+    "id": "doolhof-doolhof-met-deuren",
+    "naam": "Doolhof: doolhof met deuren",
+    "icoon": "🧭",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema doolhof met deuren."
+  },
+  {
+    "id": "doolhof-grot",
+    "naam": "Doolhof: grot",
+    "icoon": "🕳️",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema grot."
+  },
+  {
+    "id": "doolhof-kasteel",
+    "naam": "Doolhof: kasteel",
+    "icoon": "🏰",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema kasteel."
+  },
+  {
+    "id": "doolhof-mijn",
+    "naam": "Doolhof: mijn",
+    "icoon": "🧭",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema mijn."
+  },
+  {
+    "id": "doolhof-nacht",
+    "naam": "Doolhof: nacht",
+    "icoon": "🧭",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema nacht."
+  },
+  {
+    "id": "doolhof-onder-water",
+    "naam": "Doolhof: onder water",
+    "icoon": "🌊",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema onder water."
+  },
+  {
+    "id": "doolhof-school",
+    "naam": "Doolhof: school",
+    "icoon": "🏫",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema school."
+  },
+  {
+    "id": "doolhof-sneeuw",
+    "naam": "Doolhof: sneeuw",
+    "icoon": "❄️",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema sneeuw."
+  },
+  {
+    "id": "doolhof-spookhuis",
+    "naam": "Doolhof: spookhuis",
+    "icoon": "👻",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema spookhuis."
+  },
+  {
+    "id": "doolhof-stad",
+    "naam": "Doolhof: stad",
+    "icoon": "🏙️",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema stad."
+  },
+  {
+    "id": "doolhof-tuin",
+    "naam": "Doolhof: tuin",
+    "icoon": "🌷",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema tuin."
+  },
+  {
+    "id": "doolhof-woestijn",
+    "naam": "Doolhof: woestijn",
+    "icoon": "🏜️",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema woestijn."
+  },
+  {
+    "id": "doolhof-wolken",
+    "naam": "Doolhof: wolken",
+    "icoon": "🧭",
+    "uitleg": "Vind de uitweg uit een doolhof in het thema wolken."
+  },
+  {
+    "id": "doolhofrace",
+    "naam": "Doolhofrace",
+    "icoon": "🧱",
+    "uitleg": "Vind de uitgang het snelst."
+  },
+  {
+    "id": "laserdoolhof",
+    "naam": "Laserdoolhof",
+    "icoon": "🔦",
+    "uitleg": "Leg spiegels zodat de laser het doel raakt."
+  },
+  {
+    "id": "rekendoolhof",
+    "naam": "Rekendoolhof",
+    "icoon": "🌀",
+    "uitleg": "Loop het doolhof af met de juiste sommen."
+  },
+  {
+    "id": "schaduwdoolhof",
+    "naam": "Schaduwdoolhof",
+    "icoon": "🕯️",
+    "uitleg": "Volg de weg in het donker."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var D = 15, CEL = 30;
-  var doek = document.createElement("canvas");
-  doek.width = doek.height = D * CEL;
-  vlak.appendChild(doek);
-  var stift = doek.getContext("2d");
-  var meld = document.createElement("p"); meld.className = "klad";
-  vlak.appendChild(meld);
-  var grid, speler, exit, sleutels, zetten, klaar;
-  var SLEUTELS_NODIG = 0;
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  function maakDoolhof() {
-    grid = [];
-    for (var r = 0; r < D; r++) { grid.push([]); for (var c = 0; c < D; c++) grid[r].push(1); }
-    grid[1][1] = 0;
-    var stapel = [[1, 1]], stappen = 0;
-    while (stapel.length && stappen++ < 4000) {
-      var cur = stapel[stapel.length - 1], opties = [];
-      var richt = [[2, 0], [-2, 0], [0, 2], [0, -2]];
-      for (var i = 0; i < 4; i++) {
-        var nr = cur[0] + richt[i][0], nc = cur[1] + richt[i][1];
-        if (nr > 0 && nc > 0 && nr < D - 1 && nc < D - 1 && grid[nr][nc] === 1) opties.push([nr, nc]);
-      }
-      if (opties.length) {
-        var k = opties[Math.floor(Math.random() * opties.length)];
-        grid[(cur[0] + k[0]) / 2][(cur[1] + k[1]) / 2] = 0;
-        grid[k[0]][k[1]] = 0;
-        stapel.push(k);
-      } else stapel.pop();
-    }
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
+
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
 
-  function openCellen() {
-    var uit = [];
-    for (var r = 1; r < D - 1; r++) for (var c = 1; c < D - 1; c++) if (grid[r][c] === 0) uit.push([r, c]);
-    return uit;
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  function nieuw() {
-    maakDoolhof();
-    speler = { r: 1, c: 1 }; exit = { r: D - 2, c: D - 2 };
-    sleutels = {};
-    if (SLEUTELS_NODIG) {
-      var vrij = openCellen().filter(function (p) { return !(p[0] === 1 && p[1] === 1) && !(p[0] === D - 2 && p[1] === D - 2); });
-      for (var i = 0; i < SLEUTELS_NODIG && vrij.length; i++) {
-        var k = vrij.splice(Math.floor(Math.random() * vrij.length), 1)[0];
-        sleutels[k[0] + "," + k[1]] = true;
-      }
-    }
-    zetten = 0; klaar = false;
-    meld.textContent = SLEUTELS_NODIG ? "Pak eerst alle sleutels, dan naar de uitgang." : "Loop naar de uitgang rechtsonder.";
-    Speelhal.bezig(0); teken();
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
   }
 
-  function stap(dr, dc) {
-    if (klaar) return;
-    var nr = speler.r + dr, nc = speler.c + dc;
-    if (nr < 0 || nc < 0 || nr >= D || nc >= D || grid[nr][nc] === 1) return;
-    speler = { r: nr, c: nc }; zetten++;
-    if (sleutels[speler.r + "," + speler.c]) { delete sleutels[speler.r + "," + speler.c]; }
-    Speelhal.bezig(Object.keys(sleutels).length);
-    teken(); controleer();
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
   }
 
-  function controleer() {
-    if (speler.r !== exit.r || speler.c !== exit.c) return;
-    if (Object.keys(sleutels).length) { meld.textContent = "Je mist nog sleutels!"; return; }
-    klaar = true; meld.textContent = "Je bent er! (" + zetten + " stappen)";
-    Speelhal.klaar({ score: 0, zetten: zetten, gewonnen: true, detail: zetten + " stappen" });
-  }
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
 
-  function teken() {
-    stift.fillStyle = "#f7f8fc"; stift.fillRect(0, 0, doek.width, doek.height);
-    for (var r = 0; r < D; r++) for (var c = 0; c < D; c++) {
-      stift.fillStyle = grid[r][c] === 1 ? "#2b3140" : "#ffffff";
-      stift.fillRect(c * CEL, r * CEL, CEL, CEL);
-    }
-    stift.fillStyle = "#dcf5e6"; stift.fillRect(exit.c * CEL, exit.r * CEL, CEL, CEL);
-    for (var k in sleutels) {
-      var p = k.split(","), kr = +p[0], kc = +p[1];
-      stift.fillStyle = "#e0a800";
-      stift.beginPath(); stift.arc(kc * CEL + CEL / 2, kr * CEL + CEL / 2, CEL * 0.28, 0, Math.PI * 2); stift.fill();
-    }
-    stift.fillStyle = "#2563eb";
-    stift.beginPath(); stift.arc(speler.c * CEL + CEL / 2, speler.r * CEL + CEL / 2, CEL * 0.36, 0, Math.PI * 2); stift.fill();
-  }
-
-  document.addEventListener("keydown", function (e) {
-    var k = e.key.toLowerCase();
-    if (k === "arrowup" || k === "w") stap(-1, 0);
-    else if (k === "arrowdown" || k === "s") stap(1, 0);
-    else if (k === "arrowleft" || k === "a") stap(0, -1);
-    else if (k === "arrowright" || k === "d") stap(0, 1);
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
   });
-  window.spelOpnieuw = nieuw; nieuw();
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

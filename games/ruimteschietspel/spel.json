@@ -3,10 +3,9 @@
   "naam": "Ruimteschietspel",
   "soort": "arcade",
   "icoon": "🎮",
-  "uitleg": "Schiet de aanvallers uit de lucht.",
+  "uitleg": "Alle 5 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "pijltjestoetsen",
-    "vegen"
+    "muis"
   ],
   "scoreSoort": "punten"
 }

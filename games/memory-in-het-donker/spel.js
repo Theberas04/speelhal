@@ -8,6 +8,72 @@
 
   var SPELEN = [
   {
+    "id": "memory-in-het-donker-beroeper",
+    "naam": "Memory in het donker: beroeper",
+    "icoon": "🃏",
+    "uitleg": "Memory over beroeper waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-bloemen",
+    "naam": "Memory in het donker: bloemen",
+    "icoon": "🃏",
+    "uitleg": "Memory over bloemen waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-emoticons",
+    "naam": "Memory in het donker: emoticons",
+    "icoon": "😊",
+    "uitleg": "Memory over emoticons waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-fruit",
+    "naam": "Memory in het donker: fruit",
+    "icoon": "🍇",
+    "uitleg": "Memory over fruit waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-gereedschap",
+    "naam": "Memory in het donker: gereedschap",
+    "icoon": "🧠",
+    "uitleg": "Memory over gereedschap waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-kinderen",
+    "naam": "Memory in het donker: kinderen",
+    "icoon": "🃏",
+    "uitleg": "Memory over kinderen waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-snoep",
+    "naam": "Memory in het donker: snoep",
+    "icoon": "🃏",
+    "uitleg": "Memory over snoep waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-vlaggen",
+    "naam": "Memory in het donker: vlaggen",
+    "icoon": "🏳️",
+    "uitleg": "Memory over vlaggen waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-voertuigen",
+    "naam": "Memory in het donker: voertuigen",
+    "icoon": "🧠",
+    "uitleg": "Memory over voertuigen waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-vruchten-van-de-zomer",
+    "naam": "Memory in het donker: vruchten van de zomer",
+    "icoon": "🧠",
+    "uitleg": "Memory over vruchten van de zomer waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
+    "id": "memory-in-het-donker-weer",
+    "naam": "Memory in het donker: weer",
+    "icoon": "🧠",
+    "uitleg": "Memory over weer waarbij de kaartjes eerst heel even te zien zijn."
+  },
+  {
     "id": "memory-in-het-donker-autosport",
     "naam": "Memory in het donker: autosport",
     "icoon": "🧠",

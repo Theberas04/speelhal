@@ -8,6 +8,18 @@
 
   var SPELEN = [
   {
+    "id": "schuifpuzzel-met-plaatje",
+    "naam": "Schuifpuzzel met plaatje",
+    "icoon": "🎲",
+    "uitleg": "De tegels vormen samen een tekening."
+  },
+  {
+    "id": "schuifpuzzel-met-tekens",
+    "naam": "Schuifpuzzel met tekens",
+    "icoon": "🔤",
+    "uitleg": "Cijfers en letters door elkaar."
+  },
+  {
     "id": "schuifpuzzel-basis",
     "naam": "Schuifpuzzel",
     "icoon": "🧩",

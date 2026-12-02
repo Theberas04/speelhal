@@ -8,6 +8,30 @@
 
   var SPELEN = [
   {
+    "id": "getallenkruiswoord",
+    "naam": "Getallenkruiswoord",
+    "icoon": "🔠",
+    "uitleg": "Een kruiswoord van getallen."
+  },
+  {
+    "id": "getallenkruiswoord-groot",
+    "naam": "Getallenkruiswoord groot",
+    "icoon": "🔢",
+    "uitleg": "Lange getallen, veel kruisjes."
+  },
+  {
+    "id": "kruiswoord-zelf-maken",
+    "naam": "Kruiswoord zelf maken",
+    "icoon": "✏",
+    "uitleg": "Bedenk woorden en bouw een kruiswoord."
+  },
+  {
+    "id": "kruiswoordraadsel",
+    "naam": "Kruiswoordraadsel",
+    "icoon": "✏️",
+    "uitleg": "Vul de woorden in het rooster."
+  },
+  {
     "id": "kruiswoord-10x10",
     "naam": "Kruiswoord 10×10",
     "icoon": "✏️",

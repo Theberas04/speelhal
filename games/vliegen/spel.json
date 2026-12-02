@@ -3,9 +3,9 @@
   "naam": "Vliegen",
   "soort": "arcade",
   "icoon": "✈",
-  "uitleg": "Door de ringen vliegen.",
+  "uitleg": "Alle 7 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "pijltjes"
+    "muis"
   ],
-  "scoreSoort": "tijd"
+  "scoreSoort": "punten"
 }

@@ -1,0 +1,11 @@
+{
+  "id": "stapelen",
+  "naam": "Stapelen",
+  "leden": [
+    "stapelen-basis",
+    "blokjes-stapelen",
+    "blokjes-stapelen-met-gaten",
+    "frogger-met-stapelen",
+    "ijshoorntje-stapelen"
+  ]
+}

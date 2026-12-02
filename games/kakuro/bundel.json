@@ -2,6 +2,9 @@
   "id": "kakuro",
   "naam": "Kakuro",
   "leden": [
+    "kakuro-met-breuken",
+    "kakuro-met-drie-cijfers",
+    "kakuro-met-grote-getallen",
     "kakuro-12x12",
     "kakuro-6x6",
     "kakuro-groot",

@@ -1,108 +1,117 @@
-// Slangen: eet appels, word langer, blijf van jezelf en de rand af.
+// Slangen -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "slangen-basis",
+    "naam": "Slangen",
+    "icoon": "🐍",
+    "uitleg": "Stuur de slang naar de appels. Elke appel maakt hem langer; tegen jezelf of de rand is af."
+  },
+  {
+    "id": "slangen-en-ladders",
+    "naam": "Slangen en ladders",
+    "icoon": "🪜",
+    "uitleg": "De echte slangen en ladders op honderd vakken; precies op 100 wint."
+  },
+  {
+    "id": "slangenkuil",
+    "naam": "Slangenkuil",
+    "icoon": "🐍",
+    "uitleg": "Ontwijk de slangen en verzamel eten."
+  },
+  {
+    "id": "slangenrace",
+    "naam": "Slangenrace",
+    "icoon": "🐍",
+    "uitleg": "Loods de slak naar de eindstreep."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var maat = 17, tegel, doek = document.createElement("canvas"), stift;
-  var slang, richting, volgende, appel, score, loop, klok, snelheid, dood;
-  doek.width = doek.height = 493;
-  vlak.appendChild(doek);
-  stift = doek.getContext("2d");
-  tegel = doek.width / maat;
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  function kiesAppel() {
-    var vrij = [];
-    for (var y = 0; y < maat; y++) for (var x = 0; x < maat; x++) {
-      if (!slang.some(function (d) { return d.x === x && d.y === y; })) vrij.push({ x: x, y: y });
-    }
-    appel = vrij[Math.floor(Math.random() * vrij.length)] || { x: 0, y: 0 };
-  }
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function nieuw() {
-    slang = [{ x: 8, y: 8 }, { x: 7, y: 8 }, { x: 6, y: 8 }];
-    richting = { x: 1, y: 0 }; volgende = richting;
-    score = 0; dood = false; snelheid = 150;
-    kiesAppel();
-    Speelhal.bezig(0);
-    teken();
-    clearInterval(loop);
-    loop = setInterval(stap, snelheid);
-  }
-
-  function stap() {
-    if (dood) return;
-    richting = volgende;
-    var kop = { x: slang[0].x + richting.x, y: slang[0].y + richting.y };
-    var raak = kop.x < 0 || kop.y < 0 || kop.x >= maat || kop.y >= maat ||
-      slang.some(function (d) { return d.x === kop.x && d.y === kop.y; });
-    if (raak) return einde();
-    slang.unshift(kop);
-    if (kop.x === appel.x && kop.y === appel.y) {
-      score += 10;
-      Speelhal.bezig(score);
-      if (snelheid > 70) { snelheid -= 4; clearInterval(loop); loop = setInterval(stap, snelheid); }
-      kiesAppel();
-    } else {
-      slang.pop();
-    }
-    teken();
-  }
-
-  function einde() {
-    dood = true;
-    clearInterval(loop);
-    Speelhal.klaar({ score: score, gewonnen: false, detail: "lengte " + slang.length });
-  }
-
-  function teken() {
-    stift.fillStyle = "#f7f8fc";
-    stift.fillRect(0, 0, doek.width, doek.height);
-    stift.fillStyle = "#e8efff";
-    for (var y = 0; y < maat; y++) for (var x = 0; x < maat; x++) {
-      if ((x + y) % 2 === 0) stift.fillRect(x * tegel, y * tegel, tegel, tegel);
-    }
-    // De appel tekenen en niet typen: een emoji in een canvas valt afhankelijk van
-    // het lettertype weg, en dan zie je niet waar je naartoe moet.
-    var mx = appel.x * tegel + tegel / 2, my = appel.y * tegel + tegel / 2;
-    stift.fillStyle = "#e03b3b";
-    stift.beginPath();
-    stift.arc(mx, my, tegel * 0.33, 0, Math.PI * 2);
-    stift.fill();
-    stift.fillStyle = "#0f9d58";
-    stift.beginPath();
-    stift.ellipse ? stift.ellipse(mx + tegel * 0.16, my - tegel * 0.32, tegel * 0.16, tegel * 0.07, -0.5, 0, Math.PI * 2)
-      : stift.arc(mx + tegel * 0.16, my - tegel * 0.32, tegel * 0.1, 0, Math.PI * 2);
-    stift.fill();
-    slang.forEach(function (deel, i) {
-      stift.fillStyle = i === 0 ? "#0f9d58" : "#34c37a";
-      stift.beginPath();
-      stift.roundRect ? stift.roundRect(deel.x * tegel + 1, deel.y * tegel + 1, tegel - 2, tegel - 2, tegel / 4)
-        : stift.rect(deel.x * tegel + 1, deel.y * tegel + 1, tegel - 2, tegel - 2);
-      stift.fill();
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
     });
   }
 
-  function zetRichting(dx, dy) {
-    if (dood || (dx === -richting.x && dy === -richting.y)) return;
-    volgende = { x: dx, y: dy };
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  document.addEventListener("keydown", function (e) {
-    var k = e.key.toLowerCase();
-    if (k === "arrowup" || k === "w") zetRichting(0, -1);
-    else if (k === "arrowdown" || k === "s") zetRichting(0, 1);
-    else if (k === "arrowleft" || k === "a") zetRichting(-1, 0);
-    else if (k === "arrowright" || k === "d") zetRichting(1, 0);
-  });
-  var beginAanraking = null;
-  doek.addEventListener("touchstart", function (e) { beginAanraking = e.touches[0]; }, { passive: true });
-  doek.addEventListener("touchend", function (e) {
-    if (!beginAanraking) return;
-    var t = e.changedTouches[0], dx = t.clientX - beginAanraking.clientX, dy = t.clientY - beginAanraking.clientY;
-    if (Math.abs(dx) > Math.abs(dy)) zetRichting(dx > 0 ? 1 : -1, 0);
-    else zetRichting(0, dy > 0 ? 1 : -1);
-    beginAanraking = null;
-  }, { passive: true });
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
 
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

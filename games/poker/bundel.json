@@ -1,0 +1,11 @@
+{
+  "id": "poker",
+  "naam": "Poker",
+  "leden": [
+    "dobbelpoker",
+    "poker-texas-hold-em",
+    "poker-five-card-draw",
+    "poker-met-zeven-kaarten",
+    "poker-vijf-kaarten"
+  ]
+}

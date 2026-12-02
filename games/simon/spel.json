@@ -1,9 +1,9 @@
 {
   "id": "simon",
-  "naam": "Simon zegt",
-  "soort": "arcade",
+  "naam": "Simon",
+  "soort": "denken",
   "icoon": "🎵",
-  "uitleg": "Kijk welke kleuren oplichten en tik ze in dezelfde volgorde na. Elke ronde komt er één bij.",
+  "uitleg": "Alle 11 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
     "muis"
   ],

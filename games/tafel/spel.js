@@ -1,4 +1,4 @@
-// Tafel -- alle varianten bij elkaar in één spel.
+// Tafels oefenen -- alle varianten bij elkaar in één spel.
 //
 // Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
 // variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
@@ -7,6 +7,96 @@
   "use strict";
 
   var SPELEN = [
+  {
+    "id": "rekenen-alle-tafels-door-elkaar",
+    "naam": "Rekenen: alle tafels door elkaar",
+    "icoon": "🔢",
+    "uitleg": "Rekenspel met alle tafels door elkaar: zoveel mogelijk sommen goed in de tijd."
+  },
+  {
+    "id": "rekenen-tafels-van-1-tot-5",
+    "naam": "Rekenen: tafels van 1 tot 5",
+    "icoon": "✖️",
+    "uitleg": "Rekenspel met tafels van 1 tot 5: zoveel mogelijk sommen goed in de tijd."
+  },
+  {
+    "id": "rekenen-tafels-van-6-tot-10",
+    "naam": "Rekenen: tafels van 6 tot 10",
+    "icoon": "🔢",
+    "uitleg": "Rekenspel met tafels van 6 tot 10: zoveel mogelijk sommen goed in de tijd."
+  },
+  {
+    "id": "sommenrace-alle-tafels-door-elkaar",
+    "naam": "Sommenrace: alle tafels door elkaar",
+    "icoon": "🔢",
+    "uitleg": "Race tegen de klok met sommen over alle tafels door elkaar."
+  },
+  {
+    "id": "sommenrace-tafels-van-1-tot-5",
+    "naam": "Sommenrace: tafels van 1 tot 5",
+    "icoon": "🔢",
+    "uitleg": "Race tegen de klok met sommen over tafels van 1 tot 5."
+  },
+  {
+    "id": "sommenrace-tafels-van-6-tot-10",
+    "naam": "Sommenrace: tafels van 6 tot 10",
+    "icoon": "🔢",
+    "uitleg": "Race tegen de klok met sommen over tafels van 6 tot 10."
+  },
+  {
+    "id": "tafelrace",
+    "naam": "Tafelrace",
+    "icoon": "⚡",
+    "uitleg": "Los de tafelsommen zo snel mogelijk op."
+  },
+  {
+    "id": "tafels-door-elkaar",
+    "naam": "Tafels door elkaar",
+    "icoon": "✖️",
+    "uitleg": "Alles door elkaar, onder tijdsdruk."
+  },
+  {
+    "id": "tafels-van-1-tot-10",
+    "naam": "Tafels van 1 tot 10",
+    "icoon": "✖",
+    "uitleg": "De basis."
+  },
+  {
+    "id": "tafels-van-11-tot-20",
+    "naam": "Tafels van 11 tot 20",
+    "icoon": "✖",
+    "uitleg": "Voor wie de basis kent."
+  },
+  {
+    "id": "tafels-van-twee-kanten",
+    "naam": "Tafels van twee kanten",
+    "icoon": "➗",
+    "uitleg": "Ook 56 gedeeld door 7."
+  },
+  {
+    "id": "tafeltennis",
+    "naam": "Tafeltennis",
+    "icoon": "🏓",
+    "uitleg": "Snel en klein."
+  },
+  {
+    "id": "tafeltennisrally",
+    "naam": "Tafeltennisrally",
+    "icoon": "🎾",
+    "uitleg": "Sla de bal terug, steeds sneller."
+  },
+  {
+    "id": "tafelvoetbal",
+    "naam": "Tafelvoetbal",
+    "icoon": "⚽",
+    "uitleg": "Draaien en schieten."
+  },
+  {
+    "id": "tafelvoetbal-bord",
+    "naam": "Tafelvoetbal-bord",
+    "icoon": "⚽",
+    "uitleg": "Speel tafelvoetbal op een klein bord."
+  },
   {
     "id": "tafel-van-1",
     "naam": "Tafel van 1",

@@ -1,0 +1,12 @@
+{
+  "id": "doolhof-basis",
+  "naam": "Doolhof",
+  "soort": "puzzel",
+  "icoon": "🧭",
+  "uitleg": "De weg naar de uitgang vinden.",
+  "besturing": [
+    "pijltjes",
+    "WASD"
+  ],
+  "scoreSoort": "tijd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "een",
+  "naam": "Een",
+  "soort": "bord",
+  "icoon": "🤸",
+  "uitleg": "Alle 46 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

@@ -1,80 +1,153 @@
-// Simon zegt: onthoud de reeks.
+// Simon -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "simon-basis",
+    "naam": "Simon zegt",
+    "icoon": "🎵",
+    "uitleg": "Kijk welke kleuren oplichten en tik ze in dezelfde volgorde na. Elke ronde komt er één bij."
+  },
+  {
+    "id": "simon-achterstevoren",
+    "naam": "Simon achterstevoren",
+    "icoon": "⏪",
+    "uitleg": "Doe de reeks omgekeerd na."
+  },
+  {
+    "id": "simon-met-cijfers",
+    "naam": "Simon met cijfers",
+    "icoon": "🔢",
+    "uitleg": "Onthoud de getallenreeks."
+  },
+  {
+    "id": "simon-met-geluid",
+    "naam": "Simon met geluid",
+    "icoon": "🔊",
+    "uitleg": "Alleen horen, niet zien."
+  },
+  {
+    "id": "simon-met-kleuren-en-tonen",
+    "naam": "Simon met kleuren en tonen",
+    "icoon": "🔔",
+    "uitleg": "Zie én hoor de reeks."
+  },
+  {
+    "id": "simon-met-tonen-2",
+    "naam": "Simon met tonen",
+    "icoon": "🎶",
+    "uitleg": "Onthoud de melodie."
+  },
+  {
+    "id": "simon-met-twee-reeksen",
+    "naam": "Simon met twee reeksen",
+    "icoon": "🔀",
+    "uitleg": "Twee door elkaar."
+  },
+  {
+    "id": "simon-met-vier-kleuren",
+    "naam": "Simon met vier kleuren",
+    "icoon": "🎨",
+    "uitleg": "De klassieker."
+  },
+  {
+    "id": "simon-met-vormen",
+    "naam": "Simon met vormen",
+    "icoon": "🔷",
+    "uitleg": "Vierkant, driehoek, cirkel."
+  },
+  {
+    "id": "simon-met-zes-kleuren",
+    "naam": "Simon met zes kleuren",
+    "icoon": "🎨",
+    "uitleg": "Lastiger te onderscheiden."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var KLEUREN = [
-    { naam: "groen", kleur: "#34c37a", licht: "#8ff0bd" },
-    { naam: "rood", kleur: "#ef5350", licht: "#ffb3b0" },
-    { naam: "geel", kleur: "#f7c948", licht: "#ffe89a" },
-    { naam: "blauw", kleur: "#4a90e2", licht: "#a9cdff" }
-  ];
-  var reeks, ronde, stand, mijnBeurt, bezig;
-  var rooster = document.createElement("div");
-  rooster.className = "grid";
-  rooster.style.gridTemplateColumns = "repeat(2, 108px)";
-  rooster.style.gap = "10px";
-  vlak.appendChild(rooster);
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  klad.textContent = "Kijk goed: na elke ronde wordt de reeks één langer.";
-  vlak.appendChild(klad);
-  var knoppen = [];
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  KLEUREN.forEach(function (kleur, i) {
-    var knop = document.createElement("button");
-    knop.type = "button";
-    knop.className = "knopje";
-    knop.style.cssText = "width:108px;height:108px;border-radius:16px;border:0;background:" + kleur.kleur;
-    knop.setAttribute("aria-label", kleur.naam);
-    knop.addEventListener("click", function () { tik(i); });
-    rooster.appendChild(knop);
-    knoppen.push(knop);
-  });
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function licht(i, hoeLang) {
-    knoppen[i].style.background = KLEUREN[i].licht;
-    setTimeout(function () { knoppen[i].style.background = KLEUREN[i].kleur; }, hoeLang || 320);
-  }
-
-  function nieuw() {
-    reeks = []; ronde = 0; stand = 0; mijnBeurt = false; bezig = false;
-    Speelhal.bezig(0);
-    volgendeRonde();
-  }
-
-  function volgendeRonde() {
-    ronde++;
-    reeks.push(Math.floor(Math.random() * 4));
-    stand = 0; mijnBeurt = false; bezig = true;
-    klad.textContent = "Ronde " + ronde + ": kijk...";
-    reeks.forEach(function (kleurIndex, i) {
-      setTimeout(function () {
-        licht(kleurIndex);
-        if (i === reeks.length - 1) setTimeout(function () {
-          mijnBeurt = true; bezig = false;
-          klad.textContent = "Ronde " + ronde + ": jouw beurt.";
-        }, 420);
-      }, 620 * i + 400);
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
     });
   }
 
-  function tik(i) {
-    if (!mijnBeurt || bezig) return;
-    licht(i, 180);
-    if (reeks[stand] !== i) {
-      mijnBeurt = false;
-      klad.textContent = "Mis. Je haalde ronde " + Math.max(0, ronde - 1) + ".";
-      return Speelhal.klaar({ score: (ronde - 1) * 25, gewonnen: false, detail: "ronde " + (ronde - 1) });
-    }
-    stand++;
-    if (stand === reeks.length) {
-      mijnBeurt = false;
-      Speelhal.bezig(ronde * 25);
-      klad.textContent = "Goed! Volgende ronde...";
-      setTimeout(volgendeRonde, 900);
-    }
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

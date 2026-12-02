@@ -2,6 +2,10 @@
   "id": "kruiswoord",
   "naam": "Kruiswoord",
   "leden": [
+    "getallenkruiswoord",
+    "getallenkruiswoord-groot",
+    "kruiswoord-zelf-maken",
+    "kruiswoordraadsel",
     "kruiswoord-10x10",
     "kruiswoord-13x13",
     "kruiswoord-15x15",

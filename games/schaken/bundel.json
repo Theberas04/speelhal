@@ -1,0 +1,16 @@
+{
+  "id": "schaken",
+  "naam": "Schaken",
+  "leden": [
+    "amazonenschaken",
+    "schaken-beginner",
+    "schaken-gevorderd",
+    "schaken-960-fischer-random",
+    "schaken-met-handicap",
+    "schaken-met-klok",
+    "schaken-tegen-de-klok",
+    "schaken-eindspel-oefenen",
+    "schaken-openingen-leren",
+    "schaken-pasklaar"
+  ]
+}

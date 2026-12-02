@@ -1,0 +1,11 @@
+{
+  "id": "vliegen-basis",
+  "naam": "Vliegen",
+  "soort": "arcade",
+  "icoon": "✈",
+  "uitleg": "Door de ringen vliegen.",
+  "besturing": [
+    "pijltjes"
+  ],
+  "scoreSoort": "tijd"
+}

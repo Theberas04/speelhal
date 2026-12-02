@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "galgje-met-onderwerpen",
+    "naam": "Galgje met onderwerpen",
+    "icoon": "🎭",
+    "uitleg": "Kies een onderwerp: dieren, eten of landen."
+  },
+  {
     "id": "galgje-basis",
     "naam": "Galgje",
     "icoon": "🔤",

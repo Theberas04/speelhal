@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "dicteespel",
+    "naam": "Dicteespel",
+    "icoon": "📝",
+    "uitleg": "Schrijf het woord over dat kort verschijnt."
+  },
+  {
     "id": "dictee-autosport",
     "naam": "Dictee: autosport",
     "icoon": "✍️",

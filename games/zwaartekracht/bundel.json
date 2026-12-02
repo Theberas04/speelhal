@@ -1,0 +1,10 @@
+{
+  "id": "zwaartekracht",
+  "naam": "Zwaartekracht",
+  "leden": [
+    "zwaartekracht-2048",
+    "zwaartekracht-wisselen",
+    "zwaartekrachtbal",
+    "zwaartekrachtpuzzel"
+  ]
+}

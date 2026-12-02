@@ -8,6 +8,114 @@
 
   var SPELEN = [
   {
+    "id": "woordzoeker-achterstevoren",
+    "naam": "Woordzoeker achterstevoren",
+    "icoon": "🔠",
+    "uitleg": "Woorden staan omgekeerd."
+  },
+  {
+    "id": "woordzoeker-met-diagonalen",
+    "naam": "Woordzoeker met diagonalen",
+    "icoon": "🔠",
+    "uitleg": "Alles staat schuin."
+  },
+  {
+    "id": "woordzoeker-met-namen",
+    "naam": "Woordzoeker met namen",
+    "icoon": "👧",
+    "uitleg": "Jongens- en meisjesnamen."
+  },
+  {
+    "id": "woordzoeker-met-spreekwoorden",
+    "naam": "Woordzoeker met spreekwoorden",
+    "icoon": "🗣️",
+    "uitleg": "Losse woorden uit gezegdes."
+  },
+  {
+    "id": "woordzoeker-met-tien-woorden",
+    "naam": "Woordzoeker met tien woorden",
+    "icoon": "🔍",
+    "uitleg": "Klein en fijn."
+  },
+  {
+    "id": "woordzoeker-met-twee-thema-s",
+    "naam": "Woordzoeker met twee thema's",
+    "icoon": "🔠",
+    "uitleg": "Twee onderwerpen door elkaar."
+  },
+  {
+    "id": "woordzoeker-met-werkwoorden",
+    "naam": "Woordzoeker met werkwoorden",
+    "icoon": "🏃",
+    "uitleg": "Allemaal werkwoorden."
+  },
+  {
+    "id": "woordzoeker-tegen-de-klok",
+    "naam": "Woordzoeker tegen de klok",
+    "icoon": "⏱️",
+    "uitleg": "Alles binnen drie minuten."
+  },
+  {
+    "id": "woordzoeker-bloemen",
+    "naam": "Woordzoeker: bloemen",
+    "icoon": "🌸",
+    "uitleg": "Alles wat bloeit."
+  },
+  {
+    "id": "woordzoeker-dorpen",
+    "naam": "Woordzoeker: dorpen",
+    "icoon": "🏡",
+    "uitleg": "Van Bathmen tot Zutphen."
+  },
+  {
+    "id": "woordzoeker-eten-2",
+    "naam": "Woordzoeker: eten",
+    "icoon": "🍲",
+    "uitleg": "Van andijvie tot zuurkool."
+  },
+  {
+    "id": "woordzoeker-fruit",
+    "naam": "Woordzoeker: fruit",
+    "icoon": "🍎",
+    "uitleg": "Alles wat zoet is."
+  },
+  {
+    "id": "woordzoeker-gereedschap",
+    "naam": "Woordzoeker: gereedschap",
+    "icoon": "🔧",
+    "uitleg": "Alles uit de schuur."
+  },
+  {
+    "id": "woordzoeker-groenten",
+    "naam": "Woordzoeker: groenten",
+    "icoon": "🥕",
+    "uitleg": "Alles wat groen is."
+  },
+  {
+    "id": "woordzoeker-hoofdsteden",
+    "naam": "Woordzoeker: hoofdsteden",
+    "icoon": "🏛",
+    "uitleg": "Van Brussel tot Warschau."
+  },
+  {
+    "id": "woordzoeker-molens",
+    "naam": "Woordzoeker: molens",
+    "icoon": "🏡",
+    "uitleg": "Alle soorten molens."
+  },
+  {
+    "id": "woordzoeker-provincies",
+    "naam": "Woordzoeker: provincies",
+    "icoon": "🗺",
+    "uitleg": "Alle twaalf."
+  },
+  {
+    "id": "woordzoeker-waternamen",
+    "naam": "Woordzoeker: waternamen",
+    "icoon": "🌊",
+    "uitleg": "Rivieren en meren."
+  },
+  {
     "id": "woordzoeker-basis",
     "naam": "Woordzoeker",
     "icoon": "🔎",

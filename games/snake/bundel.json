@@ -1,0 +1,12 @@
+{
+  "id": "snake",
+  "naam": "Snake",
+  "leden": [
+    "snake-klassiek",
+    "snake-met-gif",
+    "snake-met-gouden-appels",
+    "snake-met-muren",
+    "snake-met-portalen",
+    "snake-met-snelheidskeuze"
+  ]
+}

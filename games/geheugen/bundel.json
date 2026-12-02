@@ -1,0 +1,19 @@
+{
+  "id": "geheugen",
+  "naam": "Geheugen",
+  "leden": [
+    "geheugen-basis",
+    "geheugen-boodschappenlijstje",
+    "geheugen-kaartspel-onthouden",
+    "geheugen-kleur-en-vorm-tegelijk",
+    "geheugen-kleurenreeks",
+    "geheugen-reeks-van-tien",
+    "geheugen-reeks-van-twintig",
+    "geheugen-reeks-van-vijf",
+    "geheugen-wat-is-er-weg",
+    "geheugen-wat-is-erbij-gekomen",
+    "kleurgeheugen",
+    "volgordegeheugen",
+    "woordgeheugen-dieren"
+  ]
+}

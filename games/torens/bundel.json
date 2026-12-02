@@ -1,0 +1,17 @@
+{
+  "id": "torens",
+  "naam": "Torens",
+  "leden": [
+    "dobbelstenen-torens",
+    "kaarttorens-bouwen",
+    "rekentorens",
+    "torens-bouwen-met-wind",
+    "torens-bouwen-onder-tijdsdruk",
+    "torens-van-hanoi",
+    "torens-van-hanoi-groot",
+    "torens-van-hanoi-met-vier-schijven",
+    "torens-verdedigen",
+    "torenstapel",
+    "zwaartekracht-torens"
+  ]
+}

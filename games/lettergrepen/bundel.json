@@ -2,6 +2,7 @@
   "id": "lettergrepen",
   "naam": "Lettergrepen",
   "leden": [
+    "lettergrepen-scheiden",
     "lettergrepen-tellen",
     "lettergrepen-autosport",
     "lettergrepen-balsporten",

@@ -1,0 +1,12 @@
+{
+  "id": "ballen",
+  "naam": "Ballen",
+  "leden": [
+    "ballen-gooien",
+    "ballen-sorteren",
+    "ballen-vangen",
+    "ballenkanon",
+    "sneeuwballen-gooien",
+    "stuiterballen"
+  ]
+}

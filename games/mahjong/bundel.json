@@ -1,0 +1,13 @@
+{
+  "id": "mahjong",
+  "naam": "Mahjong",
+  "leden": [
+    "mahjong-basis",
+    "mahjong-in-drie-lagen",
+    "mahjong-met-seizoenen",
+    "mahjong-solitaire",
+    "mahjong-tegen-de-klok",
+    "mahjong-verbinden",
+    "mahjong-solitaire-2"
+  ]
+}

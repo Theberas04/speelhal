@@ -8,6 +8,72 @@
 
   var SPELEN = [
   {
+    "id": "simon-zegt-beroeper",
+    "naam": "Simon zegt: beroeper",
+    "icoon": "🧠",
+    "uitleg": "Onthoud de reeks van beroeper en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-bloemen",
+    "naam": "Simon zegt: bloemen",
+    "icoon": "🌷",
+    "uitleg": "Onthoud de reeks van bloemen en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-emoticons",
+    "naam": "Simon zegt: emoticons",
+    "icoon": "🧠",
+    "uitleg": "Onthoud de reeks van emoticons en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-fruit",
+    "naam": "Simon zegt: fruit",
+    "icoon": "🍌",
+    "uitleg": "Onthoud de reeks van fruit en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-gereedschap",
+    "naam": "Simon zegt: gereedschap",
+    "icoon": "🧠",
+    "uitleg": "Onthoud de reeks van gereedschap en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-kinderen",
+    "naam": "Simon zegt: kinderen",
+    "icoon": "🎈",
+    "uitleg": "Onthoud de reeks van kinderen en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-snoep",
+    "naam": "Simon zegt: snoep",
+    "icoon": "🍬",
+    "uitleg": "Onthoud de reeks van snoep en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-vlaggen",
+    "naam": "Simon zegt: vlaggen",
+    "icoon": "🏳️",
+    "uitleg": "Onthoud de reeks van vlaggen en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-voertuigen",
+    "naam": "Simon zegt: voertuigen",
+    "icoon": "🧠",
+    "uitleg": "Onthoud de reeks van voertuigen en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-vruchten-van-de-zomer",
+    "naam": "Simon zegt: vruchten van de zomer",
+    "icoon": "🍓",
+    "uitleg": "Onthoud de reeks van vruchten van de zomer en herhaal hem steeds langer."
+  },
+  {
+    "id": "simon-zegt-weer",
+    "naam": "Simon zegt: weer",
+    "icoon": "🌦️",
+    "uitleg": "Onthoud de reeks van weer en herhaal hem steeds langer."
+  },
+  {
     "id": "simon-zegt-boerderij",
     "naam": "Simon zegt: boerderij",
     "icoon": "🐮",

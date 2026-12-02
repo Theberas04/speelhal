@@ -8,6 +8,24 @@
 
   var SPELEN = [
   {
+    "id": "bingo-met-sommen",
+    "naam": "Bingo met sommen",
+    "icoon": "🎫",
+    "uitleg": "Reken goed en maak een rij vol."
+  },
+  {
+    "id": "dobbelbingo",
+    "naam": "Dobbelbingo",
+    "icoon": "🎲",
+    "uitleg": "Dobbelspel: dobbelbingo -- gooi en scoor."
+  },
+  {
+    "id": "vermenigvuldigingsbingo",
+    "naam": "Vermenigvuldigingsbingo",
+    "icoon": "🔢",
+    "uitleg": "Streep de juiste uitkomsten af."
+  },
+  {
     "id": "bingo-autosport",
     "naam": "Bingo: autosport",
     "icoon": "🎟️",

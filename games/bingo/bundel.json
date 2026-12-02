@@ -2,6 +2,9 @@
   "id": "bingo",
   "naam": "Bingo",
   "leden": [
+    "bingo-met-sommen",
+    "dobbelbingo",
+    "vermenigvuldigingsbingo",
     "bingo-autosport",
     "bingo-balsporten",
     "bingo-beroepen",

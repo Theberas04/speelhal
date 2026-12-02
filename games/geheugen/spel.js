@@ -1,71 +1,171 @@
-// Geheugen: acht paren, zo min mogelijk zetten.
+// Geheugen -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "geheugen-basis",
+    "naam": "Geheugen",
+    "icoon": "🃏",
+    "uitleg": "Draai twee kaartjes om. Vind alle acht paren met zo min mogelijk zetten."
+  },
+  {
+    "id": "geheugen-boodschappenlijstje",
+    "naam": "Geheugen: boodschappenlijstje",
+    "icoon": "🛒",
+    "uitleg": "Wat moest er gekocht worden?"
+  },
+  {
+    "id": "geheugen-kaartspel-onthouden",
+    "naam": "Geheugen: kaartspel onthouden",
+    "icoon": "🃏",
+    "uitleg": "Onthoud waar de kaarten liggen."
+  },
+  {
+    "id": "geheugen-kleur-en-vorm-tegelijk",
+    "naam": "Geheugen: kleur en vorm tegelijk",
+    "icoon": "🔷",
+    "uitleg": "Twee dingen onthouden."
+  },
+  {
+    "id": "geheugen-kleurenreeks",
+    "naam": "Geheugen: kleurenreeks",
+    "icoon": "🎨",
+    "uitleg": "Welke kleur kwam eerst?"
+  },
+  {
+    "id": "geheugen-reeks-van-tien",
+    "naam": "Geheugen: reeks van tien",
+    "icoon": "🧠",
+    "uitleg": "Nu tien."
+  },
+  {
+    "id": "geheugen-reeks-van-twintig",
+    "naam": "Geheugen: reeks van twintig",
+    "icoon": "🧠",
+    "uitleg": "Voor de durvers."
+  },
+  {
+    "id": "geheugen-reeks-van-vijf",
+    "naam": "Geheugen: reeks van vijf",
+    "icoon": "🧠",
+    "uitleg": "Onthoud vijf dingen."
+  },
+  {
+    "id": "geheugen-wat-is-er-weg",
+    "naam": "Geheugen: wat is er weg?",
+    "icoon": "➖",
+    "uitleg": "Wat ontbreekt er?"
+  },
+  {
+    "id": "geheugen-wat-is-erbij-gekomen",
+    "naam": "Geheugen: wat is erbij gekomen?",
+    "icoon": "➕",
+    "uitleg": "Zoek het nieuwe voorwerp."
+  },
+  {
+    "id": "kleurgeheugen",
+    "naam": "Kleurgeheugen",
+    "icoon": "🎨",
+    "uitleg": "Onthoud welk vakje welke kleur had."
+  },
+  {
+    "id": "volgordegeheugen",
+    "naam": "Volgordegeheugen",
+    "icoon": "🔴",
+    "uitleg": "Onthoud de volgorde van de lichtjes."
+  },
+  {
+    "id": "woordgeheugen-dieren",
+    "naam": "Woordgeheugen: dieren",
+    "icoon": "🐾",
+    "uitleg": "Onthoud de dieren uit een rij."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var TEKENS = ["\U0001F34E", "\U0001F355", "\U0001F3B8", "\U0001F680", "\U0001F338", "\U0001F431", "\U0001F3B2", "\U0001F352"];
-  var kaarten, open, zetten, klaar, wacht, paar;
-  var rooster = document.createElement("div");
-  rooster.className = "grid";
-  rooster.style.gridTemplateColumns = "repeat(4, 78px)";
-  rooster.style.gap = "8px";
-  vlak.appendChild(rooster);
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  klad.textContent = "Acht paren: vind ze allemaal.";
-  vlak.appendChild(klad);
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  function nieuw() {
-    kaarten = TEKENS.concat(TEKENS).sort(function () { return Math.random() - 0.5; });
-    open = new Array(16).fill(false);
-    zetten = 0; klaar = false; wacht = false; paar = 0;
-    Speelhal.bezig(0);
-    teken();
-  }
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function draai(i) {
-    if (klaar || wacht || open[i]) return;
-    open[i] = true;
-    teken();
-    var omgedraaid = [];
-    open.forEach(function (o, j) { if (o && !vast[j]) omgedraaid.push(j); });
-    if (omgedraaid.length < 2) return;
-    zetten++;
-    Speelhal.bezig(zetten);
-    var [a, b] = omgedraaid;
-    if (kaarten[a] === kaarten[b]) {
-      vast[a] = vast[b] = true;
-      paar++;
-      omgedraaid.length = 0;
-      if (paar === 8) {
-        klaar = true;
-        Speelhal.klaar({ score: zetten, zetten: zetten, gewonnen: true, detail: zetten + " zetten" });
-      }
-      return;
-    }
-    wacht = true;
-    setTimeout(function () {
-      open[a] = open[b] = false;
-      wacht = false;
-      teken();
-    }, 700);
-  }
-
-  var vast = new Array(16).fill(false);
-
-  function teken() {
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
     rooster.innerHTML = "";
-    for (var i = 0; i < 16; i++) {
-      var kaart = document.createElement("button");
-      kaart.type = "button";
-      kaart.className = "knopje";
-      kaart.style.cssText = "width:78px;height:78px;font-size:1.9rem;border-radius:12px;" +
-        "background:" + (open[i] ? "#fff" : "#e8efff") + ";";
-      kaart.textContent = open[i] ? kaarten[i] : "";
-      (function (index) { kaart.addEventListener("click", function () { draai(index); }); })(i);
-      rooster.appendChild(kaart);
-    }
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
 
-  window.spelOpnieuw = function () { vast = new Array(16).fill(false); nieuw(); };
-  nieuw();
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
+  }
+
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

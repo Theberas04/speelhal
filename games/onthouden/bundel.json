@@ -1,0 +1,10 @@
+{
+  "id": "onthouden",
+  "naam": "Onthouden",
+  "leden": [
+    "cijferreeksen-onthouden",
+    "klok-onthouden",
+    "lange-woordreeksen-onthouden",
+    "woorden-onthouden"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kubus",
+  "naam": "Kubus",
+  "soort": "puzzel",
+  "icoon": "🧊",
+  "uitleg": "Alle 9 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "tijd"
+}

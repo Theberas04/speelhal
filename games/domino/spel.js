@@ -1,107 +1,123 @@
-
-// Domino: leg aan bij de cijfers aan de uiteinden.
+// Domino -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "domino-basis",
+    "naam": "Domino",
+    "icoon": "🎲",
+    "uitleg": "Leg aan bij de cijfers aan de uiteinden."
+  },
+  {
+    "id": "domino-met-blokkeren",
+    "naam": "Domino met blokkeren",
+    "icoon": "🂴",
+    "uitleg": "Aanleggen én tegenhouden."
+  },
+  {
+    "id": "domino-puzzel",
+    "naam": "Domino-puzzel",
+    "icoon": "🁫",
+    "uitleg": "Alle sommen moeten kloppen."
+  },
+  {
+    "id": "dominoblokken-leggen",
+    "naam": "Dominoblokken leggen",
+    "icoon": "🎲",
+    "uitleg": "Speel dominoblokken leggen uit tegen de computer."
+  },
+  {
+    "id": "kaartdomino",
+    "naam": "Kaartdomino",
+    "icoon": "🂱",
+    "uitleg": "Kaartspel: kaartdomino -- speel het uit tegen de computer."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var hand, comp, boneyard, links, rechts, gelegd, klaarVlag, melding;
-  var klad = document.createElement("p"); klad.className = "klad";
-  var tafel = document.createElement("p");
-  tafel.style.cssText = "font-size:1.2rem;color:#1b1f2a;text-align:center;max-width:900px;";
-  var handRij = document.createElement("p"); handRij.className = "grid";
-  handRij.style.gridTemplateColumns = "repeat(7, 1fr)"; handRij.style.gap = "6px";
-  var rij = document.createElement("p"); rij.appendChild(document.createElement("span"));
-  var pakKnop = document.createElement("button");
-  pakKnop.type = "button"; pakKnop.className = "knopje klein"; pakKnop.textContent = "Pak van de stapel";
-  rij.appendChild(pakKnop);
-  var tekst = document.createElement("p"); tekst.className = "klad";
-  vlak.appendChild(klad); vlak.appendChild(tafel); vlak.appendChild(handRij); vlak.appendChild(rij); vlak.appendChild(tekst);
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  function maakSteen(a, b) { return { a: Math.min(a, b), b: Math.max(a, b) }; }
-  function naam(s) { return s.a + "-" + s.b; }
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function nieuw() {
-    var dek = [];
-    for (var a = 0; a <= 6; a++) for (var b = a; b <= 6; b++) dek.push(maakSteen(a, b));
-    for (var i = dek.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = dek[i]; dek[i] = dek[j]; dek[j] = t; }
-    hand = dek.slice(0, 7); comp = dek.slice(7, 14); boneyard = dek.slice(14);
-    links = -1; rechts = -1; gelegd = []; klaarVlag = false;
-    melding = "Leg een steen aan, of pak van de stapel.";
-    Speelhal.bezig(0);
-    teken();
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
+    });
   }
 
-  function pastAan(s) {
-    if (links < 0) return true;
-    return s.a === rechts || s.b === rechts || s.a === links || s.b === links;
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  function plaats(s) {
-    if (links < 0) { links = s.a; rechts = s.b; gelegd = [s]; return true; }
-    if (s.a === rechts || s.b === rechts) {
-      var buiten = s.a === rechts ? s.b : s.a;
-      gelegd.push(s); rechts = buiten; return true;
-    }
-    if (s.a === links || s.b === links) {
-      var buiten2 = s.a === links ? s.b : s.a;
-      gelegd.unshift(s); links = buiten2; return true;
-    }
-    return false;
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
   }
 
-  function computerBeurt() {
-    if (klaarVlag) return;
-    var idx = -1;
-    for (var i = 0; i < comp.length; i++) if (pastAan(comp[i])) { idx = i; break; }
-    if (idx < 0) {
-      if (boneyard.length) { comp.push(boneyard.pop()); melding = "De computer pakt een steen."; }
-      else melding = "De computer past.";
-    } else {
-      var s = comp.splice(idx, 1)[0];
-      plaats(s);
-      melding = "De computer legt " + naam(s) + ".";
-    }
-    if (!comp.length) { klaarVlag = true; Speelhal.klaar({ score: hand.length, zetten: 0, gewonnen: false, detail: "de computer speelde uit" }); }
-    teken();
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
   }
 
-  function klik(i) {
-    if (klaarVlag) return;
-    var s = hand[i];
-    if (!pastAan(s)) { melding = "Die steen past niet aan " + links + " of " + rechts + "."; teken(); return; }
-    hand.splice(i, 1);
-    plaats(s);
-    Speelhal.bezig(gelegd.length);
-    if (!hand.length) {
-      klaarVlag = true;
-      Speelhal.klaar({ score: boneyard.length, zetten: gelegd.length, gewonnen: true, detail: "jij speelde uit" });
-      teken(); return;
-    }
-    computerBeurt();
-  }
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
 
-  function pak() {
-    if (klaarVlag) return;
-    if (boneyard.length) { hand.push(boneyard.pop()); melding = "Je pakt een steen."; }
-    else melding = "De stapel is leeg.";
-    teken();
-  }
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
 
-  function teken() {
-    handRij.innerHTML = "";
-    for (var i = 0; i < hand.length; i++) {
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "knopje klein"; b.textContent = naam(hand[i]);
-      if (!pastAan(hand[i])) b.style.opacity = "0.5";
-      (function (ii) { b.addEventListener("click", function () { klik(ii); }); })(i);
-      handRij.appendChild(b);
-    }
-    tafel.textContent = gelegd.length ? "Tafel (" + links + " ... " + rechts + "): " + gelegd.map(naam).join("  ") : "Tafel is nog leeg.";
-    klad.textContent = "Jij: " + hand.length + " stenen - computer: " + comp.length + " - stapel: " + boneyard.length;
-    tekst.textContent = klaarVlag ? tekst.textContent : melding;
-  }
-
-  pakKnop.addEventListener("click", pak);
-
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

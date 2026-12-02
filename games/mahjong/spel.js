@@ -1,112 +1,135 @@
+// Mahjong -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
+
+  var SPELEN = [
+  {
+    "id": "mahjong-basis",
+    "naam": "Mahjong",
+    "icoon": "🀄",
+    "uitleg": "Speel mahjong uit tegen de computer."
+  },
+  {
+    "id": "mahjong-in-drie-lagen",
+    "naam": "Mahjong in drie lagen",
+    "icoon": "🀄",
+    "uitleg": "Speel mahjong in drie lagen uit tegen de computer."
+  },
+  {
+    "id": "mahjong-met-seizoenen",
+    "naam": "Mahjong met seizoenen",
+    "icoon": "🀄",
+    "uitleg": "Seizoenen en bloemen vormen elk hun eigen combinatie; alleen vrije stenen mogen weg."
+  },
+  {
+    "id": "mahjong-solitaire",
+    "naam": "Mahjong solitaire",
+    "icoon": "🀄",
+    "uitleg": "Alleen vrije stenen (links of rechts open én niet bedekt) mogen weg."
+  },
+  {
+    "id": "mahjong-tegen-de-klok",
+    "naam": "Mahjong tegen de klok",
+    "icoon": "🀄",
+    "uitleg": "Speel het bord leeg tegen de klok; alleen vrije stenen mogen weg."
+  },
+  {
+    "id": "mahjong-verbinden",
+    "naam": "Mahjong verbinden",
+    "icoon": "🀄",
+    "uitleg": "Verbind gelijke stenen met een pad van hoogstens twee bochten door lege vakjes."
+  },
+  {
+    "id": "mahjong-solitaire-2",
+    "naam": "Mahjong-solitaire",
+    "icoon": "🀄",
+    "uitleg": "Speel mahjong-solitaire uit tegen de computer."
+  }
+];
+
   var vlak = document.getElementById("vlak");
-  var LAGEN = [[0, 5, 0, 3, 0], [1, 4, 0, 1, 1]];
-  var TW = 46, TH = 54, OFF = 12;
-  var SYM = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  var tegels, sleutel = {}, maxx = 0, maxy = 0, maxz = 0, gekozen = -1, weg = 0, zetten = 0, klaar = false, begintijd = 0;
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
 
-  var bord = document.createElement("div");
-  bord.style.cssText = "position:relative;margin:10px auto 0;";
-  var klad = document.createElement("p");
-  klad.className = "klad";
-  vlak.appendChild(bord);
-  vlak.appendChild(klad);
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
 
-  function sleutelVan(t) { return t.x + "_" + t.y + "_" + t.z; }
-
-  function nieuw() {
-    tegels = []; sleutel = {}; maxx = 0; maxy = 0; maxz = 0;
-    LAGEN.forEach(function (laag) {
-      for (var y = laag[2]; y <= laag[3]; y++) for (var x = laag[0]; x <= laag[1]; x++) {
-        var t = { x: x, y: y, z: laag[4], face: "", weg: false };
-        tegels.push(t);
-        sleutel[sleutelVan(t)] = t;
-        if (x > maxx) maxx = x;
-        if (y > maxy) maxy = y;
-        if (laag[4] > maxz) maxz = laag[4];
-      }
-    });
-    // gezichten: elk paar een eigen letter
-    var faces = [];
-    var paren = tegels.length / 2;
-    for (var i = 0; i < paren; i++) { var f = SYM[i % SYM.length]; faces.push(f); faces.push(f); }
-    for (var j = faces.length - 1; j > 0; j--) { var k = Math.floor(Math.random() * (j + 1)); var t2 = faces[j]; faces[j] = faces[k]; faces[k] = t2; }
-    tegels.forEach(function (t, idx) { t.face = faces[idx]; t.weg = false; });
-    gekozen = -1; weg = 0; zetten = 0; klaar = false; begintijd = Date.now();
-    bord.style.width = ((maxx + 1) * TW + maxz * OFF) + "px";
-    bord.style.height = ((maxy + 1) * TH + maxz * OFF) + "px";
-    Speelhal.bezig(0);
-    teken();
-  }
-
-  function vrij(t) {
-    var boven = sleutel[sleutelVan({ x: t.x, y: t.y, z: t.z + 1 })];
-    if (boven && !boven.weg) return false;
-    var links = sleutel[sleutelVan({ x: t.x - 1, y: t.y, z: t.z })];
-    var rechts = sleutel[sleutelVan({ x: t.x + 1, y: t.y, z: t.z })];
-    if (links && !links.weg && rechts && !rechts.weg) return false;
-    return true;
-  }
-
-  function klik(t) {
-    if (klaar || t.weg) return;
-    if (gekozen < 0) {
-      if (!vrij(t)) return;
-      gekozen = tegels.indexOf(t);
-      teken();
-      return;
-    }
-    if (gekozen === tegels.indexOf(t)) { gekozen = -1; teken(); return; }
-    var a = tegels[gekozen];
-    if (a.weg) { gekozen = -1; teken(); return; }
-    if (vrij(t) && vrij(a) && a.face === t.face) {
-      a.weg = true; t.weg = true; weg += 2; zetten++;
-      gekozen = -1;
-      Speelhal.bezig(zetten);
-      teken();
-      if (weg >= tegels.length) return einde(true);
-      if (!heeftZet()) return einde(false);
-      return;
-    }
-    gekozen = -1;
-    teken();
-  }
-
-  function heeftZet() {
-    var vrijTegels = tegels.filter(function (t) { return !t.weg && vrij(t); });
-    for (var i = 0; i < vrijTegels.length; i++) for (var j = i + 1; j < vrijTegels.length; j++) {
-      if (vrijTegels[i].face === vrijTegels[j].face) return true;
-    }
-    return false;
-  }
-
-  function einde(win) {
-    if (klaar) return;
-    klaar = true;
-    Speelhal.klaar({
-      score: weg, tijdMs: Date.now() - begintijd, zetten: zetten, gewonnen: win,
-      detail: win ? "alle tegels weg in " + zetten + " zetten" : "geen zet meer mogelijk"
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
     });
   }
 
-  function teken() {
-    bord.innerHTML = "";
-    tegels.forEach(function (t, idx) {
-      if (t.weg) return;
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "knopje klein";
-      b.style.cssText = "position:absolute;width:" + (TW - 4) + "px;height:" + (TH - 4) + "px;min-height:0;" +
-        "left:" + (t.x * TW + t.z * OFF) + "px;top:" + (t.y * TH + t.z * OFF) + "px;" +
-        "z-index:" + (t.z * 100 + t.y * 10 + t.x) + ";font-size:1.2rem;font-weight:700;padding:0;";
-      b.textContent = t.face;
-      if (idx === gekozen) b.style.background = "#fde9c9";
-      b.addEventListener("click", function () { klik(t); });
-      bord.appendChild(b);
-    });
-    klad.textContent = "Tegels weg: " + weg + "/" + tegels.length + ". Tik twee dezelfde vrije tegels.";
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
 
-  window.spelOpnieuw = nieuw;
-  nieuw();
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
+  }
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
+  });
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

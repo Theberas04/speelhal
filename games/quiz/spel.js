@@ -8,6 +8,192 @@
 
   var SPELEN = [
   {
+    "id": "landenquiz-europa",
+    "naam": "Landenquiz Europa",
+    "icoon": "🧭",
+    "uitleg": "Noem het land bij de omschrijving."
+  },
+  {
+    "id": "logiquiz-4x4",
+    "naam": "Logiquiz 4×4",
+    "icoon": "🧩",
+    "uitleg": "Vier huizen, vier namen en vier dieren. Vul de tabel zó in dat elke aanwijzing klopt."
+  },
+  {
+    "id": "logiquiz-6x6",
+    "naam": "Logiquiz 6×6",
+    "icoon": "🧩",
+    "uitleg": "Zes mensen, zes huizen en zes huisdieren. Combineer de aanwijzingen tot één oplossing."
+  },
+  {
+    "id": "logiquiz-met-beroepen",
+    "naam": "Logiquiz met beroepen",
+    "icoon": "👷",
+    "uitleg": "Wie doet wat?"
+  },
+  {
+    "id": "logiquiz-met-huizen",
+    "naam": "Logiquiz met huizen",
+    "icoon": "🏠",
+    "uitleg": "Wie woont waar?"
+  },
+  {
+    "id": "snelle-quiz",
+    "naam": "Snelle quiz",
+    "icoon": "⚡",
+    "uitleg": "Kies het juiste antwoord zo snel als kan."
+  },
+  {
+    "id": "taalquiz-aan-elkaar-of-los",
+    "naam": "Taalquiz: aan elkaar of los",
+    "icoon": "🔗",
+    "uitleg": "Groene thee of groenetee?"
+  },
+  {
+    "id": "taalquiz-afkortingen",
+    "naam": "Taalquiz: afkortingen",
+    "icoon": "🔤",
+    "uitleg": "Wat betekent bijv.?"
+  },
+  {
+    "id": "taalquiz-bijvoeglijke-naamwoorden",
+    "naam": "Taalquiz: bijvoeglijke naamwoorden",
+    "icoon": "🎨",
+    "uitleg": "Hoe is het?"
+  },
+  {
+    "id": "taalquiz-getallen-in-woorden",
+    "naam": "Taalquiz: getallen in woorden",
+    "icoon": "🔢",
+    "uitleg": "Schrijf het getal uit."
+  },
+  {
+    "id": "taalquiz-hoe-zeg-je-dat",
+    "naam": "Taalquiz: hoe zeg je dat?",
+    "icoon": "❓",
+    "uitleg": "Kies de netste formulering."
+  },
+  {
+    "id": "taalquiz-hoofdletters",
+    "naam": "Taalquiz: hoofdletters",
+    "icoon": "🔠",
+    "uitleg": "Wat schrijf je groot?"
+  },
+  {
+    "id": "taalquiz-hulpwerkwoorden",
+    "naam": "Taalquiz: hulpwerkwoorden",
+    "icoon": "🤝",
+    "uitleg": "Hebben, zijn, worden."
+  },
+  {
+    "id": "taalquiz-koppelteken",
+    "naam": "Taalquiz: koppelteken",
+    "icoon": "➖",
+    "uitleg": "Wanneer een streepje?"
+  },
+  {
+    "id": "taalquiz-leestekens",
+    "naam": "Taalquiz: leestekens",
+    "icoon": "💬",
+    "uitleg": "Waar horen de komma's?"
+  },
+  {
+    "id": "taalquiz-meervoud-of-enkelvoud",
+    "naam": "Taalquiz: meervoud of enkelvoud",
+    "icoon": "📚",
+    "uitleg": "Kies de juiste vorm."
+  },
+  {
+    "id": "taalquiz-samenstellingen-met-streepje",
+    "naam": "Taalquiz: samenstellingen met streepje",
+    "icoon": "✂",
+    "uitleg": "Niet-bestaand of niet bestaand?"
+  },
+  {
+    "id": "taalquiz-sterke-werkwoorden",
+    "naam": "Taalquiz: sterke werkwoorden",
+    "icoon": "💪",
+    "uitleg": "Loop, liep, gelopen."
+  },
+  {
+    "id": "taalquiz-synoniemen-van-gevoelens",
+    "naam": "Taalquiz: synoniemen van gevoelens",
+    "icoon": "😊",
+    "uitleg": "Blij, verdrietig, boos."
+  },
+  {
+    "id": "taalquiz-trappen-van-vergelijking",
+    "naam": "Taalquiz: trappen van vergelijking",
+    "icoon": "📈",
+    "uitleg": "Goed, beter, best."
+  },
+  {
+    "id": "taalquiz-tussenletters",
+    "naam": "Taalquiz: tussenletters",
+    "icoon": "🧵",
+    "uitleg": "Hondenbelasting of hondbelasting?"
+  },
+  {
+    "id": "taalquiz-verkleinwoord",
+    "naam": "Taalquiz: verkleinwoord",
+    "icoon": "🐣",
+    "uitleg": "Maak het klein."
+  },
+  {
+    "id": "taalquiz-voegwoorden",
+    "naam": "Taalquiz: voegwoorden",
+    "icoon": "🔗",
+    "uitleg": "En, maar, want, omdat."
+  },
+  {
+    "id": "taalquiz-voorzetsels",
+    "naam": "Taalquiz: voorzetsels",
+    "icoon": "📍",
+    "uitleg": "In, op, achter, naast."
+  },
+  {
+    "id": "taalquiz-welk-woord-is-goed-gespeld",
+    "naam": "Taalquiz: welk woord is goed gespeld?",
+    "icoon": "📝",
+    "uitleg": "Twee woorden, één is goed."
+  },
+  {
+    "id": "taalquiz-werkwoord-vervoegen",
+    "naam": "Taalquiz: werkwoord vervoegen",
+    "icoon": "📖",
+    "uitleg": "Ik, jij, wij."
+  },
+  {
+    "id": "taalquiz-woorden-met-au-of-ou",
+    "naam": "Taalquiz: woorden met au of ou",
+    "icoon": "🌲",
+    "uitleg": "Lauw of flauw?"
+  },
+  {
+    "id": "taalquiz-woorden-met-g-of-ch",
+    "naam": "Taalquiz: woorden met g of ch",
+    "icoon": "👅",
+    "uitleg": "Ligt of licht?"
+  },
+  {
+    "id": "taalquiz-woorden-met-ie-of-ei",
+    "naam": "Taalquiz: woorden met ie of ei",
+    "icoon": "👁",
+    "uitleg": "De bekende valkuil."
+  },
+  {
+    "id": "taalquiz-woorden-met-ij-of-ei",
+    "naam": "Taalquiz: woorden met ij of ei",
+    "icoon": "💡",
+    "uitleg": "Rijm of rijm?"
+  },
+  {
+    "id": "weetjesquiz",
+    "naam": "Weetjesquiz",
+    "icoon": "💡",
+    "uitleg": "Kies het juiste antwoord uit de weetjes."
+  },
+  {
     "id": "quiz-autosport",
     "naam": "Quiz: autosport",
     "icoon": "❓",

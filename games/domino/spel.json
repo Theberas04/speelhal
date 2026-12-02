@@ -3,7 +3,7 @@
   "naam": "Domino",
   "soort": "kaart",
   "icoon": "🎲",
-  "uitleg": "Leg aan bij de cijfers aan de uiteinden.",
+  "uitleg": "Alle 6 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
     "muis"
   ],

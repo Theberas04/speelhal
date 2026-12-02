@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "boggle-met-zelfstandige-naamwoorden",
+    "naam": "Boggle met zelfstandige naamwoorden",
+    "icoon": "📦",
+    "uitleg": "Alleen dingen."
+  },
+  {
     "id": "boggle-4x4",
     "naam": "Boggle 4×4",
     "icoon": "🔤",

@@ -1,0 +1,15 @@
+{
+  "id": "kubus",
+  "naam": "Kubus",
+  "leden": [
+    "kubus-draaien",
+    "kubus-met-patroon",
+    "kubus-ontvouwen",
+    "kubus-oplossen",
+    "kubus-tegenoverliggende-vlakken",
+    "kubus-welke-uitslag",
+    "kubuspuzzel-4x4",
+    "kubuspuzzel-5x5",
+    "kubusuitslagen"
+  ]
+}

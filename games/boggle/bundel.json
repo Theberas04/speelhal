@@ -2,6 +2,7 @@
   "id": "boggle",
   "naam": "Boggle",
   "leden": [
+    "boggle-met-zelfstandige-naamwoorden",
     "boggle-4x4",
     "boggle-5x5",
     "boggle-6x6",

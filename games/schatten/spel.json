@@ -3,10 +3,9 @@
   "naam": "Schatten",
   "soort": "getal",
   "icoon": "🔭",
-  "uitleg": "Hoeveel is het ongeveer?",
+  "uitleg": "Alle 5 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
   "besturing": [
-    "muis",
-    "toetsenbord"
+    "muis"
   ],
   "scoreSoort": "punten"
 }

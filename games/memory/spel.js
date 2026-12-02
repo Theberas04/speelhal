@@ -8,6 +8,306 @@
 
   var SPELEN = [
   {
+    "id": "memory-groot-beroeper",
+    "naam": "Memory groot: beroeper",
+    "icoon": "🃏",
+    "uitleg": "Memory over beroeper met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-bloemen",
+    "naam": "Memory groot: bloemen",
+    "icoon": "🧠",
+    "uitleg": "Memory over bloemen met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-emoticons",
+    "naam": "Memory groot: emoticons",
+    "icoon": "😊",
+    "uitleg": "Memory over emoticons met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-fruit",
+    "naam": "Memory groot: fruit",
+    "icoon": "🍎",
+    "uitleg": "Memory over fruit met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-gereedschap",
+    "naam": "Memory groot: gereedschap",
+    "icoon": "🧠",
+    "uitleg": "Memory over gereedschap met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-kinderen",
+    "naam": "Memory groot: kinderen",
+    "icoon": "👦",
+    "uitleg": "Memory over kinderen met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-snoep",
+    "naam": "Memory groot: snoep",
+    "icoon": "🍭",
+    "uitleg": "Memory over snoep met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-vlaggen",
+    "naam": "Memory groot: vlaggen",
+    "icoon": "🏳️",
+    "uitleg": "Memory over vlaggen met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-voertuigen",
+    "naam": "Memory groot: voertuigen",
+    "icoon": "🚕",
+    "uitleg": "Memory over voertuigen met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-vruchten-van-de-zomer",
+    "naam": "Memory groot: vruchten van de zomer",
+    "icoon": "🧠",
+    "uitleg": "Memory over vruchten van de zomer met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-groot-weer",
+    "naam": "Memory groot: weer",
+    "icoon": "🧠",
+    "uitleg": "Memory over weer met meer kaartjes en een klok."
+  },
+  {
+    "id": "memory-met-beroepen",
+    "naam": "Memory met beroepen",
+    "icoon": "👷",
+    "uitleg": "Van bakker tot piloot."
+  },
+  {
+    "id": "memory-met-beroeper",
+    "naam": "Memory met beroeper",
+    "icoon": "🃏",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over beroeper (bijvoorbeeld bakker-timmerman-arts-piloot)."
+  },
+  {
+    "id": "memory-met-bloemen",
+    "naam": "Memory met bloemen",
+    "icoon": "🧠",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over bloemen (bijvoorbeeld roos-tulp-narcis-dahlia)."
+  },
+  {
+    "id": "memory-met-boerderij",
+    "naam": "Memory met boerderij",
+    "icoon": "🐄",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over boerderij (bijvoorbeeld koe-schaap-varken-kip)."
+  },
+  {
+    "id": "memory-met-cijfers-en-stippen",
+    "naam": "Memory met cijfers en stippen",
+    "icoon": "🔢",
+    "uitleg": "Tellen en matchen."
+  },
+  {
+    "id": "memory-met-dieren",
+    "naam": "Memory met dieren",
+    "icoon": "🐾",
+    "uitleg": "Paren zoeken en dieren herkennen."
+  },
+  {
+    "id": "memory-met-dieren-in-het-water",
+    "naam": "Memory met dieren in het water",
+    "icoon": "🐟",
+    "uitleg": "Vissen en kikkers."
+  },
+  {
+    "id": "memory-met-emoticons",
+    "naam": "Memory met emoticons",
+    "icoon": "😊",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over emoticons (bijvoorbeeld blij-verdrietig-boos-verrast)."
+  },
+  {
+    "id": "memory-met-fruit",
+    "naam": "Memory met fruit",
+    "icoon": "🍎",
+    "uitleg": "Alles wat zoet is."
+  },
+  {
+    "id": "memory-met-gereedschap",
+    "naam": "Memory met gereedschap",
+    "icoon": "🧠",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over gereedschap (bijvoorbeeld hamer-zaag-tang-beitel)."
+  },
+  {
+    "id": "memory-met-getallen",
+    "naam": "Memory met getallen",
+    "icoon": "🔢",
+    "uitleg": "Cijfers en stippen bij elkaar zoeken."
+  },
+  {
+    "id": "memory-met-gevoelens",
+    "naam": "Memory met gevoelens",
+    "icoon": "😊",
+    "uitleg": "Blije en boze gezichtjes."
+  },
+  {
+    "id": "memory-met-groenten",
+    "naam": "Memory met groenten",
+    "icoon": "🥕",
+    "uitleg": "Alles wat groeit."
+  },
+  {
+    "id": "memory-met-kinderen",
+    "naam": "Memory met kinderen",
+    "icoon": "🧒",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kinderen (bijvoorbeeld jongen-meisje-baby-kleuter)."
+  },
+  {
+    "id": "memory-met-kleding",
+    "naam": "Memory met kleding",
+    "icoon": "🧠",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kleding (bijvoorbeeld sok-schoen-muts-jas)."
+  },
+  {
+    "id": "memory-met-muziek",
+    "naam": "Memory met muziek",
+    "icoon": "🎵",
+    "uitleg": "Paren die hetzelfde klinken."
+  },
+  {
+    "id": "memory-met-muziekinstrumenten",
+    "naam": "Memory met muziekinstrumenten",
+    "icoon": "🎵",
+    "uitleg": "Van harp tot trommel."
+  },
+  {
+    "id": "memory-met-snoep",
+    "naam": "Memory met snoep",
+    "icoon": "🍬",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over snoep (bijvoorbeeld lolly-drop-toffee-bonbon)."
+  },
+  {
+    "id": "memory-met-sommen",
+    "naam": "Memory met sommen",
+    "icoon": "➕",
+    "uitleg": "Zoek de som bij het antwoord."
+  },
+  {
+    "id": "memory-met-speelkaarten",
+    "naam": "Memory met speelkaarten",
+    "icoon": "🧠",
+    "uitleg": "Onthoud waar de kaarten liggen."
+  },
+  {
+    "id": "memory-met-sprookjes",
+    "naam": "Memory met sprookjes",
+    "icoon": "🏰",
+    "uitleg": "Wie hoort bij welk verhaal?"
+  },
+  {
+    "id": "memory-met-tegenstellingen",
+    "naam": "Memory met tegenstellingen",
+    "icoon": "↔️",
+    "uitleg": "Groot bij klein."
+  },
+  {
+    "id": "memory-met-verkeersborden",
+    "naam": "Memory met verkeersborden",
+    "icoon": "🚸",
+    "uitleg": "Weet je wat ze betekenen?"
+  },
+  {
+    "id": "memory-met-vertalingen",
+    "naam": "Memory met vertalingen",
+    "icoon": "🔤",
+    "uitleg": "Nederlands bij Engels."
+  },
+  {
+    "id": "memory-met-vervoer",
+    "naam": "Memory met vervoer",
+    "icoon": "🚗",
+    "uitleg": "Van fiets tot raket."
+  },
+  {
+    "id": "memory-met-vlaggen",
+    "naam": "Memory met vlaggen",
+    "icoon": "🏳️",
+    "uitleg": "Paren zoeken en landen leren."
+  },
+  {
+    "id": "memory-met-voertuigen",
+    "naam": "Memory met voertuigen",
+    "icoon": "🚗",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over voertuigen (bijvoorbeeld auto-bus-trein-fiets)."
+  },
+  {
+    "id": "memory-met-voetbalclubs",
+    "naam": "Memory met voetbalclubs",
+    "icoon": "⚽",
+    "uitleg": "Paren van clubs."
+  },
+  {
+    "id": "memory-met-vogels",
+    "naam": "Memory met vogels",
+    "icoon": "🦅",
+    "uitleg": "Alles wat vliegt."
+  },
+  {
+    "id": "memory-met-vormen",
+    "naam": "Memory met vormen",
+    "icoon": "⬟",
+    "uitleg": "Vormen in paren."
+  },
+  {
+    "id": "memory-met-vruchten-van-de-zomer",
+    "naam": "Memory met vruchten van de zomer",
+    "icoon": "🧠",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over vruchten van de zomer (bijvoorbeeld kers-aardbei-framboos-braam)."
+  },
+  {
+    "id": "memory-met-weer",
+    "naam": "Memory met weer",
+    "icoon": "🌦️",
+    "uitleg": "Zon, wolk, regen."
+  },
+  {
+    "id": "memory-met-winter",
+    "naam": "Memory met winter",
+    "icoon": "🧠",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over winter (bijvoorbeeld sneeuw-schaats-want-muts)."
+  },
+  {
+    "id": "memory-met-zeedieren",
+    "naam": "Memory met zeedieren",
+    "icoon": "🐡",
+    "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over zeedieren (bijvoorbeeld vis-krab-zeester-zeehond)."
+  },
+  {
+    "id": "memory-oplopend",
+    "naam": "Memory oplopend",
+    "icoon": "📈",
+    "uitleg": "Elk niveau een paar erbij."
+  },
+  {
+    "id": "memory-reeksen",
+    "naam": "Memory reeksen",
+    "icoon": "🔡",
+    "uitleg": "Onthoud waar de reeks begon."
+  },
+  {
+    "id": "memory-tegen-de-klok",
+    "naam": "Memory tegen de klok",
+    "icoon": "⏱️",
+    "uitleg": "Alles binnen twee minuten."
+  },
+  {
+    "id": "memory-voor-twee-spelers",
+    "naam": "Memory voor twee spelers",
+    "icoon": "👥",
+    "uitleg": "Om de beurt, wie vindt de meeste paren?"
+  },
+  {
+    "id": "sommemory",
+    "naam": "Sommemory",
+    "icoon": "🧠",
+    "uitleg": "Zoek de som en de uitkomst bij elkaar."
+  },
+  {
     "id": "memory-6x6",
     "naam": "Memory 6×6",
     "icoon": "▦",

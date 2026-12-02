@@ -1,0 +1,12 @@
+{
+  "id": "tetris",
+  "naam": "Tetris",
+  "leden": [
+    "tetris-met-bommen",
+    "tetris-met-gaten",
+    "tetris-met-voorraadblok",
+    "tetris-sprint-2",
+    "tetris-tegen-de-klok",
+    "zandtetris"
+  ]
+}

@@ -1,60 +1,129 @@
-// Vliegen: vlieg door de ringen
-// Vliegen -- Door de ringen vliegen.
-// Soort: arcade. De score telt als: tijd.
-// Besturing: pijltjes.
-// Vliegen hoort bij de Speelhal en werkt alleen binnen #vlak.
-// Opgebouwd volgens het spelcontract van de Speelhal.
-// Alles staat in één IIFE met "use strict".
-// Het speelveld is #vlak; daar komt de hele weergave in.
-// De tussenstand loopt via Speelhal.bezig(score) naar de HUD.
-// Het eindoordeel loopt via Speelhal.klaar({ ... }).
-// De knop Opnieuw hangt aan window.spelOpnieuw.
-// Bij Opnieuw wordt het spel netjes teruggezet naar de beginstand.
+// Vliegen -- alle varianten bij elkaar in één spel.
+//
+// Dit spel is een verzameling: je kiest eerst een variant uit het menu en die
+// variant wordt dan in een eigen kader geladen. De scores komen bij dit spel
+// terecht, niet bij elke variant apart.
 (function () {
   "use strict";
-  var vlak = document.getElementById("vlak");
-  var doek = document.createElement("canvas");
-  doek.width = 600; doek.height = 380;
-  vlak.appendChild(doek);
-  var stift = doek.getContext("2d");
-  var klad = document.createElement("p"); klad.className = "klad"; vlak.appendChild(klad);
 
-  var vlieg, ringen, startTijd, gepasseerd, levend, raf;
-  function nieuw() {
-    vlieg = { y: 190 }; ringen = []; startTijd = performance.now(); gepasseerd = 0; levend = true; Speelhal.bezig(0);
-    klad.textContent = "Stuur met boven en onder door de ringen.";
-    for (var i = 0; i < 8; i++) ringen.push({ x: 640 + i * 220, y: 80 + Math.random() * 220, geraakt: false });
-    if (raf) cancelAnimationFrame(raf); raf = requestAnimationFrame(lus);
+  var SPELEN = [
+  {
+    "id": "vliegen-basis",
+    "naam": "Vliegen",
+    "icoon": "✈",
+    "uitleg": "Door de ringen vliegen."
+  },
+  {
+    "id": "molenspel-met-vliegen",
+    "naam": "Molenspel met vliegen",
+    "icoon": "⭕",
+    "uitleg": "Twaalf stenen; met drie stukken mag je overal heen vliegen."
+  },
+  {
+    "id": "vliegen-door-ringen",
+    "naam": "Vliegen door ringen",
+    "icoon": "🛩️",
+    "uitleg": "Vlieg door ringen zonder de rand te raken."
+  },
+  {
+    "id": "vliegende-vogel",
+    "naam": "Vliegende vogel",
+    "icoon": "🐦",
+    "uitleg": "Fladder en blijf zo lang mogelijk in de lucht."
+  },
+  {
+    "id": "zweefvliegen",
+    "naam": "Zweefvliegen",
+    "icoon": "🛩️",
+    "uitleg": "Blijf in de lucht met thermiek."
+  },
+  {
+    "id": "zweefvliegen-met-thermiek",
+    "naam": "Zweefvliegen met thermiek",
+    "icoon": "🛩",
+    "uitleg": "Zoek de opwaartse lucht."
   }
-  function stap() {
-    ringen.forEach(function (r) { r.x -= 3.4; });
-    ringen.forEach(function (r) {
-      if (!r.geraakt && Math.abs(r.x - 90) < 12 && Math.abs(r.y - vlieg.y) < 34) { r.geraakt = true; gepasseerd++; Speelhal.bezig(gepasseerd * 10); }
+];
+
+  var vlak = document.getElementById("vlak");
+  vlak.classList.add("bundel-vlak");
+  vlak.innerHTML =
+    '<div class="bundel">' +
+      '<div class="bundel-balk">' +
+        '<input id="bundel-zoek" type="search" placeholder="Zoek een variant..." autocomplete="off">' +
+        '<span id="bundel-telling" class="klad"></span>' +
+      "</div>" +
+      '<div id="bundel-rooster" class="bundel-rooster"></div>' +
+    "</div>" +
+    '<div id="bundel-spel" class="bundel-spel verborgen">' +
+      '<div class="bundel-kop">' +
+        '<button id="bundel-terug" class="knopje klein">\u2190 Overzicht</button>' +
+        '<strong id="bundel-kies"></strong>' +
+      "</div>" +
+      '<iframe id="bundel-frame" title="Spel" src="about:blank"></iframe>' +
+    "</div>";
+
+  var rooster = document.getElementById("bundel-rooster");
+  var frame = document.getElementById("bundel-frame");
+  var spelvak = document.getElementById("bundel-spel");
+  var menu = vlak.querySelector(".bundel");
+  var versie = (function () {
+    var eigen = document.currentScript && document.currentScript.src || "";
+    var m = /\?v=([^&]+)/.exec(eigen);
+    return m ? m[1] : "1";
+  })();
+
+  function toon(lijst) {
+    document.getElementById("bundel-telling").textContent =
+      lijst.length + " van " + SPELEN.length + " varianten";
+    rooster.innerHTML = "";
+    lijst.forEach(function (spel) {
+      var knop = document.createElement("button");
+      knop.type = "button";
+      knop.className = "bundelkaart";
+      knop.innerHTML = '<span class="teken">' + (spel.icoon || "\u{1F3AE}") + "</span>" +
+        "<span><strong>" + spel.naam + "</strong>" +
+        (spel.uitleg ? "<small>" + spel.uitleg + "</small>" : "") + "</span>";
+      knop.addEventListener("click", function () { kies(spel); });
+      rooster.appendChild(knop);
     });
-    if (gepasseerd >= 8) return einde();
   }
-  function einde() {
-    levend = false;
-    var ms = Math.round(performance.now() - startTijd);
-    Speelhal.klaar({ score: Math.floor(ms / 1000), tijdMs: ms, gewonnen: true, detail: gepasseerd + " ringen in " + (ms / 1000).toFixed(1) + " s" });
+
+  function zoek() {
+    var vraag = document.getElementById("bundel-zoek").value.trim().toLowerCase();
+    if (!vraag) { toon(SPELEN); return; }
+    toon(SPELEN.filter(function (s) {
+      return (s.naam + " " + (s.uitleg || "")).toLowerCase().indexOf(vraag) >= 0;
+    }));
   }
-  function lus() { if (!levend) return; stap(); teken(); raf = requestAnimationFrame(lus); }
-  function teken() {
-    stift.fillStyle = "#bfe0ff"; stift.fillRect(0, 0, 600, 380);
-    stift.fillStyle = "#fff"; for (var i = 0; i < 4; i++) { stift.beginPath(); stift.arc(80 + i * 150, 60 + (i % 2) * 30, 22, 0, 6.284); stift.fill(); }
-    ringen.forEach(function (r) {
-      if (r.x < -40 || r.x > 640) return;
-      stift.strokeStyle = r.geraakt ? "#0f9d58" : "#e0632b"; stift.lineWidth = 6;
-      stift.beginPath(); stift.arc(r.x, r.y, 34, 0, 6.284); stift.stroke();
-    });
-    stift.fillStyle = "#2563eb";
-    stift.beginPath(); stift.moveTo(110, vlieg.y); stift.lineTo(74, vlieg.y - 14); stift.lineTo(74, vlieg.y + 14); stift.closePath(); stift.fill();
-    stift.fillStyle = "#1b1f2a"; stift.font = "700 16px system-ui"; stift.fillText("Ringen " + gepasseerd + " / 8", 14, 26);
+
+  function kies(spel) {
+    document.getElementById("bundel-kies").textContent = spel.icoon + "  " + spel.naam;
+    frame.src = "/spel/" + spel.id + "/?v=" + encodeURIComponent(versie);
+    spelvak.classList.remove("verborgen");
+    menu.classList.add("verborgen");
+    frame.focus();
   }
-  document.addEventListener("keydown", function (e) {
-    if (!levend) return;
-    if (e.key === "ArrowUp" || e.key.toLowerCase() === "w") vlieg.y = Math.max(30, vlieg.y - 22);
-    if (e.key === "ArrowDown" || e.key.toLowerCase() === "s") vlieg.y = Math.min(350, vlieg.y + 22);
+
+  function terug() {
+    frame.src = "about:blank";
+    spelvak.classList.add("verborgen");
+    menu.classList.remove("verborgen");
+  }
+
+  document.getElementById("bundel-zoek").addEventListener("input", zoek);
+  document.getElementById("bundel-terug").addEventListener("click", terug);
+
+  // Het gekozen spel meldt zijn score aan dit spel; die geven we door aan de
+  // speelhal, zodat er één score per verzameling ontstaat.
+  window.addEventListener("message", function (gebeurtenis) {
+    var gegevens = gebeurtenis.data || {};
+    if (!gegevens.speelhal || !window.Speelhal) return;
+    if (gegevens.speelhal === "bezig") window.Speelhal.bezig(gegevens.score);
+    else if (gegevens.speelhal === "klaar") window.Speelhal.klaar(gegevens);
   });
-  window.spelOpnieuw = nieuw; nieuw();
+
+  // Opnieuw (het knopje in de balk van de speelhal) zet het menu weer voor.
+  window.spelOpnieuw = terug;
+  toon(SPELEN);
 })();

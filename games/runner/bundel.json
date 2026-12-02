@@ -1,0 +1,12 @@
+{
+  "id": "runner",
+  "naam": "Runner",
+  "leden": [
+    "endless-runner",
+    "lode-runner-2",
+    "runner-met-obstakels-van-boven",
+    "runner-met-raketaandrijving",
+    "runner-met-schuiven",
+    "space-runner"
+  ]
+}

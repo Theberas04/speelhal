@@ -1,0 +1,12 @@
+{
+  "id": "vliegen",
+  "naam": "Vliegen",
+  "leden": [
+    "vliegen-basis",
+    "molenspel-met-vliegen",
+    "vliegen-door-ringen",
+    "vliegende-vogel",
+    "zweefvliegen",
+    "zweefvliegen-met-thermiek"
+  ]
+}

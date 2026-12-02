@@ -8,6 +8,12 @@
 
   var SPELEN = [
   {
+    "id": "hex-bord-groot",
+    "naam": "Hex-bord groot",
+    "icoon": "🔷",
+    "uitleg": "Verbind je twee randen over het hexraster."
+  },
+  {
     "id": "hex-basis",
     "naam": "Hex",
     "icoon": "⬡",

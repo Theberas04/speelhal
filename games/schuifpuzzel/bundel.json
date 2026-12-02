@@ -2,6 +2,8 @@
   "id": "schuifpuzzel",
   "naam": "Schuifpuzzel",
   "leden": [
+    "schuifpuzzel-met-plaatje",
+    "schuifpuzzel-met-tekens",
     "schuifpuzzel-basis",
     "schuifpuzzel-3x3",
     "schuifpuzzel-4x4",

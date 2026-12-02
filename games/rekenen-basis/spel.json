@@ -1,0 +1,11 @@
+{
+  "id": "rekenen-basis",
+  "naam": "Rekenen",
+  "soort": "denken",
+  "icoon": "🧮",
+  "uitleg": "Sommen die steeds moeilijker worden. Zestig seconden; goed antwoord is punten, fout kost er een.",
+  "besturing": [
+    "toetsenbord"
+  ],
+  "scoreSoort": "punten"
+}

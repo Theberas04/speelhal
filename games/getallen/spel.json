@@ -1,0 +1,11 @@
+{
+  "id": "getallen",
+  "naam": "Getallen",
+  "soort": "getal",
+  "icoon": "½",
+  "uitleg": "Alle 18 varianten bij elkaar. Kies er een uit het menu; je scores tellen bij dit spel.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}

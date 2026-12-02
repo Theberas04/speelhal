@@ -1,0 +1,11 @@
+{
+  "id": "simon-basis",
+  "naam": "Simon zegt",
+  "soort": "arcade",
+  "icoon": "🎵",
+  "uitleg": "Kijk welke kleuren oplichten en tik ze in dezelfde volgorde na. Elke ronde komt er één bij.",
+  "besturing": [
+    "muis"
+  ],
+  "scoreSoort": "punten"
+}
