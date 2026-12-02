@@ -1,12 +1,12 @@
 {
-  "id": "pingpong-met-power-ups",
-  "naam": "Pingpong met power-ups",
-  "soort": "arcade",
-  "icoon": "🏓",
-  "uitleg": "Langere plank, snellere bal.",
-  "besturing": [
-    "pijltjestoetsen",
-    "muis"
-  ],
-  "scoreSoort": "gewonnen"
+ "id": "pingpong-met-power-ups",
+ "naam": "Pingpong met extra's",
+ "soort": "arcade",
+ "icoon": "🏓",
+ "uitleg": "Langere plank, snellere bal.",
+ "besturing": [
+  "pijltjestoetsen",
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
 }

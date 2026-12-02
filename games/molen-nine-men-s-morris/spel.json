@@ -1,11 +1,11 @@
 {
-  "id": "molen-nine-men-s-morris",
-  "naam": "Molen (nine men's morris)",
-  "soort": "bord",
-  "icoon": "⚙️",
-  "uitleg": "Nine men's morris met vliegen bij drie stukken; een molen slaat een vrije steen.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "gewonnen"
+ "id": "molen-nine-men-s-morris",
+ "naam": "Molenspel",
+ "soort": "bord",
+ "icoon": "⚙️",
+ "uitleg": "Molenspel met vliegen bij drie stukken; een molen slaat een vrije steen.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "gewonnen"
 }

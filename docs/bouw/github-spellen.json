@@ -192,14 +192,6 @@
   "bron": "herkenbaar browserspel"
  },
  {
-  "id": "luchthockey",
-  "naam": "Luchthockey",
-  "soort": "arcade",
-  "scoreSoort": "punten",
-  "uitleg": "Schuif de puck in het doel van de tegenstander.",
-  "bron": "herkenbaar browserspel"
- },
- {
   "id": "flipperkast",
   "naam": "Flipperkast",
   "soort": "arcade",

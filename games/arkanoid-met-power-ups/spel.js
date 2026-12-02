@@ -1,4 +1,4 @@
-// Arkanoid met power-ups: Met power-ups.
+// Arkanoid met extra's: Met extra's.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");

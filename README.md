@@ -4,7 +4,7 @@ Speelhal is een speelwebsite die je zelf host: een verzameling browserspellen on
 een account waarin alles bewaard blijft. Je speelt een potje, de score, je tijd en je voortgang gaan
 naar de server, en de volgende keer ga je verder waar je gebleven was.
 
-![Spellen](https://img.shields.io/badge/spellen-3.098%20stuks-2563eb)
+![Spellen](https://img.shields.io/badge/spellen-3.097%20stuks-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
@@ -136,7 +136,7 @@ kloppen. Waar een naam te veel beloofde voor wat betrouwbaar te bouwen is, kreeg
 **eerlijker naam** ("Backgammon-variant met blokkades" in plaats van een half tric-trac). De
 regelspellen staan per groep beschreven in **[docs/regels/](docs/regels/)**.
 
-Daar bovenop staan er **98 spellen naar het voorbeeld van bekende browserspellen** (een katapultspel,
+Daar bovenop staan er **97 spellen naar het voorbeeld van bekende browserspellen** (een katapultspel,
 een klimspel, fruit snijden, water sorteren, een laserdoolhof, een bekerspel, ...): herkenbare spelen
 die op internet veel voorkomen, maar hier **opnieuw als eigen code** gebouwd zijn, in het Nederlands,
 zonder code van derden over te nemen. Zie **[docs/bronnen.md](docs/bronnen.md)** voor de bronnen en de

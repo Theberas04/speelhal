@@ -1,13 +1,13 @@
 {
-  "id": "arkanoid-met-power-ups-2",
-  "naam": "Arkanoid met power-ups",
-  "soort": "arcade",
-  "icoon": "✨",
-  "uitleg": "Verbreden, splitsen en lasers: pak de vallende pillen.",
-  "besturing": [
-    "pijltjestoetsen",
-    "muis",
-    "spatie"
-  ],
-  "scoreSoort": "punten"
+ "id": "arkanoid-met-power-ups-2",
+ "naam": "Arkanoid met extra's",
+ "soort": "arcade",
+ "icoon": "✨",
+ "uitleg": "Verbreden, splitsen en lasers: pak de vallende pillen.",
+ "besturing": [
+  "pijltjestoetsen",
+  "muis",
+  "spatie"
+ ],
+ "scoreSoort": "punten"
 }

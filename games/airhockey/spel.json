@@ -1,12 +1,12 @@
 {
-  "id": "airhockey",
-  "naam": "Airhockey",
-  "soort": "bord",
-  "icoon": "🏒",
-  "uitleg": "Snel reageren.",
-  "besturing": [
-    "muis",
-    "vegen"
-  ],
-  "scoreSoort": "gewonnen"
+ "id": "airhockey",
+ "naam": "Luchthockey",
+ "soort": "bord",
+ "icoon": "🏒",
+ "uitleg": "Snel reageren.",
+ "besturing": [
+  "muis",
+  "vegen"
+ ],
+ "scoreSoort": "gewonnen"
 }

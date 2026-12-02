@@ -1,12 +1,12 @@
 {
-  "id": "platformloper",
-  "naam": "Platformloper",
-  "soort": "arcade",
-  "icoon": "🏃",
-  "uitleg": "Loop en spring over de vijanden naar de finish.",
-  "besturing": [
-    "pijltjestoetsen",
-    "tikken"
-  ],
-  "scoreSoort": "punten"
+ "id": "platformloper",
+ "naam": "Platformloper",
+ "soort": "arcade",
+ "icoon": "🏃",
+ "uitleg": "Loop en spring over de vijanden naar de eindstreep.",
+ "besturing": [
+  "pijltjestoetsen",
+  "tikken"
+ ],
+ "scoreSoort": "punten"
 }

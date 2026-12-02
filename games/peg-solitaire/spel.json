@@ -1,11 +1,11 @@
 {
-  "id": "peg-solitaire",
-  "naam": "Peg solitaire",
-  "soort": "puzzel",
-  "icoon": "🔵",
-  "uitleg": "Sla de pinnetjes tot er één overblijft.",
-  "besturing": [
-    "muis"
-  ],
-  "scoreSoort": "tijd"
+ "id": "peg-solitaire",
+ "naam": "Solitaire met pinnen",
+ "soort": "puzzel",
+ "icoon": "🔵",
+ "uitleg": "Sla de pinnetjes tot er één overblijft.",
+ "besturing": [
+  "muis"
+ ],
+ "scoreSoort": "tijd"
 }

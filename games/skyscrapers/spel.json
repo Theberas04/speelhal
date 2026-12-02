@@ -1,11 +1,11 @@
 {
-  "id": "skyscrapers",
-  "naam": "Skyscrapers",
-  "soort": "puzzel",
-  "icoon": "🏙️",
-  "uitleg": "Zet gebouwen neer die van buitenaf te tellen zijn.",
-  "besturing": [
-    "tikken"
-  ],
-  "scoreSoort": "tijd"
+ "id": "skyscrapers",
+ "naam": "Wolkenkrabbers",
+ "soort": "puzzel",
+ "icoon": "🏙️",
+ "uitleg": "Zet gebouwen neer die van buitenaf te tellen zijn.",
+ "besturing": [
+  "tikken"
+ ],
+ "scoreSoort": "tijd"
 }

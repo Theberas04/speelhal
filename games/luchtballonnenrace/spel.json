@@ -1,11 +1,11 @@
 {
-  "id": "luchtballonnenrace",
-  "naam": "Luchtballonnenrace",
-  "soort": "arcade",
-  "icoon": "🎈",
-  "uitleg": "Zweef naar de finish.",
-  "besturing": [
-    "pijltjestoetsen"
-  ],
-  "scoreSoort": "tijd"
+ "id": "luchtballonnenrace",
+ "naam": "Luchtballonnenrace",
+ "soort": "arcade",
+ "icoon": "🎈",
+ "uitleg": "Zweef naar de eindstreep.",
+ "besturing": [
+  "pijltjestoetsen"
+ ],
+ "scoreSoort": "tijd"
 }

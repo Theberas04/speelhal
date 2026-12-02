@@ -1,12 +1,12 @@
 {
-  "id": "slangenrace",
-  "naam": "Slangenrace",
-  "soort": "arcade",
-  "icoon": "🐍",
-  "uitleg": "Loods de slak naar de finish.",
-  "besturing": [
-    "pijltjestoetsen",
-    "vegen"
-  ],
-  "scoreSoort": "punten"
+ "id": "slangenrace",
+ "naam": "Slangenrace",
+ "soort": "arcade",
+ "icoon": "🐍",
+ "uitleg": "Loods de slak naar de eindstreep.",
+ "besturing": [
+  "pijltjestoetsen",
+  "vegen"
+ ],
+ "scoreSoort": "punten"
 }

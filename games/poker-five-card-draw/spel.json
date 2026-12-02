@@ -1,12 +1,12 @@
 {
-  "id": "poker-five-card-draw",
-  "naam": "Poker (five card draw)",
-  "soort": "kaart",
-  "icoon": "🃏",
-  "uitleg": "Vijf kaarten, ruil er hoogstens drie en versla de dealer.",
-  "besturing": [
-    "muis",
-    "tikken"
-  ],
-  "scoreSoort": "gewonnen"
+ "id": "poker-five-card-draw",
+ "naam": "Poker met vijf kaarten",
+ "soort": "kaart",
+ "icoon": "🃏",
+ "uitleg": "Vijf kaarten, ruil er hoogstens drie en versla de dealer.",
+ "besturing": [
+  "muis",
+  "tikken"
+ ],
+ "scoreSoort": "gewonnen"
 }

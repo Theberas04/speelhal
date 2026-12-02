@@ -1,12 +1,12 @@
-3098 spellen; elk wordt in een echte browser geopend en bespeeld.
+3097 spellen; elk wordt in een echte browser geopend en bespeeld.
 
   ok   2048             2048
   ok   2048-met-blokkers 2048 met blokkers
   ok   2048-op-6x6      2048 op 6×6
   ok   24-spel          24-spel
   ok   abalone          Abalone
-  ok   accordion-patience Accordion
-  ok   aces-up          Aces Up
+  ok   accordion-patience Accordeon
+  ok   aces-up          Azen omhoog
   ok   achtervolging-met-politie Achtervolging met politie
   ok   afronden         Afronden
   ok   afronden-op-decimalen Afronden op decimalen
@@ -14,7 +14,7 @@
   ok   aftrekken-onder-tijdsdruk Aftrekken onder tijdsdruk
   ok   aftrekken-tot-100 Aftrekken tot 100
   ok   aftrekken-tot-1000 Aftrekken tot 1000
-  ok   airhockey        Airhockey
+  ok   airhockey        Luchthockey
   ok   akari-lichten-aan Akari (lichten aan)
   ok   amazone          Amazone
   ok   amazone-met-muren Amazone met muren
@@ -70,8 +70,8 @@
   ok   anagramrace      Anagramrace
   ok   antoniemen       Antoniemen
   ok   antoniemen-2     Antoniemen
-  ok   arkanoid-met-power-ups Arkanoid met power-ups
-  ok   arkanoid-met-power-ups-2 Arkanoid met power-ups
+  ok   arkanoid-met-power-ups Arkanoid met extra's
+  ok   arkanoid-met-power-ups-2 Arkanoid met extra's
   ok   arrow-sudoku     Arrow sudoku
   ok   arrow-sudoku-9x9 Arrow sudoku 9x9
   ok   arukone          Arukone
@@ -1012,7 +1012,6 @@
   ok   lopende-band-ontwijken Lopende band ontwijken
   ok   luchtballonnen-prikken Luchtballonnen prikken
   ok   luchtballonnenrace Luchtballonnenrace
-  ok   luchthockey      Luchthockey
   ok   lucifersom       Lucifersom
   ok   luciferspuzzel-groot Luciferspuzzel groot
   ok   ludo             Ludo
@@ -1272,7 +1271,7 @@
   ok   mini-golf-met-lussen Mini-golf met lussen
   ok   minigolf         Minigolf
   ok   modus            Modus
-  ok   molen-nine-men-s-morris Molen (nine men's morris)
+  ok   molen-nine-men-s-morris Molenspel
   ok   molenspel-met-twaalf-stukken Molenspel met twaalf stukken
   ok   molenspel-met-vliegen Molenspel met vliegen
   ok   mollen-slaan-snel Mollen slaan snel
@@ -1396,13 +1395,13 @@
   ok   oversteekpuzzel-met-drie-stellen Oversteekpuzzel met drie stellen
   ok   pac-man-lite     Pac-Man-lite
   ok   pac-man-met-gangen Pac-Man met gangen
-  ok   pac-man-met-power-ups Pac-Man met power-ups
+  ok   pac-man-met-power-ups Pac-Man met extra's
   ok   pac-man-met-spookhuis Pac-Man met spookhuis
   ok   pakketjes-sorteren Pakketjes sorteren
   ok   parachutespringen Parachutespringen
   ok   parkeerpuzzel    Parkeerpuzzel
   ok   parkeren         Parkeren
-  ok   patience-aces-up Aces Up
+  ok   patience-aces-up Azen omhoog
   ok   patience-beecher Easthaven
   ok   patience-bristol Bristol (streng)
   ok   patience-canfield-met-hulpstapel Canfield met hulpstapel
@@ -1429,7 +1428,7 @@
   ok   patronen-wat-komt-erna Patronen: wat komt erna?
   ok   patroon-voortzetten Patroon voortzetten
   ok   patroontegels-leggen Patroontegels leggen
-  ok   peg-solitaire    Peg solitaire
+  ok   peg-solitaire    Solitaire met pinnen
   ok   penalty-s-met-effect Penalty's met effect
   ok   penalty-s-nemen  Penalty's nemen
   ok   pentomino        Pentomino
@@ -1449,7 +1448,7 @@
   ok   pinball          Pinball
   ok   pingpong         Pingpong
   ok   pingpong-in-het-donker Pingpong in het donker
-  ok   pingpong-met-power-ups Pingpong met power-ups
+  ok   pingpong-met-power-ups Pingpong met extra's
   ok   pingpong-met-twee-ballen Pingpong met twee ballen
   ok   pingpong-met-versnelling Pingpong met versnelling
   ok   pingpong-met-vier-plankjes Pingpong met vier plankjes
@@ -1460,7 +1459,7 @@
   ok   pizzabezorger    Pizzabezorger
   ok   plaatsen-onthouden-op-een-kaart Plaatsen onthouden op een kaart
   ok   platformloper    Platformloper
-  ok   poker-five-card-draw Poker (five card draw)
+  ok   poker-five-card-draw Poker met vijf kaarten
   ok   poker-met-zeven-kaarten Poker met zeven kaarten
   ok   poker-texas-hold-em Poker (Texas hold'em)
   ok   poker-vijf-kaarten Poker: vijf kaarten
@@ -2015,7 +2014,7 @@
   ok   skateboarden     Skateboarden
   ok   skien-met-poortjes Skien met poortjes
   ok   skien-tussen-de-bomen Skiën tussen de bomen
-  ok   skyscrapers      Skyscrapers
+  ok   skyscrapers      Wolkenkrabbers
   ok   slangen          Slangen
   ok   slangen-en-ladders Slangen en ladders
   ok   slangen-in-het-donker Slangen in het donker
@@ -2992,12 +2991,12 @@
   ok   woordzoeker-wilde-dieren Woordzoeker: wilde dieren
   ok   woordzoeker-wintersport Woordzoeker: wintersport
   ok   woordzoeker-zeedieren Woordzoeker: zeedieren
-  ok   wordle-met-moeilijke-woorden Wordle met moeilijke woorden
-  ok   wordle-met-zes-letters Wordle met zes letters
-  ok   wordle-met-zes-letters-2 Wordle met zes letters
-  ok   wordle-met-zeven-letters Wordle met zeven letters
-  ok   wordle-met-zeven-letters-2 Wordle met zeven letters
-  ok   wordle-voor-beginners Wordle voor beginners
+  ok   wordle-met-moeilijke-woorden Woordraden met moeilijke woorden
+  ok   wordle-met-zes-letters Woordraden met zes letters
+  ok   wordle-met-zes-letters-2 Woordraden met zes letters
+  ok   wordle-met-zeven-letters Woordraden met zeven letters
+  ok   wordle-met-zeven-letters-2 Woordraden met zeven letters
+  ok   wordle-voor-beginners Woordraden voor beginners
   ok   wormenloopgraaf  Wormenloopgraaf
   ok   wortels          Wortels
   ok   worteltrekken    Worteltrekken
@@ -3099,5 +3098,5 @@
   ok   zwemmen-met-hindernissen Zwemmen met hindernissen
   ok   zwemrace         Zwemrace
 
-3098 van 3098 spellen zonder fouten.
+3097 van 3097 spellen zonder fouten.
 exit=0

@@ -1,4 +1,4 @@
-// Pac-Man met power-ups
+// Pac-Man met extra's
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
