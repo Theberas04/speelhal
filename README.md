@@ -112,11 +112,22 @@ er tijdens het spelen een JavaScript-fout optreedt. Laatst: **18 van 18 spellen 
 
 ## Wat er nog komt
 
-De bedoeling is honderd spellen; er staan er nu achttien. Nieuwe spellen komen in tranches bij, elk
-met dezelfde twee bestanden en dezelfde controle. De volledige werkvoorraad van honderd spellen staat
-in **[docs/spellen-lijst.md](docs/spellen-lijst.md)** en **[docs/spellen-lijst-350.md](docs/spellen-lijst-350.md)**
-(samen 450 spellen, ook als [spreadsheet](docs/spellen-450.csv)), ingedeeld naar soort met per spel wat
-het is en waarop het meetelt. Wat er nu staat: Slangen, 2048, Mijnenveger,
+De bedoeling is **drieduizend spellen**. De werkvoorraad staat in vier lijsten, elk met een eigen
+pdf-boek met getekende impressies per spel:
+
+- **[docs/spellen-lijst.md](docs/spellen-lijst.md)** -- de eerste honderd (1-100)
+- **[docs/spellen-lijst-350.md](docs/spellen-lijst-350.md)** -- de tweede reeks (101-450), ook als
+  [spreadsheet](docs/spellen-450.csv)
+- **[docs/spellen-lijst-500.md](docs/spellen-lijst-500.md)** -- de derde reeks (451-950) met
+  **[docs/speelhal-500-spellen.pdf](docs/speelhal-500-spellen.pdf)**, ook als
+  [spreadsheet](docs/spellen-950.csv)
+- **[docs/spellen-lijst-3000.md](docs/spellen-lijst-3000.md)** -- de vierde reeks (951-3082) met
+  **[docs/speelhal-3000-spellen.pdf](docs/speelhal-3000-spellen.pdf)**, ook als
+  [spreadsheet](docs/spellen-3082.csv)
+
+Samen zijn dat 3.000 spellen: 18 gebouwd, 350 en 500 in de bouw en 2.132 in de vierde reeks. Elk spel
+heeft een eigen map met `spel.json` en `spel.js`; nieuwe spellen komen in tranches bij, elk met
+dezelfde twee bestanden en dezelfde controle. Wat er nu staat: Slangen, 2048, Mijnenveger,
 Geheugen, Simon zegt, Boter-kaas-en-eieren, Vier op een rij, Schuifpuzzel, Lichten uit, Mastermind,
 Galgje, Woordzoeker, Reakentest, Botsbal, Pingpong, Mollen slaan, Anagrammen en Rekenen.
 

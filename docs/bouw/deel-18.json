@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 801,
+  "id": "achtervolging-met-politie",
+  "groep": "Arcade en reflex",
+  "naam": "Achtervolging met politie",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf uit de buurt."
+ },
+ {
+  "nummer": 802,
+  "id": "parkeerpuzzel",
+  "groep": "Arcade en reflex",
+  "naam": "Parkeerpuzzel",
+  "soort": "arcade",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de auto's eruit."
+ },
+ {
+  "nummer": 803,
+  "id": "vrachtwagen-lossen",
+  "groep": "Arcade en reflex",
+  "naam": "Vrachtwagen lossen",
+  "soort": "arcade",
+  "scoreSoort": "zetten",
+  "uitleg": "Ruim de kratten op."
+ },
+ {
+  "nummer": 804,
+  "id": "stapelrace",
+  "groep": "Arcade en reflex",
+  "naam": "Stapelrace",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo hoog mogelijk in korte tijd."
+ },
+ {
+  "nummer": 805,
+  "id": "torens-bouwen-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Torens bouwen met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd rekening met de wind."
+ },
+ {
+  "nummer": 806,
+  "id": "katapult-met-mikken",
+  "groep": "Arcade en reflex",
+  "naam": "Katapult met mikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Slingeren precies goed."
+ },
+ {
+  "nummer": 807,
+  "id": "kanon-met-kruit",
+  "groep": "Arcade en reflex",
+  "naam": "Kanon met kruit",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laad niet te veel."
+ },
+ {
+  "nummer": 808,
+  "id": "raketlancering",
+  "groep": "Arcade en reflex",
+  "naam": "Raketlancering",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stijg op zonder te ontploffen."
+ },
+ {
+  "nummer": 809,
+  "id": "maanlanding",
+  "groep": "Arcade en reflex",
+  "naam": "Maanlanding",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land zachtjes."
+ },
+ {
+  "nummer": 810,
+  "id": "astronaut-in-het-ruimtestation",
+  "groep": "Arcade en reflex",
+  "naam": "Astronaut in het ruimtestation",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Repareer alles op tijd."
+ },
+ {
+  "nummer": 811,
+  "id": "robot-programmeren",
+  "groep": "Arcade en reflex",
+  "naam": "Robot programmeren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zet de commando's in de juiste volgorde."
+ },
+ {
+  "nummer": 812,
+  "id": "lego-auto-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Lego-auto bouwen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Kies de juiste onderdelen."
+ },
+ {
+  "nummer": 813,
+  "id": "trampoline-met-salto-s",
+  "groep": "Arcade en reflex",
+  "naam": "Trampoline met salto's",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Draai rondjes in de lucht."
+ },
+ {
+  "nummer": 814,
+  "id": "bmx-parcours",
+  "groep": "Arcade en reflex",
+  "naam": "BMX-parcours",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Neem alle heuvels."
+ },
+ {
+  "nummer": 815,
+  "id": "klimmuur",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmuur",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Bovenaan zien te komen."
+ },
+ {
+  "nummer": 816,
+  "id": "springkussen",
+  "groep": "Arcade en reflex",
+  "naam": "Springkussen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo hoog mogelijk."
+ },
+ {
+  "nummer": 817,
+  "id": "glijbaanrace",
+  "groep": "Arcade en reflex",
+  "naam": "Glijbaanrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Wie het eerst beneden is."
+ },
+ {
+  "nummer": 818,
+  "id": "waterglijbaan",
+  "groep": "Arcade en reflex",
+  "naam": "Waterglijbaan",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf in de baan."
+ },
+ {
+  "nummer": 819,
+  "id": "zwemmen-met-hindernissen",
+  "groep": "Arcade en reflex",
+  "naam": "Zwemmen met hindernissen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Tussen de boeien door."
+ },
+ {
+  "nummer": 820,
+  "id": "duiken-naar-de-bodem",
+  "groep": "Arcade en reflex",
+  "naam": "Duiken naar de bodem",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe diep kom je?"
+ },
+ {
+  "nummer": 821,
+  "id": "vissen-met-geduld",
+  "groep": "Arcade en reflex",
+  "naam": "Vissen met geduld",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Wacht op de juiste ruk."
+ },
+ {
+  "nummer": 822,
+  "id": "verstoppertje-zoeken",
+  "groep": "Arcade en reflex",
+  "naam": "Verstoppertje zoeken",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind iedereen."
+ },
+ {
+  "nummer": 823,
+  "id": "tikkertje-met-obstakels",
+  "groep": "Arcade en reflex",
+  "naam": "Tikkertje met obstakels",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf uit handen."
+ },
+ {
+  "nummer": 824,
+  "id": "vlaggenroof",
+  "groep": "Arcade en reflex",
+  "naam": "Vlaggenroof",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Pak de vlag en kom terug."
+ },
+ {
+  "nummer": 825,
+  "id": "estafette-met-vier-lopers",
+  "groep": "Arcade en reflex",
+  "naam": "Estafette met vier lopers",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Geef het stokje op tijd door."
+ },
+ {
+  "nummer": 826,
+  "id": "hordelopen",
+  "groep": "Arcade en reflex",
+  "naam": "Hordelopen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Spring over alles heen."
+ },
+ {
+  "nummer": 827,
+  "id": "verspringen",
+  "groep": "Arcade en reflex",
+  "naam": "Verspringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Neem een goede afzet."
+ },
+ {
+  "nummer": 828,
+  "id": "hoogspringen",
+  "groep": "Arcade en reflex",
+  "naam": "Hoogspringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds hoger."
+ },
+ {
+  "nummer": 829,
+  "id": "speerwerpen",
+  "groep": "Arcade en reflex",
+  "naam": "Speerwerpen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik en zwaai."
+ },
+ {
+  "nummer": 830,
+  "id": "marathon",
+  "groep": "Arcade en reflex",
+  "naam": "Marathon",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Houd het tempo vol."
+ },
+ {
+  "nummer": 831,
+  "id": "ballenkanon",
+  "groep": "Arcade en reflex",
+  "naam": "Ballenkanon",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet zoveel mogelijk ballen op tijd."
+ },
+ {
+  "nummer": 832,
+  "id": "luchtballonnenrace",
+  "groep": "Arcade en reflex",
+  "naam": "Luchtballonnenrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Zweef naar de finish."
+ },
+ {
+  "nummer": 833,
+  "id": "duikbootrace",
+  "groep": "Arcade en reflex",
+  "naam": "Duikbootrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Onder water, tussen de rotsen."
+ },
+ {
+  "nummer": 834,
+  "id": "bliksemontwijker",
+  "groep": "Arcade en reflex",
+  "naam": "Bliksemontwijker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Wijk uit voor de bliksem."
+ },
+ {
+  "nummer": 835,
+  "id": "tafel-van-1",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 1",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Begin bij het begin."
+ },
+ {
+  "nummer": 836,
+  "id": "tafel-van-2",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 2",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Alles in tweetallen."
+ },
+ {
+  "nummer": 837,
+  "id": "tafel-van-3",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 3",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Drie keer zo veel."
+ },
+ {
+  "nummer": 838,
+  "id": "tafel-van-4",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 4",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vier keer zo veel."
+ },
+ {
+  "nummer": 839,
+  "id": "tafel-van-5",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 5",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Eindigt op 0 of 5."
+ },
+ {
+  "nummer": 840,
+  "id": "tafel-van-6",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 6",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zes keer zo veel."
+ },
+ {
+  "nummer": 841,
+  "id": "tafel-van-7",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 7",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "De lastigste tafel."
+ },
+ {
+  "nummer": 842,
+  "id": "tafel-van-8",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 8",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Acht keer zo veel."
+ },
+ {
+  "nummer": 843,
+  "id": "tafel-van-9",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 9",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Truc met de vingers."
+ },
+ {
+  "nummer": 844,
+  "id": "tafel-van-10",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Even makkelijk."
+ },
+ {
+  "nummer": 845,
+  "id": "tafel-van-11",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 11",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Verrassend simpel."
+ },
+ {
+  "nummer": 846,
+  "id": "tafel-van-12",
+  "groep": "Getal en rekenen",
+  "naam": "Tafel van 12",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Twaalf is bijzonder."
+ },
+ {
+  "nummer": 847,
+  "id": "tafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles door elkaar, onder tijdsdruk."
+ },
+ {
+  "nummer": 848,
+  "id": "tafels-van-twee-kanten",
+  "groep": "Getal en rekenen",
+  "naam": "Tafels van twee kanten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Ook 56 gedeeld door 7."
+ },
+ {
+  "nummer": 849,
+  "id": "optellen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Optellen tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kleine sommen, veel herhaling."
+ },
+ {
+  "nummer": 850,
+  "id": "optellen-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Optellen tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Iets meer werk."
+ }
+]

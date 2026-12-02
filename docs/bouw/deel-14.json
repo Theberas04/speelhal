@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 601,
+  "id": "farkle-met-risico",
+  "groep": "Kaart en bord",
+  "naam": "Farkle met risico",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Stop op tijd."
+ },
+ {
+  "nummer": 602,
+  "id": "sjoelbak",
+  "groep": "Kaart en bord",
+  "naam": "Sjoelbak",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif de stenen in de vakken."
+ },
+ {
+  "nummer": 603,
+  "id": "mikado",
+  "groep": "Kaart en bord",
+  "naam": "Mikado",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Trek een stokje zonder te bewegen."
+ },
+ {
+  "nummer": 604,
+  "id": "kaartenhuis-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenhuis bouwen",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe hoog kom je?"
+ },
+ {
+  "nummer": 605,
+  "id": "schaak-met-hulpstukken",
+  "groep": "Kaart en bord",
+  "naam": "Schaak met hulpstukken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Extra stukken erbij."
+ },
+ {
+  "nummer": 606,
+  "id": "pionnenrace-op-het-schaakbord",
+  "groep": "Kaart en bord",
+  "naam": "Pionnenrace op het schaakbord",
+  "soort": "bord",
+  "scoreSoort": "tijd",
+  "uitleg": "Wie het eerst de overkant haalt."
+ },
+ {
+  "nummer": 607,
+  "id": "dammen-met-koningen",
+  "groep": "Kaart en bord",
+  "naam": "Dammen met koningen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verplicht slaan, dubbel slaan."
+ },
+ {
+  "nummer": 608,
+  "id": "dammen-met-blokkades",
+  "groep": "Kaart en bord",
+  "naam": "Dammen met blokkades",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Ga staan waar de ander moet slaan."
+ },
+ {
+  "nummer": 609,
+  "id": "reversi-met-tijdklok",
+  "groep": "Kaart en bord",
+  "naam": "Reversi met tijdklok",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Denk niet te lang na."
+ },
+ {
+  "nummer": 610,
+  "id": "vier-op-een-rij-met-blokkade",
+  "groep": "Kaart en bord",
+  "naam": "Vier op een rij met blokkade",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Er staat een steen in de weg."
+ },
+ {
+  "nummer": 611,
+  "id": "vijf-op-een-rij-met-drie-spelers",
+  "groep": "Kaart en bord",
+  "naam": "Vijf op een rij met drie spelers",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Met zijn drieën op één bord."
+ },
+ {
+  "nummer": 612,
+  "id": "boter-kaas-en-eieren-5x5",
+  "groep": "Kaart en bord",
+  "naam": "Boter-kaas-en-eieren 5×5",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vijf op een rij op een groot bord."
+ },
+ {
+  "nummer": 613,
+  "id": "molenspel-met-vliegen",
+  "groep": "Kaart en bord",
+  "naam": "Molenspel met vliegen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Schijven die mogen springen."
+ },
+ {
+  "nummer": 614,
+  "id": "halma-met-springen",
+  "groep": "Kaart en bord",
+  "naam": "Halma met springen",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Spring over alles heen."
+ },
+ {
+  "nummer": 615,
+  "id": "chinese-dammen-groot",
+  "groep": "Kaart en bord",
+  "naam": "Chinese dammen groot",
+  "soort": "bord",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeshoekig bord, ver springen."
+ },
+ {
+  "nummer": 616,
+  "id": "backgammon-met-verdubbelaar",
+  "groep": "Kaart en bord",
+  "naam": "Backgammon met verdubbelaar",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zet de inzet op het spel."
+ },
+ {
+  "nummer": 617,
+  "id": "hex-11x11",
+  "groep": "Kaart en bord",
+  "naam": "Hex 11×11",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Het klassieke verbindingsspel."
+ },
+ {
+  "nummer": 618,
+  "id": "twixt-met-bruggen",
+  "groep": "Kaart en bord",
+  "naam": "Twixt met bruggen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bouw over de gaten heen."
+ },
+ {
+  "nummer": 619,
+  "id": "quoridor-met-muren",
+  "groep": "Kaart en bord",
+  "naam": "Quoridor met muren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Tien muren om te verdedigen."
+ },
+ {
+  "nummer": 620,
+  "id": "blokus-met-alle-stukken",
+  "groep": "Kaart en bord",
+  "naam": "Blokus met alle stukken",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Zo groot mogelijk leggen."
+ },
+ {
+  "nummer": 621,
+  "id": "amazone-met-muren",
+  "groep": "Kaart en bord",
+  "naam": "Amazone met muren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Elke zet blokkeert een vakje."
+ },
+ {
+  "nummer": 622,
+  "id": "carcassonne-met-kloosters",
+  "groep": "Kaart en bord",
+  "naam": "Carcassonne met kloosters",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Tegels leggen en tellen."
+ },
+ {
+  "nummer": 623,
+  "id": "stratego",
+  "groep": "Kaart en bord",
+  "naam": "Stratego",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verover de vlag."
+ },
+ {
+  "nummer": 624,
+  "id": "cluedo-met-drie-verdachten",
+  "groep": "Kaart en bord",
+  "naam": "Cluedo met drie verdachten",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kortere potjes."
+ },
+ {
+  "nummer": 625,
+  "id": "monopoly-met-straten",
+  "groep": "Kaart en bord",
+  "naam": "Monopoly met straten",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Handelen met de bank."
+ },
+ {
+  "nummer": 626,
+  "id": "levensweg",
+  "groep": "Kaart en bord",
+  "naam": "Levensweg",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Wie eindigt het beste?"
+ },
+ {
+  "nummer": 627,
+  "id": "triviant-lite",
+  "groep": "Kaart en bord",
+  "naam": "Triviant-lite",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Vragen uit zes vakken."
+ },
+ {
+  "nummer": 628,
+  "id": "pim-pam-pet",
+  "groep": "Kaart en bord",
+  "naam": "Pim-pam-pet",
+  "soort": "bord",
+  "scoreSoort": "punten",
+  "uitleg": "Snel woorden bedenken."
+ },
+ {
+  "nummer": 629,
+  "id": "zeeslag-met-radar",
+  "groep": "Kaart en bord",
+  "naam": "Zeeslag met radar",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Je ziet maar één plek per keer."
+ },
+ {
+  "nummer": 630,
+  "id": "zeeslag-met-mijnen",
+  "groep": "Kaart en bord",
+  "naam": "Zeeslag met mijnen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vakken waar je niet mag schieten."
+ },
+ {
+  "nummer": 631,
+  "id": "ganzenbord-met-tegenslagen",
+  "groep": "Kaart en bord",
+  "naam": "Ganzenbord met tegenslagen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Terug naar af."
+ },
+ {
+  "nummer": 632,
+  "id": "mens-erger-je-niet-met-drie",
+  "groep": "Kaart en bord",
+  "naam": "Mens erger je niet met drie",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie computers."
+ },
+ {
+  "nummer": 633,
+  "id": "tafelvoetbal",
+  "groep": "Kaart en bord",
+  "naam": "Tafelvoetbal",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Draaien en schieten."
+ },
+ {
+  "nummer": 634,
+  "id": "airhockey",
+  "groep": "Kaart en bord",
+  "naam": "Airhockey",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel reageren."
+ },
+ {
+  "nummer": 635,
+  "id": "wordle-voor-beginners",
+  "groep": "Woord en taal",
+  "naam": "Wordle voor beginners",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Met een letter cadeau."
+ },
+ {
+  "nummer": 636,
+  "id": "wordle-met-moeilijke-woorden",
+  "groep": "Woord en taal",
+  "naam": "Wordle met moeilijke woorden",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeldzame woorden."
+ },
+ {
+  "nummer": 637,
+  "id": "wordle-met-zes-letters-2",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zes letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Langer woord, even wennen."
+ },
+ {
+  "nummer": 638,
+  "id": "wordle-met-zeven-letters-2",
+  "groep": "Woord en taal",
+  "naam": "Wordle met zeven letters",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Voor de echte liefhebber."
+ },
+ {
+  "nummer": 639,
+  "id": "lingo-met-zeven-letters",
+  "groep": "Woord en taal",
+  "naam": "Lingo met zeven letters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Extra lang."
+ },
+ {
+  "nummer": 640,
+  "id": "lingo-met-hints",
+  "groep": "Woord en taal",
+  "naam": "Lingo met hints",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Letters bijkopen."
+ },
+ {
+  "nummer": 641,
+  "id": "lingo-in-twee-teams",
+  "groep": "Woord en taal",
+  "naam": "Lingo in twee teams",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Om de beurt raden."
+ },
+ {
+  "nummer": 642,
+  "id": "boggle-6x6",
+  "groep": "Woord en taal",
+  "naam": "Boggle 6×6",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zesendertig letters."
+ },
+ {
+  "nummer": 643,
+  "id": "boggle-met-thema",
+  "groep": "Woord en taal",
+  "naam": "Boggle met thema",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alle woorden uit één hoek."
+ },
+ {
+  "nummer": 644,
+  "id": "boggle-met-zelfstandige-naamwoorden",
+  "groep": "Woord en taal",
+  "naam": "Boggle met zelfstandige naamwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen dingen."
+ },
+ {
+  "nummer": 645,
+  "id": "woordzoeker-met-tien-woorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met tien woorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein en fijn."
+ },
+ {
+  "nummer": 646,
+  "id": "woordzoeker-met-kleuren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met kleuren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleuren erbij zoeken."
+ },
+ {
+  "nummer": 647,
+  "id": "woordzoeker-met-namen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met namen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Jongens- en meisjesnamen."
+ },
+ {
+  "nummer": 648,
+  "id": "woordzoeker-met-werkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met werkwoorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Allemaal werkwoorden."
+ },
+ {
+  "nummer": 649,
+  "id": "woordzoeker-met-spreekwoorden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met spreekwoorden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Losse woorden uit gezegdes."
+ },
+ {
+  "nummer": 650,
+  "id": "woordzoeker-dieren-2",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien dieren verstoppen."
+ }
+]

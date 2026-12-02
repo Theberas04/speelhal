@@ -1,0 +1,373 @@
+368 spellen; elk wordt in een echte browser geopend en bespeeld.
+
+  [1;32mok[0m   2048             2048
+  [1;32mok[0m   2048-met-blokkers 2048 met blokkers
+  [1;32mok[0m   2048-op-6x6      2048 op 6×6
+  [1;32mok[0m   24-spel          24-spel
+  [1;32mok[0m   accordion-patience Accordion-patience
+  [1;32mok[0m   aces-up          Aces Up
+  [1;32mok[0m   afronden         Afronden
+  [1;32mok[0m   aftrekken-onder-tijdsdruk Aftrekken onder tijdsdruk
+  [1;32mok[0m   amazone          Amazone
+  [1;32mok[0m   anagrammen       Anagrammen
+  [1;32mok[0m   anagramrace      Anagramrace
+  [1;32mok[0m   antoniemen       Antoniemen
+  [1;32mok[0m   arkanoid-met-power-ups Arkanoid met power-ups
+  [1;32mok[0m   arukone          Arukone
+  [1;32mok[0m   awele            Awele
+  [1;31mnee[0m  backgammon       hud=False opnieuw=False 
+  [1;31mnee[0m  bal-hooghouden   hud=False opnieuw=False 
+  [1;31mnee[0m  balanceren-op-een-bal hud=False opnieuw=False 
+  [1;31mnee[0m  ballen-gooien    hud=False opnieuw=False 
+  [1;31mnee[0m  ballonnen-prikken hud=False opnieuw=False 
+  [1;31mnee[0m  basketbal-mikken hud=False opnieuw=False 
+  [1;31mnee[0m  beecher-patience hud=False opnieuw=False 
+  [1;32mok[0m   beroepen-raden   Beroepen raden
+  [1;32mok[0m   betekenis-van-namen Betekenis van namen
+  [1;32mok[0m   bewerkingen-kiezen Bewerkingen kiezen
+  [1;32mok[0m   blackjack        Blackjack
+  [1;32mok[0m   blokken-schuiven Blokken schuiven
+  [1;32mok[0m   blokken-vangen   Blokken vangen
+  [1;32mok[0m   blokkenpuzzel-3d Blokkenpuzzel 3D
+  [1;32mok[0m   blokus-lite      Blokus-lite
+  [1;32mok[0m   boerenbridge     Boerenbridge
+  [1;32mok[0m   boggle-4x4       Boggle 4×4
+  [1;32mok[0m   boggle-5x5       Boggle 5×5
+  [1;32mok[0m   bomberman-lite   Bomberman-lite
+  [1;32mok[0m   boogschieten     Boogschieten
+  [1;32mok[0m   bordspel-cluedo-lite Bordspel: cluedo-lite
+  [1;32mok[0m   bordspel-ganzenbord Bordspel: ganzenbord
+  [1;32mok[0m   bordspel-mens-erger-je-niet Bordspel: mens erger je niet
+  [1;32mok[0m   bordspel-monopoly-lite Bordspel: monopoly-lite
+  [1;32mok[0m   bordspel-stratego-lite Bordspel: stratego-lite
+  [1;32mok[0m   boter-kaas-en-eieren-4x4 Boter-kaas-en-eieren 4x4
+  [1;32mok[0m   boterkaaseneieren Boter-kaas-en-eieren
+  [1;32mok[0m   botsbal          Botsbal
+  [1;32mok[0m   boulder-dash     Boulder Dash
+  [1;32mok[0m   bowling          Bowling
+  [1;32mok[0m   breakout-met-levels Breakout met levels
+  [1;32mok[0m   bristol-patience Bristol-patience
+  [1;32mok[0m   buizen-leggen    Buizen leggen
+  [1;32mok[0m   calcudoku        Calcudoku
+  [1;32mok[0m   canfield-patience Canfield-patience
+  [1;32mok[0m   carcassonne-lite Carcassonne-lite
+  [1;32mok[0m   centipede        Centipede
+  [1;32mok[0m   chinese-dammen   Chinese dammen
+  [1;32mok[0m   cijfers-achterstevoren Cijfers achterstevoren
+  [1;32mok[0m   cryptogram-makkelijk Cryptogram makkelijk
+  [1;32mok[0m   cryptogram-met-thema Cryptogram met thema
+  [1;32mok[0m   curling          Curling
+  [1;32mok[0m   dakloper         Dakloper
+  [1;32mok[0m   dammen-8x8-tegen-de-computer Dammen 8x8 tegen de computer
+  [1;32mok[0m   delen-met-rest   Delen met rest
+  [1;32mok[0m   delers-zoeken    Delers zoeken
+  [1;32mok[0m   dialectwoorden   Dialectwoorden
+  [1;32mok[0m   dieren-in-spreekwoorden Dieren in spreekwoorden
+  [1;32mok[0m   digger           Digger
+  [1;32mok[0m   dobbelpoker      Dobbelpoker
+  [1;32mok[0m   doelwit-schieten Doelwit schieten
+  [1;32mok[0m   doelwitten-klikken Doelwitten klikken
+  [1;32mok[0m   domino           Domino
+  [1;32mok[0m   domino-leggen-tegen-de-computer Domino leggen tegen de computer
+  [1;32mok[0m   doolhof          Doolhof
+  [1;32mok[0m   doolhof-met-sleutels Doolhof met sleutels
+  [1;32mok[0m   doorloper        Doorloper
+  [1;32mok[0m   doorloper-met-hints Doorloper met hints
+  [1;32mok[0m   drums-tikken     Drums tikken
+  [1;32mok[0m   dubbel-springen  Dubbel springen
+  [1;32mok[0m   einsteinraadsel  Einsteinraadsel
+  [1;32mok[0m   endless-runner   Endless runner
+  [1;32mok[0m   faculteiten      Faculteiten
+  [1;32mok[0m   farkle           Farkle
+  [1;32mok[0m   fibonacci        Fibonacci
+  [1;32mok[0m   filippine        Filippine
+  [1;32mok[0m   filippine-met-thema Filippine met thema
+  [1;32mok[0m   fillomino        Fillomino
+  [1;32mok[0m   frogger-met-vlot Frogger met vlot
+  [1;32mok[0m   galaga-lite      Galaga-lite
+  [1;32mok[0m   galgje           Galgje
+  [1;32mok[0m   galgje-met-onderwerpen Galgje met onderwerpen
+  [1;32mok[0m   geheugen         Geheugen
+  [1;32mok[0m   gemiddelde-van-een-reeks Gemiddelde van een reeks
+  [1;32mok[0m   gemiddelden      Gemiddelden
+  [1;32mok[0m   getallen-ontbinden Getallen ontbinden
+  [1;32mok[0m   getallenkruiswoord Getallenkruiswoord
+  [1;32mok[0m   getallenmolen    Getallenmolen
+  [1;32mok[0m   getallenrad      Getallenrad
+  [1;32mok[0m   getallenreeksen  Getallenreeksen
+  [1;32mok[0m   gewicht-raden    Gewicht raden
+  [1;32mok[0m   gewichten-wegen  Gewichten wegen
+  [1;32mok[0m   gezegdes         Gezegdes
+  [1;32mok[0m   glijden          Glijden
+  [1;32mok[0m   grootste-gemene-deler Grootste gemene deler
+  [1;32mok[0m   halma-8x8        Halma 8x8
+  [1;32mok[0m   hashi            Hashi
+  [1;32mok[0m   hex              Hex
+  [1;32mok[0m   heyawake         Heyawake
+  [1;32mok[0m   hinkelen         Hinkelen
+  [1;32mok[0m   hive             Hive
+  [1;32mok[0m   hockey-mikken    Hockey mikken
+  [1;32mok[0m   hoge-kaart       Hoge kaart
+  [1;32mok[0m   honderdduizend   Honderdduizend
+  [1;32mok[0m   hyper-sudoku     Hyper sudoku
+  [1;32mok[0m   internationaal-dammen Internationaal dammen
+  [1;32mok[0m   interpunctie     Interpunctie
+  [1;32mok[0m   jokeren          Jokeren
+  [1;32mok[0m   joust            Joust
+  [1;32mok[0m   kakuro-groot     Kakuro groot
+  [1;32mok[0m   kakuro-klein     Kakuro klein
+  [1;32mok[0m   kakuro-met-grote-getallen Kakuro met grote getallen
+  [1;32mok[0m   kano-puzzel      Kano-puzzel
+  [1;32mok[0m   kanon-mikken     Kanon mikken
+  [1;32mok[0m   kans-met-dobbelstenen Kans met dobbelstenen
+  [1;32mok[0m   kans-met-kaarten Kans met kaarten
+  [1;32mok[0m   kans-met-knikkers Kans met knikkers
+  [1;32mok[0m   katapult         Katapult
+  [1;32mok[0m   kenken           KenKen
+  [1;32mok[0m   king-albert      King Albert
+  [1;32mok[0m   kleinste-gemene-veelvoud Kleinste gemene veelvoud
+  [1;32mok[0m   kleur-matchen    Kleur matchen
+  [1;32mok[0m   klimmen          Klimmen
+  [1;32mok[0m   klondike-met-drie-kaarten Klondike met drie kaarten
+  [1;32mok[0m   kommagetallen    Kommagetallen
+  [1;32mok[0m   kortingen-uitrekenen Kortingen uitrekenen
+  [1;32mok[0m   kruisend-verkeer Kruisend verkeer
+  [1;32mok[0m   kruiswoord-10x10 Kruiswoord 10×10
+  [1;32mok[0m   kruiswoord-13x13 Kruiswoord 13×13
+  [1;32mok[0m   kruiswoord-7x7   Kruiswoord 7×7
+  [1;32mok[0m   kruiswoord-zelf-maken Kruiswoord zelf maken
+  [1;32mok[0m   kubus-oplossen   Kubus oplossen
+  [1;32mok[0m   kubusuitslagen   Kubusuitslagen
+  [1;32mok[0m   kuromasu         Kuromasu
+  [1;32mok[0m   kwartet          Kwartet
+  [1;32mok[0m   landweg          Landweg
+  [1;32mok[0m   leenwoorden-uit-het-engels Leenwoorden uit het Engels
+  [1;32mok[0m   leenwoorden-uit-het-frans Leenwoorden uit het Frans
+  [1;32mok[0m   letterdobbelsteen Letterdobbelsteen
+  [1;32mok[0m   lettergrepen-scheiden Lettergrepen scheiden
+  [1;32mok[0m   letterwoord-zoeken Letterwoord zoeken
+  [1;32mok[0m   lichtenuit       Lichten uit
+  [1;32mok[0m   lidwoorden       Lidwoorden
+  [1;32mok[0m   lingo-met-zes-letters Lingo met zes letters
+  [1;32mok[0m   lode-runner      Lode Runner
+  [1;32mok[0m   logiquiz-4x4     Logiquiz 4×4
+  [1;32mok[0m   logiquiz-6x6     Logiquiz 6×6
+  [1;32mok[0m   logische-raadsels Logische raadsels
+  [1;32mok[0m   lopen-op-een-lijn Lopen op een lijn
+  [1;32mok[0m   lucifersom       Lucifersom
+  [1;32mok[0m   maat-houden      Maat houden
+  [1;32mok[0m   machten          Machten
+  [1;32mok[0m   mahjong-solitaire Mahjong solitaire
+  [1;32mok[0m   mahjong-verbinden Mahjong verbinden
+  [1;32mok[0m   mancala          Mancala
+  [1;32mok[0m   mastermind       Mastermind
+  [1;32mok[0m   mat-in-2         Mat in 2
+  [1;32mok[0m   mathdoku         Mathdoku
+  [1;32mok[0m   mediaan          Mediaan
+  [1;32mok[0m   meervoud         Meervoud
+  [1;32mok[0m   melodie-naspelen Melodie naspelen
+  [1;32mok[0m   memory-6x6       Memory 6×6
+  [1;32mok[0m   memory-met-dieren Memory met dieren
+  [1;32mok[0m   memory-met-getallen Memory met getallen
+  [1;32mok[0m   memory-met-kleuren Memory met kleuren
+  [1;32mok[0m   memory-met-letters Memory met letters
+  [1;32mok[0m   memory-met-muziek Memory met muziek
+  [1;32mok[0m   memory-met-vlaggen Memory met vlaggen
+  [1;32mok[0m   memory-met-vormen Memory met vormen
+  [1;32mok[0m   memory-oplopend  Memory oplopend
+  [1;32mok[0m   memory-reeksen   Memory reeksen
+  [1;32mok[0m   memory-tegen-de-klok Memory tegen de klok
+  [1;32mok[0m   memory-voor-twee-spelers Memory voor twee spelers
+  [1;32mok[0m   mijnenveger      Mijnenveger
+  [1;32mok[0m   modus            Modus
+  [1;32mok[0m   molenspel-met-twaalf-stukken Molenspel met twaalf stukken
+  [1;32mok[0m   mollen-slaan-snel Mollen slaan snel
+  [1;32mok[0m   molslaan         Mollen slaan
+  [1;32mok[0m   monte-carlo-patience Monte Carlo-patience
+  [1;32mok[0m   moordmysterie    Moordmysterie
+  [1;32mok[0m   motorrace        Motorrace
+  [1;32mok[0m   ms-pac-man-lite  Ms. Pac-Man-lite
+  [1;32mok[0m   muntjes-vangen   Muntjes vangen
+  [1;32mok[0m   negatieve-getallen Negatieve getallen
+  [1;32mok[0m   nonogram-10x10   Nonogram 10×10
+  [1;32mok[0m   nonogram-15x15   Nonogram 15×15
+  [1;32mok[0m   nonogram-20x20   Nonogram 20×20
+  [1;32mok[0m   nonogram-5x5     Nonogram 5×5
+  [1;32mok[0m   nonogram-in-kleur Nonogram in kleur
+  [1;32mok[0m   nonogram-van-de-dag Nonogram van de dag
+  [1;32mok[0m   noten-lezen      Noten lezen
+  [1;31mnee[0m  nurikabe         hud=False opnieuw=False 
+  [1;31mnee[0m  oorlog           hud=False opnieuw=False 
+  [1;31mnee[0m  optellen-onder-tijdsdruk hud=False opnieuw=False 
+  [1;31mnee[0m  pac-man-lite     hud=False opnieuw=False 
+  [1;31mnee[0m  parkeren         hud=False opnieuw=False 
+  [1;32mok[0m   patience-van-de-dag Patience van de dag
+  [1;32mok[0m   patronen-afmaken Patronen afmaken
+  [1;32mok[0m   patronen-herkennen Patronen herkennen
+  [1;32mok[0m   pentomino        Pentomino
+  [1;32mok[0m   percentage-van-een-getal Percentage van een getal
+  [1;32mok[0m   piano-tikken     Piano tikken
+  [1;32mok[0m   picross-met-hints Picross met hints
+  [1;32mok[0m   pijlpuzzel       Pijlpuzzel
+  [1;32mok[0m   pingpong         Pingpong
+  [1;32mok[0m   pionneneindspel  Pionneneindspel
+  [1;32mok[0m   poker-vijf-kaarten Poker: vijf kaarten
+  [1;32mok[0m   pong-twee-spelers Pong twee spelers
+  [1;32mok[0m   pools-dammen     Pools dammen
+  [1;32mok[0m   priemgetallen-zoeken Priemgetallen zoeken
+  [1;32mok[0m   puzzel-van-de-dag Puzzel van de dag
+  [1;32mok[0m   puzzelreeks      Puzzelreeks
+  [1;32mok[0m   puzzelstukjes-leggen Puzzelstukjes leggen
+  [1;32mok[0m   q-bert-lite      Q*bert-lite
+  [1;32mok[0m   quoridor         Quoridor
+  [1;32mok[0m   raad-de-kaart    Raad de kaart
+  [1;32mok[0m   raketten-ontwijken Raketten ontwijken
+  [1;32mok[0m   reactie-met-kleuren Reactie met kleuren
+  [1;32mok[0m   reactietijd      Reactietijd
+  [1;32mok[0m   reakentest       Reakentest
+  [1;32mok[0m   reeksen-nazeggen Reeksen nazeggen
+  [1;32mok[0m   rekenen          Rekenen
+  [1;32mok[0m   rekenen-met-geld Rekenen met geld
+  [1;32mok[0m   rekenen-met-tijd Rekenen met tijd
+  [1;32mok[0m   rekenkundig-denken Rekenkundig denken
+  [1;32mok[0m   rekenraadsels    Rekenraadsels
+  [1;32mok[0m   reversi-10x10    Reversi 10x10
+  [1;32mok[0m   reversi-6x6      Reversi 6x6
+  [1;32mok[0m   rijden           Rijden
+  [1;32mok[0m   rijmwoorden-maken Rijmwoorden maken
+  [1;32mok[0m   rijmwoorden-zoeken Rijmwoorden zoeken
+  [1;32mok[0m   ritme-tikken     Ritme tikken
+  [1;32mok[0m   ritmespel        Ritmespel
+  [1;32mok[0m   rivieroversteek  Rivieroversteek
+  [1;32mok[0m   romeinse-cijfers Romeinse cijfers
+  [1;32mok[0m   rotaties         Rotaties
+  [1;32mok[0m   rubiks-2x2       Rubiks 2×2
+  [1;32mok[0m   rummikub-lite    Rummikub-lite
+  [1;32mok[0m   samenstellingen  Samenstellingen
+  [1;32mok[0m   samurai-sudoku   Samurai sudoku
+  [1;32mok[0m   schaakmat-voorkomen Schaakmat voorkomen
+  [1;32mok[0m   schaakpuzzel-mat-in-1 Schaakpuzzel: mat in 1
+  [1;32mok[0m   schaken-960-fischer-random Schaken 960 (Fischer random)
+  [1;32mok[0m   schaken-tegen-de-klok Schaken tegen de klok
+  [1;32mok[0m   schatten         Schatten
+  [1;32mok[0m   schuifpuzzel     Schuifpuzzel
+  [1;32mok[0m   schuifpuzzel-groot Schuifpuzzel groot
+  [1;32mok[0m   schuifpuzzel-met-plaatje Schuifpuzzel met plaatje
+  [1;32mok[0m   seintje-volgen   Seintje volgen
+  [1;32mok[0m   shakashaka       Shakashaka
+  [1;32mok[0m   shikaku          Shikaku
+  [1;32mok[0m   simon            Simon zegt
+  [1;31mnee[0m  simon-met-kleuren-en-tonen hud=True opnieuw=True fout: Uncaught TypeError: Cannot read properties of undefined (reading 'bezig'); onerror: Uncaught TypeError: Cannot read properties of undefined (reading 'bezig') op regel 26; fout: Uncaught ReferenceError: Speelhal is not defined; onerror: Uncaught ReferenceError: Speelhal is not defined op regel 60
+  [1;32mok[0m   simon-met-tonen  Simon met tonen
+  [1;32mok[0m   slangen          Slangen
+  [1;32mok[0m   snake-klassiek   Snake klassiek
+  [1;32mok[0m   snake-met-muren  Snake met muren
+  [1;32mok[0m   snake-met-twee-spelers Snake met twee spelers
+  [1;32mok[0m   snel-klikken     Snel klikken
+  [1;32mok[0m   snel-typen       Snel typen
+  [1;32mok[0m   sokoban          Sokoban
+  [1;32mok[0m   sommenrooster    Sommenrooster
+  [1;32mok[0m   space-invaders-met-snelle-golven Space Invaders met snelle golven
+  [1;32mok[0m   spelling-d-of-t  Spelling: d of t
+  [1;32mok[0m   spelling-leenwoorden Spelling: leenwoorden
+  [1;32mok[0m   spiegelbeelden   Spiegelbeelden
+  [1;32mok[0m   spiegels-en-lichtstralen Spiegels en lichtstralen
+  [1;32mok[0m   spot-het-verschil-in-een-rij Spot het verschil in een rij
+  [1;32mok[0m   spreekwoorden    Spreekwoorden
+  [1;32mok[0m   spreiding        Spreiding
+  [1;32mok[0m   springen-over-gaten Springen over gaten
+  [1;32mok[0m   springtouw-met-vrienden Springtouw met vrienden
+  [1;32mok[0m   stapelen         Stapelen
+  [1;32mok[0m   statue-park      Statue Park
+  [1;32mok[0m   sudoku-10x10     Sudoku 10×10
+  [1;32mok[0m   sudoku-18x18     Sudoku 18×18
+  [1;32mok[0m   sudoku-8x8       Sudoku 8×8
+  [1;32mok[0m   sudoku-met-letters Sudoku met letters
+  [1;32mok[0m   sudoku-tegen-de-klok Sudoku tegen de klok
+  [1;32mok[0m   sudoku-van-de-dag Sudoku van de dag
+  [1;32mok[0m   sudoku-x         Sudoku X
+  [1;32mok[0m   synoniemen       Synoniemen
+  [1;32mok[0m   t-puzzel         T-puzzel
+  [1;32mok[0m   taalquiz-hoe-zeg-je-dat Taalquiz: hoe zeg je dat?
+  [1;32mok[0m   tafels-van-1-tot-10 Tafels van 1 tot 10
+  [1;32mok[0m   tafels-van-11-tot-20 Tafels van 11 tot 20
+  [1;32mok[0m   tangram          Tangram
+  [1;32mok[0m   tegels-matchen   Tegels matchen
+  [1;32mok[0m   tegels-tikken    Tegels tikken
+  [1;32mok[0m   tetris-met-voorraadblok Tetris met voorraadblok
+  [1;32mok[0m   tetris-sprint    Tetris sprint
+  [1;32mok[0m   texas-hold-em-tegen-de-computer Texas hold'em tegen de computer
+  [1;32mok[0m   threes           Threes
+  [1;32mok[0m   tijdpuzzel       Tijdpuzzel
+  [1;32mok[0m   tijdrace-patience Tijdrace patience
+  [1;32mok[0m   tikspel-met-achtervolgers Tikspel met achtervolgers
+  [1;32mok[0m   timingbalk       Timingbalk
+  [1;32mok[0m   toepen           Toepen
+  [1;32mok[0m   toren-bouwen     Toren bouwen
+  [1;32mok[0m   toreneindspel    Toreneindspel
+  [1;32mok[0m   torens-van-hanoi Torens van Hanoi
+  [1;32mok[0m   touwtje-springen Touwtje springen
+  [1;32mok[0m   trappen-van-vergelijking Trappen van vergelijking
+  [1;32mok[0m   tunnelrace       Tunnelrace
+  [1;32mok[0m   twixt            Twixt
+  [1;32mok[0m   uitdrukkingen    Uitdrukkingen
+  [1;32mok[0m   vallende-blokken-ontwijken Vallende blokken ontwijken
+  [1;32mok[0m   vangen-en-ontwijken Vangen en ontwijken
+  [1;32mok[0m   verbindvier      Vier op een rij
+  [1;32mok[0m   verhaal-in-vijf-woorden Verhaal in vijf woorden
+  [1;32mok[0m   verkleinwoorden  Verkleinwoorden
+  [1;32mok[0m   vermenigvuldigen-met-grote-getallen Vermenigvuldigen met grote getallen
+  [1;32mok[0m   verouderde-woorden Verouderde woorden
+  [1;32mok[0m   vier-op-een-rij-8x8 Vier op een rij 8x8
+  [1;32mok[0m   vijf-op-een-rij-15x15 Vijf op een rij 15x15
+  [1;32mok[0m   vijfhoekpuzzel   Vijfhoekpuzzel
+  [1;32mok[0m   vliegen          Vliegen
+  [1;32mok[0m   vliegtuigjes-vouwen Vliegtuigjes vouwen
+  [1;32mok[0m   vloeistofpuzzel  Vloeistofpuzzel
+  [1;32mok[0m   voetbalpenalty   Voetbalpenalty
+  [1;32mok[0m   volgorde-raden   Volgorde raden
+  [1;32mok[0m   volgordepuzzel   Volgordepuzzel
+  [1;32mok[0m   voltooid-deelwoord Voltooid deelwoord
+  [1;32mok[0m   vormen-tellen    Vormen tellen
+  [1;32mok[0m   vouwbladen       Vouwbladen
+  [1;32mok[0m   waarheid-en-leugen Waarheid en leugen
+  [1;32mok[0m   water-schenken   Water schenken
+  [1;32mok[0m   waterverdelen    Waterverdelen
+  [1;32mok[0m   werkwoordtijden  Werkwoordtijden
+  [1;32mok[0m   wie-is-het-logisch Wie is het? (logisch)
+  [1;32mok[0m   wie-liegt-er     Wie liegt er?
+  [1;32mok[0m   wie-woont-waar   Wie woont waar
+  [1;32mok[0m   windoku          Windoku
+  [1;32mok[0m   wolf             Wolf, geit en kool
+  [1;32mok[0m   woord-van-de-dag Woord van de dag
+  [1;32mok[0m   woorden-onthouden Woorden onthouden
+  [1;32mok[0m   woorden-tellen   Woorden tellen
+  [1;32mok[0m   woordketting-met-thema Woordketting met thema
+  [1;32mok[0m   woordmix         Woordmix
+  [1;32mok[0m   woordraden-met-hints Woordraden met hints
+  [1;32mok[0m   woordsoorten     Woordsoorten
+  [1;32mok[0m   woordzoeker      Woordzoeker
+  [1;32mok[0m   woordzoeker-beroepen Woordzoeker: beroepen
+  [1;32mok[0m   woordzoeker-dieren Woordzoeker: dieren
+  [1;32mok[0m   woordzoeker-eten Woordzoeker: eten
+  [1;32mok[0m   woordzoeker-landen Woordzoeker: landen
+  [1;32mok[0m   woordzoeker-muziek Woordzoeker: muziek
+  [1;32mok[0m   wordle-met-zes-letters Wordle met zes letters
+  [1;32mok[0m   wordle-met-zeven-letters Wordle met zeven letters
+  [1;32mok[0m   wortels          Wortels
+  [1;32mok[0m   yahtzee          Yahtzee
+  [1;32mok[0m   yajilin          Yajilin
+  [1;32mok[0m   zakkenvuller     Zakkenvuller
+  [1;32mok[0m   zebra-puzzel     Zebra-puzzel
+  [1;32mok[0m   zeeslag-met-hints Zeeslag met hints
+  [1;32mok[0m   zeilen           Zeilen
+  [1;32mok[0m   zinnen-bouwen    Zinnen bouwen
+  [1;32mok[0m   zinsontleding    Zinsontleding
+  [1;32mok[0m   zoek-de-verschillen Zoek de verschillen
+  [1;32mok[0m   zwaartekracht-2048 Zwaartekracht 2048
+  [1;32mok[0m   zwarte-pieten    Zwarte Pieten
+  [1;32mok[0m   zweedse-puzzel-groot Zweedse puzzel groot
+  [1;32mok[0m   zweefvliegen     Zweefvliegen
+
+355 van 368 spellen zonder fouten.
+exit=1

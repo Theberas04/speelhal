@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 751,
+  "id": "lode-runner-2",
+  "groep": "Arcade en reflex",
+  "naam": "Lode Runner",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gaten graven om achtervolgers te vangen."
+ },
+ {
+  "nummer": 752,
+  "id": "joust-2",
+  "groep": "Arcade en reflex",
+  "naam": "Joust",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vliegen op een struisvogel."
+ },
+ {
+  "nummer": 753,
+  "id": "pingpong-met-vier-plankjes",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met vier plankjes",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Van alle kanten."
+ },
+ {
+  "nummer": 754,
+  "id": "pingpong-met-versnelling",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met versnelling",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Elke slag sneller."
+ },
+ {
+  "nummer": 755,
+  "id": "pingpong-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Langere plank, snellere bal."
+ },
+ {
+  "nummer": 756,
+  "id": "pingpong-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong in het donker",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Alleen de bal licht op."
+ },
+ {
+  "nummer": 757,
+  "id": "pingpong-met-twee-ballen",
+  "groep": "Arcade en reflex",
+  "naam": "Pingpong met twee ballen",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Dubbel zo hectisch."
+ },
+ {
+  "nummer": 758,
+  "id": "runner-met-schuiven",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met schuiven",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Springen en glijden."
+ },
+ {
+  "nummer": 759,
+  "id": "runner-met-raketaandrijving",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met raketaandrijving",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Even omhoog vliegen."
+ },
+ {
+  "nummer": 760,
+  "id": "runner-met-obstakels-van-boven",
+  "groep": "Arcade en reflex",
+  "naam": "Runner met obstakels van boven",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ook opletten wat er valt."
+ },
+ {
+  "nummer": 761,
+  "id": "runner-in-de-stad",
+  "groep": "Arcade en reflex",
+  "naam": "Runner in de stad",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Over daken en door steegjes."
+ },
+ {
+  "nummer": 762,
+  "id": "ruimteschietspel-met-levels",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met levels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Steeds meer vijanden."
+ },
+ {
+  "nummer": 763,
+  "id": "ruimteschietspel-met-upgrades",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met upgrades",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Beter geschut per level."
+ },
+ {
+  "nummer": 764,
+  "id": "ruimteschietspel-met-baasgevecht",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel met baasgevecht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elk level eindigt met een baas."
+ },
+ {
+  "nummer": 765,
+  "id": "vechtspel-met-blokkades",
+  "groep": "Arcade en reflex",
+  "naam": "Vechtspel met blokkades",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verdedigen en aanvallen."
+ },
+ {
+  "nummer": 766,
+  "id": "vechtspel-met-combo-s",
+  "groep": "Arcade en reflex",
+  "naam": "Vechtspel met combo's",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Snel achter elkaar slaan."
+ },
+ {
+  "nummer": 767,
+  "id": "toernooi-met-acht-tegenstanders",
+  "groep": "Arcade en reflex",
+  "naam": "Toernooi met acht tegenstanders",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Knock-out tot de finale."
+ },
+ {
+  "nummer": 768,
+  "id": "basketbal-met-zwaartekracht",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal met zwaartekracht",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik met de boog."
+ },
+ {
+  "nummer": 769,
+  "id": "basketbal-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "De wind duwt mee."
+ },
+ {
+  "nummer": 770,
+  "id": "voetbal-met-keeper",
+  "groep": "Arcade en reflex",
+  "naam": "Voetbal met keeper",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mik langs de keeper."
+ },
+ {
+  "nummer": 771,
+  "id": "voetbal-met-vrije-trap",
+  "groep": "Arcade en reflex",
+  "naam": "Voetbal met vrije trap",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Over de muur heen."
+ },
+ {
+  "nummer": 772,
+  "id": "tennis-met-timing",
+  "groep": "Arcade en reflex",
+  "naam": "Tennis met timing",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raak de bal op het juiste moment."
+ },
+ {
+  "nummer": 773,
+  "id": "tafeltennis",
+  "groep": "Arcade en reflex",
+  "naam": "Tafeltennis",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel en klein."
+ },
+ {
+  "nummer": 774,
+  "id": "squash",
+  "groep": "Arcade en reflex",
+  "naam": "Squash",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "De muur als tegenstander."
+ },
+ {
+  "nummer": 775,
+  "id": "biljart",
+  "groep": "Arcade en reflex",
+  "naam": "Biljart",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stoot de ballen in de gaten."
+ },
+ {
+  "nummer": 776,
+  "id": "darten",
+  "groep": "Arcade en reflex",
+  "naam": "Darten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik op de roos."
+ },
+ {
+  "nummer": 777,
+  "id": "boogschieten-met-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Boogschieten met wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Reken met de wind."
+ },
+ {
+  "nummer": 778,
+  "id": "kleiduiven-schieten",
+  "groep": "Arcade en reflex",
+  "naam": "Kleiduiven schieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik vooruit."
+ },
+ {
+  "nummer": 779,
+  "id": "ballonvaart",
+  "groep": "Arcade en reflex",
+  "naam": "Ballonvaart",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Blijf zweven en ontwijk de vogels."
+ },
+ {
+  "nummer": 780,
+  "id": "zweefvliegen-met-thermiek",
+  "groep": "Arcade en reflex",
+  "naam": "Zweefvliegen met thermiek",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de opwaartse lucht."
+ },
+ {
+  "nummer": 781,
+  "id": "parachutespringen",
+  "groep": "Arcade en reflex",
+  "naam": "Parachutespringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land precies op het doel."
+ },
+ {
+  "nummer": 782,
+  "id": "rodelen",
+  "groep": "Arcade en reflex",
+  "naam": "Rodelen",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Snel de baan af."
+ },
+ {
+  "nummer": 783,
+  "id": "skateboarden",
+  "groep": "Arcade en reflex",
+  "naam": "Skateboarden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Trucs maken en niet vallen."
+ },
+ {
+  "nummer": 784,
+  "id": "skien-met-poortjes",
+  "groep": "Arcade en reflex",
+  "naam": "Skien met poortjes",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Neem alle poortjes mee."
+ },
+ {
+  "nummer": 785,
+  "id": "ijshockey-met-keeper",
+  "groep": "Arcade en reflex",
+  "naam": "IJshockey met keeper",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Snel schieten."
+ },
+ {
+  "nummer": 786,
+  "id": "basketbalvrije-worpen",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbalvrije worpen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tien keer mikken."
+ },
+ {
+  "nummer": 787,
+  "id": "klimmen-met-grepen",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmen met grepen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de beste route."
+ },
+ {
+  "nummer": 788,
+  "id": "touwtrekken",
+  "groep": "Arcade en reflex",
+  "naam": "Touwtrekken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het juiste ritme."
+ },
+ {
+  "nummer": 789,
+  "id": "boksen-met-timing",
+  "groep": "Arcade en reflex",
+  "naam": "Boksen met timing",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Ontwijk en sla terug."
+ },
+ {
+  "nummer": 790,
+  "id": "sumoworstelen",
+  "groep": "Arcade en reflex",
+  "naam": "Sumoworstelen",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Duw de ander uit de ring."
+ },
+ {
+  "nummer": 791,
+  "id": "touwspringen-met-tempo",
+  "groep": "Arcade en reflex",
+  "naam": "Touwspringen met tempo",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe langer, hoe sneller."
+ },
+ {
+  "nummer": 792,
+  "id": "jongleren",
+  "groep": "Arcade en reflex",
+  "naam": "Jongleren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de ballen in de lucht."
+ },
+ {
+  "nummer": 793,
+  "id": "bal-hooghouden-2",
+  "groep": "Arcade en reflex",
+  "naam": "Bal hooghouden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zo vaak mogelijk de bal raken."
+ },
+ {
+  "nummer": 794,
+  "id": "frisbee-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Frisbee gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat hem precies landen."
+ },
+ {
+  "nummer": 795,
+  "id": "knikkeren",
+  "groep": "Arcade en reflex",
+  "naam": "Knikkeren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik de knikkers uit het vak."
+ },
+ {
+  "nummer": 796,
+  "id": "vliegtuigje-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegtuigje gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zover mogelijk."
+ },
+ {
+  "nummer": 797,
+  "id": "zeepkistenrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zeepkistenrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Bergaf, bochtjes nemen."
+ },
+ {
+  "nummer": 798,
+  "id": "zeilrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zeilrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Gebruik de wind."
+ },
+ {
+  "nummer": 799,
+  "id": "roeiwedstrijd",
+  "groep": "Arcade en reflex",
+  "naam": "Roeiwedstrijd",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Houd het ritme vast."
+ },
+ {
+  "nummer": 800,
+  "id": "doolhofrace",
+  "groep": "Arcade en reflex",
+  "naam": "Doolhofrace",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitgang het snelst."
+ }
+]

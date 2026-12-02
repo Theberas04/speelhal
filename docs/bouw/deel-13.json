@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 551,
+  "id": "puzzel-met-de-klok",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de klok",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wanneer staan de wijzers gelijk?"
+ },
+ {
+  "nummer": 552,
+  "id": "puzzel-met-de-trap",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de trap",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoeveel treden telt de trap?"
+ },
+ {
+  "nummer": 553,
+  "id": "puzzel-met-het-touw",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met het touw",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe lang is het touw?"
+ },
+ {
+  "nummer": 554,
+  "id": "puzzel-met-de-schaduw",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de schaduw",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe laat is het?"
+ },
+ {
+  "nummer": 555,
+  "id": "sudoku-trein",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-trein",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke wagon een eigen vakje."
+ },
+ {
+  "nummer": 556,
+  "id": "nonogram-met-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De oplossing spelt een woord."
+ },
+ {
+  "nummer": 557,
+  "id": "kakuro-met-breuken",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro met breuken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Ook delen en vermenigvuldigen."
+ },
+ {
+  "nummer": 558,
+  "id": "doolhof-met-twee-lagen",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met twee lagen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De ene laag beïnvloedt de andere."
+ },
+ {
+  "nummer": 559,
+  "id": "puzzel-met-tandwielen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met tandwielen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Laat ze de juiste kant op draaien."
+ },
+ {
+  "nummer": 560,
+  "id": "puzzel-met-zwaartekracht",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met zwaartekracht",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles valt naar beneden."
+ },
+ {
+  "nummer": 561,
+  "id": "patience-klondike-met-een-kaart",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Klondike met één kaart",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "De makkelijkste variant."
+ },
+ {
+  "nummer": 562,
+  "id": "patience-klondike-groot",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Klondike groot",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Met twee jokers."
+ },
+ {
+  "nummer": 563,
+  "id": "patience-russisch",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Russisch",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Snel en lastig."
+ },
+ {
+  "nummer": 564,
+  "id": "patience-duizendpoot",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Duizendpoot",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles op volgorde zien te krijgen."
+ },
+ {
+  "nummer": 565,
+  "id": "patience-napoleon",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Napoleon",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor de liefhebber."
+ },
+ {
+  "nummer": 566,
+  "id": "patience-oorlogspatience",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Oorlogspatience",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee dekken, veel stapels."
+ },
+ {
+  "nummer": 567,
+  "id": "patience-spinnenweb",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Spinnenweb",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Willekeurige beginstand."
+ },
+ {
+  "nummer": 568,
+  "id": "patience-fortuin",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Fortuin",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Geluk en geduld."
+ },
+ {
+  "nummer": 569,
+  "id": "patience-piramide-met-twee-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Piramide met twee kaarten",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Tel door tot dertien."
+ },
+ {
+  "nummer": 570,
+  "id": "patience-oplopend",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Oplopend",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Van zeven naar aas."
+ },
+ {
+  "nummer": 571,
+  "id": "patience-canfield-met-hulpstapel",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Canfield met hulpstapel",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Een extra stapel helpt."
+ },
+ {
+  "nummer": 572,
+  "id": "patience-beecher",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Beecher",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee dekken, eigen tempo."
+ },
+ {
+  "nummer": 573,
+  "id": "patience-bristol",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Bristol",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles open, veel schuiven."
+ },
+ {
+  "nummer": 574,
+  "id": "patience-king-albert",
+  "groep": "Kaart en bord",
+  "naam": "Patience: King Albert",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Negentien stapels en één doel."
+ },
+ {
+  "nummer": 575,
+  "id": "patience-aces-up",
+  "groep": "Kaart en bord",
+  "naam": "Patience: Aces Up",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Ruim op met de azen."
+ },
+ {
+  "nummer": 576,
+  "id": "hartenjagen-met-drie-spelers",
+  "groep": "Kaart en bord",
+  "naam": "Hartenjagen met drie spelers",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Met zijn drieën."
+ },
+ {
+  "nummer": 577,
+  "id": "schoppenjagen",
+  "groep": "Kaart en bord",
+  "naam": "Schoppenjagen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "De lastigste kaarten."
+ },
+ {
+  "nummer": 578,
+  "id": "ruitenjagen",
+  "groep": "Kaart en bord",
+  "naam": "Ruitenjagen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Vermijd de ruiten."
+ },
+ {
+  "nummer": 579,
+  "id": "boerenbridge-met-bieden",
+  "groep": "Kaart en bord",
+  "naam": "Boerenbridge met bieden",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bied precies wat je haalt."
+ },
+ {
+  "nummer": 580,
+  "id": "klaverjassen-met-troefkeuze",
+  "groep": "Kaart en bord",
+  "naam": "Klaverjassen met troefkeuze",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kies je troefkleur."
+ },
+ {
+  "nummer": 581,
+  "id": "jokeren-met-straatjes",
+  "groep": "Kaart en bord",
+  "naam": "Jokeren met straatjes",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Reeksen van vijf."
+ },
+ {
+  "nummer": 582,
+  "id": "pesten-met-stapels",
+  "groep": "Kaart en bord",
+  "naam": "Pesten met stapels",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee spelers tegelijk."
+ },
+ {
+  "nummer": 583,
+  "id": "zevenen",
+  "groep": "Kaart en bord",
+  "naam": "Zevenen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Alles met zevens."
+ },
+ {
+  "nummer": 584,
+  "id": "honderdzevenen",
+  "groep": "Kaart en bord",
+  "naam": "Honderdzevenen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Tel tot 107."
+ },
+ {
+  "nummer": 585,
+  "id": "kwartet-met-thema",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet met thema",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Dieren, landen of beroepen."
+ },
+ {
+  "nummer": 586,
+  "id": "memory-met-speelkaarten",
+  "groep": "Kaart en bord",
+  "naam": "Memory met speelkaarten",
+  "soort": "kaart",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud waar de kaarten liggen."
+ },
+ {
+  "nummer": 587,
+  "id": "oorlog-met-jokers",
+  "groep": "Kaart en bord",
+  "naam": "Oorlog met jokers",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Jokers winnen alles."
+ },
+ {
+  "nummer": 588,
+  "id": "hoger-lager-met-inzet",
+  "groep": "Kaart en bord",
+  "naam": "Hoger-lager met inzet",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Waag je erop of niet?"
+ },
+ {
+  "nummer": 589,
+  "id": "blackjack-met-splitsen",
+  "groep": "Kaart en bord",
+  "naam": "Blackjack met splitsen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Splits je kaarten."
+ },
+ {
+  "nummer": 590,
+  "id": "blackjack-met-verdubbelen",
+  "groep": "Kaart en bord",
+  "naam": "Blackjack met verdubbelen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Verdubbel je inzet."
+ },
+ {
+  "nummer": 591,
+  "id": "poker-met-zeven-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Poker met zeven kaarten",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de beste vijf."
+ },
+ {
+  "nummer": 592,
+  "id": "rummy",
+  "groep": "Kaart en bord",
+  "naam": "Rummy",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Leg rijtjes en setjes."
+ },
+ {
+  "nummer": 593,
+  "id": "canasta-lite",
+  "groep": "Kaart en bord",
+  "naam": "Canasta-lite",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Zeven kaarten op een rij."
+ },
+ {
+  "nummer": 594,
+  "id": "rikken",
+  "groep": "Kaart en bord",
+  "naam": "Rikken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee tegen twee, met troef."
+ },
+ {
+  "nummer": 595,
+  "id": "domino-met-blokkeren",
+  "groep": "Kaart en bord",
+  "naam": "Domino met blokkeren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Aanleggen én tegenhouden."
+ },
+ {
+  "nummer": 596,
+  "id": "mahjong-met-seizoenen",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong met seizoenen",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Extra steentjes die je kunt wegspelen."
+ },
+ {
+  "nummer": 597,
+  "id": "mahjong-tegen-de-klok",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong tegen de klok",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles binnen vijf minuten."
+ },
+ {
+  "nummer": 598,
+  "id": "tegels-verbinden-met-bochten",
+  "groep": "Kaart en bord",
+  "naam": "Tegels verbinden met bochten",
+  "soort": "kaart",
+  "scoreSoort": "tijd",
+  "uitleg": "Maximaal twee bochten."
+ },
+ {
+  "nummer": 599,
+  "id": "yahtzee-met-bonus",
+  "groep": "Kaart en bord",
+  "naam": "Yahtzee met bonus",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Streef naar 63 punten."
+ },
+ {
+  "nummer": 600,
+  "id": "dobbelpoker-met-drie-worpen",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelpoker met drie worpen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Drie worpen per beurt."
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 701,
+  "id": "dieren-mannetje-vrouwtje-jong",
+  "groep": "Woord en taal",
+  "naam": "Dieren: mannetje, vrouwtje, jong",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe heten ze?"
+ },
+ {
+  "nummer": 702,
+  "id": "dieren-geluiden",
+  "groep": "Woord en taal",
+  "naam": "Dieren: geluiden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe klinkt het dier?"
+ },
+ {
+  "nummer": 703,
+  "id": "dieren-groepen",
+  "groep": "Woord en taal",
+  "naam": "Dieren: groepen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Een kudde, een zwerm."
+ },
+ {
+  "nummer": 704,
+  "id": "kleuren-schakeringen",
+  "groep": "Woord en taal",
+  "naam": "Kleuren: schakeringen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Welke kleur is dit precies?"
+ },
+ {
+  "nummer": 705,
+  "id": "weer-wolken-en-wind",
+  "groep": "Woord en taal",
+  "naam": "Weer: wolken en wind",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe heet het?"
+ },
+ {
+  "nummer": 706,
+  "id": "keuken-kookwoorden",
+  "groep": "Woord en taal",
+  "naam": "Keuken: kookwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bakken, braden, stomen."
+ },
+ {
+  "nummer": 707,
+  "id": "verkeer-bordentaal",
+  "groep": "Woord en taal",
+  "naam": "Verkeer: bordentaal",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent dit bord?"
+ },
+ {
+  "nummer": 708,
+  "id": "wonen-huiswoorden",
+  "groep": "Woord en taal",
+  "naam": "Wonen: huiswoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Van zolder tot kelder."
+ },
+ {
+  "nummer": 709,
+  "id": "feestdagen-woorden",
+  "groep": "Woord en taal",
+  "naam": "Feestdagen: woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bij welke dag hoort het?"
+ },
+ {
+  "nummer": 710,
+  "id": "rijmwoorden-zoeken-2",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel rijm vind je?"
+ },
+ {
+  "nummer": 711,
+  "id": "lettergrepen-tellen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen tellen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel lettergrepen?"
+ },
+ {
+  "nummer": 712,
+  "id": "klinkers-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Klinkers zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen de klinkers."
+ },
+ {
+  "nummer": 713,
+  "id": "medeklinkers-zoeken",
+  "groep": "Woord en taal",
+  "naam": "Medeklinkers zoeken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen de medeklinkers."
+ },
+ {
+  "nummer": 714,
+  "id": "dubbele-letters",
+  "groep": "Woord en taal",
+  "naam": "Dubbele letters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de woorden met dubbele letters."
+ },
+ {
+  "nummer": 715,
+  "id": "woordpiramide",
+  "groep": "Woord en taal",
+  "naam": "Woordpiramide",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elk woord één letter langer."
+ },
+ {
+  "nummer": 716,
+  "id": "woordtrap",
+  "groep": "Woord en taal",
+  "naam": "Woordtrap",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Van onder naar boven."
+ },
+ {
+  "nummer": 717,
+  "id": "zin-in-stukjes",
+  "groep": "Woord en taal",
+  "naam": "Zin in stukjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet de zin weer in elkaar."
+ },
+ {
+  "nummer": 718,
+  "id": "letterwoord-zoeken-2",
+  "groep": "Woord en taal",
+  "naam": "Letterwoord zoeken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek het langste woord in het rooster."
+ },
+ {
+  "nummer": 719,
+  "id": "snake-met-snelheidskeuze",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met snelheidskeuze",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Kies je eigen tempo."
+ },
+ {
+  "nummer": 720,
+  "id": "snake-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Snake in het donker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Je ziet alleen een stukje."
+ },
+ {
+  "nummer": 721,
+  "id": "snake-met-portalen",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met portalen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Door de rand er weer in."
+ },
+ {
+  "nummer": 722,
+  "id": "snake-met-gouden-appels",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met gouden appels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Soms een bonus."
+ },
+ {
+  "nummer": 723,
+  "id": "snake-met-gif",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met gif",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Niet alles is goed."
+ },
+ {
+  "nummer": 724,
+  "id": "snake-met-twee-spelers-2",
+  "groep": "Arcade en reflex",
+  "naam": "Snake met twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Op één toetsenbord."
+ },
+ {
+  "nummer": 725,
+  "id": "tetris-met-twee-spelers",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met twee spelers",
+  "soort": "arcade",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Wie het langst overleeft."
+ },
+ {
+  "nummer": 726,
+  "id": "tetris-met-gaten",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met gaten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Extra gaten in de stapel."
+ },
+ {
+  "nummer": 727,
+  "id": "tetris-met-bommen",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris met bommen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blokken die je kunt opblazen."
+ },
+ {
+  "nummer": 728,
+  "id": "tetris-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris in het donker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen het onderste stuk is zichtbaar."
+ },
+ {
+  "nummer": 729,
+  "id": "tetris-tegen-de-klok",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris tegen de klok",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee minuten, zoveel rijen als je kunt."
+ },
+ {
+  "nummer": 730,
+  "id": "tetris-sprint-2",
+  "groep": "Arcade en reflex",
+  "naam": "Tetris sprint",
+  "soort": "arcade",
+  "scoreSoort": "tijd",
+  "uitleg": "Veertig rijen zo snel mogelijk."
+ },
+ {
+  "nummer": 731,
+  "id": "breakout-met-twee-ballen",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met twee ballen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Twee keer zo druk."
+ },
+ {
+  "nummer": 732,
+  "id": "breakout-met-onverwoestbare-blokken",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met onverwoestbare blokken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Die moet je ontwijken."
+ },
+ {
+  "nummer": 733,
+  "id": "breakout-met-een-baas",
+  "groep": "Arcade en reflex",
+  "naam": "Breakout met een baas",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Elke tien levels een baas."
+ },
+ {
+  "nummer": 734,
+  "id": "arkanoid-met-power-ups-2",
+  "groep": "Arcade en reflex",
+  "naam": "Arkanoid met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verbreden, splitsen, lasers."
+ },
+ {
+  "nummer": 735,
+  "id": "space-invaders-met-schilden",
+  "groep": "Arcade en reflex",
+  "naam": "Space Invaders met schilden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Je kunt je verschuilen."
+ },
+ {
+  "nummer": 736,
+  "id": "space-invaders-van-twee-kanten",
+  "groep": "Arcade en reflex",
+  "naam": "Space Invaders van twee kanten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ook van onderen."
+ },
+ {
+  "nummer": 737,
+  "id": "asteroids-met-splitstenen",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroids met splitstenen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Grote stenen splitsen."
+ },
+ {
+  "nummer": 738,
+  "id": "asteroids-met-wormgat",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroids met wormgat",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoef naar de andere kant."
+ },
+ {
+  "nummer": 739,
+  "id": "mijnenveld-in-de-ruimte",
+  "groep": "Arcade en reflex",
+  "naam": "Mijnenveld in de ruimte",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg voorzichtig."
+ },
+ {
+  "nummer": 740,
+  "id": "pac-man-met-gangen",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met gangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Doolhof met doodlopende stukken."
+ },
+ {
+  "nummer": 741,
+  "id": "pac-man-met-power-ups",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met power-ups",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Meer dan alleen de puntjes."
+ },
+ {
+  "nummer": 742,
+  "id": "pac-man-met-spookhuis",
+  "groep": "Arcade en reflex",
+  "naam": "Pac-Man met spookhuis",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Waar de spoken geboren worden."
+ },
+ {
+  "nummer": 743,
+  "id": "frogger-met-verkeer",
+  "groep": "Arcade en reflex",
+  "naam": "Frogger met verkeer",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Drukke weg, drukke rivier."
+ },
+ {
+  "nummer": 744,
+  "id": "frogger-met-stapelen",
+  "groep": "Arcade en reflex",
+  "naam": "Frogger met stapelen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Op de ruggen van andere kikkers."
+ },
+ {
+  "nummer": 745,
+  "id": "centipede-2",
+  "groep": "Arcade en reflex",
+  "naam": "Centipede",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duizendpoot in een paddenstoelenveld."
+ },
+ {
+  "nummer": 746,
+  "id": "galaga-lite-2",
+  "groep": "Arcade en reflex",
+  "naam": "Galaga-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ruimtewezens die duiken."
+ },
+ {
+  "nummer": 747,
+  "id": "q-bert-lite-2",
+  "groep": "Arcade en reflex",
+  "naam": "Q*bert-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring de blokjes naar één kleur."
+ },
+ {
+  "nummer": 748,
+  "id": "digger-2",
+  "groep": "Arcade en reflex",
+  "naam": "Digger",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Graven en stenen verplaatsen."
+ },
+ {
+  "nummer": 749,
+  "id": "bomberman-lite-2",
+  "groep": "Arcade en reflex",
+  "naam": "Bomberman-lite",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Bommen leggen en muren opblazen."
+ },
+ {
+  "nummer": 750,
+  "id": "boulder-dash-2",
+  "groep": "Arcade en reflex",
+  "naam": "Boulder Dash",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stenen rollen en diamanten rapen."
+ }
+]

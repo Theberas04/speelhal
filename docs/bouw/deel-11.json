@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 451,
+  "id": "sudoku-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijf bij vijf met blokken van 2 en 3."
+ },
+ {
+  "nummer": 452,
+  "id": "sudoku-7x7",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 7×7",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zeven bij zeven, blokken van 3 en 4."
+ },
+ {
+  "nummer": 453,
+  "id": "sudoku-met-letters-2",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "A tot en met I in plaats van cijfers."
+ },
+ {
+  "nummer": 454,
+  "id": "sudoku-voor-kinderen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku voor kinderen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Met plaatjes in plaats van cijfers."
+ },
+ {
+  "nummer": 455,
+  "id": "sudoku-met-kleuren",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met kleuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleurvlakken die je moet vullen."
+ },
+ {
+  "nummer": 456,
+  "id": "sudoku-in-het-donker",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku in het donker",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zwarte achtergrond, rustig voor de ogen."
+ },
+ {
+  "nummer": 457,
+  "id": "sudoku-met-tips",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met tips",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Het spel wijst de volgende logische stap aan."
+ },
+ {
+  "nummer": 458,
+  "id": "sudoku-samen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku samen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee spelers om de beurt op één bord."
+ },
+ {
+  "nummer": 459,
+  "id": "sudoku-estafette",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-estafette",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke ronde een andere moeilijkheid."
+ },
+ {
+  "nummer": 460,
+  "id": "sudoku-expert",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-expert",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen met de zwaarste technieken op te lossen."
+ },
+ {
+  "nummer": 461,
+  "id": "killer-sudoku-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleine killer voor beginners."
+ },
+ {
+  "nummer": 462,
+  "id": "killer-sudoku-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Grote killer met lange sommen."
+ },
+ {
+  "nummer": 463,
+  "id": "thermo-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Thermo sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Warmtemeters die oplopen."
+ },
+ {
+  "nummer": 464,
+  "id": "renban-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Renban sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Opeenvolgende reeksen in één vakje."
+ },
+ {
+  "nummer": 465,
+  "id": "arrow-sudoku",
+  "groep": "Puzzel en logica",
+  "naam": "Arrow sudoku",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Pijlen met een som."
+ },
+ {
+  "nummer": 466,
+  "id": "little-killer",
+  "groep": "Puzzel en logica",
+  "naam": "Little Killer",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De som staat buiten het bord."
+ },
+ {
+  "nummer": 467,
+  "id": "sudoku-met-oneven-vakken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met oneven vakken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen oneven cijfers in de grijze vakken."
+ },
+ {
+  "nummer": 468,
+  "id": "sudoku-met-even-vakken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met even vakken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alleen even cijfers in de grijze vakken."
+ },
+ {
+  "nummer": 469,
+  "id": "sudoku-torens",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-torens",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zichtlijnen van buitenaf."
+ },
+ {
+  "nummer": 470,
+  "id": "nonogram-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Prettig tussendoortje."
+ },
+ {
+  "nummer": 471,
+  "id": "nonogram-25x25",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 25×25",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot werk voor een lange avond."
+ },
+ {
+  "nummer": 472,
+  "id": "nonogram-met-twee-kleuren",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram met twee kleuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Beperkt palet, extra regels."
+ },
+ {
+  "nummer": 473,
+  "id": "nonogram-dieren",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram-dieren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle plaatjes zijn dieren."
+ },
+ {
+  "nummer": 474,
+  "id": "nonogram-gebouwen",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram-gebouwen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Van molen tot flatgebouw."
+ },
+ {
+  "nummer": 475,
+  "id": "kakuro-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein sommenkruiswoord."
+ },
+ {
+  "nummer": 476,
+  "id": "kakuro-12x12",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro 12×12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot en pittig."
+ },
+ {
+  "nummer": 477,
+  "id": "nurikabe-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Nurikabe groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twintig bij twintig eilanden."
+ },
+ {
+  "nummer": 478,
+  "id": "heyawake-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Heyawake groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel kamers, veel regels."
+ },
+ {
+  "nummer": 479,
+  "id": "kuromasu-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Kuromasu groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange zichtlijnen."
+ },
+ {
+  "nummer": 480,
+  "id": "shikaku-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Shikaku groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot bord, veel rechthoeken."
+ },
+ {
+  "nummer": 481,
+  "id": "fillomino-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Fillomino groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Grote gebieden van gelijke grootte."
+ },
+ {
+  "nummer": 482,
+  "id": "yajilin-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Yajilin groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange lus met veel pijlen."
+ },
+ {
+  "nummer": 483,
+  "id": "shakashaka-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Shakashaka groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel driehoeken vouwen."
+ },
+ {
+  "nummer": 484,
+  "id": "arukone-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Arukone groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel getallen verbinden."
+ },
+ {
+  "nummer": 485,
+  "id": "hashi-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Hashi groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Bruggen bouwen op een groot bord."
+ },
+ {
+  "nummer": 486,
+  "id": "tapa",
+  "groep": "Puzzel en logica",
+  "naam": "Tapa",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zwarte vakjes met aanwijzingen."
+ },
+ {
+  "nummer": 487,
+  "id": "kropki",
+  "groep": "Puzzel en logica",
+  "naam": "Kropki",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Stippen tussen de vakjes."
+ },
+ {
+  "nummer": 488,
+  "id": "kropki-met-breuken",
+  "groep": "Puzzel en logica",
+  "naam": "Kropki met breuken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Ook delingen en vermenigvuldigingen."
+ },
+ {
+  "nummer": 489,
+  "id": "zebra-puzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Zebra-puzzel groot",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zes personen, zes huizen."
+ },
+ {
+  "nummer": 490,
+  "id": "logiquiz-met-huizen",
+  "groep": "Puzzel en logica",
+  "naam": "Logiquiz met huizen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie woont waar?"
+ },
+ {
+  "nummer": 491,
+  "id": "logiquiz-met-beroepen",
+  "groep": "Puzzel en logica",
+  "naam": "Logiquiz met beroepen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie doet wat?"
+ },
+ {
+  "nummer": 492,
+  "id": "waarheidsraadsel",
+  "groep": "Puzzel en logica",
+  "naam": "Waarheidsraadsel",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Eén liegt, één spreekt de waarheid."
+ },
+ {
+  "nummer": 493,
+  "id": "ridder-en-schurk",
+  "groep": "Puzzel en logica",
+  "naam": "Ridder en schurk",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie liegt er altijd?"
+ },
+ {
+  "nummer": 494,
+  "id": "oversteekpuzzel-met-drie-stellen",
+  "groep": "Puzzel en logica",
+  "naam": "Oversteekpuzzel met drie stellen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Drie stellen over de rivier."
+ },
+ {
+  "nummer": 495,
+  "id": "water-en-emmer",
+  "groep": "Puzzel en logica",
+  "naam": "Water en emmer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Meet precies vier liter af."
+ },
+ {
+  "nummer": 496,
+  "id": "luciferspuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Luciferspuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Verplaats twee lucifers."
+ },
+ {
+  "nummer": 497,
+  "id": "tangram-met-voorbeelden",
+  "groep": "Puzzel en logica",
+  "naam": "Tangram met voorbeelden",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Honderd figuren om na te leggen."
+ },
+ {
+  "nummer": 498,
+  "id": "pentomino-6x10",
+  "groep": "Puzzel en logica",
+  "naam": "Pentomino 6×10",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De klassieke rechthoek."
+ },
+ {
+  "nummer": 499,
+  "id": "sokoban-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Sokoban groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Meer kisten, meer hoeken."
+ },
+ {
+  "nummer": 500,
+  "id": "rush-hour-moeilijk",
+  "groep": "Puzzel en logica",
+  "naam": "Rush Hour moeilijk",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Veel blokken, weinig ruimte."
+ }
+]

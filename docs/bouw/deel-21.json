@@ -1,0 +1,1919 @@
+[
+ {
+  "nummer": 951,
+  "id": "sudoku-van-4x4-voor-beginners",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku van 4x4 voor beginners",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: hulpvakjes maken het instappen makkelijk."
+ },
+ {
+  "nummer": 952,
+  "id": "kwartet-dieren",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: dieren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit dieren."
+ },
+ {
+  "nummer": 953,
+  "id": "woordzoeker-groot-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over dieren."
+ },
+ {
+  "nummer": 954,
+  "id": "botsbal-met-drie-niveaus",
+  "groep": "Arcade en reflex",
+  "naam": "Botsbal met drie niveaus",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Drie verdiepingen blokjes boven elkaar."
+ },
+ {
+  "nummer": 955,
+  "id": "rekenen-optellen-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: optellen tot 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met optellen tot 10: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 956,
+  "id": "memory-met-woorden-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema dieren bij elkaar."
+ },
+ {
+  "nummer": 957,
+  "id": "sudoku-met-alleen-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met alleen letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de cijfers zijn letters geworden."
+ },
+ {
+  "nummer": 958,
+  "id": "kwartet-eten-en-drinken",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: eten en drinken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit eten en drinken."
+ },
+ {
+  "nummer": 959,
+  "id": "woordzoeker-met-geheimen-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over dieren waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 960,
+  "id": "ruimteschietspel",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschietspel",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de aanvallers uit de lucht."
+ },
+ {
+  "nummer": 961,
+  "id": "sommenrace-optellen-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: optellen tot 10",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over optellen tot 10."
+ },
+ {
+  "nummer": 962,
+  "id": "memory-in-het-donker-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over dieren waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 963,
+  "id": "sudoku-met-symbolen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met symbolen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: in plaats van cijfers staan er vormen in het rooster."
+ },
+ {
+  "nummer": 964,
+  "id": "kwartet-landen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: landen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit landen."
+ },
+ {
+  "nummer": 965,
+  "id": "galgje-dieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje: dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema dieren letter voor letter."
+ },
+ {
+  "nummer": 966,
+  "id": "asteroiden-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroiden ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg tussen de rotsen door."
+ },
+ {
+  "nummer": 967,
+  "id": "rekenen-optellen-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: optellen tot 20",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met optellen tot 20: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 968,
+  "id": "memory-groot-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over dieren met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 969,
+  "id": "sudoku-12x12-2",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 12x12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: twaalf vakjes breed met blokken van 3 bij 4."
+ },
+ {
+  "nummer": 970,
+  "id": "kwartet-beroepen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: beroepen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit beroepen."
+ },
+ {
+  "nummer": 971,
+  "id": "galgje-met-hints-dieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over dieren, met een hint bij elke fout."
+ },
+ {
+  "nummer": 972,
+  "id": "asteroiden-kapotschieten",
+  "groep": "Arcade en reflex",
+  "naam": "Asteroïden kapotschieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Splits rotsen tot ze klein zijn."
+ },
+ {
+  "nummer": 973,
+  "id": "sommenrace-optellen-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: optellen tot 20",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over optellen tot 20."
+ },
+ {
+  "nummer": 974,
+  "id": "memory-met-woorden-eten-en-drinken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: eten en drinken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema eten en drinken bij elkaar."
+ },
+ {
+  "nummer": 975,
+  "id": "sudoku-16x16-met-letters",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku 16x16 met letters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: een groot rooster met hexadecimale letters."
+ },
+ {
+  "nummer": 976,
+  "id": "kwartet-sport",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: sport",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit sport."
+ },
+ {
+  "nummer": 977,
+  "id": "anagrammen-dieren",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema dieren weer goed."
+ },
+ {
+  "nummer": 978,
+  "id": "slangen-met-muren",
+  "groep": "Arcade en reflex",
+  "naam": "Slangen met muren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Dezelfde slang, maar met een doolhof eromheen."
+ },
+ {
+  "nummer": 979,
+  "id": "rekenen-optellen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: optellen tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met optellen tot 100: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 980,
+  "id": "memory-in-het-donker-eten-en-drinken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: eten en drinken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over eten en drinken waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 981,
+  "id": "sudoku-x-voor-gevorderden",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku X voor gevorderden",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: beide diagonalen tellen mee."
+ },
+ {
+  "nummer": 982,
+  "id": "kwartet-muziek",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: muziek",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit muziek."
+ },
+ {
+  "nummer": 983,
+  "id": "kruiswoordpuzzel-dieren",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema dieren in het rooster."
+ },
+ {
+  "nummer": 984,
+  "id": "slangen-in-het-donker",
+  "groep": "Arcade en reflex",
+  "naam": "Slangen in het donker",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Je ziet alleen de omgeving om je heen."
+ },
+ {
+  "nummer": 985,
+  "id": "sommenrace-optellen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: optellen tot 100",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over optellen tot 100."
+ },
+ {
+  "nummer": 986,
+  "id": "memory-groot-eten-en-drinken",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: eten en drinken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over eten en drinken met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 987,
+  "id": "sudoku-met-extra-diagonaal",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met extra diagonaal",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: naast rijen en kolommen telt ook een diagonaal mee."
+ },
+ {
+  "nummer": 988,
+  "id": "kwartet-vervoer",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: vervoer",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vervoer."
+ },
+ {
+  "nummer": 989,
+  "id": "woordladder-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: dieren",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit dieren bij het andere."
+ },
+ {
+  "nummer": 990,
+  "id": "blokjes-stapelen",
+  "groep": "Arcade en reflex",
+  "naam": "Blokjes stapelen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Laat de blokken precies op elkaar vallen."
+ },
+ {
+  "nummer": 991,
+  "id": "rekenen-optellen-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: optellen tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met optellen tot 1000: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 992,
+  "id": "memory-met-woorden-landen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: landen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema landen bij elkaar."
+ },
+ {
+  "nummer": 993,
+  "id": "sudoku-met-dubbele-blokken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met dubbele blokken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: blokken van een ongebruikelijke vorm."
+ },
+ {
+  "nummer": 994,
+  "id": "kwartet-planten",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: planten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit planten."
+ },
+ {
+  "nummer": 995,
+  "id": "lettergrepen-dieren",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit dieren in de juiste lettergrepen."
+ },
+ {
+  "nummer": 996,
+  "id": "blokjes-stapelen-met-gaten",
+  "groep": "Arcade en reflex",
+  "naam": "Blokjes stapelen met gaten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Snel omhoog: het tempo loopt op."
+ },
+ {
+  "nummer": 997,
+  "id": "sommenrace-optellen-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: optellen tot 1000",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over optellen tot 1000."
+ },
+ {
+  "nummer": 998,
+  "id": "memory-in-het-donker-landen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: landen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over landen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 999,
+  "id": "sudoku-met-ongelijke-blokken",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met ongelijke blokken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de blokken zijn geen vierkanten."
+ },
+ {
+  "nummer": 1000,
+  "id": "kwartet-het-lichaam",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: het lichaam",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit het lichaam."
+ },
+ {
+  "nummer": 1001,
+  "id": "rijmwoorden-dieren",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema dieren die op elkaar rijmen."
+ },
+ {
+  "nummer": 1002,
+  "id": "rupsdieet",
+  "groep": "Arcade en reflex",
+  "naam": "Rupsdieet",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Eet alles op, maar ontwijk de jager."
+ },
+ {
+  "nummer": 1003,
+  "id": "rekenen-aftrekken-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: aftrekken tot 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met aftrekken tot 10: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1004,
+  "id": "memory-groot-landen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: landen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over landen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1005,
+  "id": "sudoku-met-vermenigvuldigen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met vermenigvuldigen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de blokken moeten ook een product kloppen."
+ },
+ {
+  "nummer": 1006,
+  "id": "kwartet-kleding",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: kleding",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit kleding."
+ },
+ {
+  "nummer": 1007,
+  "id": "spelling-dieren",
+  "groep": "Woord en taal",
+  "naam": "Spelling: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema dieren."
+ },
+ {
+  "nummer": 1008,
+  "id": "lopen-en-springen",
+  "groep": "Arcade en reflex",
+  "naam": "Lopen en springen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Een eindeloze renner over daken."
+ },
+ {
+  "nummer": 1009,
+  "id": "sommenrace-aftrekken-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: aftrekken tot 10",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over aftrekken tot 10."
+ },
+ {
+  "nummer": 1010,
+  "id": "memory-met-woorden-beroepen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: beroepen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema beroepen bij elkaar."
+ },
+ {
+  "nummer": 1011,
+  "id": "sudoku-met-optellen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met optellen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de blokken moeten ook een som kloppen."
+ },
+ {
+  "nummer": 1012,
+  "id": "kwartet-huis-en-tuin",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: huis en tuin",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit huis en tuin."
+ },
+ {
+  "nummer": 1013,
+  "id": "dictee-dieren",
+  "groep": "Woord en taal",
+  "naam": "Dictee: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over dieren goed over dat je hoort."
+ },
+ {
+  "nummer": 1014,
+  "id": "springen-over-hindernissen",
+  "groep": "Arcade en reflex",
+  "naam": "Springen over hindernissen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tim je sprongen precies."
+ },
+ {
+  "nummer": 1015,
+  "id": "rekenen-aftrekken-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: aftrekken tot 20",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met aftrekken tot 20: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1016,
+  "id": "memory-in-het-donker-beroepen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: beroepen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over beroepen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1017,
+  "id": "sudoku-met-verschil",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met verschil",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: vakjes met een streepje verschillen precies een."
+ },
+ {
+  "nummer": 1018,
+  "id": "kwartet-weer-en-seizoenen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: weer en seizoenen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit weer en seizoenen."
+ },
+ {
+  "nummer": 1019,
+  "id": "woorden-sorteren-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit dieren naar de juiste groep."
+ },
+ {
+  "nummer": 1020,
+  "id": "vliegen-door-ringen",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegen door ringen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg door ringen zonder de rand te raken."
+ },
+ {
+  "nummer": 1021,
+  "id": "sommenrace-aftrekken-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: aftrekken tot 20",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over aftrekken tot 20."
+ },
+ {
+  "nummer": 1022,
+  "id": "memory-groot-beroepen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: beroepen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over beroepen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1023,
+  "id": "sudoku-met-somstreepjes",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met somstreepjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: zoals sudoku met verschil, maar dan met grotere stappen."
+ },
+ {
+  "nummer": 1024,
+  "id": "kwartet-kleuren-en-vormen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: kleuren en vormen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit kleuren en vormen."
+ },
+ {
+  "nummer": 1025,
+  "id": "zinnen-maken-dieren",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema dieren."
+ },
+ {
+  "nummer": 1026,
+  "id": "helikopter-in-de-grot",
+  "groep": "Arcade en reflex",
+  "naam": "Helikopter in de grot",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stuur door een smalle grot."
+ },
+ {
+  "nummer": 1027,
+  "id": "rekenen-aftrekken-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: aftrekken tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met aftrekken tot 100: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1028,
+  "id": "memory-met-woorden-sport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: sport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema sport bij elkaar."
+ },
+ {
+  "nummer": 1029,
+  "id": "sudoku-met-pijlen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met pijlen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: een pijl geeft aan waar de som heen wijst."
+ },
+ {
+  "nummer": 1030,
+  "id": "kwartet-feestdagen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: feestdagen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit feestdagen."
+ },
+ {
+  "nummer": 1031,
+  "id": "quiz-dieren",
+  "groep": "Woord en taal",
+  "naam": "Quiz: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over dieren."
+ },
+ {
+  "nummer": 1032,
+  "id": "onderzeeboot-duiken",
+  "groep": "Arcade en reflex",
+  "naam": "Onderzeeboot duiken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ontwijk de mijnen en verzamel zuurstof."
+ },
+ {
+  "nummer": 1033,
+  "id": "sommenrace-aftrekken-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: aftrekken tot 100",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over aftrekken tot 100."
+ },
+ {
+  "nummer": 1034,
+  "id": "memory-in-het-donker-sport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: sport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over sport waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1035,
+  "id": "sudoku-met-thermometers",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met thermometers",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: langs een thermometer loopt het cijfer op."
+ },
+ {
+  "nummer": 1036,
+  "id": "kwartet-techniek",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: techniek",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit techniek."
+ },
+ {
+  "nummer": 1037,
+  "id": "bingo-dieren",
+  "groep": "Woord en taal",
+  "naam": "Bingo: dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema dieren."
+ },
+ {
+  "nummer": 1038,
+  "id": "vissen-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Vissen vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Haal de vissen binnen met een hengel."
+ },
+ {
+  "nummer": 1039,
+  "id": "rekenen-aftrekken-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: aftrekken tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met aftrekken tot 1000: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1040,
+  "id": "memory-groot-sport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: sport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over sport met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1041,
+  "id": "sudoku-met-muren",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met muren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: een muur betekent: geen gelijke cijfers aan weerszijden."
+ },
+ {
+  "nummer": 1042,
+  "id": "kwartet-geld",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: geld",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit geld."
+ },
+ {
+  "nummer": 1043,
+  "id": "letters-rapen-dieren",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit dieren."
+ },
+ {
+  "nummer": 1044,
+  "id": "duikboot-torpedo-s",
+  "groep": "Arcade en reflex",
+  "naam": "Duikboot-torpedo's",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet en ontwijk in het water."
+ },
+ {
+  "nummer": 1045,
+  "id": "sommenrace-aftrekken-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: aftrekken tot 1000",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over aftrekken tot 1000."
+ },
+ {
+  "nummer": 1046,
+  "id": "memory-met-woorden-muziek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: muziek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema muziek bij elkaar."
+ },
+ {
+  "nummer": 1047,
+  "id": "sudoku-met-tussenpozen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met tussenpozen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: tussen twee aangrenzende cijfers zit een vast verschil."
+ },
+ {
+  "nummer": 1048,
+  "id": "kwartet-reizen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: reizen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit reizen."
+ },
+ {
+  "nummer": 1049,
+  "id": "woorden-van-vijf-letters-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema dieren."
+ },
+ {
+  "nummer": 1050,
+  "id": "race-op-de-snelweg",
+  "groep": "Arcade en reflex",
+  "naam": "Race op de snelweg",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ontwijk het verkeer zo lang mogelijk."
+ },
+ {
+  "nummer": 1051,
+  "id": "rekenen-tafels-van-1-tot-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: tafels van 1 tot 5",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met tafels van 1 tot 5: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1052,
+  "id": "memory-in-het-donker-muziek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: muziek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over muziek waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1053,
+  "id": "sudoku-met-oneven-vakjes",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met oneven vakjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een oneven cijfer."
+ },
+ {
+  "nummer": 1054,
+  "id": "kwartet-sprookjes",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: sprookjes",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit sprookjes."
+ },
+ {
+  "nummer": 1055,
+  "id": "woorden-aanvullen-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit dieren."
+ },
+ {
+  "nummer": 1056,
+  "id": "kart-race",
+  "groep": "Arcade en reflex",
+  "naam": "Kart-race",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Rij rondjes en verpletter je rondetijd."
+ },
+ {
+  "nummer": 1057,
+  "id": "sommenrace-tafels-van-1-tot-5",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: tafels van 1 tot 5",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over tafels van 1 tot 5."
+ },
+ {
+  "nummer": 1058,
+  "id": "memory-groot-muziek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: muziek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over muziek met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1059,
+  "id": "sudoku-met-even-vakjes",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met even vakjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: grijs gekleurde vakjes bevatten een even cijfer."
+ },
+ {
+  "nummer": 1060,
+  "id": "kwartet-film-en-televisie",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: film en televisie",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit film en televisie."
+ },
+ {
+  "nummer": 1061,
+  "id": "wat-hoort-er-niet-bij-dieren",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van dieren past."
+ },
+ {
+  "nummer": 1062,
+  "id": "motorcross",
+  "groep": "Arcade en reflex",
+  "naam": "Motorcross",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring over heuvels en blijf op de motor."
+ },
+ {
+  "nummer": 1063,
+  "id": "rekenen-tafels-van-6-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: tafels van 6 tot 10",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met tafels van 6 tot 10: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1064,
+  "id": "memory-met-woorden-vervoer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: vervoer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema vervoer bij elkaar."
+ },
+ {
+  "nummer": 1065,
+  "id": "sudoku-met-paren",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met paren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: aangrenzende paren hebben een vaste verhouding."
+ },
+ {
+  "nummer": 1066,
+  "id": "kwartet-geschiedenis",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: geschiedenis",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit geschiedenis."
+ },
+ {
+  "nummer": 1067,
+  "id": "woordentrap-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit dieren die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1068,
+  "id": "slee-van-de-berg",
+  "groep": "Arcade en reflex",
+  "naam": "Slee van de berg",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Glij naar beneden en ontwijk de bomen."
+ },
+ {
+  "nummer": 1069,
+  "id": "sommenrace-tafels-van-6-tot-10",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: tafels van 6 tot 10",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over tafels van 6 tot 10."
+ },
+ {
+  "nummer": 1070,
+  "id": "memory-in-het-donker-vervoer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vervoer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vervoer waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1071,
+  "id": "sudoku-met-groter-dan-tekens",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met 'groter dan'-tekens",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de tekens zeggen welk vakje groter is."
+ },
+ {
+  "nummer": 1072,
+  "id": "kwartet-de-boerderij",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de boerderij",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de boerderij."
+ },
+ {
+  "nummer": 1073,
+  "id": "raad-het-woord-met-plaatjes-dieren",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit dieren aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1074,
+  "id": "skien-tussen-de-bomen",
+  "groep": "Arcade en reflex",
+  "naam": "Skiën tussen de bomen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Snel naar beneden, bomen ontwijken."
+ },
+ {
+  "nummer": 1075,
+  "id": "rekenen-alle-tafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: alle tafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met alle tafels door elkaar: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1076,
+  "id": "memory-groot-vervoer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vervoer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vervoer met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1077,
+  "id": "sudoku-samen-oplossen",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku samen oplossen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: het rooster los je met zijn tweeën op, om de beurt een cijfer."
+ },
+ {
+  "nummer": 1078,
+  "id": "kwartet-kunst",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: kunst",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit kunst."
+ },
+ {
+  "nummer": 1079,
+  "id": "verbind-de-woorden-dieren",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit dieren met de juiste omschrijving."
+ },
+ {
+  "nummer": 1080,
+  "id": "vliegen-met-een-straaljager",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegen met een straaljager",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet en ontwijk tegelijk."
+ },
+ {
+  "nummer": 1081,
+  "id": "sommenrace-alle-tafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: alle tafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over alle tafels door elkaar."
+ },
+ {
+  "nummer": 1082,
+  "id": "memory-met-woorden-planten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: planten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema planten bij elkaar."
+ },
+ {
+  "nummer": 1083,
+  "id": "sudoku-estafette-2",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku estafette",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: na elk goed cijfer gaat de beurt naar de ander."
+ },
+ {
+  "nummer": 1084,
+  "id": "kwartet-gevoelens",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: gevoelens",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit gevoelens."
+ },
+ {
+  "nummer": 1085,
+  "id": "woordzoeker-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema eten en drinken in een letterrooster."
+ },
+ {
+  "nummer": 1086,
+  "id": "tankslag",
+  "groep": "Arcade en reflex",
+  "naam": "Tankslag",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verdedig je basis tegen golf na golf."
+ },
+ {
+  "nummer": 1087,
+  "id": "rekenen-delen-zonder-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: delen zonder rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met delen zonder rest: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1088,
+  "id": "memory-in-het-donker-planten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: planten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over planten waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1089,
+  "id": "sudoku-expert-zonder-hulpvakjes",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku-expert zonder hulpvakjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: een rooster met zo weinig aanwijzingen als mogelijk."
+ },
+ {
+  "nummer": 1090,
+  "id": "kwartet-bij-ons-in-nederland",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: bij ons in Nederland",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit bij ons in Nederland."
+ },
+ {
+  "nummer": 1091,
+  "id": "woordzoeker-groot-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over eten en drinken."
+ },
+ {
+  "nummer": 1092,
+  "id": "torens-verdedigen",
+  "groep": "Arcade en reflex",
+  "naam": "Torens verdedigen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zet torens neer en houd de vijand tegen."
+ },
+ {
+  "nummer": 1093,
+  "id": "sommenrace-delen-zonder-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: delen zonder rest",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over delen zonder rest."
+ },
+ {
+  "nummer": 1094,
+  "id": "memory-groot-planten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: planten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over planten met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1095,
+  "id": "killer-sudoku-6x6-2",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 6x6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: kleine somvakjes, klein rooster."
+ },
+ {
+  "nummer": 1096,
+  "id": "kwartet-provincies-en-steden",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: provincies en steden",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit provincies en steden."
+ },
+ {
+  "nummer": 1097,
+  "id": "woordzoeker-met-geheimen-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over eten en drinken waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1098,
+  "id": "ruimte-verdediging",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimte-verdediging",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de laatste basis tegen de aanval."
+ },
+ {
+  "nummer": 1099,
+  "id": "rekenen-delen-met-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: delen met rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met delen met rest: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1100,
+  "id": "memory-met-woorden-het-lichaam",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: het lichaam",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema het lichaam bij elkaar."
+ },
+ {
+  "nummer": 1101,
+  "id": "killer-sudoku-9x9",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 9x9",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de klassieke somvariant op een gewoon rooster."
+ },
+ {
+  "nummer": 1102,
+  "id": "kwartet-schoolvakken",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: schoolvakken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit schoolvakken."
+ },
+ {
+  "nummer": 1103,
+  "id": "galgje-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Galgje: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema eten en drinken letter voor letter."
+ },
+ {
+  "nummer": 1104,
+  "id": "blokjes-breken-met-een-bal",
+  "groep": "Arcade en reflex",
+  "naam": "Blokjes breken met een bal",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klassiek batje-en-bal."
+ },
+ {
+  "nummer": 1105,
+  "id": "sommenrace-delen-met-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: delen met rest",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over delen met rest."
+ },
+ {
+  "nummer": 1106,
+  "id": "memory-in-het-donker-het-lichaam",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: het lichaam",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over het lichaam waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1107,
+  "id": "killer-sudoku-12x12-2",
+  "groep": "Puzzel en logica",
+  "naam": "Killer sudoku 12x12",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: somvakjes op een groot rooster."
+ },
+ {
+  "nummer": 1108,
+  "id": "kwartet-schoolspullen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: schoolspullen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit schoolspullen."
+ },
+ {
+  "nummer": 1109,
+  "id": "galgje-met-hints-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over eten en drinken, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1110,
+  "id": "kikkers-laten-springen",
+  "groep": "Arcade en reflex",
+  "naam": "Kikkers laten springen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring van blad naar blad."
+ },
+ {
+  "nummer": 1111,
+  "id": "rekenen-deeltafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: deeltafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met deeltafels door elkaar: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1112,
+  "id": "memory-groot-het-lichaam",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: het lichaam",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over het lichaam met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1113,
+  "id": "renvoku-9x9",
+  "groep": "Puzzel en logica",
+  "naam": "Renvoku 9x9",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: binnen een gekleurd vak mogen geen twee gelijke cijfers staan."
+ },
+ {
+  "nummer": 1114,
+  "id": "kwartet-de-keuken",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de keuken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de keuken."
+ },
+ {
+  "nummer": 1115,
+  "id": "anagrammen-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema eten en drinken weer goed."
+ },
+ {
+  "nummer": 1116,
+  "id": "bijtjes-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Bijtjes vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vul het potje met honing."
+ },
+ {
+  "nummer": 1117,
+  "id": "sommenrace-deeltafels-door-elkaar",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: deeltafels door elkaar",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over deeltafels door elkaar."
+ },
+ {
+  "nummer": 1118,
+  "id": "memory-met-woorden-kleding",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: kleding",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema kleding bij elkaar."
+ },
+ {
+  "nummer": 1119,
+  "id": "arrow-sudoku-9x9",
+  "groep": "Puzzel en logica",
+  "naam": "Arrow sudoku 9x9",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de pijlsom wijst naar het vakje met de uitkomst."
+ },
+ {
+  "nummer": 1120,
+  "id": "kwartet-de-ruimte",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de ruimte",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de ruimte."
+ },
+ {
+  "nummer": 1121,
+  "id": "kruiswoordpuzzel-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema eten en drinken in het rooster."
+ },
+ {
+  "nummer": 1122,
+  "id": "kippen-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Kippen vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de kippen voordat ze ontsnappen."
+ },
+ {
+  "nummer": 1123,
+  "id": "rekenen-keersommen-en-deelsommen-mix",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: keersommen en deelsommen mix",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met keersommen en deelsommen mix: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1124,
+  "id": "memory-in-het-donker-kleding",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: kleding",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kleding waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1125,
+  "id": "little-killer-9x9",
+  "groep": "Puzzel en logica",
+  "naam": "Little killer 9x9",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: buiten het rooster staan diagonalen met een som."
+ },
+ {
+  "nummer": 1126,
+  "id": "kwartet-buitenspelen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: buitenspelen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit buitenspelen."
+ },
+ {
+  "nummer": 1127,
+  "id": "woordladder-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit eten en drinken bij het andere."
+ },
+ {
+  "nummer": 1128,
+  "id": "vlinders-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Vlinders vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Netje, vlinders en een zomerweide."
+ },
+ {
+  "nummer": 1129,
+  "id": "sommenrace-keersommen-en-deelsommen-mix",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: keersommen en deelsommen mix",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over keersommen en deelsommen mix."
+ },
+ {
+  "nummer": 1130,
+  "id": "memory-groot-kleding",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: kleding",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kleding met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1131,
+  "id": "thermo-sudoku-9x9",
+  "groep": "Puzzel en logica",
+  "naam": "Thermo sudoku 9x9",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: thermometers lopen op van bol naar punt."
+ },
+ {
+  "nummer": 1132,
+  "id": "kwartet-muziekinstrumenten",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: muziekinstrumenten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit muziekinstrumenten."
+ },
+ {
+  "nummer": 1133,
+  "id": "lettergrepen-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit eten en drinken in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1134,
+  "id": "vissenkom-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Vissenkom ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf in beweging in een kleine ruimte."
+ },
+ {
+  "nummer": 1135,
+  "id": "rekenen-grote-vermenigvuldigingen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: grote vermenigvuldigingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met grote vermenigvuldigingen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1136,
+  "id": "memory-met-woorden-huis-en-tuin",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: huis en tuin",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema huis en tuin bij elkaar."
+ },
+ {
+  "nummer": 1137,
+  "id": "sudoku-met-groot-en-klein",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met groot en klein",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: in elk blok staan de cijfers in oplopende volgorde."
+ },
+ {
+  "nummer": 1138,
+  "id": "kwartet-wintersport",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: wintersport",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit wintersport."
+ },
+ {
+  "nummer": 1139,
+  "id": "rijmwoorden-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema eten en drinken die op elkaar rijmen."
+ },
+ {
+  "nummer": 1140,
+  "id": "stuiterballen",
+  "groep": "Arcade en reflex",
+  "naam": "Stuiterballen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Bots tegen alles en scoor."
+ },
+ {
+  "nummer": 1141,
+  "id": "sommenrace-grote-vermenigvuldigingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: grote vermenigvuldigingen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over grote vermenigvuldigingen."
+ },
+ {
+  "nummer": 1142,
+  "id": "memory-in-het-donker-huis-en-tuin",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: huis en tuin",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over huis en tuin waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1143,
+  "id": "sudoku-met-een-eigen-regeltje",
+  "groep": "Puzzel en logica",
+  "naam": "Sudoku met een eigen regeltje",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sudoku-variant: de variant waarin je zelf een extra regel kiest."
+ },
+ {
+  "nummer": 1144,
+  "id": "kwartet-watersport",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: watersport",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit watersport."
+ },
+ {
+  "nummer": 1145,
+  "id": "spelling-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Spelling: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema eten en drinken."
+ },
+ {
+  "nummer": 1146,
+  "id": "pinball",
+  "groep": "Arcade en reflex",
+  "naam": "Pinball",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Flipperen met twee batjes."
+ },
+ {
+  "nummer": 1147,
+  "id": "rekenen-getallen-tot-10-000",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: getallen tot 10.000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met getallen tot 10.000: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1148,
+  "id": "memory-groot-huis-en-tuin",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: huis en tuin",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over huis en tuin met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1149,
+  "id": "nonogram-5x5-een-huis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een huis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een huis verschijnen."
+ },
+ {
+  "nummer": 1150,
+  "id": "kwartet-autosport",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: autosport",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit autosport."
+ },
+ {
+  "nummer": 1151,
+  "id": "dictee-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Dictee: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over eten en drinken goed over dat je hoort."
+ },
+ {
+  "nummer": 1152,
+  "id": "basketbal-schieten",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal schieten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik en schiet binnen de tijd."
+ },
+ {
+  "nummer": 1153,
+  "id": "sommenrace-getallen-tot-10-000",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: getallen tot 10.000",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over getallen tot 10.000."
+ },
+ {
+  "nummer": 1154,
+  "id": "memory-met-woorden-weer-en-seizoenen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: weer en seizoenen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema weer en seizoenen bij elkaar."
+ },
+ {
+  "nummer": 1155,
+  "id": "nonogram-5x5-een-kat",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een kat",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kat verschijnen."
+ },
+ {
+  "nummer": 1156,
+  "id": "kwartet-balsporten",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: balsporten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit balsporten."
+ },
+ {
+  "nummer": 1157,
+  "id": "woorden-sorteren-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit eten en drinken naar de juiste groep."
+ },
+ {
+  "nummer": 1158,
+  "id": "penalty-s-nemen",
+  "groep": "Arcade en reflex",
+  "naam": "Penalty's nemen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de bal langs de keeper."
+ },
+ {
+  "nummer": 1159,
+  "id": "rekenen-getallen-tot-100-000",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: getallen tot 100.000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met getallen tot 100.000: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1160,
+  "id": "memory-in-het-donker-weer-en-seizoenen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: weer en seizoenen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over weer en seizoenen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1161,
+  "id": "nonogram-5x5-een-hart",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een hart",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hart verschijnen."
+ },
+ {
+  "nummer": 1162,
+  "id": "kwartet-feest-en-taart",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: feest en taart",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit feest en taart."
+ },
+ {
+  "nummer": 1163,
+  "id": "zinnen-maken-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema eten en drinken."
+ }
+]

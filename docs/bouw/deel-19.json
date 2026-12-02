@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 851,
+  "id": "aftrekken-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Aftrekken tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Terugtellen."
+ },
+ {
+  "nummer": 852,
+  "id": "aftrekken-tot-1000",
+  "groep": "Getal en rekenen",
+  "naam": "Aftrekken tot 1000",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Ook lenen."
+ },
+ {
+  "nummer": 853,
+  "id": "vermenigvuldigen-tot-20",
+  "groep": "Getal en rekenen",
+  "naam": "Vermenigvuldigen tot 20",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Getallen boven de tien."
+ },
+ {
+  "nummer": 854,
+  "id": "delen-zonder-rest",
+  "groep": "Getal en rekenen",
+  "naam": "Delen zonder rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Precies uitkomen."
+ },
+ {
+  "nummer": 855,
+  "id": "delen-met-rest-2",
+  "groep": "Getal en rekenen",
+  "naam": "Delen met rest",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel blijft er over?"
+ },
+ {
+  "nummer": 856,
+  "id": "rekenen-met-breuken",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Optellen en vereenvoudigen."
+ },
+ {
+  "nummer": 857,
+  "id": "breuken-naar-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Breuken naar kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van een kwart naar 0,25."
+ },
+ {
+  "nummer": 858,
+  "id": "procenten-in-het-hoofd",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten in het hoofd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien, twintig, vijfentwintig procent."
+ },
+ {
+  "nummer": 859,
+  "id": "procenten-met-korting",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten met korting",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betaal je echt?"
+ },
+ {
+  "nummer": 860,
+  "id": "procenten-met-btw",
+  "groep": "Getal en rekenen",
+  "naam": "Procenten met btw",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken terug."
+ },
+ {
+  "nummer": 861,
+  "id": "verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Deel in de juiste verhouding."
+ },
+ {
+  "nummer": 862,
+  "id": "schaalrekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Schaalrekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van kaart naar werkelijkheid."
+ },
+ {
+  "nummer": 863,
+  "id": "omrekenen-lengte",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen lengte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van millimeter tot kilometer."
+ },
+ {
+  "nummer": 864,
+  "id": "omrekenen-gewicht",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen gewicht",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van gram tot ton."
+ },
+ {
+  "nummer": 865,
+  "id": "omrekenen-inhoud",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen inhoud",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van milliliter tot liter."
+ },
+ {
+  "nummer": 866,
+  "id": "omrekenen-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van vierkante centimeter tot hectare."
+ },
+ {
+  "nummer": 867,
+  "id": "omrekenen-tijd",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen tijd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Seconden, minuten, uren."
+ },
+ {
+  "nummer": 868,
+  "id": "omrekenen-snelheid",
+  "groep": "Getal en rekenen",
+  "naam": "Omrekenen snelheid",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kilometer per uur."
+ },
+ {
+  "nummer": 869,
+  "id": "rekenen-met-geld-2",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Betalen en teruggeven."
+ },
+ {
+  "nummer": 870,
+  "id": "rekenen-met-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met wisselgeld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat krijg je terug?"
+ },
+ {
+  "nummer": 871,
+  "id": "rekenen-met-recepten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met recepten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Voor zes personen in plaats van twee."
+ },
+ {
+  "nummer": 872,
+  "id": "gemiddelde-van-twee-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van twee getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Het midden vinden."
+ },
+ {
+  "nummer": 873,
+  "id": "gemiddelde-van-een-reeks-2",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van een reeks",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Met veel getallen."
+ },
+ {
+  "nummer": 874,
+  "id": "gewogen-gemiddelde",
+  "groep": "Getal en rekenen",
+  "naam": "Gewogen gemiddelde",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Met weging."
+ },
+ {
+  "nummer": 875,
+  "id": "mediaan-en-modus",
+  "groep": "Getal en rekenen",
+  "naam": "Mediaan en modus",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "De middelste en de meest voorkomende."
+ },
+ {
+  "nummer": 876,
+  "id": "kansen-met-een-munt",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met een munt",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Kop of munt."
+ },
+ {
+  "nummer": 877,
+  "id": "kansen-met-dobbelstenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met dobbelstenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zes kanten."
+ },
+ {
+  "nummer": 878,
+  "id": "kansen-met-kaarten",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met kaarten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenen met 52 kaarten."
+ },
+ {
+  "nummer": 879,
+  "id": "kansen-met-knikkers",
+  "groep": "Getal en rekenen",
+  "naam": "Kansen met knikkers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zonder terugleggen."
+ },
+ {
+  "nummer": 880,
+  "id": "grafieken-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Grafieken lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat zie je in de grafiek?"
+ },
+ {
+  "nummer": 881,
+  "id": "tabellen-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Tabellen lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de juiste waarde."
+ },
+ {
+  "nummer": 882,
+  "id": "getallen-op-volgorde-zetten",
+  "groep": "Getal en rekenen",
+  "naam": "Getallen op volgorde zetten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Klein naar groot, snel."
+ },
+ {
+  "nummer": 883,
+  "id": "afronden-op-tientallen",
+  "groep": "Getal en rekenen",
+  "naam": "Afronden op tientallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Het dichtstbijzijnde tiental."
+ },
+ {
+  "nummer": 884,
+  "id": "afronden-op-decimalen",
+  "groep": "Getal en rekenen",
+  "naam": "Afronden op decimalen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Twee cijfers achter de komma."
+ },
+ {
+  "nummer": 885,
+  "id": "schatten-van-aantallen",
+  "groep": "Getal en rekenen",
+  "naam": "Schatten van aantallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel ongeveer?"
+ },
+ {
+  "nummer": 886,
+  "id": "priemgetallen-tot-100",
+  "groep": "Getal en rekenen",
+  "naam": "Priemgetallen tot 100",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Welke zijn het?"
+ },
+ {
+  "nummer": 887,
+  "id": "delers-vinden",
+  "groep": "Getal en rekenen",
+  "naam": "Delers vinden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Welke getallen passen erin?"
+ },
+ {
+  "nummer": 888,
+  "id": "grootste-gemene-deler-2",
+  "groep": "Getal en rekenen",
+  "naam": "Grootste gemene deler",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat past in beide?"
+ },
+ {
+  "nummer": 889,
+  "id": "kleinste-gemene-veelvoud-2",
+  "groep": "Getal en rekenen",
+  "naam": "Kleinste gemene veelvoud",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wanneer lopen ze samen?"
+ },
+ {
+  "nummer": 890,
+  "id": "ontbinden-in-priemfactoren",
+  "groep": "Getal en rekenen",
+  "naam": "Ontbinden in priemfactoren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf als product."
+ },
+ {
+  "nummer": 891,
+  "id": "kwadraten-uit-het-hoofd",
+  "groep": "Getal en rekenen",
+  "naam": "Kwadraten uit het hoofd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tot 25 in ieder geval."
+ },
+ {
+  "nummer": 892,
+  "id": "worteltrekken",
+  "groep": "Getal en rekenen",
+  "naam": "Worteltrekken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van 144 naar 12."
+ },
+ {
+  "nummer": 893,
+  "id": "rekenen-met-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Onder nul."
+ },
+ {
+  "nummer": 894,
+  "id": "romeinse-cijfers-lezen",
+  "groep": "Getal en rekenen",
+  "naam": "Romeinse cijfers lezen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Van I tot M."
+ },
+ {
+  "nummer": 895,
+  "id": "binair-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Binair rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen nullen en enen."
+ },
+ {
+  "nummer": 896,
+  "id": "hexadecimaal-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Hexadecimaal rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tot F."
+ },
+ {
+  "nummer": 897,
+  "id": "memory-met-dieren-in-het-water",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met dieren in het water",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Vissen en kikkers."
+ },
+ {
+  "nummer": 898,
+  "id": "memory-met-vogels",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vogels",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat vliegt."
+ },
+ {
+  "nummer": 899,
+  "id": "memory-met-groenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met groenten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat groeit."
+ },
+ {
+  "nummer": 900,
+  "id": "memory-met-fruit",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met fruit",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alles wat zoet is."
+ }
+]

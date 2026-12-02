@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 651,
+  "id": "woordzoeker-eten-2",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: eten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van andijvie tot zuurkool."
+ },
+ {
+  "nummer": 652,
+  "id": "woordzoeker-landen-2",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Wereldwijd zoeken."
+ },
+ {
+  "nummer": 653,
+  "id": "woordzoeker-beroepen-2",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vijftien beroepen."
+ },
+ {
+  "nummer": 654,
+  "id": "woordzoeker-muziek-2",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Instrumenten en muziekwoorden."
+ },
+ {
+  "nummer": 655,
+  "id": "woordzoeker-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat je doet."
+ },
+ {
+  "nummer": 656,
+  "id": "woordzoeker-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van sok tot jas."
+ },
+ {
+  "nummer": 657,
+  "id": "woordzoeker-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van fiets tot vliegtuig."
+ },
+ {
+  "nummer": 658,
+  "id": "woordzoeker-fruit",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: fruit",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat zoet is."
+ },
+ {
+  "nummer": 659,
+  "id": "woordzoeker-groenten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: groenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat groen is."
+ },
+ {
+  "nummer": 660,
+  "id": "woordzoeker-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat vliegt."
+ },
+ {
+  "nummer": 661,
+  "id": "woordzoeker-bloemen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: bloemen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles wat bloeit."
+ },
+ {
+  "nummer": 662,
+  "id": "woordzoeker-gereedschap",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: gereedschap",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles uit de schuur."
+ },
+ {
+  "nummer": 663,
+  "id": "woordzoeker-provincies",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: provincies",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle twaalf."
+ },
+ {
+  "nummer": 664,
+  "id": "woordzoeker-hoofdsteden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: hoofdsteden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van Brussel tot Warschau."
+ },
+ {
+  "nummer": 665,
+  "id": "woordzoeker-waternamen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: waternamen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Rivieren en meren."
+ },
+ {
+  "nummer": 666,
+  "id": "woordzoeker-molens",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: molens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alle soorten molens."
+ },
+ {
+  "nummer": 667,
+  "id": "woordzoeker-dorpen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: dorpen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Van Bathmen tot Zutphen."
+ },
+ {
+  "nummer": 668,
+  "id": "taalquiz-welk-woord-is-goed-gespeld",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: welk woord is goed gespeld?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Twee woorden, één is goed."
+ },
+ {
+  "nummer": 669,
+  "id": "taalquiz-meervoud-of-enkelvoud",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: meervoud of enkelvoud",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste vorm."
+ },
+ {
+  "nummer": 670,
+  "id": "taalquiz-verkleinwoord",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: verkleinwoord",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak het klein."
+ },
+ {
+  "nummer": 671,
+  "id": "taalquiz-werkwoord-vervoegen",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: werkwoord vervoegen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Ik, jij, wij."
+ },
+ {
+  "nummer": 672,
+  "id": "taalquiz-sterke-werkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: sterke werkwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Loop, liep, gelopen."
+ },
+ {
+  "nummer": 673,
+  "id": "taalquiz-hulpwerkwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: hulpwerkwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hebben, zijn, worden."
+ },
+ {
+  "nummer": 674,
+  "id": "taalquiz-voorzetsels",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: voorzetsels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "In, op, achter, naast."
+ },
+ {
+  "nummer": 675,
+  "id": "taalquiz-voegwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: voegwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "En, maar, want, omdat."
+ },
+ {
+  "nummer": 676,
+  "id": "taalquiz-bijvoeglijke-naamwoorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: bijvoeglijke naamwoorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe is het?"
+ },
+ {
+  "nummer": 677,
+  "id": "taalquiz-trappen-van-vergelijking",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: trappen van vergelijking",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Goed, beter, best."
+ },
+ {
+  "nummer": 678,
+  "id": "taalquiz-getallen-in-woorden",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: getallen in woorden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het getal uit."
+ },
+ {
+  "nummer": 679,
+  "id": "taalquiz-afkortingen",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: afkortingen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat betekent bijv.?"
+ },
+ {
+  "nummer": 680,
+  "id": "taalquiz-tussenletters",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: tussenletters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Hondenbelasting of hondbelasting?"
+ },
+ {
+  "nummer": 681,
+  "id": "taalquiz-koppelteken",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: koppelteken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wanneer een streepje?"
+ },
+ {
+  "nummer": 682,
+  "id": "taalquiz-aan-elkaar-of-los",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: aan elkaar of los",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Groene thee of groenetee?"
+ },
+ {
+  "nummer": 683,
+  "id": "taalquiz-hoofdletters",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: hoofdletters",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat schrijf je groot?"
+ },
+ {
+  "nummer": 684,
+  "id": "taalquiz-leestekens",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: leestekens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Waar horen de komma's?"
+ },
+ {
+  "nummer": 685,
+  "id": "taalquiz-synoniemen-van-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: synoniemen van gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Blij, verdrietig, boos."
+ },
+ {
+  "nummer": 686,
+  "id": "taalquiz-woorden-met-ie-of-ei",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met ie of ei",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "De bekende valkuil."
+ },
+ {
+  "nummer": 687,
+  "id": "taalquiz-woorden-met-au-of-ou",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met au of ou",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Lauw of flauw?"
+ },
+ {
+  "nummer": 688,
+  "id": "taalquiz-woorden-met-ij-of-ei",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met ij of ei",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Rijm of rijm?"
+ },
+ {
+  "nummer": 689,
+  "id": "taalquiz-woorden-met-g-of-ch",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: woorden met g of ch",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Ligt of licht?"
+ },
+ {
+  "nummer": 690,
+  "id": "taalquiz-samenstellingen-met-streepje",
+  "groep": "Woord en taal",
+  "naam": "Taalquiz: samenstellingen met streepje",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Niet-bestaand of niet bestaand?"
+ },
+ {
+  "nummer": 691,
+  "id": "synoniemen-2",
+  "groep": "Woord en taal",
+  "naam": "Synoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het juiste synoniem."
+ },
+ {
+  "nummer": 692,
+  "id": "antoniemen-2",
+  "groep": "Woord en taal",
+  "naam": "Antoniemen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies het tegenovergestelde."
+ },
+ {
+  "nummer": 693,
+  "id": "spreekwoorden-maak-af",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: maak af",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Het bekende vervolg."
+ },
+ {
+  "nummer": 694,
+  "id": "spreekwoorden-welk-dier",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: welk dier?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Vul het dier in."
+ },
+ {
+  "nummer": 695,
+  "id": "spreekwoorden-wat-betekent-het",
+  "groep": "Woord en taal",
+  "naam": "Spreekwoorden: wat betekent het?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste uitleg."
+ },
+ {
+  "nummer": 696,
+  "id": "uitdrukkingen-letterlijk-of-figuurlijk",
+  "groep": "Woord en taal",
+  "naam": "Uitdrukkingen: letterlijk of figuurlijk",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Denk aan de betekenis."
+ },
+ {
+  "nummer": 697,
+  "id": "gezegdes-rijmend-afmaken",
+  "groep": "Woord en taal",
+  "naam": "Gezegdes: rijmend afmaken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Rijm helpt."
+ },
+ {
+  "nummer": 698,
+  "id": "beroepen-uit-een-zin-raden",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: uit een zin raden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wat doet deze persoon?"
+ },
+ {
+  "nummer": 699,
+  "id": "beroepen-welk-gereedschap",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: welk gereedschap?",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Bij welk beroep hoort het?"
+ },
+ {
+  "nummer": 700,
+  "id": "beroepen-vroeger-en-nu",
+  "groep": "Woord en taal",
+  "naam": "Beroepen: vroeger en nu",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Oude beroepen."
+ }
+]

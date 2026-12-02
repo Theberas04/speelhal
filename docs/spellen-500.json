@@ -19,7 +19,7 @@
  },
  {
   "nummer": 453,
-  "id": "sudoku-met-letters",
+  "id": "sudoku-met-letters-2",
   "groep": "Puzzel en logica",
   "naam": "Sudoku met letters",
   "soort": "puzzel",
@@ -1675,7 +1675,7 @@
  },
  {
   "nummer": 637,
-  "id": "wordle-met-zes-letters",
+  "id": "wordle-met-zes-letters-2",
   "groep": "Woord en taal",
   "naam": "Wordle met zes letters",
   "soort": "woord",
@@ -1684,7 +1684,7 @@
  },
  {
   "nummer": 638,
-  "id": "wordle-met-zeven-letters",
+  "id": "wordle-met-zeven-letters-2",
   "groep": "Woord en taal",
   "naam": "Wordle met zeven letters",
   "soort": "woord",
@@ -1792,7 +1792,7 @@
  },
  {
   "nummer": 650,
-  "id": "woordzoeker-dieren",
+  "id": "woordzoeker-dieren-2",
   "groep": "Woord en taal",
   "naam": "Woordzoeker: dieren",
   "soort": "woord",
@@ -1801,7 +1801,7 @@
  },
  {
   "nummer": 651,
-  "id": "woordzoeker-eten",
+  "id": "woordzoeker-eten-2",
   "groep": "Woord en taal",
   "naam": "Woordzoeker: eten",
   "soort": "woord",
@@ -1810,7 +1810,7 @@
  },
  {
   "nummer": 652,
-  "id": "woordzoeker-landen",
+  "id": "woordzoeker-landen-2",
   "groep": "Woord en taal",
   "naam": "Woordzoeker: landen",
   "soort": "woord",
@@ -1819,7 +1819,7 @@
  },
  {
   "nummer": 653,
-  "id": "woordzoeker-beroepen",
+  "id": "woordzoeker-beroepen-2",
   "groep": "Woord en taal",
   "naam": "Woordzoeker: beroepen",
   "soort": "woord",
@@ -1828,7 +1828,7 @@
  },
  {
   "nummer": 654,
-  "id": "woordzoeker-muziek",
+  "id": "woordzoeker-muziek-2",
   "groep": "Woord en taal",
   "naam": "Woordzoeker: muziek",
   "soort": "woord",
@@ -2161,7 +2161,7 @@
  },
  {
   "nummer": 691,
-  "id": "synoniemen",
+  "id": "synoniemen-2",
   "groep": "Woord en taal",
   "naam": "Synoniemen",
   "soort": "woord",
@@ -2170,7 +2170,7 @@
  },
  {
   "nummer": 692,
-  "id": "antoniemen",
+  "id": "antoniemen-2",
   "groep": "Woord en taal",
   "naam": "Antoniemen",
   "soort": "woord",
@@ -2332,7 +2332,7 @@
  },
  {
   "nummer": 710,
-  "id": "rijmwoorden-zoeken",
+  "id": "rijmwoorden-zoeken-2",
   "groep": "Woord en taal",
   "naam": "Rijmwoorden zoeken",
   "soort": "woord",
@@ -2404,7 +2404,7 @@
  },
  {
   "nummer": 718,
-  "id": "letterwoord-zoeken",
+  "id": "letterwoord-zoeken-2",
   "groep": "Woord en taal",
   "naam": "Letterwoord zoeken",
   "soort": "woord",
@@ -2458,7 +2458,7 @@
  },
  {
   "nummer": 724,
-  "id": "snake-met-twee-spelers",
+  "id": "snake-met-twee-spelers-2",
   "groep": "Arcade en reflex",
   "naam": "Snake met twee spelers",
   "soort": "arcade",
@@ -2512,7 +2512,7 @@
  },
  {
   "nummer": 730,
-  "id": "tetris-sprint",
+  "id": "tetris-sprint-2",
   "groep": "Arcade en reflex",
   "naam": "Tetris sprint",
   "soort": "arcade",
@@ -2548,7 +2548,7 @@
  },
  {
   "nummer": 734,
-  "id": "arkanoid-met-power-ups",
+  "id": "arkanoid-met-power-ups-2",
   "groep": "Arcade en reflex",
   "naam": "Arkanoid met power-ups",
   "soort": "arcade",
@@ -2647,7 +2647,7 @@
  },
  {
   "nummer": 745,
-  "id": "centipede",
+  "id": "centipede-2",
   "groep": "Arcade en reflex",
   "naam": "Centipede",
   "soort": "arcade",
@@ -2656,7 +2656,7 @@
  },
  {
   "nummer": 746,
-  "id": "galaga-lite",
+  "id": "galaga-lite-2",
   "groep": "Arcade en reflex",
   "naam": "Galaga-lite",
   "soort": "arcade",
@@ -2665,7 +2665,7 @@
  },
  {
   "nummer": 747,
-  "id": "q-bert-lite",
+  "id": "q-bert-lite-2",
   "groep": "Arcade en reflex",
   "naam": "Q*bert-lite",
   "soort": "arcade",
@@ -2674,7 +2674,7 @@
  },
  {
   "nummer": 748,
-  "id": "digger",
+  "id": "digger-2",
   "groep": "Arcade en reflex",
   "naam": "Digger",
   "soort": "arcade",
@@ -2683,7 +2683,7 @@
  },
  {
   "nummer": 749,
-  "id": "bomberman-lite",
+  "id": "bomberman-lite-2",
   "groep": "Arcade en reflex",
   "naam": "Bomberman-lite",
   "soort": "arcade",
@@ -2692,7 +2692,7 @@
  },
  {
   "nummer": 750,
-  "id": "boulder-dash",
+  "id": "boulder-dash-2",
   "groep": "Arcade en reflex",
   "naam": "Boulder Dash",
   "soort": "arcade",
@@ -2701,7 +2701,7 @@
  },
  {
   "nummer": 751,
-  "id": "lode-runner",
+  "id": "lode-runner-2",
   "groep": "Arcade en reflex",
   "naam": "Lode Runner",
   "soort": "arcade",
@@ -2710,7 +2710,7 @@
  },
  {
   "nummer": 752,
-  "id": "joust",
+  "id": "joust-2",
   "groep": "Arcade en reflex",
   "naam": "Joust",
   "soort": "arcade",
@@ -3079,7 +3079,7 @@
  },
  {
   "nummer": 793,
-  "id": "bal-hooghouden",
+  "id": "bal-hooghouden-2",
   "groep": "Arcade en reflex",
   "naam": "Bal hooghouden",
   "soort": "arcade",
@@ -3637,7 +3637,7 @@
  },
  {
   "nummer": 855,
-  "id": "delen-met-rest",
+  "id": "delen-met-rest-2",
   "groep": "Getal en rekenen",
   "naam": "Delen met rest",
   "soort": "getal",
@@ -3763,7 +3763,7 @@
  },
  {
   "nummer": 869,
-  "id": "rekenen-met-geld",
+  "id": "rekenen-met-geld-2",
   "groep": "Getal en rekenen",
   "naam": "Rekenen met geld",
   "soort": "getal",
@@ -3799,7 +3799,7 @@
  },
  {
   "nummer": 873,
-  "id": "gemiddelde-van-een-reeks",
+  "id": "gemiddelde-van-een-reeks-2",
   "groep": "Getal en rekenen",
   "naam": "Gemiddelde van een reeks",
   "soort": "getal",
@@ -3934,7 +3934,7 @@
  },
  {
   "nummer": 888,
-  "id": "grootste-gemene-deler",
+  "id": "grootste-gemene-deler-2",
   "groep": "Getal en rekenen",
   "naam": "Grootste gemene deler",
   "soort": "getal",
@@ -3943,7 +3943,7 @@
  },
  {
   "nummer": 889,
-  "id": "kleinste-gemene-veelvoud",
+  "id": "kleinste-gemene-veelvoud-2",
   "groep": "Getal en rekenen",
   "naam": "Kleinste gemene veelvoud",
   "soort": "getal",
@@ -4330,7 +4330,7 @@
  },
  {
   "nummer": 932,
-  "id": "simon-met-tonen",
+  "id": "simon-met-tonen-2",
   "groep": "Geheugen en denken",
   "naam": "Simon met tonen",
   "soort": "denken",

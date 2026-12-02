@@ -1,0 +1,1919 @@
+[
+ {
+  "nummer": 1164,
+  "id": "keeper-zijn",
+  "groep": "Arcade en reflex",
+  "naam": "Keeper zijn",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stop zoveel mogelijk strafschoppen."
+ },
+ {
+  "nummer": 1165,
+  "id": "sommenrace-getallen-tot-100-000",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: getallen tot 100.000",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over getallen tot 100.000."
+ },
+ {
+  "nummer": 1166,
+  "id": "memory-groot-weer-en-seizoenen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: weer en seizoenen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over weer en seizoenen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1167,
+  "id": "nonogram-5x5-een-raket",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een raket",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een raket verschijnen."
+ },
+ {
+  "nummer": 1168,
+  "id": "kwartet-de-zomer",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de zomer",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de zomer."
+ },
+ {
+  "nummer": 1169,
+  "id": "quiz-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Quiz: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over eten en drinken."
+ },
+ {
+  "nummer": 1170,
+  "id": "darten-op-het-bord",
+  "groep": "Arcade en reflex",
+  "naam": "Darten op het bord",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik precies op de vakken."
+ },
+ {
+  "nummer": 1171,
+  "id": "rekenen-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met negatieve getallen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1172,
+  "id": "memory-met-woorden-kleuren-en-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: kleuren en vormen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema kleuren en vormen bij elkaar."
+ },
+ {
+  "nummer": 1173,
+  "id": "nonogram-5x5-een-bloem",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een bloem",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een bloem verschijnen."
+ },
+ {
+  "nummer": 1174,
+  "id": "kwartet-de-winter",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de winter",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de winter."
+ },
+ {
+  "nummer": 1175,
+  "id": "bingo-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Bingo: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema eten en drinken."
+ },
+ {
+  "nummer": 1176,
+  "id": "bowlen-voor-een-strike",
+  "groep": "Arcade en reflex",
+  "naam": "Bowlen voor een strike",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Rol de bal en haal de kegels om."
+ },
+ {
+  "nummer": 1177,
+  "id": "sommenrace-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over negatieve getallen."
+ },
+ {
+  "nummer": 1178,
+  "id": "memory-in-het-donker-kleuren-en-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: kleuren en vormen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kleuren en vormen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1179,
+  "id": "nonogram-5x5-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een boot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boot verschijnen."
+ },
+ {
+  "nummer": 1180,
+  "id": "kwartet-de-herfst",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de herfst",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de herfst."
+ },
+ {
+  "nummer": 1181,
+  "id": "letters-rapen-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit eten en drinken."
+ },
+ {
+  "nummer": 1182,
+  "id": "golf-met-hindernissen",
+  "groep": "Arcade en reflex",
+  "naam": "Golf met hindernissen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sla de bal naar de hole."
+ },
+ {
+  "nummer": 1183,
+  "id": "rekenen-kommagetallen-optellen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: kommagetallen optellen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met kommagetallen optellen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1184,
+  "id": "memory-groot-kleuren-en-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: kleuren en vormen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kleuren en vormen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1185,
+  "id": "nonogram-5x5-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een vogel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vogel verschijnen."
+ },
+ {
+  "nummer": 1186,
+  "id": "kwartet-de-lente",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: de lente",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit de lente."
+ },
+ {
+  "nummer": 1187,
+  "id": "woorden-van-vijf-letters-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema eten en drinken."
+ },
+ {
+  "nummer": 1188,
+  "id": "mini-golf-met-lussen",
+  "groep": "Arcade en reflex",
+  "naam": "Mini-golf met lussen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Een baan vol bochten."
+ },
+ {
+  "nummer": 1189,
+  "id": "sommenrace-kommagetallen-optellen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: kommagetallen optellen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen optellen."
+ },
+ {
+  "nummer": 1190,
+  "id": "memory-met-woorden-feestdagen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: feestdagen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema feestdagen bij elkaar."
+ },
+ {
+  "nummer": 1191,
+  "id": "nonogram-5x5-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een appel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een appel verschijnen."
+ },
+ {
+  "nummer": 1192,
+  "id": "kwartet-huisdieren",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: huisdieren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit huisdieren."
+ },
+ {
+  "nummer": 1193,
+  "id": "woorden-aanvullen-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit eten en drinken."
+ },
+ {
+  "nummer": 1194,
+  "id": "klimmen-naar-de-top",
+  "groep": "Arcade en reflex",
+  "naam": "Klimmen naar de top",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring van richel naar richel."
+ },
+ {
+  "nummer": 1195,
+  "id": "rekenen-kommagetallen-aftrekken",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: kommagetallen aftrekken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met kommagetallen aftrekken: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1196,
+  "id": "memory-in-het-donker-feestdagen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: feestdagen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feestdagen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1197,
+  "id": "nonogram-5x5-een-sleutel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een sleutel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een sleutel verschijnen."
+ },
+ {
+  "nummer": 1198,
+  "id": "kwartet-boerderijdieren",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: boerderijdieren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit boerderijdieren."
+ },
+ {
+  "nummer": 1199,
+  "id": "wat-hoort-er-niet-bij-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van eten en drinken past."
+ },
+ {
+  "nummer": 1200,
+  "id": "ravijn-oversteken",
+  "groep": "Arcade en reflex",
+  "naam": "Ravijn oversteken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring over gaten in een brug."
+ },
+ {
+  "nummer": 1201,
+  "id": "sommenrace-kommagetallen-aftrekken",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: kommagetallen aftrekken",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen aftrekken."
+ },
+ {
+  "nummer": 1202,
+  "id": "memory-groot-feestdagen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: feestdagen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feestdagen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1203,
+  "id": "nonogram-5x5-een-letter",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een letter",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een letter verschijnen."
+ },
+ {
+  "nummer": 1204,
+  "id": "kwartet-wilde-dieren",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: wilde dieren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit wilde dieren."
+ },
+ {
+  "nummer": 1205,
+  "id": "woordentrap-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit eten en drinken die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1206,
+  "id": "lava-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Lava ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf van de vloer af."
+ },
+ {
+  "nummer": 1207,
+  "id": "rekenen-afronden-op-tientallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: afronden op tientallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met afronden op tientallen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1208,
+  "id": "memory-met-woorden-techniek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: techniek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema techniek bij elkaar."
+ },
+ {
+  "nummer": 1209,
+  "id": "nonogram-5x5-een-cijfer",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een cijfer",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een cijfer verschijnen."
+ },
+ {
+  "nummer": 1210,
+  "id": "kwartet-vogels",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: vogels",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vogels."
+ },
+ {
+  "nummer": 1211,
+  "id": "raad-het-woord-met-plaatjes-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit eten en drinken aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1212,
+  "id": "water-spuiten",
+  "groep": "Arcade en reflex",
+  "naam": "Water spuiten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blus de brandjes voordat ze uitbreiden."
+ },
+ {
+  "nummer": 1213,
+  "id": "sommenrace-afronden-op-tientallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: afronden op tientallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over afronden op tientallen."
+ },
+ {
+  "nummer": 1214,
+  "id": "memory-in-het-donker-techniek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: techniek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over techniek waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1215,
+  "id": "nonogram-5x5-een-hoed",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een hoed",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hoed verschijnen."
+ },
+ {
+  "nummer": 1216,
+  "id": "kwartet-vissen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: vissen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit vissen."
+ },
+ {
+  "nummer": 1217,
+  "id": "verbind-de-woorden-eten-en-drinken",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: eten en drinken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit eten en drinken met de juiste omschrijving."
+ },
+ {
+  "nummer": 1218,
+  "id": "brandjes-blussen",
+  "groep": "Arcade en reflex",
+  "naam": "Brandjes blussen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stuur de brandweerauto en blus alles."
+ },
+ {
+  "nummer": 1219,
+  "id": "rekenen-breuken-van-pizza-s",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: breuken van pizza's",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met breuken van pizza's: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1220,
+  "id": "memory-groot-techniek",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: techniek",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over techniek met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1221,
+  "id": "nonogram-5x5-een-fiets",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een fiets",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een fiets verschijnen."
+ },
+ {
+  "nummer": 1222,
+  "id": "kwartet-insecten",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: insecten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit insecten."
+ },
+ {
+  "nummer": 1223,
+  "id": "woordzoeker-groot-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over landen."
+ },
+ {
+  "nummer": 1224,
+  "id": "ballen-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Ballen vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de ballen in de mand."
+ },
+ {
+  "nummer": 1225,
+  "id": "sommenrace-breuken-van-pizza-s",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: breuken van pizza's",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over breuken van pizza's."
+ },
+ {
+  "nummer": 1226,
+  "id": "memory-met-woorden-geld",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: geld",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema geld bij elkaar."
+ },
+ {
+  "nummer": 1227,
+  "id": "nonogram-5x5-een-uil",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een uil",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een uil verschijnen."
+ },
+ {
+  "nummer": 1228,
+  "id": "kwartet-reptielen",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: reptielen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit reptielen."
+ },
+ {
+  "nummer": 1229,
+  "id": "woordzoeker-met-geheimen-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over landen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1230,
+  "id": "ringenwerpen",
+  "groep": "Arcade en reflex",
+  "naam": "Ringenwerpen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi de ring om de fles."
+ },
+ {
+  "nummer": 1231,
+  "id": "rekenen-breuken-vergelijken",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: breuken vergelijken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met breuken vergelijken: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1232,
+  "id": "memory-in-het-donker-geld",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: geld",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over geld waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1233,
+  "id": "nonogram-5x5-een-vis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een vis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen."
+ },
+ {
+  "nummer": 1234,
+  "id": "kwartet-zeedieren",
+  "groep": "Kaart en bord",
+  "naam": "Kwartet: zeedieren",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Verzamel de vier kaarten van elk onderwerp uit zeedieren."
+ },
+ {
+  "nummer": 1235,
+  "id": "galgje-landen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: landen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema landen letter voor letter."
+ },
+ {
+  "nummer": 1236,
+  "id": "blikgooien",
+  "groep": "Arcade en reflex",
+  "naam": "Blikgooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi de blikjes om."
+ },
+ {
+  "nummer": 1237,
+  "id": "sommenrace-breuken-vergelijken",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: breuken vergelijken",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over breuken vergelijken."
+ },
+ {
+  "nummer": 1238,
+  "id": "memory-groot-geld",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: geld",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over geld met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1239,
+  "id": "nonogram-5x5-een-boom",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een boom",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boom verschijnen."
+ },
+ {
+  "nummer": 1240,
+  "id": "klaverjassen-met-drie",
+  "groep": "Kaart en bord",
+  "naam": "Klaverjassen met drie",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: klaverjassen met drie -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1241,
+  "id": "galgje-met-hints-landen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: landen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over landen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1242,
+  "id": "eendjes-schieten-kermis",
+  "groep": "Arcade en reflex",
+  "naam": "Eendjes schieten (kermis)",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de eendjes op de kermisbaan."
+ },
+ {
+  "nummer": 1243,
+  "id": "rekenen-breuken-optellen-met-dezelfde-noemer",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: breuken optellen met dezelfde noemer",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met breuken optellen met dezelfde noemer: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1244,
+  "id": "memory-met-woorden-reizen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: reizen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema reizen bij elkaar."
+ },
+ {
+  "nummer": 1245,
+  "id": "nonogram-5x5-een-kroon",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een kroon",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kroon verschijnen."
+ },
+ {
+  "nummer": 1246,
+  "id": "bridgedrive",
+  "groep": "Kaart en bord",
+  "naam": "Bridgedrive",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: bridgedrive -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1247,
+  "id": "anagrammen-landen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema landen weer goed."
+ },
+ {
+  "nummer": 1248,
+  "id": "snoepjes-vangen",
+  "groep": "Arcade en reflex",
+  "naam": "Snoepjes vangen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de snoepjes, mis de bommen."
+ },
+ {
+  "nummer": 1249,
+  "id": "sommenrace-breuken-optellen-met-dezelfde-noemer",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: breuken optellen met dezelfde noemer",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over breuken optellen met dezelfde noemer."
+ },
+ {
+  "nummer": 1250,
+  "id": "memory-in-het-donker-reizen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: reizen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over reizen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1251,
+  "id": "nonogram-5x5-een-lamp",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een lamp",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een lamp verschijnen."
+ },
+ {
+  "nummer": 1252,
+  "id": "whist",
+  "groep": "Kaart en bord",
+  "naam": "Whist",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: whist -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1253,
+  "id": "kruiswoordpuzzel-landen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema landen in het rooster."
+ },
+ {
+  "nummer": 1254,
+  "id": "luchtballonnen-prikken",
+  "groep": "Arcade en reflex",
+  "naam": "Luchtballonnen prikken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Knal de ballonnen met pijltjes."
+ },
+ {
+  "nummer": 1255,
+  "id": "rekenen-breuken-vereenvoudigen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: breuken vereenvoudigen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met breuken vereenvoudigen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1256,
+  "id": "memory-groot-reizen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: reizen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over reizen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1257,
+  "id": "nonogram-5x5-een-auto",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een auto",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een auto verschijnen."
+ },
+ {
+  "nummer": 1258,
+  "id": "duizendpoot",
+  "groep": "Kaart en bord",
+  "naam": "Duizendpoot",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: duizendpoot -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1259,
+  "id": "woordladder-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: landen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit landen bij het andere."
+ },
+ {
+  "nummer": 1260,
+  "id": "doolhof-in-beweging",
+  "groep": "Arcade en reflex",
+  "naam": "Doolhof in beweging",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Een muren-doolhof waarvan de muren schuiven."
+ },
+ {
+  "nummer": 1261,
+  "id": "sommenrace-breuken-vereenvoudigen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: breuken vereenvoudigen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over breuken vereenvoudigen."
+ },
+ {
+  "nummer": 1262,
+  "id": "memory-met-woorden-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: sprookjes",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema sprookjes bij elkaar."
+ },
+ {
+  "nummer": 1263,
+  "id": "nonogram-5x5-een-ster",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een ster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een ster verschijnen."
+ },
+ {
+  "nummer": 1264,
+  "id": "poker-texas-hold-em",
+  "groep": "Kaart en bord",
+  "naam": "Poker (Texas hold'em)",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: poker (texas hold'em) -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1265,
+  "id": "lettergrepen-landen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit landen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1266,
+  "id": "zwaartekracht-wisselen",
+  "groep": "Arcade en reflex",
+  "naam": "Zwaartekracht wisselen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Draai de zwaartekracht om en loop op het plafond."
+ },
+ {
+  "nummer": 1267,
+  "id": "rekenen-procenten-van-een-getal",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: procenten van een getal",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met procenten van een getal: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1268,
+  "id": "memory-in-het-donker-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: sprookjes",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over sprookjes waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1269,
+  "id": "nonogram-10x10-een-huis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een huis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een huis verschijnen."
+ },
+ {
+  "nummer": 1270,
+  "id": "poker-five-card-draw",
+  "groep": "Kaart en bord",
+  "naam": "Poker (five card draw)",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: poker (five card draw) -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1271,
+  "id": "rijmwoorden-landen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema landen die op elkaar rijmen."
+ },
+ {
+  "nummer": 1272,
+  "id": "muurklimmen",
+  "groep": "Arcade en reflex",
+  "naam": "Muurklimmen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klim omhoog zonder te vallen."
+ },
+ {
+  "nummer": 1273,
+  "id": "sommenrace-procenten-van-een-getal",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: procenten van een getal",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over procenten van een getal."
+ },
+ {
+  "nummer": 1274,
+  "id": "memory-groot-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: sprookjes",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over sprookjes met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1275,
+  "id": "nonogram-10x10-een-kat",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een kat",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kat verschijnen."
+ },
+ {
+  "nummer": 1276,
+  "id": "baccarat",
+  "groep": "Kaart en bord",
+  "naam": "Baccarat",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: baccarat -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1277,
+  "id": "spelling-landen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema landen."
+ },
+ {
+  "nummer": 1278,
+  "id": "slingeren-aan-touwen",
+  "groep": "Arcade en reflex",
+  "naam": "Slingeren aan touwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zwaai van touw naar touw."
+ },
+ {
+  "nummer": 1279,
+  "id": "rekenen-procenten-erbij-en-eraf",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: procenten erbij en eraf",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met procenten erbij en eraf: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1280,
+  "id": "memory-met-woorden-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: film en televisie",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema film en televisie bij elkaar."
+ },
+ {
+  "nummer": 1281,
+  "id": "nonogram-10x10-een-hart",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een hart",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hart verschijnen."
+ },
+ {
+  "nummer": 1282,
+  "id": "roulette-met-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Roulette met kaarten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: roulette met kaarten -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1283,
+  "id": "dictee-landen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over landen goed over dat je hoort."
+ },
+ {
+  "nummer": 1284,
+  "id": "raket-landen",
+  "groep": "Arcade en reflex",
+  "naam": "Raket landen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Land zachtjes op een klein platform."
+ },
+ {
+  "nummer": 1285,
+  "id": "sommenrace-procenten-erbij-en-eraf",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: procenten erbij en eraf",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over procenten erbij en eraf."
+ },
+ {
+  "nummer": 1286,
+  "id": "memory-in-het-donker-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: film en televisie",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over film en televisie waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1287,
+  "id": "nonogram-10x10-een-raket",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een raket",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een raket verschijnen."
+ },
+ {
+  "nummer": 1288,
+  "id": "kaartenpaar-zoeken",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenpaar zoeken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: kaartenpaar zoeken -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1289,
+  "id": "woorden-sorteren-landen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit landen naar de juiste groep."
+ },
+ {
+  "nummer": 1290,
+  "id": "maanlandschap-rijden",
+  "groep": "Arcade en reflex",
+  "naam": "Maanlandschap rijden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Een maanwagen over heuvels."
+ },
+ {
+  "nummer": 1291,
+  "id": "rekenen-geld-rekenen-tot-10-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: geld rekenen tot 10 euro",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met geld rekenen tot 10 euro: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1292,
+  "id": "memory-groot-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: film en televisie",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over film en televisie met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1293,
+  "id": "nonogram-10x10-een-bloem",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een bloem",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een bloem verschijnen."
+ },
+ {
+  "nummer": 1294,
+  "id": "hogere-kaart-trekken",
+  "groep": "Kaart en bord",
+  "naam": "Hogere kaart trekken",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: hogere kaart trekken -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1295,
+  "id": "zinnen-maken-landen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema landen."
+ },
+ {
+  "nummer": 1296,
+  "id": "zandstorm-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Zandstorm ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf in beweging in een storm."
+ },
+ {
+  "nummer": 1297,
+  "id": "sommenrace-geld-rekenen-tot-10-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: geld rekenen tot 10 euro",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over geld rekenen tot 10 euro."
+ },
+ {
+  "nummer": 1298,
+  "id": "memory-met-woorden-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: geschiedenis",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema geschiedenis bij elkaar."
+ },
+ {
+  "nummer": 1299,
+  "id": "nonogram-10x10-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een boot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boot verschijnen."
+ },
+ {
+  "nummer": 1300,
+  "id": "oorlogje",
+  "groep": "Kaart en bord",
+  "naam": "Oorlogje",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: oorlogje -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1301,
+  "id": "quiz-landen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over landen."
+ },
+ {
+  "nummer": 1302,
+  "id": "sneeuwballen-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Sneeuwballen gooien",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Raak de tegenstander."
+ },
+ {
+  "nummer": 1303,
+  "id": "rekenen-geld-rekenen-tot-100-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: geld rekenen tot 100 euro",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met geld rekenen tot 100 euro: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1304,
+  "id": "memory-in-het-donker-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: geschiedenis",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over geschiedenis waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1305,
+  "id": "nonogram-10x10-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een vogel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vogel verschijnen."
+ },
+ {
+  "nummer": 1306,
+  "id": "sjoelen-met-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Sjoelen met kaarten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: sjoelen met kaarten -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1307,
+  "id": "bingo-landen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: landen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema landen."
+ },
+ {
+  "nummer": 1308,
+  "id": "ijsberen-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "IJsberen ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Glijd over het ijs."
+ },
+ {
+  "nummer": 1309,
+  "id": "sommenrace-geld-rekenen-tot-100-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: geld rekenen tot 100 euro",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over geld rekenen tot 100 euro."
+ },
+ {
+  "nummer": 1310,
+  "id": "memory-groot-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: geschiedenis",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over geschiedenis met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1311,
+  "id": "nonogram-10x10-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een appel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een appel verschijnen."
+ },
+ {
+  "nummer": 1312,
+  "id": "kaartdomino",
+  "groep": "Kaart en bord",
+  "naam": "Kaartdomino",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: kaartdomino -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1313,
+  "id": "letters-rapen-landen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit landen."
+ },
+ {
+  "nummer": 1314,
+  "id": "vos-en-konijn",
+  "groep": "Arcade en reflex",
+  "naam": "Vos en konijn",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang het konijn in een veld."
+ },
+ {
+  "nummer": 1315,
+  "id": "rekenen-teruggeven-van-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: teruggeven van wisselgeld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met teruggeven van wisselgeld: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1316,
+  "id": "memory-met-woorden-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de boerderij bij elkaar."
+ },
+ {
+  "nummer": 1317,
+  "id": "nonogram-10x10-een-sleutel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een sleutel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een sleutel verschijnen."
+ },
+ {
+  "nummer": 1318,
+  "id": "kaartpuzzel",
+  "groep": "Kaart en bord",
+  "naam": "Kaartpuzzel",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: kaartpuzzel -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1319,
+  "id": "woorden-van-vijf-letters-landen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema landen."
+ },
+ {
+  "nummer": 1320,
+  "id": "valk-vliegt",
+  "groep": "Arcade en reflex",
+  "naam": "Valk vliegt",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duik en vang de muis."
+ },
+ {
+  "nummer": 1321,
+  "id": "sommenrace-teruggeven-van-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: teruggeven van wisselgeld",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over teruggeven van wisselgeld."
+ },
+ {
+  "nummer": 1322,
+  "id": "memory-in-het-donker-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de boerderij waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1323,
+  "id": "nonogram-10x10-een-letter",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een letter",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een letter verschijnen."
+ },
+ {
+  "nummer": 1324,
+  "id": "patience-solitaire",
+  "groep": "Kaart en bord",
+  "naam": "Patience (solitaire)",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: patience (solitaire) -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1325,
+  "id": "woorden-aanvullen-landen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit landen."
+ },
+ {
+  "nummer": 1326,
+  "id": "draak-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Draak ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vlieg om de draak heen."
+ },
+ {
+  "nummer": 1327,
+  "id": "rekenen-klok-lezen-hele-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen hele uren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met klok lezen hele uren: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1328,
+  "id": "memory-groot-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de boerderij met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1329,
+  "id": "nonogram-10x10-een-cijfer",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een cijfer",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een cijfer verschijnen."
+ },
+ {
+  "nummer": 1330,
+  "id": "klondike",
+  "groep": "Kaart en bord",
+  "naam": "Klondike",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: klondike -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1331,
+  "id": "wat-hoort-er-niet-bij-landen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van landen past."
+ },
+ {
+  "nummer": 1332,
+  "id": "draak-verslaan",
+  "groep": "Arcade en reflex",
+  "naam": "Draak verslaan",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet de draak met toverschoten."
+ },
+ {
+  "nummer": 1333,
+  "id": "sommenrace-klok-lezen-hele-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen hele uren",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over klok lezen hele uren."
+ },
+ {
+  "nummer": 1334,
+  "id": "memory-met-woorden-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: kunst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema kunst bij elkaar."
+ },
+ {
+  "nummer": 1335,
+  "id": "nonogram-10x10-een-hoed",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een hoed",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hoed verschijnen."
+ },
+ {
+  "nummer": 1336,
+  "id": "yukon",
+  "groep": "Kaart en bord",
+  "naam": "Yukon",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: yukon -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1337,
+  "id": "woordentrap-landen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: landen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit landen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1338,
+  "id": "ruimteschip-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschip bouwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel onderdelen en vlieg weg."
+ },
+ {
+  "nummer": 1339,
+  "id": "rekenen-klok-lezen-halve-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen halve uren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met klok lezen halve uren: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1340,
+  "id": "memory-in-het-donker-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: kunst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kunst waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1341,
+  "id": "nonogram-10x10-een-fiets",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een fiets",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een fiets verschijnen."
+ },
+ {
+  "nummer": 1342,
+  "id": "torens-patience",
+  "groep": "Kaart en bord",
+  "naam": "Torens-patience",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: torens-patience -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1343,
+  "id": "raad-het-woord-met-plaatjes-landen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: landen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit landen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1344,
+  "id": "onderwater-bubbels",
+  "groep": "Arcade en reflex",
+  "naam": "Onderwater-bubbels",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duik en haal lucht."
+ },
+ {
+  "nummer": 1345,
+  "id": "sommenrace-klok-lezen-halve-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen halve uren",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over klok lezen halve uren."
+ },
+ {
+  "nummer": 1346,
+  "id": "memory-groot-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: kunst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kunst met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1347,
+  "id": "nonogram-10x10-een-uil",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een uil",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een uil verschijnen."
+ },
+ {
+  "nummer": 1348,
+  "id": "kaarttorens-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Kaarttorens bouwen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: kaarttorens bouwen -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1349,
+  "id": "verbind-de-woorden-landen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: landen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit landen met de juiste omschrijving."
+ },
+ {
+  "nummer": 1350,
+  "id": "schatten-zoeken-op-zee",
+  "groep": "Arcade en reflex",
+  "naam": "Schatten zoeken op zee",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vind het eiland met de kaart."
+ },
+ {
+  "nummer": 1351,
+  "id": "rekenen-klok-lezen-op-vijf-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen op vijf minuten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met klok lezen op vijf minuten: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1352,
+  "id": "memory-met-woorden-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: gevoelens",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema gevoelens bij elkaar."
+ },
+ {
+  "nummer": 1353,
+  "id": "nonogram-10x10-een-vis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een vis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen."
+ },
+ {
+  "nummer": 1354,
+  "id": "kaartenhuis",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenhuis",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: kaartenhuis -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1355,
+  "id": "woordzoeker-groot-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over beroepen."
+ },
+ {
+  "nummer": 1356,
+  "id": "piratenkanon",
+  "groep": "Arcade en reflex",
+  "naam": "Piratenkanon",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet op de andere schepen."
+ },
+ {
+  "nummer": 1357,
+  "id": "sommenrace-klok-lezen-op-vijf-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen op vijf minuten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over klok lezen op vijf minuten."
+ },
+ {
+  "nummer": 1358,
+  "id": "memory-in-het-donker-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: gevoelens",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over gevoelens waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1359,
+  "id": "nonogram-10x10-een-boom",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een boom",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boom verschijnen."
+ },
+ {
+  "nummer": 1360,
+  "id": "begin-van-een-kaartspel",
+  "groep": "Kaart en bord",
+  "naam": "Begin van een kaartspel",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: begin van een kaartspel -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1361,
+  "id": "woordzoeker-met-geheimen-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over beroepen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1362,
+  "id": "zeeslag-met-kanonnen",
+  "groep": "Arcade en reflex",
+  "naam": "Zeeslag met kanonnen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Raak en ontwijk."
+ },
+ {
+  "nummer": 1363,
+  "id": "rekenen-tijd-rekenen-met-uren-en-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: tijd rekenen met uren en minuten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met tijd rekenen met uren en minuten: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1364,
+  "id": "memory-groot-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: gevoelens",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over gevoelens met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1365,
+  "id": "nonogram-10x10-een-kroon",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een kroon",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kroon verschijnen."
+ },
+ {
+  "nummer": 1366,
+  "id": "schaken-beginner",
+  "groep": "Kaart en bord",
+  "naam": "Schaken (beginner)",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Begin met de basisregels en een eenvoudige tegenstander."
+ },
+ {
+  "nummer": 1367,
+  "id": "galgje-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: beroepen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema beroepen letter voor letter."
+ },
+ {
+  "nummer": 1368,
+  "id": "vliegtuigjes-neerschieten-klassiek",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegtuigjes neerschieten (klassiek)",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Golf na golf aanvallers."
+ },
+ {
+  "nummer": 1369,
+  "id": "sommenrace-tijd-rekenen-met-uren-en-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: tijd rekenen met uren en minuten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over tijd rekenen met uren en minuten."
+ },
+ {
+  "nummer": 1370,
+  "id": "memory-met-woorden-bij-ons-in-nederland",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: bij ons in Nederland",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema bij ons in Nederland bij elkaar."
+ },
+ {
+  "nummer": 1371,
+  "id": "nonogram-10x10-een-lamp",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een lamp",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een lamp verschijnen."
+ },
+ {
+  "nummer": 1372,
+  "id": "schaken-gevorderd",
+  "groep": "Kaart en bord",
+  "naam": "Schaken (gevorderd)",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: schaken (gevorderd) -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1373,
+  "id": "galgje-met-hints-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: beroepen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over beroepen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1374,
+  "id": "lopende-band-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Lopende band ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Ontwijk de dozen op de lopende band."
+ },
+ {
+  "nummer": 1375,
+  "id": "rekenen-maten-meters-en-centimeters",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: maten: meters en centimeters",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met maten: meters en centimeters: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1376,
+  "id": "memory-in-het-donker-bij-ons-in-nederland",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: bij ons in Nederland",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over bij ons in Nederland waarbij de kaartjes eerst heel even te zien zijn."
+ }
+]

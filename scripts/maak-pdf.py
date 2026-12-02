@@ -22,9 +22,14 @@ from cdp import CDP  # noqa: E402
 
 WORTEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(WORTEL, "docs")
-BRON = os.path.join(DOCS, "spellen-500.json")
-HTML_PAD = os.path.join(DOCS, "impressies.html")
-PDF_PAD = os.path.join(DOCS, "speelhal-500-spellen.pdf")
+# Bron, uitvoer en titel zijn te kiezen:
+#   python3 scripts/maak-pdf.py [bron.json] [uitvoer.pdf] [titel]
+BRON = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(DOCS, "spellen-500.json")
+PDF_PAD = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.join(DOCS, "speelhal-500-spellen.pdf")
+TITEL = sys.argv[3] if len(sys.argv) > 3 else "Spellen voor de Speelhal"
+# Het tussenbestand is groot (tientallen MB); dat hoort niet in de repo.
+HTML_PAD = os.path.join(os.environ.get("TMPDIR", "/tmp"),
+                        "impressies-" + os.path.basename(PDF_PAD).replace(".pdf", "") + ".html")
 PROFIEL = os.path.join(tempfile.gettempdir(), "speelhal-pdf-profiel")
 
 PALET = ["#2563eb", "#7c3aed", "#0f9d58", "#e57000", "#0e7490", "#c0272d", "#b45309", "#4d7c0f"]
@@ -158,16 +163,18 @@ def omslag(spellen):
         per[spel["groep"]] = per.get(spel["groep"], 0) + 1
     rijen = "".join("<li>{} <b>({})</b></li>".format(groep, aantal) for groep, aantal in per.items())
     return """<section class="pagina omslag">
-  <div class="groot">500</div>
-  <h1>Spellen voor de Speelhal</h1>
-  <p>De derde werkvoorraad: vijfhonderd spellen die er nog bij kunnen, in dezelfde zes groepen als de
-  andere vierhonderdvijftig. Bij elk spel staat een <b>getekende impressie</b> van hoe het bord eruit
-  kan zien, met het soort (het filter in de site) en het meetlint (wat &ldquo;beste&rdquo; betekent).</p>
+  <div class="groot">{aantal}</div>
+  <h1>{titel}</h1>
+  <p>{inleiding}</p>
   <ul>{rijen}</ul>
   <div class="let-op"><b>Let op:</b> de plaatjes in dit boek zijn ontwerpen die ik zelf heb getekend,
   geen schermafbeeldingen van bestaande spellen. De schermafbeeldingen van de spellen die echt gebouwd
   zijn, staan in de repository onder <code>docs/spelen/</code> en in de README.</div>
-</section>""".format(rijen=rijen)
+</section>""".format(rijen=rijen, titel=TITEL, aantal=len(spellen),
+                       inleiding=("{} spellen die er nog bij kunnen, in dezelfde zes groepen als de rest. "
+                                  "Bij elk spel staat een <b>getekende impressie</b> van hoe het bord eruit kan zien, "
+                                  "met het soort (het filter in de site) en het meetlint (wat &ldquo;beste&rdquo; betekent)."
+                                  ).format(len(spellen)))
 
 
 def main():
@@ -218,10 +225,12 @@ def main():
     with urllib.request.urlopen(verzoek, timeout=10) as antwoord:
         b = CDP(json.load(antwoord)["webSocketDebuggerUrl"])
     try:
+        # Een boek van duizenden pagina's heeft meer geduld nodig dan de standaard 30 seconden.
+        b.sok.settimeout(900)
         b.call("Page.enable")
         b.call("Page.navigate", url="file://" + HTML_PAD)
         begin = time.time()
-        while time.time() - begin < 90:
+        while time.time() - begin < 420:
             if b.js("document.readyState === 'complete' && document.querySelectorAll('.pagina').length > 10"):
                 break
             time.sleep(0.5)

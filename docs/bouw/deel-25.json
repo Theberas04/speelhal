@@ -1,0 +1,1919 @@
+[
+ {
+  "nummer": 1803,
+  "id": "memory-in-het-donker-fruit",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: fruit",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over fruit waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1804,
+  "id": "peg-solitaire",
+  "groep": "Puzzel en logica",
+  "naam": "Peg solitaire",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Sla de pinnetjes tot er één overblijft."
+ },
+ {
+  "nummer": 1805,
+  "id": "dammen-dam-halen",
+  "groep": "Kaart en bord",
+  "naam": "Dammen: dam halen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel dammen: dam halen uit tegen de computer."
+ },
+ {
+  "nummer": 1806,
+  "id": "quiz-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Quiz: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over vervoer."
+ },
+ {
+  "nummer": 1807,
+  "id": "rekenen-met-plus-en-min-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1808,
+  "id": "simon-zegt-fruit",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: fruit",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van fruit en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1809,
+  "id": "vijftienpuzzel-met-plaatje",
+  "groep": "Puzzel en logica",
+  "naam": "Vijftienpuzzel met plaatje",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Schuif een plaatje in elkaar."
+ },
+ {
+  "nummer": 1810,
+  "id": "dammen-met-dubbele-slag",
+  "groep": "Kaart en bord",
+  "naam": "Dammen met dubbele slag",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel dammen met dubbele slag uit tegen de computer."
+ },
+ {
+  "nummer": 1811,
+  "id": "bingo-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Bingo: vervoer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema vervoer."
+ },
+ {
+  "nummer": 1812,
+  "id": "rekenen-met-plus-en-min-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1813,
+  "id": "simon-zegt-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: dieren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van dieren en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1814,
+  "id": "mozaiekpuzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Mozaïekpuzzel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Leg de tegels volgens de aanwijzingen."
+ },
+ {
+  "nummer": 1815,
+  "id": "backgammon-met-blokken",
+  "groep": "Kaart en bord",
+  "naam": "Backgammon met blokken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel backgammon met blokken uit tegen de computer."
+ },
+ {
+  "nummer": 1816,
+  "id": "letters-rapen-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vervoer."
+ },
+ {
+  "nummer": 1817,
+  "id": "rekenen-met-plus-en-min-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1818,
+  "id": "memory-met-zeedieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met zeedieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over zeedieren (bijvoorbeeld vis-krab-zeester-zeehond)."
+ },
+ {
+  "nummer": 1819,
+  "id": "puzzel-op-een-driehoekrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel op een driehoekrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een puzzel op een rooster van driehoeken."
+ },
+ {
+  "nummer": 1820,
+  "id": "tric-trac-met-dobbelstenen",
+  "groep": "Kaart en bord",
+  "naam": "Tric-trac met dobbelstenen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel tric-trac met dobbelstenen uit tegen de computer."
+ },
+ {
+  "nummer": 1821,
+  "id": "woorden-van-vijf-letters-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vervoer."
+ },
+ {
+  "nummer": 1822,
+  "id": "rekenen-met-plus-en-min-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1823,
+  "id": "simon-zegt-zeedieren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: zeedieren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van zeedieren en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1824,
+  "id": "puzzel-op-een-zeshoekrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel op een zeshoekrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een puzzel op een honingraatrooster."
+ },
+ {
+  "nummer": 1825,
+  "id": "stratego-in-het-klein",
+  "groep": "Kaart en bord",
+  "naam": "Stratego in het klein",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel stratego in het klein uit tegen de computer."
+ },
+ {
+  "nummer": 1826,
+  "id": "woorden-aanvullen-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vervoer."
+ },
+ {
+  "nummer": 1827,
+  "id": "rekenen-met-plus-en-min-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1828,
+  "id": "memory-met-voertuigen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met voertuigen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over voertuigen (bijvoorbeeld auto-bus-trein-fiets)."
+ },
+ {
+  "nummer": 1829,
+  "id": "puzzel-op-een-ruitrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel op een ruitrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een puzzel op een ruitvormig rooster."
+ },
+ {
+  "nummer": 1830,
+  "id": "bordspel-vier-op-een-rij",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: vier op een rij",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: vier op een rij uit tegen de computer."
+ },
+ {
+  "nummer": 1831,
+  "id": "wat-hoort-er-niet-bij-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vervoer past."
+ },
+ {
+  "nummer": 1832,
+  "id": "rekenen-met-plus-en-min-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus en min (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus en min op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1833,
+  "id": "memory-groot-voertuigen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: voertuigen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over voertuigen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1834,
+  "id": "puzzel-op-een-cirkelrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel op een cirkelrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een puzzel op een rooster van cirkels."
+ },
+ {
+  "nummer": 1835,
+  "id": "bordspel-vijf-op-een-rij",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: vijf op een rij",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: vijf op een rij uit tegen de computer."
+ },
+ {
+  "nummer": 1836,
+  "id": "woordentrap-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit vervoer die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1837,
+  "id": "sommenrace-met-plus-en-min",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met plus en min",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over plus en min."
+ },
+ {
+  "nummer": 1838,
+  "id": "memory-in-het-donker-voertuigen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: voertuigen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over voertuigen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1839,
+  "id": "puzzel-op-een-onregelmatigrooster",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel op een onregelmatigrooster",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een puzzel op een rooster met ongelijke vakjes."
+ },
+ {
+  "nummer": 1840,
+  "id": "bordspel-negen-op-een-rij",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: negen op een rij",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: negen op een rij uit tegen de computer."
+ },
+ {
+  "nummer": 1841,
+  "id": "raad-het-woord-met-plaatjes-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: vervoer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit vervoer aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1842,
+  "id": "sommentoets-plus-en-min",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets plus en min",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over plus en min -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1843,
+  "id": "simon-zegt-voertuigen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: voertuigen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van voertuigen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1844,
+  "id": "logigram-de-klas",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de klas",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de klas."
+ },
+ {
+  "nummer": 1845,
+  "id": "bordspel-drie-op-een-rij-groot",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: drie op een rij groot",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: drie op een rij groot uit tegen de computer."
+ },
+ {
+  "nummer": 1846,
+  "id": "verbind-de-woorden-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit vervoer met de juiste omschrijving."
+ },
+ {
+  "nummer": 1847,
+  "id": "rekenen-met-keer-en-deel-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1848,
+  "id": "memory-met-kleding",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met kleding",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kleding (bijvoorbeeld sok-schoen-muts-jas)."
+ },
+ {
+  "nummer": 1849,
+  "id": "logigram-de-sportclub",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de sportclub",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de sportclub."
+ },
+ {
+  "nummer": 1850,
+  "id": "bordspel-kebo",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: kebo",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: kebo uit tegen de computer."
+ },
+ {
+  "nummer": 1851,
+  "id": "woordzoeker-planten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema planten in een letterrooster."
+ },
+ {
+  "nummer": 1852,
+  "id": "rekenen-met-keer-en-deel-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1853,
+  "id": "simon-zegt-kleding",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: kleding",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van kleding en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1854,
+  "id": "logigram-de-buurt",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de buurt",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de buurt."
+ },
+ {
+  "nummer": 1855,
+  "id": "bordspel-alquerque",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: alquerque",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: alquerque uit tegen de computer."
+ },
+ {
+  "nummer": 1856,
+  "id": "woordzoeker-groot-planten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over planten."
+ },
+ {
+  "nummer": 1857,
+  "id": "rekenen-met-keer-en-deel-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1858,
+  "id": "memory-met-gereedschap",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met gereedschap",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over gereedschap (bijvoorbeeld hamer-zaag-tang-beitel)."
+ },
+ {
+  "nummer": 1859,
+  "id": "logigram-de-vakantie",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de vakantie",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de vakantie."
+ },
+ {
+  "nummer": 1860,
+  "id": "bordspel-koningsspel",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: koningsspel",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: koningsspel uit tegen de computer."
+ },
+ {
+  "nummer": 1861,
+  "id": "woordzoeker-met-geheimen-planten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over planten waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1862,
+  "id": "rekenen-met-keer-en-deel-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1863,
+  "id": "memory-groot-gereedschap",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: gereedschap",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over gereedschap met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1864,
+  "id": "logigram-de-dieren",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de dieren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de dieren."
+ },
+ {
+  "nummer": 1865,
+  "id": "bordspel-ganzenbord-met-opdrachten",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: ganzenbord met opdrachten",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: ganzenbord met opdrachten uit tegen de computer."
+ },
+ {
+  "nummer": 1866,
+  "id": "galgje-planten",
+  "groep": "Woord en taal",
+  "naam": "Galgje: planten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema planten letter voor letter."
+ },
+ {
+  "nummer": 1867,
+  "id": "rekenen-met-keer-en-deel-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1868,
+  "id": "memory-in-het-donker-gereedschap",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: gereedschap",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over gereedschap waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1869,
+  "id": "logigram-de-trein",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de trein",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de trein."
+ },
+ {
+  "nummer": 1870,
+  "id": "bordspel-levensweg",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: levensweg",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: levensweg uit tegen de computer."
+ },
+ {
+  "nummer": 1871,
+  "id": "galgje-met-hints-planten",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: planten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over planten, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1872,
+  "id": "rekenen-met-keer-en-deel-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer en deel (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer en deel op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1873,
+  "id": "simon-zegt-gereedschap",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: gereedschap",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van gereedschap en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1874,
+  "id": "logigram-de-camping",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de camping",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de camping."
+ },
+ {
+  "nummer": 1875,
+  "id": "bordspel-handel-en-winst",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: handel en winst",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: handel en winst uit tegen de computer."
+ },
+ {
+  "nummer": 1876,
+  "id": "anagrammen-planten",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema planten weer goed."
+ },
+ {
+  "nummer": 1877,
+  "id": "sommenrace-met-keer-en-deel",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met keer en deel",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over keer en deel."
+ },
+ {
+  "nummer": 1878,
+  "id": "memory-met-bloemen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met bloemen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over bloemen (bijvoorbeeld roos-tulp-narcis-dahlia)."
+ },
+ {
+  "nummer": 1879,
+  "id": "logigram-de-markt",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de markt",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de markt."
+ },
+ {
+  "nummer": 1880,
+  "id": "bordspel-wereldreis",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: wereldreis",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: wereldreis uit tegen de computer."
+ },
+ {
+  "nummer": 1881,
+  "id": "kruiswoordpuzzel-planten",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema planten in het rooster."
+ },
+ {
+  "nummer": 1882,
+  "id": "sommentoets-keer-en-deel",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets keer en deel",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over keer en deel -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1883,
+  "id": "memory-groot-bloemen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: bloemen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over bloemen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1884,
+  "id": "logigram-de-familie",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de familie",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de familie."
+ },
+ {
+  "nummer": 1885,
+  "id": "bordspel-spoorwegen-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: spoorwegen bouwen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: spoorwegen bouwen uit tegen de computer."
+ },
+ {
+  "nummer": 1886,
+  "id": "woordladder-planten",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: planten",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit planten bij het andere."
+ },
+ {
+  "nummer": 1887,
+  "id": "rekenen-met-alle-bewerkingen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1888,
+  "id": "memory-in-het-donker-bloemen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: bloemen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over bloemen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1889,
+  "id": "logigram-de-bioscoop",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de bioscoop",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de bioscoop."
+ },
+ {
+  "nummer": 1890,
+  "id": "bordspel-steden-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: steden bouwen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: steden bouwen uit tegen de computer."
+ },
+ {
+  "nummer": 1891,
+  "id": "lettergrepen-planten",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit planten in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1892,
+  "id": "rekenen-met-alle-bewerkingen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1893,
+  "id": "simon-zegt-bloemen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: bloemen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van bloemen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1894,
+  "id": "logigram-het-zwembad",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: het zwembad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in het zwembad."
+ },
+ {
+  "nummer": 1895,
+  "id": "bordspel-eilanden-ontdekken",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: eilanden ontdekken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: eilanden ontdekken uit tegen de computer."
+ },
+ {
+  "nummer": 1896,
+  "id": "rijmwoorden-planten",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema planten die op elkaar rijmen."
+ },
+ {
+  "nummer": 1897,
+  "id": "rekenen-met-alle-bewerkingen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1898,
+  "id": "memory-met-snoep",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met snoep",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over snoep (bijvoorbeeld lolly-drop-toffee-bonbon)."
+ },
+ {
+  "nummer": 1899,
+  "id": "logigram-de-boerderij",
+  "groep": "Puzzel en logica",
+  "naam": "Logigram: de boerderij",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los met aanwijzingen op wie wat doet in de boerderij."
+ },
+ {
+  "nummer": 1900,
+  "id": "bordspel-piratenjacht",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: piratenjacht",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: piratenjacht uit tegen de computer."
+ },
+ {
+  "nummer": 1901,
+  "id": "spelling-planten",
+  "groep": "Woord en taal",
+  "naam": "Spelling: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema planten."
+ },
+ {
+  "nummer": 1902,
+  "id": "rekenen-met-alle-bewerkingen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1903,
+  "id": "memory-groot-snoep",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: snoep",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over snoep met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1904,
+  "id": "verbind-de-stippen-tot-een-tekening",
+  "groep": "Puzzel en logica",
+  "naam": "Verbind de stippen tot een tekening",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Trek lijnen tussen de genummerde stippen."
+ },
+ {
+  "nummer": 1905,
+  "id": "bordspel-schat-zoeken",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: schat zoeken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: schat zoeken uit tegen de computer."
+ },
+ {
+  "nummer": 1906,
+  "id": "dictee-planten",
+  "groep": "Woord en taal",
+  "naam": "Dictee: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over planten goed over dat je hoort."
+ },
+ {
+  "nummer": 1907,
+  "id": "rekenen-met-alle-bewerkingen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1908,
+  "id": "memory-in-het-donker-snoep",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: snoep",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over snoep waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1909,
+  "id": "lijnen-trekken-zonder-te-kruisen",
+  "groep": "Puzzel en logica",
+  "naam": "Lijnen trekken zonder te kruisen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind alle punten zonder lijnen te kruisen."
+ },
+ {
+  "nummer": 1910,
+  "id": "bordspel-kastelen-veroveren",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: kastelen veroveren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: kastelen veroveren uit tegen de computer."
+ },
+ {
+  "nummer": 1911,
+  "id": "woorden-sorteren-planten",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit planten naar de juiste groep."
+ },
+ {
+  "nummer": 1912,
+  "id": "rekenen-met-alle-bewerkingen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met alle bewerkingen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen alle bewerkingen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1913,
+  "id": "simon-zegt-snoep",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: snoep",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van snoep en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1914,
+  "id": "vakjes-tellen",
+  "groep": "Puzzel en logica",
+  "naam": "Vakjes tellen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Hoeveel vierkanten van elke maat zie je?"
+ },
+ {
+  "nummer": 1915,
+  "id": "bordspel-ridders-en-draken",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: ridders en draken",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: ridders en draken uit tegen de computer."
+ },
+ {
+  "nummer": 1916,
+  "id": "zinnen-maken-planten",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema planten."
+ },
+ {
+  "nummer": 1917,
+  "id": "sommenrace-met-alle-bewerkingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met alle bewerkingen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over alle bewerkingen."
+ },
+ {
+  "nummer": 1918,
+  "id": "memory-met-kinderen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met kinderen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over kinderen (bijvoorbeeld jongen-meisje-baby-kleuter)."
+ },
+ {
+  "nummer": 1919,
+  "id": "driehoekjes-tellen",
+  "groep": "Puzzel en logica",
+  "naam": "Driehoekjes tellen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tel de driehoeken in de figuur."
+ },
+ {
+  "nummer": 1920,
+  "id": "bordspel-tovenaarsstrijd",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: tovenaarsstrijd",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: tovenaarsstrijd uit tegen de computer."
+ },
+ {
+  "nummer": 1921,
+  "id": "quiz-planten",
+  "groep": "Woord en taal",
+  "naam": "Quiz: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over planten."
+ },
+ {
+  "nummer": 1922,
+  "id": "sommentoets-alle-bewerkingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets alle bewerkingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over alle bewerkingen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1923,
+  "id": "memory-groot-kinderen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: kinderen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kinderen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1924,
+  "id": "zoek-het-verschil-in-patronen",
+  "groep": "Puzzel en logica",
+  "naam": "Zoek het verschil in patronen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee tegels, één verschil."
+ },
+ {
+  "nummer": 1925,
+  "id": "bingo-planten",
+  "groep": "Woord en taal",
+  "naam": "Bingo: planten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema planten."
+ },
+ {
+  "nummer": 1926,
+  "id": "rekenen-met-breuken-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1927,
+  "id": "memory-in-het-donker-kinderen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: kinderen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over kinderen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1928,
+  "id": "patroon-voortzetten",
+  "groep": "Puzzel en logica",
+  "naam": "Patroon voortzetten",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Welke tegel komt er na?"
+ },
+ {
+  "nummer": 1929,
+  "id": "letters-rapen-planten",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit planten."
+ },
+ {
+  "nummer": 1930,
+  "id": "rekenen-met-breuken-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1931,
+  "id": "simon-zegt-kinderen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: kinderen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van kinderen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1932,
+  "id": "kubus-ontvouwen",
+  "groep": "Puzzel en logica",
+  "naam": "Kubus ontvouwen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Welke bouwplaat hoort bij de kubus?"
+ },
+ {
+  "nummer": 1933,
+  "id": "woorden-van-vijf-letters-planten",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema planten."
+ },
+ {
+  "nummer": 1934,
+  "id": "rekenen-met-breuken-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1935,
+  "id": "memory-met-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over boerderij (bijvoorbeeld koe-schaap-varken-kip)."
+ },
+ {
+  "nummer": 1936,
+  "id": "blokkenbouwsels-natekenen",
+  "groep": "Puzzel en logica",
+  "naam": "Blokkenbouwsels natekenen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Teken het bouwsel na van voren, opzij en boven."
+ },
+ {
+  "nummer": 1937,
+  "id": "woorden-aanvullen-planten",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit planten."
+ },
+ {
+  "nummer": 1938,
+  "id": "rekenen-met-breuken-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1939,
+  "id": "memory-groot-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over boerderij met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1940,
+  "id": "spiegelen",
+  "groep": "Puzzel en logica",
+  "naam": "Spiegelen",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Maak het spiegelbeeld af."
+ },
+ {
+  "nummer": 1941,
+  "id": "wat-hoort-er-niet-bij-planten",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van planten past."
+ },
+ {
+  "nummer": 1942,
+  "id": "rekenen-met-breuken-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1943,
+  "id": "memory-in-het-donker-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: boerderij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over boerderij waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1944,
+  "id": "draaien-en-schuiven",
+  "groep": "Puzzel en logica",
+  "naam": "Draaien en schuiven",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Welke figuur is alleen gedraaid?"
+ },
+ {
+  "nummer": 1945,
+  "id": "woordentrap-planten",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: planten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit planten die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1946,
+  "id": "rekenen-met-breuken-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met breuken (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen breuken op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1947,
+  "id": "simon-zegt-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: boerderij",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van boerderij en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1948,
+  "id": "tangram-met-een-voorbeeld",
+  "groep": "Puzzel en logica",
+  "naam": "Tangram met een voorbeeld",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Leg de figuur precies na."
+ },
+ {
+  "nummer": 1949,
+  "id": "raad-het-woord-met-plaatjes-planten",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: planten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit planten aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1950,
+  "id": "sommenrace-met-breuken",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met breuken",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over breuken."
+ },
+ {
+  "nummer": 1951,
+  "id": "simon-zegt-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: muziekinstrumenten",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van muziekinstrumenten en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1952,
+  "id": "dobbelsteen-netten",
+  "groep": "Puzzel en logica",
+  "naam": "Dobbelsteen-netten",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Welk netje vouwt tot een kubus?"
+ },
+ {
+  "nummer": 1953,
+  "id": "verbind-de-woorden-planten",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: planten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit planten met de juiste omschrijving."
+ },
+ {
+  "nummer": 1954,
+  "id": "sommentoets-breuken",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets breuken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over breuken -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1955,
+  "id": "memory-met-vruchten-van-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vruchten van de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over vruchten van de zomer (bijvoorbeeld kers-aardbei-framboos-braam)."
+ },
+ {
+  "nummer": 1956,
+  "id": "torens-van-hanoi-met-vier-schijven",
+  "groep": "Puzzel en logica",
+  "naam": "Torens van Hanoi met vier schijven",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een klassieker met vier schijven."
+ },
+ {
+  "nummer": 1957,
+  "id": "woordzoeker-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema het lichaam in een letterrooster."
+ },
+ {
+  "nummer": 1958,
+  "id": "rekenen-met-procenten-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1959,
+  "id": "memory-groot-vruchten-van-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vruchten van de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vruchten van de zomer met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1960,
+  "id": "puzzel-24-punt",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: 24-punt",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind negen stippen met vier lijnen."
+ },
+ {
+  "nummer": 1961,
+  "id": "woordzoeker-groot-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over het lichaam."
+ },
+ {
+  "nummer": 1962,
+  "id": "rekenen-met-procenten-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1963,
+  "id": "memory-in-het-donker-vruchten-van-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vruchten van de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vruchten van de zomer waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1964,
+  "id": "puzzel-het-luie-paard",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: het luie paard",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Los de sprongen op het schaakbord op."
+ },
+ {
+  "nummer": 1965,
+  "id": "woordzoeker-met-geheimen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over het lichaam waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1966,
+  "id": "rekenen-met-procenten-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1967,
+  "id": "simon-zegt-vruchten-van-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: vruchten van de zomer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van vruchten van de zomer en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1968,
+  "id": "kleuren-zonder-buren",
+  "groep": "Puzzel en logica",
+  "naam": "Kleuren zonder buren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kleur de kaart met zo min mogelijk kleuren."
+ },
+ {
+  "nummer": 1969,
+  "id": "galgje-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Galgje: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema het lichaam letter voor letter."
+ },
+ {
+  "nummer": 1970,
+  "id": "rekenen-met-procenten-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1971,
+  "id": "memory-met-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over winter (bijvoorbeeld sneeuw-schaats-want-want-muts)."
+ },
+ {
+  "nummer": 1972,
+  "id": "puzzel-de-wolf-de-geit-en-de-kool",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: de wolf, de geit en de kool",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Steek over zonder iets op te eten."
+ },
+ {
+  "nummer": 1973,
+  "id": "galgje-met-hints-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over het lichaam, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1974,
+  "id": "rekenen-met-procenten-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1975,
+  "id": "memory-groot-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over winter met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1976,
+  "id": "puzzel-de-kan-met-water",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: de kan met water",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Meet precies vier liter af."
+ },
+ {
+  "nummer": 1977,
+  "id": "anagrammen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema het lichaam weer goed."
+ },
+ {
+  "nummer": 1978,
+  "id": "rekenen-met-procenten-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met procenten (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen procenten op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1979,
+  "id": "memory-in-het-donker-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over winter waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1980,
+  "id": "puzzel-de-brug-over",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: de brug over",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Steek over binnen de tijd."
+ },
+ {
+  "nummer": 1981,
+  "id": "kruiswoordpuzzel-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema het lichaam in het rooster."
+ },
+ {
+  "nummer": 1982,
+  "id": "sommenrace-met-procenten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met procenten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over procenten."
+ },
+ {
+  "nummer": 1983,
+  "id": "simon-zegt-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: winter",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van winter en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1984,
+  "id": "puzzel-de-kapotte-lift",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel: de kapotte lift",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de juiste verdiepingen."
+ },
+ {
+  "nummer": 1985,
+  "id": "woordladder-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit het lichaam bij het andere."
+ },
+ {
+  "nummer": 1986,
+  "id": "sommentoets-procenten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets procenten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over procenten -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1987,
+  "id": "memory-groot-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: weer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over weer met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1988,
+  "id": "lettergrepen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit het lichaam in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1989,
+  "id": "rekenen-met-kommagetallen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1990,
+  "id": "memory-in-het-donker-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: weer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over weer waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1991,
+  "id": "rijmwoorden-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema het lichaam die op elkaar rijmen."
+ },
+ {
+  "nummer": 1992,
+  "id": "rekenen-met-kommagetallen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1993,
+  "id": "simon-zegt-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: weer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van weer en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1994,
+  "id": "spelling-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Spelling: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 1995,
+  "id": "rekenen-met-kommagetallen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1996,
+  "id": "memory-groot-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vlaggen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1997,
+  "id": "dictee-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Dictee: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over het lichaam goed over dat je hoort."
+ },
+ {
+  "nummer": 1998,
+  "id": "rekenen-met-kommagetallen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1999,
+  "id": "memory-in-het-donker-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vlaggen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2000,
+  "id": "woorden-sorteren-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit het lichaam naar de juiste groep."
+ },
+ {
+  "nummer": 2001,
+  "id": "rekenen-met-kommagetallen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2002,
+  "id": "simon-zegt-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van vlaggen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2003,
+  "id": "zinnen-maken-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 2004,
+  "id": "rekenen-met-kommagetallen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2005,
+  "id": "memory-groot-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: letters",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over letters met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2006,
+  "id": "quiz-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Quiz: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over het lichaam."
+ },
+ {
+  "nummer": 2007,
+  "id": "sommenrace-met-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen."
+ },
+ {
+  "nummer": 2008,
+  "id": "memory-in-het-donker-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: letters",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over letters waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2009,
+  "id": "bingo-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Bingo: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 2010,
+  "id": "sommentoets-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over kommagetallen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2011,
+  "id": "simon-zegt-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: letters",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van letters en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2012,
+  "id": "letters-rapen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit het lichaam."
+ },
+ {
+  "nummer": 2013,
+  "id": "rekenen-met-geld-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2014,
+  "id": "memory-met-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met cijfers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over cijfers (bijvoorbeeld 1-2-3-4)."
+ },
+ {
+  "nummer": 2015,
+  "id": "woorden-van-vijf-letters-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema het lichaam."
+ }
+]

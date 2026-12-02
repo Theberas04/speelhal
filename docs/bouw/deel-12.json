@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 501,
+  "id": "buizenpuzzel-met-afsluiters",
+  "groep": "Puzzel en logica",
+  "naam": "Buizenpuzzel met afsluiters",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kranen die open en dicht moeten."
+ },
+ {
+  "nummer": 502,
+  "id": "vloeistofpuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Vloeistofpuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Meer kleuren, minder ruimte."
+ },
+ {
+  "nummer": 503,
+  "id": "blokkenpuzzel-met-gewichten",
+  "groep": "Puzzel en logica",
+  "naam": "Blokkenpuzzel met gewichten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Elk blok heeft een gewicht."
+ },
+ {
+  "nummer": 504,
+  "id": "puzzel-met-spiegels",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met spiegels",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Laat het licht alle doelen raken."
+ },
+ {
+  "nummer": 505,
+  "id": "domino-puzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Domino-puzzel",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Alle sommen moeten kloppen."
+ },
+ {
+  "nummer": 506,
+  "id": "torens-van-hanoi-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Torens van Hanoi groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zeven schijven."
+ },
+ {
+  "nummer": 507,
+  "id": "doolhof-met-sleutels-en-deuren",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels en deuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Eerst zoeken, dan pas verder."
+ },
+ {
+  "nummer": 508,
+  "id": "doolhof-van-de-dag",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof van de dag",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke dag een nieuw doolhof."
+ },
+ {
+  "nummer": 509,
+  "id": "doolhof-in-het-donker",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof in het donker",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Je ziet alleen wat dichtbij is."
+ },
+ {
+  "nummer": 510,
+  "id": "schuifpuzzel-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 6×6",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zes bij zes: flink schuiven."
+ },
+ {
+  "nummer": 511,
+  "id": "schuifpuzzel-met-tekens",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel met tekens",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Cijfers en letters door elkaar."
+ },
+ {
+  "nummer": 512,
+  "id": "kubuspuzzel-4x4",
+  "groep": "Puzzel en logica",
+  "naam": "Kubuspuzzel 4×4",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De wraak van de kubus."
+ },
+ {
+  "nummer": 513,
+  "id": "kubuspuzzel-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Kubuspuzzel 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Voor de doorgewinterde draaier."
+ },
+ {
+  "nummer": 514,
+  "id": "kubus-met-patroon",
+  "groep": "Puzzel en logica",
+  "naam": "Kubus met patroon",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Geen kleur per kant, maar een tekening."
+ },
+ {
+  "nummer": 515,
+  "id": "schaakpuzzel-mat-in-3",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: mat in 3",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Drie zetten vooruit denken."
+ },
+ {
+  "nummer": 516,
+  "id": "schaakpuzzel-het-offer",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: het offer",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind het offer dat wint."
+ },
+ {
+  "nummer": 517,
+  "id": "schaakpuzzel-torenmat",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: torenmat",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat met toren en koning."
+ },
+ {
+  "nummer": 518,
+  "id": "schaakpuzzel-loperparen",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: loperparen",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Twee lopers tegen een koning."
+ },
+ {
+  "nummer": 519,
+  "id": "schaakpuzzel-pionpromotie",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: pionpromotie",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Haal de dame."
+ },
+ {
+  "nummer": 520,
+  "id": "schaakpuzzel-de-vork",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de vork",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Val twee stukken tegelijk aan."
+ },
+ {
+  "nummer": 521,
+  "id": "schaakpuzzel-de-penning",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de penning",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Zet een stuk vast."
+ },
+ {
+  "nummer": 522,
+  "id": "schaakpuzzel-de-ontdekking",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: de ontdekking",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Val aan door weg te gaan."
+ },
+ {
+  "nummer": 523,
+  "id": "schaakpuzzel-dame-eindspel",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: dame-eindspel",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Mat in het eindspel."
+ },
+ {
+  "nummer": 524,
+  "id": "schaakpuzzel-verdedigen",
+  "groep": "Puzzel en logica",
+  "naam": "Schaakpuzzel: verdedigen",
+  "soort": "denken",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Vind de enige redding."
+ },
+ {
+  "nummer": 525,
+  "id": "woordzoeker-20x20",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker 20×20",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Groot rooster, veel woorden."
+ },
+ {
+  "nummer": 526,
+  "id": "woordzoeker-met-diagonalen",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker met diagonalen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles staat schuin."
+ },
+ {
+  "nummer": 527,
+  "id": "woordzoeker-achterstevoren",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker achterstevoren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woorden staan omgekeerd."
+ },
+ {
+  "nummer": 528,
+  "id": "woordzoeker-met-twee-thema-s",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker met twee thema's",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Twee onderwerpen door elkaar."
+ },
+ {
+  "nummer": 529,
+  "id": "woordzoeker-tegen-de-klok",
+  "groep": "Puzzel en logica",
+  "naam": "Woordzoeker tegen de klok",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles binnen drie minuten."
+ },
+ {
+  "nummer": 530,
+  "id": "kruiswoord-15x15",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord 15×15",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een flink kruiswoord."
+ },
+ {
+  "nummer": 531,
+  "id": "kruiswoord-met-thema",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord met thema",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Alles uit één onderwerp."
+ },
+ {
+  "nummer": 532,
+  "id": "kruiswoord-met-hints",
+  "groep": "Puzzel en logica",
+  "naam": "Kruiswoord met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Hulp bij de lastige woorden."
+ },
+ {
+  "nummer": 533,
+  "id": "zweedse-puzzel-met-plaatjes",
+  "groep": "Puzzel en logica",
+  "naam": "Zweedse puzzel met plaatjes",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Met afbeeldingen als aanwijzing."
+ },
+ {
+  "nummer": 534,
+  "id": "filippine-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Filippine groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel letters zelf te vinden."
+ },
+ {
+  "nummer": 535,
+  "id": "cryptogram-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Cryptogram groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange zinnen met cijfers."
+ },
+ {
+  "nummer": 536,
+  "id": "cryptogram-met-hints",
+  "groep": "Puzzel en logica",
+  "naam": "Cryptogram met hints",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Letters die je cadeau krijgt."
+ },
+ {
+  "nummer": 537,
+  "id": "puzzelreeks-van-tien",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzelreeks van tien",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien kleine puzzels na elkaar."
+ },
+ {
+  "nummer": 538,
+  "id": "puzzel-van-de-week",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel van de week",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Elke week één grote puzzel."
+ },
+ {
+  "nummer": 539,
+  "id": "getallenkruiswoord-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Getallenkruiswoord groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Lange getallen, veel kruisjes."
+ },
+ {
+  "nummer": 540,
+  "id": "pijlenpuzzel-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Pijlenpuzzel groot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Veel pijlen, één oplossing."
+ },
+ {
+  "nummer": 541,
+  "id": "magisch-vierkant-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Magisch vierkant 5×5",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Som 65 in elke richting."
+ },
+ {
+  "nummer": 542,
+  "id": "zevensprong-groot",
+  "groep": "Puzzel en logica",
+  "naam": "Zevensprong groot",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Groter bord, meer stappen."
+ },
+ {
+  "nummer": 543,
+  "id": "vormenpuzzel-in-de-ruimte",
+  "groep": "Puzzel en logica",
+  "naam": "Vormenpuzzel in de ruimte",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Bouw het blok passend."
+ },
+ {
+  "nummer": 544,
+  "id": "puzzel-met-water-en-vuur",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met water en vuur",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Ontwijk wat pijn doet."
+ },
+ {
+  "nummer": 545,
+  "id": "rekenen-met-lucifers",
+  "groep": "Puzzel en logica",
+  "naam": "Rekenen met lucifers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Maak de som kloppend."
+ },
+ {
+  "nummer": 546,
+  "id": "puzzel-met-gewichten-en-schalen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met gewichten en schalen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind het gewicht van elk blok."
+ },
+ {
+  "nummer": 547,
+  "id": "puzzel-met-de-oneerlijke-handelaar",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de oneerlijke handelaar",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie bedriegt er?"
+ },
+ {
+  "nummer": 548,
+  "id": "puzzel-met-de-lift",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de lift",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie stapt waar in en uit?"
+ },
+ {
+  "nummer": 549,
+  "id": "puzzel-met-de-kaarsen",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de kaarsen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe lang branden ze?"
+ },
+ {
+  "nummer": 550,
+  "id": "puzzel-met-de-veerboot",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met de veerboot",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe vaak moet hij heen en weer?"
+ }
+]

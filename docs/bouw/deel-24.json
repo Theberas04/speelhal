@@ -1,0 +1,1919 @@
+[
+ {
+  "nummer": 1590,
+  "id": "zwemrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zwemrace",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het ritme en win."
+ },
+ {
+  "nummer": 1591,
+  "id": "cijferreeksen-afmaken",
+  "groep": "Getal en rekenen",
+  "naam": "Cijferreeksen afmaken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de reeks logisch voort."
+ },
+ {
+  "nummer": 1592,
+  "id": "memory-in-het-donker-feest-en-taart",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: feest en taart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feest en taart waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1593,
+  "id": "skyscrapers",
+  "groep": "Puzzel en logica",
+  "naam": "Skyscrapers",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet gebouwen neer die van buitenaf te tellen zijn."
+ },
+ {
+  "nummer": 1594,
+  "id": "chicane",
+  "groep": "Kaart en bord",
+  "naam": "Chicane",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: chicane -- gooi en scoor."
+ },
+ {
+  "nummer": 1595,
+  "id": "wat-hoort-er-niet-bij-sport",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van sport past."
+ },
+ {
+  "nummer": 1596,
+  "id": "zeilen-in-de-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Zeilen in de wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stuur de boot door de boeien."
+ },
+ {
+  "nummer": 1597,
+  "id": "sudoku-met-sommen-sanmo",
+  "groep": "Getal en rekenen",
+  "naam": "Sudoku met sommen (Sanmo)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vul sommen in het rooster in."
+ },
+ {
+  "nummer": 1598,
+  "id": "memory-groot-feest-en-taart",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: feest en taart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feest en taart met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1599,
+  "id": "battleships-puzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Battleships (puzzel)",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de vloot met alleen de randgetallen."
+ },
+ {
+  "nummer": 1600,
+  "id": "dobbelstenen-torens",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelstenen-torens",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelstenen-torens -- gooi en scoor."
+ },
+ {
+  "nummer": 1601,
+  "id": "woordentrap-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit sport die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1602,
+  "id": "surfen-op-de-golf",
+  "groep": "Arcade en reflex",
+  "naam": "Surfen op de golf",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf op het board."
+ },
+ {
+  "nummer": 1603,
+  "id": "geld-sorteren",
+  "groep": "Getal en rekenen",
+  "naam": "Geld sorteren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Sleep munten en briefjes naar de juiste waarde."
+ },
+ {
+  "nummer": 1604,
+  "id": "memory-met-woorden-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de zomer bij elkaar."
+ },
+ {
+  "nummer": 1605,
+  "id": "doolhof-bos",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: bos",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema bos."
+ },
+ {
+  "nummer": 1606,
+  "id": "dobbelbingo",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelbingo",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelbingo -- gooi en scoor."
+ },
+ {
+  "nummer": 1607,
+  "id": "raad-het-woord-met-plaatjes-sport",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: sport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit sport aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1608,
+  "id": "vliegeren",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegeren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de vlieger in de lucht."
+ },
+ {
+  "nummer": 1609,
+  "id": "boodschappen-lijstje-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Boodschappen lijstje rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat kost dit mandje bij elkaar?"
+ },
+ {
+  "nummer": 1610,
+  "id": "memory-in-het-donker-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de zomer waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1611,
+  "id": "doolhof-met-sleutels-bos",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: bos",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema bos waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1612,
+  "id": "dobbelsom",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelsom",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelsom -- gooi en scoor."
+ },
+ {
+  "nummer": 1613,
+  "id": "verbind-de-woorden-sport",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit sport met de juiste omschrijving."
+ },
+ {
+  "nummer": 1614,
+  "id": "raket-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Raket bouwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel onderdelen voor de lancering."
+ },
+ {
+  "nummer": 1615,
+  "id": "klokkijken-met-wijzers",
+  "groep": "Getal en rekenen",
+  "naam": "Klokkijken met wijzers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de wijzers op de juiste tijd."
+ },
+ {
+  "nummer": 1616,
+  "id": "memory-groot-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de zomer met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1617,
+  "id": "doolhof-grot",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: grot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema grot."
+ },
+ {
+  "nummer": 1618,
+  "id": "dobbel-meer-of-minder",
+  "groep": "Kaart en bord",
+  "naam": "Dobbel-meer-of-minder",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbel-meer-of-minder -- gooi en scoor."
+ },
+ {
+  "nummer": 1619,
+  "id": "woordzoeker-groot-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over muziek."
+ },
+ {
+  "nummer": 1620,
+  "id": "astronaut-op-de-maan",
+  "groep": "Arcade en reflex",
+  "naam": "Astronaut op de maan",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring over kraters."
+ },
+ {
+  "nummer": 1621,
+  "id": "kalender-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kalender-rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel dagen tot die datum?"
+ },
+ {
+  "nummer": 1622,
+  "id": "memory-met-woorden-de-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de winter bij elkaar."
+ },
+ {
+  "nummer": 1623,
+  "id": "doolhof-met-sleutels-grot",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: grot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema grot waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1624,
+  "id": "luizenleven-met-dobbelstenen",
+  "groep": "Kaart en bord",
+  "naam": "Luizenleven met dobbelstenen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: luizenleven met dobbelstenen -- gooi en scoor."
+ },
+ {
+  "nummer": 1625,
+  "id": "woordzoeker-met-geheimen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over muziek waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1626,
+  "id": "zwaartekracht-torens",
+  "groep": "Arcade en reflex",
+  "naam": "Zwaartekracht-torens",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stapel zo hoog als de zwaartekracht toelaat."
+ },
+ {
+  "nummer": 1627,
+  "id": "temperatuur-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Temperatuur rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Verschillen tussen temperaturen uitrekenen."
+ },
+ {
+  "nummer": 1628,
+  "id": "memory-in-het-donker-de-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de winter waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1629,
+  "id": "doolhof-kasteel",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: kasteel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema kasteel."
+ },
+ {
+  "nummer": 1630,
+  "id": "knobbelen",
+  "groep": "Kaart en bord",
+  "naam": "Knobbelen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: knobbelen -- gooi en scoor."
+ },
+ {
+  "nummer": 1631,
+  "id": "galgje-muziek",
+  "groep": "Woord en taal",
+  "naam": "Galgje: muziek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema muziek letter voor letter."
+ },
+ {
+  "nummer": 1632,
+  "id": "ruimtepuin-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimtepuin ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf in baan om de aarde."
+ },
+ {
+  "nummer": 1633,
+  "id": "gemiddelde-van-je-cijfers",
+  "groep": "Getal en rekenen",
+  "naam": "Gemiddelde van je cijfers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken je gemiddelde rapportcijfer uit."
+ },
+ {
+  "nummer": 1634,
+  "id": "memory-groot-de-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de winter met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1635,
+  "id": "doolhof-met-sleutels-kasteel",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: kasteel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema kasteel waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1636,
+  "id": "dobbelen-om-de-beurt",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelen om de beurt",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelen om de beurt -- gooi en scoor."
+ },
+ {
+  "nummer": 1637,
+  "id": "galgje-met-hints-muziek",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: muziek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over muziek, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1638,
+  "id": "poppentheater-optreden",
+  "groep": "Arcade en reflex",
+  "naam": "Poppentheater optreden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op de juiste pop op het juiste moment."
+ },
+ {
+  "nummer": 1639,
+  "id": "rekenen-met-plus-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1640,
+  "id": "memory-met-woorden-de-herfst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de herfst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de herfst bij elkaar."
+ },
+ {
+  "nummer": 1641,
+  "id": "doolhof-stad",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: stad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema stad."
+ },
+ {
+  "nummer": 1642,
+  "id": "zeeslag-met-dobbelstenen",
+  "groep": "Kaart en bord",
+  "naam": "Zeeslag met dobbelstenen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: zeeslag met dobbelstenen -- gooi en scoor."
+ },
+ {
+  "nummer": 1643,
+  "id": "anagrammen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema muziek weer goed."
+ },
+ {
+  "nummer": 1644,
+  "id": "orkest-dirigeren",
+  "groep": "Arcade en reflex",
+  "naam": "Orkest dirigeren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het ritme en houd het orkest bijeen."
+ },
+ {
+  "nummer": 1645,
+  "id": "rekenen-met-plus-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1646,
+  "id": "memory-in-het-donker-de-herfst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de herfst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de herfst waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1647,
+  "id": "doolhof-met-sleutels-stad",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: stad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema stad waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1648,
+  "id": "klaverjassen-voor-beginners",
+  "groep": "Kaart en bord",
+  "naam": "Klaverjassen voor beginners",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel klaverjassen voor beginners uit tegen de computer."
+ },
+ {
+  "nummer": 1649,
+  "id": "kruiswoordpuzzel-muziek",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema muziek in het rooster."
+ },
+ {
+  "nummer": 1650,
+  "id": "drummen-op-het-ritme",
+  "groep": "Arcade en reflex",
+  "naam": "Drummen op het ritme",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sla precies op de tel."
+ },
+ {
+  "nummer": 1651,
+  "id": "rekenen-met-plus-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1652,
+  "id": "memory-groot-de-herfst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de herfst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de herfst met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1653,
+  "id": "doolhof-onder-water",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: onder water",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema onder water."
+ },
+ {
+  "nummer": 1654,
+  "id": "klaverjassen-in-tweetallen",
+  "groep": "Kaart en bord",
+  "naam": "Klaverjassen in tweetallen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel klaverjassen in tweetallen uit tegen de computer."
+ },
+ {
+  "nummer": 1655,
+  "id": "woordladder-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: muziek",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit muziek bij het andere."
+ },
+ {
+  "nummer": 1656,
+  "id": "piano-spelen-met-acht-toetsen",
+  "groep": "Arcade en reflex",
+  "naam": "Piano spelen met acht toetsen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Volg het liedje dat knippert."
+ },
+ {
+  "nummer": 1657,
+  "id": "rekenen-met-plus-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1658,
+  "id": "memory-met-woorden-de-lente",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de lente",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de lente bij elkaar."
+ },
+ {
+  "nummer": 1659,
+  "id": "doolhof-met-sleutels-onder-water",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: onder water",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema onder water waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1660,
+  "id": "hartenjagen-met-drie",
+  "groep": "Kaart en bord",
+  "naam": "Hartenjagen met drie",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel hartenjagen met drie uit tegen de computer."
+ },
+ {
+  "nummer": 1661,
+  "id": "lettergrepen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit muziek in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1662,
+  "id": "dansen-op-de-maat",
+  "groep": "Arcade en reflex",
+  "naam": "Dansen op de maat",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Volg de pijlen."
+ },
+ {
+  "nummer": 1663,
+  "id": "rekenen-met-plus-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1664,
+  "id": "memory-in-het-donker-de-lente",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de lente",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de lente waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1665,
+  "id": "doolhof-de-ruimte",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: de ruimte",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema de ruimte."
+ },
+ {
+  "nummer": 1666,
+  "id": "pesten-met-regels",
+  "groep": "Kaart en bord",
+  "naam": "Pesten met regels",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel pesten met regels uit tegen de computer."
+ },
+ {
+  "nummer": 1667,
+  "id": "rijmwoorden-muziek",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema muziek die op elkaar rijmen."
+ },
+ {
+  "nummer": 1668,
+  "id": "karaoke-met-timing",
+  "groep": "Arcade en reflex",
+  "naam": "Karaoke met timing",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op de maat van het liedje."
+ },
+ {
+  "nummer": 1669,
+  "id": "rekenen-met-plus-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met plus (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen plus op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1670,
+  "id": "memory-groot-de-lente",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de lente",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de lente met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1671,
+  "id": "doolhof-met-sleutels-de-ruimte",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: de ruimte",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema de ruimte waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1672,
+  "id": "pesten-zonder-regels",
+  "groep": "Kaart en bord",
+  "naam": "Pesten zonder regels",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel pesten zonder regels uit tegen de computer."
+ },
+ {
+  "nummer": 1673,
+  "id": "spelling-muziek",
+  "groep": "Woord en taal",
+  "naam": "Spelling: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema muziek."
+ },
+ {
+  "nummer": 1674,
+  "id": "schilderen-binnen-de-lijnen",
+  "groep": "Arcade en reflex",
+  "naam": "Schilderen binnen de lijnen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Kleur precies binnen de rand."
+ },
+ {
+  "nummer": 1675,
+  "id": "sommenrace-met-plus",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met plus",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over plus."
+ },
+ {
+  "nummer": 1676,
+  "id": "memory-met-woorden-huisdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: huisdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema huisdieren bij elkaar."
+ },
+ {
+  "nummer": 1677,
+  "id": "doolhof-sneeuw",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: sneeuw",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema sneeuw."
+ },
+ {
+  "nummer": 1678,
+  "id": "jokeren-met-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Jokeren met kaarten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel jokeren met kaarten uit tegen de computer."
+ },
+ {
+  "nummer": 1679,
+  "id": "dictee-muziek",
+  "groep": "Woord en taal",
+  "naam": "Dictee: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over muziek goed over dat je hoort."
+ },
+ {
+  "nummer": 1680,
+  "id": "tegels-leggen-in-tempo",
+  "groep": "Arcade en reflex",
+  "naam": "Tegels leggen in tempo",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Leg het patroon voor de tijd om is."
+ },
+ {
+  "nummer": 1681,
+  "id": "sommentoets-plus",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets plus",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over plus -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1682,
+  "id": "memory-in-het-donker-huisdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: huisdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over huisdieren waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1683,
+  "id": "doolhof-met-sleutels-sneeuw",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: sneeuw",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema sneeuw waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1684,
+  "id": "jokeren-met-stenen",
+  "groep": "Kaart en bord",
+  "naam": "Jokeren met stenen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel jokeren met stenen uit tegen de computer."
+ },
+ {
+  "nummer": 1685,
+  "id": "woorden-sorteren-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit muziek naar de juiste groep."
+ },
+ {
+  "nummer": 1686,
+  "id": "glas-in-lood-in-elkaar-zetten",
+  "groep": "Arcade en reflex",
+  "naam": "Glas-in-lood in elkaar zetten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schuif de stukjes op hun plek."
+ },
+ {
+  "nummer": 1687,
+  "id": "rekenen-met-min-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1688,
+  "id": "memory-groot-huisdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: huisdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over huisdieren met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1689,
+  "id": "doolhof-woestijn",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: woestijn",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema woestijn."
+ },
+ {
+  "nummer": 1690,
+  "id": "rummikub",
+  "groep": "Kaart en bord",
+  "naam": "Rummikub",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel rummikub uit tegen de computer."
+ },
+ {
+  "nummer": 1691,
+  "id": "zinnen-maken-muziek",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema muziek."
+ },
+ {
+  "nummer": 1692,
+  "id": "rekenen-met-min-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1693,
+  "id": "memory-met-woorden-boerderijdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: boerderijdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema boerderijdieren bij elkaar."
+ },
+ {
+  "nummer": 1694,
+  "id": "doolhof-met-sleutels-woestijn",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: woestijn",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema woestijn waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1695,
+  "id": "rummikub-met-tijd",
+  "groep": "Kaart en bord",
+  "naam": "Rummikub met tijd",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel rummikub met tijd uit tegen de computer."
+ },
+ {
+  "nummer": 1696,
+  "id": "quiz-muziek",
+  "groep": "Woord en taal",
+  "naam": "Quiz: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over muziek."
+ },
+ {
+  "nummer": 1697,
+  "id": "rekenen-met-min-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1698,
+  "id": "memory-in-het-donker-boerderijdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: boerderijdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over boerderijdieren waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1699,
+  "id": "doolhof-tuin",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: tuin",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema tuin."
+ },
+ {
+  "nummer": 1700,
+  "id": "sjoelbak-met-tellen",
+  "groep": "Kaart en bord",
+  "naam": "Sjoelbak met tellen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel sjoelbak met tellen uit tegen de computer."
+ },
+ {
+  "nummer": 1701,
+  "id": "bingo-muziek",
+  "groep": "Woord en taal",
+  "naam": "Bingo: muziek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema muziek."
+ },
+ {
+  "nummer": 1702,
+  "id": "rekenen-met-min-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1703,
+  "id": "memory-groot-boerderijdieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: boerderijdieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over boerderijdieren met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1704,
+  "id": "doolhof-met-sleutels-tuin",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: tuin",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema tuin waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1705,
+  "id": "snooker",
+  "groep": "Kaart en bord",
+  "naam": "Snooker",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel snooker uit tegen de computer."
+ },
+ {
+  "nummer": 1706,
+  "id": "letters-rapen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit muziek."
+ },
+ {
+  "nummer": 1707,
+  "id": "rekenen-met-min-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1708,
+  "id": "memory-met-woorden-wilde-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: wilde dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema wilde dieren bij elkaar."
+ },
+ {
+  "nummer": 1709,
+  "id": "doolhof-school",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: school",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema school."
+ },
+ {
+  "nummer": 1710,
+  "id": "pool",
+  "groep": "Kaart en bord",
+  "naam": "Pool",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel pool uit tegen de computer."
+ },
+ {
+  "nummer": 1711,
+  "id": "woorden-van-vijf-letters-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema muziek."
+ },
+ {
+  "nummer": 1712,
+  "id": "rekenen-met-min-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met min (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen min op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1713,
+  "id": "memory-in-het-donker-wilde-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: wilde dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over wilde dieren waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1714,
+  "id": "doolhof-met-sleutels-school",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: school",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema school waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1715,
+  "id": "kegelen",
+  "groep": "Kaart en bord",
+  "naam": "Kegelen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel kegelen uit tegen de computer."
+ },
+ {
+  "nummer": 1716,
+  "id": "woorden-aanvullen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit muziek."
+ },
+ {
+  "nummer": 1717,
+  "id": "sommenrace-met-min",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met min",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over min."
+ },
+ {
+  "nummer": 1718,
+  "id": "memory-groot-wilde-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: wilde dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over wilde dieren met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1719,
+  "id": "doolhof-spookhuis",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: spookhuis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema spookhuis."
+ },
+ {
+  "nummer": 1720,
+  "id": "darten-301",
+  "groep": "Kaart en bord",
+  "naam": "Darten: 301",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel darten: 301 uit tegen de computer."
+ },
+ {
+  "nummer": 1721,
+  "id": "wat-hoort-er-niet-bij-muziek",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van muziek past."
+ },
+ {
+  "nummer": 1722,
+  "id": "sommentoets-min",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets min",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over min -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1723,
+  "id": "memory-met-woorden-vogels",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: vogels",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema vogels bij elkaar."
+ },
+ {
+  "nummer": 1724,
+  "id": "doolhof-met-sleutels-spookhuis",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: spookhuis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema spookhuis waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1725,
+  "id": "darten-501",
+  "groep": "Kaart en bord",
+  "naam": "Darten: 501",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel darten: 501 uit tegen de computer."
+ },
+ {
+  "nummer": 1726,
+  "id": "woordentrap-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: muziek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit muziek die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1727,
+  "id": "rekenen-met-keer-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1728,
+  "id": "memory-in-het-donker-vogels",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vogels",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vogels waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1729,
+  "id": "doolhof-dierenpark",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: dierenpark",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema dierenpark."
+ },
+ {
+  "nummer": 1730,
+  "id": "darten-cricket",
+  "groep": "Kaart en bord",
+  "naam": "Darten: cricket",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel darten: cricket uit tegen de computer."
+ },
+ {
+  "nummer": 1731,
+  "id": "raad-het-woord-met-plaatjes-muziek",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: muziek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit muziek aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1732,
+  "id": "rekenen-met-keer-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1733,
+  "id": "memory-groot-vogels",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vogels",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vogels met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1734,
+  "id": "doolhof-met-sleutels-dierenpark",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: dierenpark",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema dierenpark waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1735,
+  "id": "dominoblokken-leggen",
+  "groep": "Kaart en bord",
+  "naam": "Dominoblokken leggen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel dominoblokken leggen uit tegen de computer."
+ },
+ {
+  "nummer": 1736,
+  "id": "verbind-de-woorden-muziek",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit muziek met de juiste omschrijving."
+ },
+ {
+  "nummer": 1737,
+  "id": "rekenen-met-keer-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1738,
+  "id": "memory-met-woorden-vissen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: vissen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema vissen bij elkaar."
+ },
+ {
+  "nummer": 1739,
+  "id": "doolhof-mijn",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: mijn",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema mijn."
+ },
+ {
+  "nummer": 1740,
+  "id": "mexican-train",
+  "groep": "Kaart en bord",
+  "naam": "Mexican train",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel mexican train uit tegen de computer."
+ },
+ {
+  "nummer": 1741,
+  "id": "woordzoeker-groot-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over vervoer."
+ },
+ {
+  "nummer": 1742,
+  "id": "rekenen-met-keer-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1743,
+  "id": "memory-in-het-donker-vissen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vissen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vissen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1744,
+  "id": "doolhof-met-sleutels-mijn",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: mijn",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema mijn waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1745,
+  "id": "mahjong",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel mahjong uit tegen de computer."
+ },
+ {
+  "nummer": 1746,
+  "id": "woordzoeker-met-geheimen-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over vervoer waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1747,
+  "id": "rekenen-met-keer-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1748,
+  "id": "memory-groot-vissen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vissen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vissen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1749,
+  "id": "doolhof-wolken",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: wolken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema wolken."
+ },
+ {
+  "nummer": 1750,
+  "id": "mahjong-solitaire-2",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong-solitaire",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel mahjong-solitaire uit tegen de computer."
+ },
+ {
+  "nummer": 1751,
+  "id": "galgje-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Galgje: vervoer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema vervoer letter voor letter."
+ },
+ {
+  "nummer": 1752,
+  "id": "rekenen-met-keer-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met keer (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen keer op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1753,
+  "id": "memory-met-woorden-insecten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: insecten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema insecten bij elkaar."
+ },
+ {
+  "nummer": 1754,
+  "id": "doolhof-met-sleutels-wolken",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: wolken",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema wolken waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1755,
+  "id": "mahjong-in-drie-lagen",
+  "groep": "Kaart en bord",
+  "naam": "Mahjong in drie lagen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel mahjong in drie lagen uit tegen de computer."
+ },
+ {
+  "nummer": 1756,
+  "id": "galgje-met-hints-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: vervoer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over vervoer, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1757,
+  "id": "sommenrace-met-keer",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met keer",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over keer."
+ },
+ {
+  "nummer": 1758,
+  "id": "memory-in-het-donker-insecten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: insecten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over insecten waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1759,
+  "id": "doolhof-nacht",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: nacht",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema nacht."
+ },
+ {
+  "nummer": 1760,
+  "id": "solitair-met-klok",
+  "groep": "Kaart en bord",
+  "naam": "Solitair met klok",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel solitair met klok uit tegen de computer."
+ },
+ {
+  "nummer": 1761,
+  "id": "anagrammen-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema vervoer weer goed."
+ },
+ {
+  "nummer": 1762,
+  "id": "sommentoets-keer",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets keer",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over keer -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 1763,
+  "id": "memory-groot-insecten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: insecten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over insecten met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1764,
+  "id": "doolhof-met-sleutels-nacht",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: nacht",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema nacht waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1765,
+  "id": "puzzelkaarten-leggen",
+  "groep": "Kaart en bord",
+  "naam": "Puzzelkaarten leggen",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel puzzelkaarten leggen uit tegen de computer."
+ },
+ {
+  "nummer": 1766,
+  "id": "kruiswoordpuzzel-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema vervoer in het rooster."
+ },
+ {
+  "nummer": 1767,
+  "id": "rekenen-met-deel-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1768,
+  "id": "memory-met-woorden-reptielen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: reptielen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema reptielen bij elkaar."
+ },
+ {
+  "nummer": 1769,
+  "id": "doolhof-doolhof-met-deuren",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: doolhof met deuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema doolhof met deuren."
+ },
+ {
+  "nummer": 1770,
+  "id": "bordspel-molens",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: molens",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: molens uit tegen de computer."
+ },
+ {
+  "nummer": 1771,
+  "id": "woordladder-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: vervoer",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vervoer bij het andere."
+ },
+ {
+  "nummer": 1772,
+  "id": "rekenen-met-deel-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1773,
+  "id": "memory-in-het-donker-reptielen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: reptielen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over reptielen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1774,
+  "id": "doolhof-met-sleutels-doolhof-met-deuren",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: doolhof met deuren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema doolhof met deuren waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1775,
+  "id": "bordspel-vos-en-ganzen",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: vos en ganzen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: vos en ganzen uit tegen de computer."
+ },
+ {
+  "nummer": 1776,
+  "id": "lettergrepen-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit vervoer in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1777,
+  "id": "rekenen-met-deel-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1778,
+  "id": "memory-groot-reptielen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: reptielen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over reptielen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1779,
+  "id": "schuifpuzzel-3x3",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 3x3",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 3 bij 3."
+ },
+ {
+  "nummer": 1780,
+  "id": "bordspel-dammen-met-drie",
+  "groep": "Kaart en bord",
+  "naam": "Bordspel: dammen met drie",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bordspel: dammen met drie uit tegen de computer."
+ },
+ {
+  "nummer": 1781,
+  "id": "rijmwoorden-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema vervoer die op elkaar rijmen."
+ },
+ {
+  "nummer": 1782,
+  "id": "rekenen-met-deel-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1783,
+  "id": "memory-met-woorden-zeedieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: zeedieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema zeedieren bij elkaar."
+ },
+ {
+  "nummer": 1784,
+  "id": "schuifpuzzel-4x4",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 4x4",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 4 bij 4."
+ },
+ {
+  "nummer": 1785,
+  "id": "schaken-eindspel-oefenen",
+  "groep": "Kaart en bord",
+  "naam": "Schaken: eindspel oefenen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel schaken: eindspel oefenen uit tegen de computer."
+ },
+ {
+  "nummer": 1786,
+  "id": "spelling-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Spelling: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema vervoer."
+ },
+ {
+  "nummer": 1787,
+  "id": "rekenen-met-deel-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1788,
+  "id": "memory-in-het-donker-zeedieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: zeedieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over zeedieren waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1789,
+  "id": "schuifpuzzel-5x5",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 5x5",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 5 bij 5."
+ },
+ {
+  "nummer": 1790,
+  "id": "schaken-openingen-leren",
+  "groep": "Kaart en bord",
+  "naam": "Schaken: openingen leren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel schaken: openingen leren uit tegen de computer."
+ },
+ {
+  "nummer": 1791,
+  "id": "dictee-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Dictee: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over vervoer goed over dat je hoort."
+ },
+ {
+  "nummer": 1792,
+  "id": "rekenen-met-deel-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met deel (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen deel op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1793,
+  "id": "memory-groot-zeedieren",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: zeedieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over zeedieren met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1794,
+  "id": "schuifpuzzel-6x6-2",
+  "groep": "Puzzel en logica",
+  "naam": "Schuifpuzzel 6x6",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Schuif de vakjes in de goede volgorde in een rooster van 6 bij 6."
+ },
+ {
+  "nummer": 1795,
+  "id": "schaken-pasklaar",
+  "groep": "Kaart en bord",
+  "naam": "Schaken: pasklaar",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel schaken: pasklaar uit tegen de computer."
+ },
+ {
+  "nummer": 1796,
+  "id": "woorden-sorteren-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: vervoer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit vervoer naar de juiste groep."
+ },
+ {
+  "nummer": 1797,
+  "id": "sommenrace-met-deel",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met deel",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over deel."
+ },
+ {
+  "nummer": 1798,
+  "id": "memory-groot-fruit",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: fruit",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over fruit met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1799,
+  "id": "pentomino-s",
+  "groep": "Puzzel en logica",
+  "naam": "Pentomino's",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Leg de puzzelstukken in het rooster."
+ },
+ {
+  "nummer": 1800,
+  "id": "schaakpuzzel-van-de-dag",
+  "groep": "Kaart en bord",
+  "naam": "Schaakpuzzel van de dag",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel schaakpuzzel van de dag uit tegen de computer."
+ },
+ {
+  "nummer": 1801,
+  "id": "zinnen-maken-vervoer",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: vervoer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema vervoer."
+ },
+ {
+  "nummer": 1802,
+  "id": "sommentoets-deel",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets deel",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over deel -- hoe hoog scoor jij?"
+ }
+]
