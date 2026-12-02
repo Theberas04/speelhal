@@ -66,7 +66,6 @@
 
   function teken() {
     stift.fillStyle = "#0b0f1a"; stift.fillRect(0, 0, B, H);
-    RIJ * 0; // rijen van boven naar beneden tekenen
     for (var r = 0; r < RIJ; r++) {
       var y = r * CEL;
       if (r === 0) stift.fillStyle = "#3b2a5a";

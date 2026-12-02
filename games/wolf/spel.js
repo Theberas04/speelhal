@@ -28,13 +28,15 @@
   function gevaar() {
     var kant = { L: [], R: [] };
     for (var n in items) kant[items[n]].push(n);
-    ["L", "R"].forEach(function (k) {
-      if (k === boer) return; // de boer houdt toezicht
+    var oevers = ["L", "R"];
+    for (var i = 0; i < oevers.length; i++) {
+      var k = oevers[i];
+      if (k === boer) continue; // de boer houdt toezicht
       var heeft = kant[k];
-      if (heeft.indexOf("wolf") >= 0 && heeft.indexOf("geit") >= 0) return einde(false, "De wolf at de geit op.");
-      if (heeft.indexOf("geit") >= 0 && heeft.indexOf("kool") >= 0) return einde(false, "De geit at de kool op.");
-    });
-    return null;
+      if (heeft.indexOf("wolf") >= 0 && heeft.indexOf("geit") >= 0) { einde(false, "De wolf at de geit op."); return true; }
+      if (heeft.indexOf("geit") >= 0 && heeft.indexOf("kool") >= 0) { einde(false, "De geit at de kool op."); return true; }
+    }
+    return false;
   }
   function vaar() {
     if (klaar) return;
@@ -42,7 +44,7 @@
     if (boot) { items[boot] = boer; boot = null; }
     zetten++; Speelhal.bezig(zetten);
     var fout = gevaar();
-    if (fout === null && items.wolf === "R" && items.geit === "R" && items.kool === "R") {
+    if (!fout && items.wolf === "R" && items.geit === "R" && items.kool === "R") {
       klaar = true; meld.textContent = "Alles veilig aan de overkant! (" + zetten + " overtochten)";
       Speelhal.klaar({ score: Math.max(1, 200 - zetten), zetten: zetten, gewonnen: true, detail: zetten + " overtochten" });
     }

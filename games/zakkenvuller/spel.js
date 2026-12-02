@@ -1,4 +1,7 @@
 // Zakkenvuller: stop zoveel mogelijk waarde in de tas zonder te zwaar te worden.
+// Dit is het klassieke "knapzak"-raadsel: elk voorwerp heeft een gewicht en een
+// waarde, en je moet met een beperkt gewicht zo veel mogelijk waarde meenemen.
+// Er is geen timer; denk rustig na en reken af als je tevreden bent.
 (function () {
   "use strict";
   var vlak = document.getElementById("vlak");
@@ -13,7 +16,7 @@
     { naam: "Mes", gewicht: 2, waarde: 7 },
     { naam: "Fles water", gewicht: 4, waarde: 6 }
   ];
-  var in tas, klaar;
+  var inTas, klaar;
   var sch = document.createElement("div");
   sch.style.cssText = "display:flex;flex-direction:column;gap:8px;max-width:460px";
   vlak.appendChild(sch);
@@ -23,13 +26,13 @@
   vlak.appendChild(knop);
 
   function nieuw() {
-    in tas = {}; klaar = false;
+    inTas = {}; klaar = false;
     meld.textContent = "De tas mag " + MAX + " kilo wegen. Klik spullen aan of uit.";
     Speelhal.bezig(0); teken();
   }
-  function gewicht() { return SPULLEN.reduce(function (s, p) { return s + (in tas[p.naam] ? p.gewicht : 0); }, 0); }
-  function waarde() { return SPULLEN.reduce(function (s, p) { return s + (in tas[p.naam] ? p.waarde : 0); }, 0); }
-  function wissel(naam) { if (klaar) return; in tas[naam] = !in tas[naam]; Speelhal.bezig(waarde()); teken(); }
+  function gewicht() { return SPULLEN.reduce(function (s, p) { return s + (inTas[p.naam] ? p.gewicht : 0); }, 0); }
+  function waarde() { return SPULLEN.reduce(function (s, p) { return s + (inTas[p.naam] ? p.waarde : 0); }, 0); }
+  function wissel(naam) { if (klaar) return; inTas[naam] = !inTas[naam]; Speelhal.bezig(waarde()); teken(); }
   function reken() {
     if (klaar) return;
     if (gewicht() > MAX) { meld.textContent = "Te zwaar! Haal iets weg."; return; }
@@ -41,7 +44,7 @@
     sch.innerHTML = "";
     SPULLEN.forEach(function (p) {
       var rij = document.createElement("div");
-      var aan = !!in tas[p.naam];
+      var aan = !!inTas[p.naam];
       rij.style.cssText = "display:flex;justify-content:space-between;gap:10px;padding:.4rem .7rem;border-radius:9px;cursor:pointer;border:1px solid " + (aan ? "#2563eb" : "#e6e8f0") + ";background:" + (aan ? "#e8efff" : "#fff");
       rij.textContent = p.naam + " \u2014 " + p.gewicht + " kg, waarde " + p.waarde;
       rij.addEventListener("click", function () { wissel(p.naam); });

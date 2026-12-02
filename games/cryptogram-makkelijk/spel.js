@@ -63,9 +63,15 @@
       w.style.cssText = "display:inline-block;margin:0 .6rem";
       woord.split("").forEach(function (l) {
         var cel = document.createElement("span");
-        cel.style.cssText = "display:inline-block;min-width:1.1rem;border-bottom:2px solid #1b1f2a;margin:0 1px";
-        var c = waar[l];
-        cel.textContent = ingevuld[c] || "_";
+        cel.style.cssText = "display:inline-block;min-width:1.1rem;border-bottom:2px solid #1b1f2a;margin:0 1px;font-size:1.1rem";
+        var c = waar[l], ingevuldLetter = ingevuld[c];
+        if (ingevuldLetter) {
+          cel.textContent = ingevuldLetter;
+        } else {
+          cel.textContent = c;
+          cel.style.color = "#2563eb";
+          cel.style.fontSize = ".9rem";
+        }
         w.appendChild(cel);
       });
       frase.appendChild(w);

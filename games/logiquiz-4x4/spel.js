@@ -5,12 +5,12 @@
   var HUIZEN = 4;
   var KAT = [{"kop": "Naam", "opties": ["Anna", "Bram", "Cato", "Daan"], "oplossing": ["Bram", "Anna", "Cato", "Daan"]}, {"kop": "Dier", "opties": ["hond", "kat", "vis", "vogel"], "oplossing": ["hond", "vis", "kat", "vogel"]}];
   var AANWIJZINGEN = ["Bram woont in huis 1.", "De vis woont in huis 2.", "Anna woont direct links van de kattenvrouw.", "Cato woont niet in huis 4.", "Daan houdt van vogels.", "De hond woont in huis 1."];
-  var keuze = [], zetten, klaar;
+  var zetten, klaar, bord;
 
   var sch = document.createElement("div");
   sch.style.cssText = "display:flex;flex-direction:column;gap:10px;max-width:720px;align-items:center";
   vlak.appendChild(sch);
-  var bord = document.createElement("div");
+  bord = document.createElement("div");
   bord.className = "grid";
   bord.style.gridTemplateColumns = "auto repeat(" + KAT.length + ", 118px)";
   bord.style.gap = "6px";
@@ -23,8 +23,6 @@
   sch.appendChild(bord); sch.appendChild(lijst); sch.appendChild(knop); sch.appendChild(meld);
 
   function nieuw() {
-    keuze = [];
-    for (var i = 0; i < HUIZEN * KAT.length; i++) keuze.push("");
     zetten = 0; klaar = false;
     meld.textContent = "Vul elke cel in en druk op Controleer.";
     lijst.innerHTML = "";
@@ -53,27 +51,28 @@
             var op = document.createElement("option"); op.value = o; op.textContent = o; sel.appendChild(op);
           });
         })(c);
-        var idx = h * KAT.length + c;
-        sel.value = keuze[idx];
-        (function (i) {
-          sel.addEventListener("change", function () {
-            keuze[i] = sel.value; zetten++; Speelhal.bezig(zetten);
-          });
-        })(idx);
+        sel.addEventListener("change", function () { zetten++; Speelhal.bezig(zetten); });
         bord.appendChild(sel);
       }
     }
   }
 
+  function lees() {
+    var sels = bord.querySelectorAll("select"), uit = [];
+    for (var i = 0; i < sels.length; i++) uit.push(sels[i].value);
+    return uit;
+  }
+
   function kijk() {
     if (klaar) return;
-    for (var i = 0; i < keuze.length; i++) {
-      if (keuze[i] === "") { meld.textContent = "Nog niet alles is ingevuld."; return; }
+    var keuzes = lees();
+    for (var i = 0; i < keuzes.length; i++) {
+      if (keuzes[i] === "") { meld.textContent = "Nog niet alles is ingevuld."; return; }
     }
     var goed = true;
     for (var c = 0; c < KAT.length; c++) {
       for (var h = 0; h < HUIZEN; h++) {
-        if (keuze[h * KAT.length + c] !== KAT[c].oplossing[h]) goed = false;
+        if (keuzes[h * KAT.length + c] !== KAT[c].oplossing[h]) goed = false;
       }
     }
     if (goed) {

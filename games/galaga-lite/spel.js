@@ -13,7 +13,6 @@
     for (var r = 0; r < 3; r++) for (var c = 0; c < 6; c++) {
       vijanden.push({ x: 70 + c * 60, y: 40 + r * 40, huis: { x: 70 + c * 60, y: 40 + r * 40 }, duik: false, levend: true });
     }
-    golf *= 1;
   }
 
   function nieuw() {

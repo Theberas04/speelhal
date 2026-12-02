@@ -33,7 +33,7 @@
     if (keuze === -1) { if (buizen[i].length) keuze = i; }
     else if (keuze === i) keuze = -1;
     else { if (schenk(keuze, i)) { zetten++; Speelhal.bezig(zetten); } keuze = -1; }
-    teken(); controleer();
+    teken(); klaarheid();
   }
   function klaarheid() {
     for (var i = 0; i < buizen.length; i++) {
