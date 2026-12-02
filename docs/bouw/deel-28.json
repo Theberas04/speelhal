@@ -1,1919 +1,470 @@
 [
  {
-  "nummer": 2442,
-  "id": "wat-hoort-er-niet-bij-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? geschiedenis",
-  "soort": "woord",
+  "nummer": 1315,
+  "id": "rekenen-teruggeven-van-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: teruggeven van wisselgeld",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van geschiedenis past."
+  "uitleg": "Rekenspel met teruggeven van wisselgeld: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2443,
-  "id": "woordentrap-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit geschiedenis die steeds een letter langer worden."
- },
- {
-  "nummer": 2444,
-  "id": "raad-het-woord-met-plaatjes-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit geschiedenis aan de hand van tekeningen."
- },
- {
-  "nummer": 2445,
-  "id": "verbind-de-woorden-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit geschiedenis met de juiste omschrijving."
- },
- {
-  "nummer": 2446,
-  "id": "woordzoeker-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema de boerderij in een letterrooster."
- },
- {
-  "nummer": 2447,
-  "id": "woordzoeker-groot-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over de boerderij."
- },
- {
-  "nummer": 2448,
-  "id": "woordzoeker-met-geheimen-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over de boerderij waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2449,
-  "id": "galgje-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Galgje: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema de boerderij letter voor letter."
- },
- {
-  "nummer": 2450,
-  "id": "galgje-met-hints-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over de boerderij, met een hint bij elke fout."
- },
- {
-  "nummer": 2451,
-  "id": "anagrammen-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema de boerderij weer goed."
- },
- {
-  "nummer": 2452,
-  "id": "kruiswoordpuzzel-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema de boerderij in het rooster."
- },
- {
-  "nummer": 2453,
-  "id": "woordladder-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: de boerderij",
-  "soort": "woord",
+  "nummer": 1316,
+  "id": "memory-met-woorden-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de boerderij",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit de boerderij bij het andere."
+  "uitleg": "Zoek de woorden uit het thema de boerderij bij elkaar."
  },
  {
-  "nummer": 2454,
-  "id": "lettergrepen-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: de boerderij",
-  "soort": "woord",
+  "nummer": 1317,
+  "id": "nonogram-10x10-een-sleutel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een sleutel",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit de boerderij in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een sleutel verschijnen."
  },
  {
-  "nummer": 2455,
-  "id": "rijmwoorden-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema de boerderij die op elkaar rijmen."
- },
- {
-  "nummer": 2456,
-  "id": "spelling-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Spelling: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema de boerderij."
- },
- {
-  "nummer": 2457,
-  "id": "dictee-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Dictee: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over de boerderij goed over dat je hoort."
- },
- {
-  "nummer": 2458,
-  "id": "woorden-sorteren-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit de boerderij naar de juiste groep."
- },
- {
-  "nummer": 2459,
-  "id": "zinnen-maken-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema de boerderij."
- },
- {
-  "nummer": 2460,
-  "id": "quiz-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Quiz: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over de boerderij."
- },
- {
-  "nummer": 2461,
-  "id": "bingo-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Bingo: de boerderij",
-  "soort": "woord",
+  "nummer": 1318,
+  "id": "kaartpuzzel",
+  "groep": "Kaart en bord",
+  "naam": "Kaartpuzzel",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema de boerderij."
+  "uitleg": "Kaartspel: kaartpuzzel -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2462,
-  "id": "letters-rapen-de-boerderij",
+  "nummer": 1319,
+  "id": "woorden-van-vijf-letters-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: de boerderij",
+  "naam": "Woorden van vijf letters: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de boerderij."
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema landen."
  },
  {
-  "nummer": 2463,
-  "id": "woorden-van-vijf-letters-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: de boerderij",
-  "soort": "woord",
+  "nummer": 1320,
+  "id": "valk-vliegt",
+  "groep": "Arcade en reflex",
+  "naam": "Valk vliegt",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de boerderij."
+  "uitleg": "Duik en vang de muis."
  },
  {
-  "nummer": 2464,
-  "id": "woorden-aanvullen-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: de boerderij",
-  "soort": "woord",
+  "nummer": 1321,
+  "id": "sommenrace-teruggeven-van-wisselgeld",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: teruggeven van wisselgeld",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit de boerderij."
+  "uitleg": "Race tegen de klok met sommen over teruggeven van wisselgeld."
  },
  {
-  "nummer": 2465,
-  "id": "wat-hoort-er-niet-bij-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van de boerderij past."
- },
- {
-  "nummer": 2466,
-  "id": "woordentrap-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit de boerderij die steeds een letter langer worden."
- },
- {
-  "nummer": 2467,
-  "id": "raad-het-woord-met-plaatjes-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit de boerderij aan de hand van tekeningen."
- },
- {
-  "nummer": 2468,
-  "id": "verbind-de-woorden-de-boerderij",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: de boerderij",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit de boerderij met de juiste omschrijving."
- },
- {
-  "nummer": 2469,
-  "id": "woordzoeker-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema kunst in een letterrooster."
- },
- {
-  "nummer": 2470,
-  "id": "woordzoeker-groot-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over kunst."
- },
- {
-  "nummer": 2471,
-  "id": "woordzoeker-met-geheimen-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over kunst waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2472,
-  "id": "galgje-kunst",
-  "groep": "Woord en taal",
-  "naam": "Galgje: kunst",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema kunst letter voor letter."
- },
- {
-  "nummer": 2473,
-  "id": "galgje-met-hints-kunst",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: kunst",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over kunst, met een hint bij elke fout."
- },
- {
-  "nummer": 2474,
-  "id": "anagrammen-kunst",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema kunst weer goed."
- },
- {
-  "nummer": 2475,
-  "id": "kruiswoordpuzzel-kunst",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema kunst in het rooster."
- },
- {
-  "nummer": 2476,
-  "id": "woordladder-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: kunst",
-  "soort": "woord",
+  "nummer": 1322,
+  "id": "memory-in-het-donker-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de boerderij",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit kunst bij het andere."
+  "uitleg": "Memory over de boerderij waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2477,
-  "id": "lettergrepen-kunst",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: kunst",
-  "soort": "woord",
+  "nummer": 1323,
+  "id": "nonogram-10x10-een-letter",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een letter",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit kunst in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een letter verschijnen."
  },
  {
-  "nummer": 2478,
-  "id": "rijmwoorden-kunst",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema kunst die op elkaar rijmen."
- },
- {
-  "nummer": 2479,
-  "id": "spelling-kunst",
-  "groep": "Woord en taal",
-  "naam": "Spelling: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema kunst."
- },
- {
-  "nummer": 2480,
-  "id": "dictee-kunst",
-  "groep": "Woord en taal",
-  "naam": "Dictee: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over kunst goed over dat je hoort."
- },
- {
-  "nummer": 2481,
-  "id": "woorden-sorteren-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit kunst naar de juiste groep."
- },
- {
-  "nummer": 2482,
-  "id": "zinnen-maken-kunst",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema kunst."
- },
- {
-  "nummer": 2483,
-  "id": "quiz-kunst",
-  "groep": "Woord en taal",
-  "naam": "Quiz: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over kunst."
- },
- {
-  "nummer": 2484,
-  "id": "bingo-kunst",
-  "groep": "Woord en taal",
-  "naam": "Bingo: kunst",
-  "soort": "woord",
+  "nummer": 1324,
+  "id": "patience-solitaire",
+  "groep": "Kaart en bord",
+  "naam": "Patience (solitaire)",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema kunst."
+  "uitleg": "Kaartspel: patience (solitaire) -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2485,
-  "id": "letters-rapen-kunst",
+  "nummer": 1325,
+  "id": "woorden-aanvullen-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: kunst",
+  "naam": "Woorden aanvullen: landen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit landen."
+ },
+ {
+  "nummer": 1326,
+  "id": "draak-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Draak ontwijken",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kunst."
+  "uitleg": "Vlieg om de draak heen."
  },
  {
-  "nummer": 2486,
-  "id": "woorden-van-vijf-letters-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: kunst",
-  "soort": "woord",
+  "nummer": 1327,
+  "id": "rekenen-klok-lezen-hele-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen hele uren",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kunst."
+  "uitleg": "Rekenspel met klok lezen hele uren: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2487,
-  "id": "woorden-aanvullen-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit kunst."
- },
- {
-  "nummer": 2488,
-  "id": "wat-hoort-er-niet-bij-kunst",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van kunst past."
- },
- {
-  "nummer": 2489,
-  "id": "woordentrap-kunst",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: kunst",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit kunst die steeds een letter langer worden."
- },
- {
-  "nummer": 2490,
-  "id": "raad-het-woord-met-plaatjes-kunst",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: kunst",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit kunst aan de hand van tekeningen."
- },
- {
-  "nummer": 2491,
-  "id": "verbind-de-woorden-kunst",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: kunst",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit kunst met de juiste omschrijving."
- },
- {
-  "nummer": 2492,
-  "id": "woordzoeker-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema gevoelens in een letterrooster."
- },
- {
-  "nummer": 2493,
-  "id": "woordzoeker-groot-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over gevoelens."
- },
- {
-  "nummer": 2494,
-  "id": "woordzoeker-met-geheimen-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over gevoelens waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2495,
-  "id": "galgje-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Galgje: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema gevoelens letter voor letter."
- },
- {
-  "nummer": 2496,
-  "id": "galgje-met-hints-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over gevoelens, met een hint bij elke fout."
- },
- {
-  "nummer": 2497,
-  "id": "anagrammen-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema gevoelens weer goed."
- },
- {
-  "nummer": 2498,
-  "id": "kruiswoordpuzzel-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema gevoelens in het rooster."
- },
- {
-  "nummer": 2499,
-  "id": "woordladder-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: gevoelens",
-  "soort": "woord",
+  "nummer": 1328,
+  "id": "memory-groot-de-boerderij",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de boerderij",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit gevoelens bij het andere."
+  "uitleg": "Memory over de boerderij met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2500,
-  "id": "lettergrepen-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: gevoelens",
-  "soort": "woord",
+  "nummer": 1329,
+  "id": "nonogram-10x10-een-cijfer",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een cijfer",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit gevoelens in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een cijfer verschijnen."
  },
  {
-  "nummer": 2501,
-  "id": "rijmwoorden-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema gevoelens die op elkaar rijmen."
- },
- {
-  "nummer": 2502,
-  "id": "spelling-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Spelling: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema gevoelens."
- },
- {
-  "nummer": 2503,
-  "id": "dictee-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Dictee: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over gevoelens goed over dat je hoort."
- },
- {
-  "nummer": 2504,
-  "id": "woorden-sorteren-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit gevoelens naar de juiste groep."
- },
- {
-  "nummer": 2505,
-  "id": "zinnen-maken-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema gevoelens."
- },
- {
-  "nummer": 2506,
-  "id": "quiz-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Quiz: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over gevoelens."
- },
- {
-  "nummer": 2507,
-  "id": "bingo-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Bingo: gevoelens",
-  "soort": "woord",
+  "nummer": 1330,
+  "id": "klondike",
+  "groep": "Kaart en bord",
+  "naam": "Klondike",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema gevoelens."
+  "uitleg": "Kaartspel: klondike -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2508,
-  "id": "letters-rapen-gevoelens",
+  "nummer": 1331,
+  "id": "wat-hoort-er-niet-bij-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: gevoelens",
+  "naam": "Wat hoort er niet bij? landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit gevoelens."
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van landen past."
  },
  {
-  "nummer": 2509,
-  "id": "woorden-van-vijf-letters-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: gevoelens",
-  "soort": "woord",
+  "nummer": 1332,
+  "id": "draak-verslaan",
+  "groep": "Arcade en reflex",
+  "naam": "Draak verslaan",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema gevoelens."
+  "uitleg": "Schiet de draak met toverschoten."
  },
  {
-  "nummer": 2510,
-  "id": "woorden-aanvullen-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: gevoelens",
-  "soort": "woord",
+  "nummer": 1333,
+  "id": "sommenrace-klok-lezen-hele-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen hele uren",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit gevoelens."
+  "uitleg": "Race tegen de klok met sommen over klok lezen hele uren."
  },
  {
-  "nummer": 2511,
-  "id": "wat-hoort-er-niet-bij-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van gevoelens past."
- },
- {
-  "nummer": 2512,
-  "id": "woordentrap-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit gevoelens die steeds een letter langer worden."
- },
- {
-  "nummer": 2513,
-  "id": "raad-het-woord-met-plaatjes-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit gevoelens aan de hand van tekeningen."
- },
- {
-  "nummer": 2514,
-  "id": "verbind-de-woorden-gevoelens",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: gevoelens",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit gevoelens met de juiste omschrijving."
- },
- {
-  "nummer": 2515,
-  "id": "woordzoeker-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema bij ons in Nederland in een letterrooster."
- },
- {
-  "nummer": 2516,
-  "id": "woordzoeker-groot-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over bij ons in Nederland."
- },
- {
-  "nummer": 2517,
-  "id": "woordzoeker-met-geheimen-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over bij ons in Nederland waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2518,
-  "id": "galgje-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Galgje: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema bij ons in Nederland letter voor letter."
- },
- {
-  "nummer": 2519,
-  "id": "galgje-met-hints-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over bij ons in Nederland, met een hint bij elke fout."
- },
- {
-  "nummer": 2520,
-  "id": "anagrammen-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema bij ons in Nederland weer goed."
- },
- {
-  "nummer": 2521,
-  "id": "kruiswoordpuzzel-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema bij ons in Nederland in het rooster."
- },
- {
-  "nummer": 2522,
-  "id": "woordladder-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: bij ons in Nederland",
-  "soort": "woord",
+  "nummer": 1334,
+  "id": "memory-met-woorden-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: kunst",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit bij ons in Nederland bij het andere."
+  "uitleg": "Zoek de woorden uit het thema kunst bij elkaar."
  },
  {
-  "nummer": 2523,
-  "id": "lettergrepen-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: bij ons in Nederland",
-  "soort": "woord",
+  "nummer": 1335,
+  "id": "nonogram-10x10-een-hoed",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een hoed",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit bij ons in Nederland in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hoed verschijnen."
  },
  {
-  "nummer": 2524,
-  "id": "rijmwoorden-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema bij ons in Nederland die op elkaar rijmen."
- },
- {
-  "nummer": 2525,
-  "id": "spelling-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Spelling: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema bij ons in Nederland."
- },
- {
-  "nummer": 2526,
-  "id": "dictee-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Dictee: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over bij ons in Nederland goed over dat je hoort."
- },
- {
-  "nummer": 2527,
-  "id": "woorden-sorteren-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit bij ons in Nederland naar de juiste groep."
- },
- {
-  "nummer": 2528,
-  "id": "zinnen-maken-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema bij ons in Nederland."
- },
- {
-  "nummer": 2529,
-  "id": "quiz-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Quiz: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over bij ons in Nederland."
- },
- {
-  "nummer": 2530,
-  "id": "bingo-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Bingo: bij ons in Nederland",
-  "soort": "woord",
+  "nummer": 1336,
+  "id": "yukon",
+  "groep": "Kaart en bord",
+  "naam": "Yukon",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema bij ons in Nederland."
+  "uitleg": "Kaartspel: yukon -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2531,
-  "id": "letters-rapen-bij-ons-in-nederland",
+  "nummer": 1337,
+  "id": "woordentrap-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: bij ons in Nederland",
+  "naam": "Woordentrap: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit bij ons in Nederland."
+  "uitleg": "Maak woorden uit landen die steeds een letter langer worden."
  },
  {
-  "nummer": 2532,
-  "id": "woorden-van-vijf-letters-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: bij ons in Nederland",
-  "soort": "woord",
+  "nummer": 1338,
+  "id": "ruimteschip-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Ruimteschip bouwen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema bij ons in Nederland."
+  "uitleg": "Verzamel onderdelen en vlieg weg."
  },
  {
-  "nummer": 2533,
-  "id": "woorden-aanvullen-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit bij ons in Nederland."
- },
- {
-  "nummer": 2534,
-  "id": "wat-hoort-er-niet-bij-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? bij ons in Nederland",
-  "soort": "woord",
+  "nummer": 1339,
+  "id": "rekenen-klok-lezen-halve-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen halve uren",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van bij ons in Nederland past."
+  "uitleg": "Rekenspel met klok lezen halve uren: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2535,
-  "id": "woordentrap-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit bij ons in Nederland die steeds een letter langer worden."
- },
- {
-  "nummer": 2536,
-  "id": "raad-het-woord-met-plaatjes-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit bij ons in Nederland aan de hand van tekeningen."
- },
- {
-  "nummer": 2537,
-  "id": "verbind-de-woorden-bij-ons-in-nederland",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: bij ons in Nederland",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit bij ons in Nederland met de juiste omschrijving."
- },
- {
-  "nummer": 2538,
-  "id": "woordzoeker-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema provincies en steden in een letterrooster."
- },
- {
-  "nummer": 2539,
-  "id": "woordzoeker-groot-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over provincies en steden."
- },
- {
-  "nummer": 2540,
-  "id": "woordzoeker-met-geheimen-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over provincies en steden waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2541,
-  "id": "galgje-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Galgje: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema provincies en steden letter voor letter."
- },
- {
-  "nummer": 2542,
-  "id": "galgje-met-hints-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over provincies en steden, met een hint bij elke fout."
- },
- {
-  "nummer": 2543,
-  "id": "anagrammen-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema provincies en steden weer goed."
- },
- {
-  "nummer": 2544,
-  "id": "kruiswoordpuzzel-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema provincies en steden in het rooster."
- },
- {
-  "nummer": 2545,
-  "id": "woordladder-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: provincies en steden",
-  "soort": "woord",
+  "nummer": 1340,
+  "id": "memory-in-het-donker-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: kunst",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit provincies en steden bij het andere."
+  "uitleg": "Memory over kunst waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2546,
-  "id": "lettergrepen-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: provincies en steden",
-  "soort": "woord",
+  "nummer": 1341,
+  "id": "nonogram-10x10-een-fiets",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een fiets",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit provincies en steden in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een fiets verschijnen."
  },
  {
-  "nummer": 2547,
-  "id": "rijmwoorden-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema provincies en steden die op elkaar rijmen."
+  "nummer": 1342,
+  "id": "torens-patience",
+  "groep": "Kaart en bord",
+  "naam": "Torens-patience",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: torens-patience -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2548,
-  "id": "spelling-provincies-en-steden",
+  "nummer": 1343,
+  "id": "raad-het-woord-met-plaatjes-landen",
   "groep": "Woord en taal",
-  "naam": "Spelling: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema provincies en steden."
- },
- {
-  "nummer": 2549,
-  "id": "dictee-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Dictee: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over provincies en steden goed over dat je hoort."
- },
- {
-  "nummer": 2550,
-  "id": "woorden-sorteren-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit provincies en steden naar de juiste groep."
- },
- {
-  "nummer": 2551,
-  "id": "zinnen-maken-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema provincies en steden."
- },
- {
-  "nummer": 2552,
-  "id": "quiz-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Quiz: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over provincies en steden."
- },
- {
-  "nummer": 2553,
-  "id": "bingo-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Bingo: provincies en steden",
+  "naam": "Raad het woord met plaatjes: landen",
   "soort": "woord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema provincies en steden."
+  "uitleg": "Raad het woord uit landen aan de hand van tekeningen."
  },
  {
-  "nummer": 2554,
-  "id": "letters-rapen-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Letters rapen: provincies en steden",
-  "soort": "woord",
+  "nummer": 1344,
+  "id": "onderwater-bubbels",
+  "groep": "Arcade en reflex",
+  "naam": "Onderwater-bubbels",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit provincies en steden."
+  "uitleg": "Duik en haal lucht."
  },
  {
-  "nummer": 2555,
-  "id": "woorden-van-vijf-letters-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema provincies en steden."
- },
- {
-  "nummer": 2556,
-  "id": "woorden-aanvullen-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: provincies en steden",
-  "soort": "woord",
+  "nummer": 1345,
+  "id": "sommenrace-klok-lezen-halve-uren",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen halve uren",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit provincies en steden."
+  "uitleg": "Race tegen de klok met sommen over klok lezen halve uren."
  },
  {
-  "nummer": 2557,
-  "id": "wat-hoort-er-niet-bij-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van provincies en steden past."
- },
- {
-  "nummer": 2558,
-  "id": "woordentrap-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit provincies en steden die steeds een letter langer worden."
- },
- {
-  "nummer": 2559,
-  "id": "raad-het-woord-met-plaatjes-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit provincies en steden aan de hand van tekeningen."
- },
- {
-  "nummer": 2560,
-  "id": "verbind-de-woorden-provincies-en-steden",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: provincies en steden",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit provincies en steden met de juiste omschrijving."
- },
- {
-  "nummer": 2561,
-  "id": "woordzoeker-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema schoolvakken in een letterrooster."
- },
- {
-  "nummer": 2562,
-  "id": "woordzoeker-groot-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over schoolvakken."
- },
- {
-  "nummer": 2563,
-  "id": "woordzoeker-met-geheimen-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over schoolvakken waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2564,
-  "id": "galgje-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Galgje: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema schoolvakken letter voor letter."
- },
- {
-  "nummer": 2565,
-  "id": "galgje-met-hints-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over schoolvakken, met een hint bij elke fout."
- },
- {
-  "nummer": 2566,
-  "id": "anagrammen-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema schoolvakken weer goed."
- },
- {
-  "nummer": 2567,
-  "id": "kruiswoordpuzzel-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema schoolvakken in het rooster."
- },
- {
-  "nummer": 2568,
-  "id": "woordladder-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: schoolvakken",
-  "soort": "woord",
+  "nummer": 1346,
+  "id": "memory-groot-kunst",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: kunst",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolvakken bij het andere."
+  "uitleg": "Memory over kunst met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2569,
-  "id": "lettergrepen-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: schoolvakken",
-  "soort": "woord",
+  "nummer": 1347,
+  "id": "nonogram-10x10-een-uil",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een uil",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit schoolvakken in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een uil verschijnen."
  },
  {
-  "nummer": 2570,
-  "id": "rijmwoorden-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema schoolvakken die op elkaar rijmen."
- },
- {
-  "nummer": 2571,
-  "id": "spelling-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Spelling: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolvakken."
- },
- {
-  "nummer": 2572,
-  "id": "dictee-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Dictee: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over schoolvakken goed over dat je hoort."
- },
- {
-  "nummer": 2573,
-  "id": "woorden-sorteren-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit schoolvakken naar de juiste groep."
- },
- {
-  "nummer": 2574,
-  "id": "zinnen-maken-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema schoolvakken."
- },
- {
-  "nummer": 2575,
-  "id": "quiz-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Quiz: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over schoolvakken."
- },
- {
-  "nummer": 2576,
-  "id": "bingo-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Bingo: schoolvakken",
-  "soort": "woord",
+  "nummer": 1348,
+  "id": "kaarttorens-bouwen",
+  "groep": "Kaart en bord",
+  "naam": "Kaarttorens bouwen",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema schoolvakken."
+  "uitleg": "Kaartspel: kaarttorens bouwen -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2577,
-  "id": "letters-rapen-schoolvakken",
+  "nummer": 1349,
+  "id": "verbind-de-woorden-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: schoolvakken",
+  "naam": "Verbind de woorden: landen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit landen met de juiste omschrijving."
+ },
+ {
+  "nummer": 1350,
+  "id": "schatten-zoeken-op-zee",
+  "groep": "Arcade en reflex",
+  "naam": "Schatten zoeken op zee",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolvakken."
+  "uitleg": "Vind het eiland met de kaart."
  },
  {
-  "nummer": 2578,
-  "id": "woorden-van-vijf-letters-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: schoolvakken",
-  "soort": "woord",
+  "nummer": 1351,
+  "id": "rekenen-klok-lezen-op-vijf-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: klok lezen op vijf minuten",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolvakken."
+  "uitleg": "Rekenspel met klok lezen op vijf minuten: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2579,
-  "id": "woorden-aanvullen-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolvakken."
- },
- {
-  "nummer": 2580,
-  "id": "wat-hoort-er-niet-bij-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolvakken past."
- },
- {
-  "nummer": 2581,
-  "id": "woordentrap-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit schoolvakken die steeds een letter langer worden."
- },
- {
-  "nummer": 2582,
-  "id": "raad-het-woord-met-plaatjes-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit schoolvakken aan de hand van tekeningen."
- },
- {
-  "nummer": 2583,
-  "id": "verbind-de-woorden-schoolvakken",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: schoolvakken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit schoolvakken met de juiste omschrijving."
- },
- {
-  "nummer": 2584,
-  "id": "woordzoeker-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema schoolspullen in een letterrooster."
- },
- {
-  "nummer": 2585,
-  "id": "woordzoeker-groot-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over schoolspullen."
- },
- {
-  "nummer": 2586,
-  "id": "woordzoeker-met-geheimen-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over schoolspullen waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2587,
-  "id": "galgje-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema schoolspullen letter voor letter."
- },
- {
-  "nummer": 2588,
-  "id": "galgje-met-hints-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over schoolspullen, met een hint bij elke fout."
- },
- {
-  "nummer": 2589,
-  "id": "anagrammen-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema schoolspullen weer goed."
- },
- {
-  "nummer": 2590,
-  "id": "kruiswoordpuzzel-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema schoolspullen in het rooster."
- },
- {
-  "nummer": 2591,
-  "id": "woordladder-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: schoolspullen",
-  "soort": "woord",
+  "nummer": 1352,
+  "id": "memory-met-woorden-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: gevoelens",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolspullen bij het andere."
+  "uitleg": "Zoek de woorden uit het thema gevoelens bij elkaar."
  },
  {
-  "nummer": 2592,
-  "id": "lettergrepen-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: schoolspullen",
-  "soort": "woord",
+  "nummer": 1353,
+  "id": "nonogram-10x10-een-vis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een vis",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit schoolspullen in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vis verschijnen."
  },
  {
-  "nummer": 2593,
-  "id": "rijmwoorden-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema schoolspullen die op elkaar rijmen."
- },
- {
-  "nummer": 2594,
-  "id": "spelling-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolspullen."
- },
- {
-  "nummer": 2595,
-  "id": "dictee-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over schoolspullen goed over dat je hoort."
- },
- {
-  "nummer": 2596,
-  "id": "woorden-sorteren-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit schoolspullen naar de juiste groep."
- },
- {
-  "nummer": 2597,
-  "id": "zinnen-maken-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema schoolspullen."
- },
- {
-  "nummer": 2598,
-  "id": "quiz-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over schoolspullen."
- },
- {
-  "nummer": 2599,
-  "id": "bingo-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: schoolspullen",
-  "soort": "woord",
+  "nummer": 1354,
+  "id": "kaartenhuis",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenhuis",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema schoolspullen."
+  "uitleg": "Kaartspel: kaartenhuis -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2600,
-  "id": "letters-rapen-schoolspullen",
+  "nummer": 1355,
+  "id": "woordzoeker-groot-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: schoolspullen",
+  "naam": "Woordzoeker groot: beroepen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over beroepen."
+ },
+ {
+  "nummer": 1356,
+  "id": "piratenkanon",
+  "groep": "Arcade en reflex",
+  "naam": "Piratenkanon",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolspullen."
+  "uitleg": "Schiet op de andere schepen."
  },
  {
-  "nummer": 2601,
-  "id": "woorden-van-vijf-letters-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolspullen."
- },
- {
-  "nummer": 2602,
-  "id": "woorden-aanvullen-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: schoolspullen",
-  "soort": "woord",
+  "nummer": 1357,
+  "id": "sommenrace-klok-lezen-op-vijf-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: klok lezen op vijf minuten",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolspullen."
+  "uitleg": "Race tegen de klok met sommen over klok lezen op vijf minuten."
  },
  {
-  "nummer": 2603,
-  "id": "wat-hoort-er-niet-bij-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolspullen past."
- },
- {
-  "nummer": 2604,
-  "id": "woordentrap-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit schoolspullen die steeds een letter langer worden."
- },
- {
-  "nummer": 2605,
-  "id": "raad-het-woord-met-plaatjes-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit schoolspullen aan de hand van tekeningen."
- },
- {
-  "nummer": 2606,
-  "id": "verbind-de-woorden-schoolspullen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: schoolspullen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit schoolspullen met de juiste omschrijving."
- },
- {
-  "nummer": 2607,
-  "id": "woordzoeker-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema de keuken in een letterrooster."
- },
- {
-  "nummer": 2608,
-  "id": "woordzoeker-groot-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over de keuken."
- },
- {
-  "nummer": 2609,
-  "id": "woordzoeker-met-geheimen-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over de keuken waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2610,
-  "id": "galgje-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Galgje: de keuken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema de keuken letter voor letter."
- },
- {
-  "nummer": 2611,
-  "id": "galgje-met-hints-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: de keuken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over de keuken, met een hint bij elke fout."
- },
- {
-  "nummer": 2612,
-  "id": "anagrammen-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema de keuken weer goed."
- },
- {
-  "nummer": 2613,
-  "id": "kruiswoordpuzzel-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema de keuken in het rooster."
- },
- {
-  "nummer": 2614,
-  "id": "woordladder-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: de keuken",
-  "soort": "woord",
+  "nummer": 1358,
+  "id": "memory-in-het-donker-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: gevoelens",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit de keuken bij het andere."
+  "uitleg": "Memory over gevoelens waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2615,
-  "id": "lettergrepen-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: de keuken",
-  "soort": "woord",
+  "nummer": 1359,
+  "id": "nonogram-10x10-een-boom",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een boom",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit de keuken in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boom verschijnen."
  },
  {
-  "nummer": 2616,
-  "id": "rijmwoorden-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema de keuken die op elkaar rijmen."
- },
- {
-  "nummer": 2617,
-  "id": "spelling-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Spelling: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema de keuken."
- },
- {
-  "nummer": 2618,
-  "id": "dictee-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Dictee: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over de keuken goed over dat je hoort."
- },
- {
-  "nummer": 2619,
-  "id": "woorden-sorteren-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit de keuken naar de juiste groep."
- },
- {
-  "nummer": 2620,
-  "id": "zinnen-maken-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema de keuken."
- },
- {
-  "nummer": 2621,
-  "id": "quiz-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Quiz: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over de keuken."
- },
- {
-  "nummer": 2622,
-  "id": "bingo-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Bingo: de keuken",
-  "soort": "woord",
+  "nummer": 1360,
+  "id": "begin-van-een-kaartspel",
+  "groep": "Kaart en bord",
+  "naam": "Begin van een kaartspel",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema de keuken."
+  "uitleg": "Kaartspel: begin van een kaartspel -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2623,
-  "id": "letters-rapen-de-keuken",
+  "nummer": 1361,
+  "id": "woordzoeker-met-geheimen-beroepen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: de keuken",
+  "naam": "Woordzoeker met geheimen: beroepen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over beroepen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1362,
+  "id": "zeeslag-met-kanonnen",
+  "groep": "Arcade en reflex",
+  "naam": "Zeeslag met kanonnen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de keuken."
+  "uitleg": "Raak en ontwijk."
  },
  {
-  "nummer": 2624,
-  "id": "woorden-van-vijf-letters-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: de keuken",
-  "soort": "woord",
+  "nummer": 1363,
+  "id": "rekenen-tijd-rekenen-met-uren-en-minuten",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: tijd rekenen met uren en minuten",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de keuken."
+  "uitleg": "Rekenspel met tijd rekenen met uren en minuten: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2625,
-  "id": "woorden-aanvullen-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit de keuken."
- },
- {
-  "nummer": 2626,
-  "id": "wat-hoort-er-niet-bij-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van de keuken past."
- },
- {
-  "nummer": 2627,
-  "id": "woordentrap-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: de keuken",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit de keuken die steeds een letter langer worden."
- },
- {
-  "nummer": 2628,
-  "id": "raad-het-woord-met-plaatjes-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: de keuken",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit de keuken aan de hand van tekeningen."
- },
- {
-  "nummer": 2629,
-  "id": "verbind-de-woorden-de-keuken",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: de keuken",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit de keuken met de juiste omschrijving."
- },
- {
-  "nummer": 2630,
-  "id": "woordzoeker-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema de ruimte in een letterrooster."
- },
- {
-  "nummer": 2631,
-  "id": "woordzoeker-groot-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over de ruimte."
- },
- {
-  "nummer": 2632,
-  "id": "woordzoeker-met-geheimen-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over de ruimte waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2633,
-  "id": "galgje-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Galgje: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema de ruimte letter voor letter."
- },
- {
-  "nummer": 2634,
-  "id": "galgje-met-hints-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over de ruimte, met een hint bij elke fout."
- },
- {
-  "nummer": 2635,
-  "id": "anagrammen-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema de ruimte weer goed."
- },
- {
-  "nummer": 2636,
-  "id": "kruiswoordpuzzel-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema de ruimte in het rooster."
- },
- {
-  "nummer": 2637,
-  "id": "woordladder-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: de ruimte",
-  "soort": "woord",
+  "nummer": 1364,
+  "id": "memory-groot-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: gevoelens",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit de ruimte bij het andere."
+  "uitleg": "Memory over gevoelens met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2638,
-  "id": "lettergrepen-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: de ruimte",
-  "soort": "woord",
+  "nummer": 1365,
+  "id": "nonogram-10x10-een-kroon",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een kroon",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit de ruimte in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kroon verschijnen."
  },
  {
-  "nummer": 2639,
-  "id": "rijmwoorden-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema de ruimte die op elkaar rijmen."
- },
- {
-  "nummer": 2640,
-  "id": "spelling-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Spelling: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema de ruimte."
- },
- {
-  "nummer": 2641,
-  "id": "dictee-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Dictee: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over de ruimte goed over dat je hoort."
- },
- {
-  "nummer": 2642,
-  "id": "woorden-sorteren-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit de ruimte naar de juiste groep."
- },
- {
-  "nummer": 2643,
-  "id": "zinnen-maken-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema de ruimte."
- },
- {
-  "nummer": 2644,
-  "id": "quiz-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Quiz: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over de ruimte."
- },
- {
-  "nummer": 2645,
-  "id": "bingo-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Bingo: de ruimte",
-  "soort": "woord",
+  "nummer": 1366,
+  "id": "schaken-beginner",
+  "groep": "Kaart en bord",
+  "naam": "Schaken (beginner)",
+  "soort": "bord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema de ruimte."
- },
- {
-  "nummer": 2646,
-  "id": "letters-rapen-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Letters rapen: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de ruimte."
- },
- {
-  "nummer": 2647,
-  "id": "woorden-van-vijf-letters-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de ruimte."
- },
- {
-  "nummer": 2648,
-  "id": "woorden-aanvullen-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit de ruimte."
- },
- {
-  "nummer": 2649,
-  "id": "wat-hoort-er-niet-bij-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van de ruimte past."
- },
- {
-  "nummer": 2650,
-  "id": "woordentrap-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit de ruimte die steeds een letter langer worden."
- },
- {
-  "nummer": 2651,
-  "id": "raad-het-woord-met-plaatjes-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit de ruimte aan de hand van tekeningen."
- },
- {
-  "nummer": 2652,
-  "id": "verbind-de-woorden-de-ruimte",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: de ruimte",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit de ruimte met de juiste omschrijving."
- },
- {
-  "nummer": 2653,
-  "id": "woordzoeker-buitenspelen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: buitenspelen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema buitenspelen in een letterrooster."
- },
- {
-  "nummer": 2654,
-  "id": "woordzoeker-groot-buitenspelen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: buitenspelen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over buitenspelen."
+  "uitleg": "Begin met de basisregels en een eenvoudige tegenstander."
  }
 ]

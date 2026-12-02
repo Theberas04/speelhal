@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2043,
+  "id": "rekenen-met-tijd-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2044,
+  "id": "simon-zegt-emoticons",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: emoticons",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van emoticons en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2045,
+  "id": "anagrammen-kleding",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema kleding weer goed."
+ },
+ {
+  "nummer": 2046,
+  "id": "rekenen-met-tijd-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2047,
+  "id": "memory-met-beroeper",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met beroeper",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over beroeper (bijvoorbeeld bakker-timmerman-arts-piloot)."
+ },
+ {
+  "nummer": 2048,
+  "id": "kruiswoordpuzzel-kleding",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema kleding in het rooster."
+ },
+ {
+  "nummer": 2049,
+  "id": "rekenen-met-tijd-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2050,
+  "id": "memory-groot-beroeper",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: beroeper",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over beroeper met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2051,
+  "id": "woordladder-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: kleding",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit kleding bij het andere."
+ },
+ {
+  "nummer": 2052,
+  "id": "rekenen-met-tijd-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2053,
+  "id": "memory-in-het-donker-beroeper",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: beroeper",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over beroeper waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2054,
+  "id": "lettergrepen-kleding",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit kleding in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2055,
+  "id": "sommenrace-met-tijd",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met tijd",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over tijd."
+ },
+ {
+  "nummer": 2056,
+  "id": "simon-zegt-beroeper",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: beroeper",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van beroeper en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2057,
+  "id": "rijmwoorden-kleding",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema kleding die op elkaar rijmen."
+ },
+ {
+  "nummer": 2058,
+  "id": "sommentoets-tijd",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets tijd",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over tijd -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2059,
+  "id": "volgordelijke-reeksen",
+  "groep": "Geheugen en denken",
+  "naam": "Volgordelijke reeksen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zet de kaartjes in de juiste volgorde."
+ },
+ {
+  "nummer": 2060,
+  "id": "spelling-kleding",
+  "groep": "Woord en taal",
+  "naam": "Spelling: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kleding."
+ },
+ {
+  "nummer": 2061,
+  "id": "rekenen-met-lengte-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2062,
+  "id": "sorteren-op-grootte",
+  "groep": "Geheugen en denken",
+  "naam": "Sorteren op grootte",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Klein naar groot, dat is de opdracht."
+ },
+ {
+  "nummer": 2063,
+  "id": "dictee-kleding",
+  "groep": "Woord en taal",
+  "naam": "Dictee: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over kleding goed over dat je hoort."
+ },
+ {
+  "nummer": 2064,
+  "id": "rekenen-met-lengte-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2065,
+  "id": "zoek-de-paren-in-een-wirwar",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de paren in een wirwar",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind de twee gelijke voorwerpen."
+ },
+ {
+  "nummer": 2066,
+  "id": "woorden-sorteren-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit kleding naar de juiste groep."
+ },
+ {
+  "nummer": 2067,
+  "id": "rekenen-met-lengte-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2068,
+  "id": "vind-de-indringer",
+  "groep": "Geheugen en denken",
+  "naam": "Vind de indringer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Eén plaatje hoort er niet bij."
+ },
+ {
+  "nummer": 2069,
+  "id": "zinnen-maken-kleding",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema kleding."
+ },
+ {
+  "nummer": 2070,
+  "id": "rekenen-met-lengte-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2071,
+  "id": "logica-wie-woont-waar",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: wie woont waar?",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Los op wie welk huis en welk huisdier heeft."
+ },
+ {
+  "nummer": 2072,
+  "id": "quiz-kleding",
+  "groep": "Woord en taal",
+  "naam": "Quiz: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over kleding."
+ },
+ {
+  "nummer": 2073,
+  "id": "rekenen-met-lengte-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2074,
+  "id": "logica-wegen-en-bruggen",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: wegen en bruggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie kan er waar naartoe?"
+ },
+ {
+  "nummer": 2075,
+  "id": "bingo-kleding",
+  "groep": "Woord en taal",
+  "naam": "Bingo: kleding",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema kleding."
+ },
+ {
+  "nummer": 2076,
+  "id": "rekenen-met-lengte-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met lengte (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen lengte op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2077,
+  "id": "rekenslang",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenslang",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Volg de reeks en vind het ontbrekende getal."
+ },
+ {
+  "nummer": 2078,
+  "id": "letters-rapen-kleding",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kleding."
+ },
+ {
+  "nummer": 2079,
+  "id": "sommenrace-met-lengte",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met lengte",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over lengte."
+ },
+ {
+  "nummer": 2080,
+  "id": "reactiespel-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Reactiespel: kleuren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Klik alleen op de genoemde kleur."
+ },
+ {
+  "nummer": 2081,
+  "id": "woorden-van-vijf-letters-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kleding."
+ },
+ {
+  "nummer": 2082,
+  "id": "sommentoets-lengte",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets lengte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over lengte -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2083,
+  "id": "reactiespel-links-en-rechts",
+  "groep": "Geheugen en denken",
+  "naam": "Reactiespel: links en rechts",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Doe het tegenovergestelde van wat je ziet."
+ },
+ {
+  "nummer": 2084,
+  "id": "woorden-aanvullen-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit kleding."
+ },
+ {
+  "nummer": 2085,
+  "id": "rekenen-met-gewicht-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2086,
+  "id": "reactiesnelheid-testen",
+  "groep": "Geheugen en denken",
+  "naam": "Reactiesnelheid testen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoe snel ben jij op de knop?"
+ },
+ {
+  "nummer": 2087,
+  "id": "wat-hoort-er-niet-bij-kleding",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kleding past."
+ },
+ {
+  "nummer": 2088,
+  "id": "rekenen-met-gewicht-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2089,
+  "id": "onthoud-de-volgorde-van-de-boodschappen",
+  "groep": "Geheugen en denken",
+  "naam": "Onthoud de volgorde van de boodschappen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Een boodschappenlijstje onthouden."
+ },
+ {
+  "nummer": 2090,
+  "id": "woordentrap-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: kleding",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit kleding die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2091,
+  "id": "rekenen-met-gewicht-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2092,
+  "id": "onthoud-de-getallenrij",
+  "groep": "Geheugen en denken",
+  "naam": "Onthoud de getallenrij",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Kijk goed en tik de getallen na."
+ },
+ {
+  "nummer": 2093,
+  "id": "raad-het-woord-met-plaatjes-kleding",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: kleding",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit kleding aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2094,
+  "id": "rekenen-met-gewicht-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 6: zoveel mogelijk sommen goed."
+ }
+]

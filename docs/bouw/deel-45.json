@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2199,
+  "id": "sommenrace-met-gemiddelden",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met gemiddelden",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over gemiddelden."
+ },
+ {
+  "nummer": 2200,
+  "id": "rekenen-met-pijlen",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenen met pijlen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Volg de pijlen en kom bij het goede getal."
+ },
+ {
+  "nummer": 2201,
+  "id": "dictee-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over weer en seizoenen goed over dat je hoort."
+ },
+ {
+  "nummer": 2202,
+  "id": "sommentoets-gemiddelden",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets gemiddelden",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over gemiddelden -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2203,
+  "id": "woorden-sorteren-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit weer en seizoenen naar de juiste groep."
+ },
+ {
+  "nummer": 2204,
+  "id": "rekenen-met-verhoudingen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2205,
+  "id": "zinnen-maken-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema weer en seizoenen."
+ },
+ {
+  "nummer": 2206,
+  "id": "rekenen-met-verhoudingen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2207,
+  "id": "quiz-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over weer en seizoenen."
+ },
+ {
+  "nummer": 2208,
+  "id": "rekenen-met-verhoudingen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2209,
+  "id": "bingo-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema weer en seizoenen."
+ },
+ {
+  "nummer": 2210,
+  "id": "rekenen-met-verhoudingen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2211,
+  "id": "letters-rapen-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit weer en seizoenen."
+ },
+ {
+  "nummer": 2212,
+  "id": "rekenen-met-verhoudingen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2213,
+  "id": "woorden-van-vijf-letters-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema weer en seizoenen."
+ },
+ {
+  "nummer": 2214,
+  "id": "rekenen-met-verhoudingen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met verhoudingen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen verhoudingen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2215,
+  "id": "woorden-aanvullen-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit weer en seizoenen."
+ },
+ {
+  "nummer": 2216,
+  "id": "sommenrace-met-verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over verhoudingen."
+ },
+ {
+  "nummer": 2217,
+  "id": "wat-hoort-er-niet-bij-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van weer en seizoenen past."
+ },
+ {
+  "nummer": 2218,
+  "id": "sommentoets-verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over verhoudingen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2219,
+  "id": "woordentrap-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit weer en seizoenen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2220,
+  "id": "rekenen-met-schaal-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2221,
+  "id": "raad-het-woord-met-plaatjes-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit weer en seizoenen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2222,
+  "id": "rekenen-met-schaal-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2223,
+  "id": "verbind-de-woorden-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit weer en seizoenen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2224,
+  "id": "rekenen-met-schaal-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2225,
+  "id": "woordzoeker-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema kleuren en vormen in een letterrooster."
+ },
+ {
+  "nummer": 2226,
+  "id": "rekenen-met-schaal-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2227,
+  "id": "woordzoeker-groot-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over kleuren en vormen."
+ },
+ {
+  "nummer": 2228,
+  "id": "rekenen-met-schaal-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2229,
+  "id": "woordzoeker-met-geheimen-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over kleuren en vormen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2230,
+  "id": "rekenen-met-schaal-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schaal (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schaal op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2231,
+  "id": "galgje-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema kleuren en vormen letter voor letter."
+ },
+ {
+  "nummer": 2232,
+  "id": "sommenrace-met-schaal",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met schaal",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over schaal."
+ },
+ {
+  "nummer": 2233,
+  "id": "galgje-met-hints-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over kleuren en vormen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2234,
+  "id": "sommentoets-schaal",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets schaal",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over schaal -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2235,
+  "id": "anagrammen-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema kleuren en vormen weer goed."
+ },
+ {
+  "nummer": 2236,
+  "id": "rekenen-met-grote-getallen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2237,
+  "id": "kruiswoordpuzzel-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema kleuren en vormen in het rooster."
+ },
+ {
+  "nummer": 2238,
+  "id": "rekenen-met-grote-getallen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2239,
+  "id": "woordladder-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit kleuren en vormen bij het andere."
+ },
+ {
+  "nummer": 2240,
+  "id": "rekenen-met-grote-getallen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2241,
+  "id": "lettergrepen-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit kleuren en vormen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2242,
+  "id": "rekenen-met-grote-getallen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2243,
+  "id": "rijmwoorden-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema kleuren en vormen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2244,
+  "id": "rekenen-met-grote-getallen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2245,
+  "id": "spelling-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kleuren en vormen."
+ },
+ {
+  "nummer": 2246,
+  "id": "rekenen-met-grote-getallen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met grote getallen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen grote getallen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2247,
+  "id": "dictee-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over kleuren en vormen goed over dat je hoort."
+ },
+ {
+  "nummer": 2248,
+  "id": "sommenrace-met-grote-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met grote getallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over grote getallen."
+ },
+ {
+  "nummer": 2249,
+  "id": "woorden-sorteren-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit kleuren en vormen naar de juiste groep."
+ },
+ {
+  "nummer": 2250,
+  "id": "sommentoets-grote-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets grote getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over grote getallen -- hoe hoog scoor jij?"
+ }
+]

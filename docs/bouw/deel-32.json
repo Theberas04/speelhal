@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 1523,
+  "id": "woordladder-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: sport",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit sport bij het andere."
+ },
+ {
+  "nummer": 1524,
+  "id": "darten-op-de-roos",
+  "groep": "Arcade en reflex",
+  "naam": "Darten op de roos",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Mik op de roos."
+ },
+ {
+  "nummer": 1525,
+  "id": "sommenrace-omtrek-en-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: omtrek en oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over omtrek en oppervlakte."
+ },
+ {
+  "nummer": 1526,
+  "id": "memory-groot-wintersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: wintersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over wintersport met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1527,
+  "id": "nonogram-in-kleur-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een appel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een appel verschijnt."
+ },
+ {
+  "nummer": 1528,
+  "id": "blokus",
+  "groep": "Kaart en bord",
+  "naam": "Blokus",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: blokus -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1529,
+  "id": "lettergrepen-sport",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit sport in de juiste lettergrepen."
+ },
+ {
+  "nummer": 1530,
+  "id": "basketbal-in-een-minuut",
+  "groep": "Arcade en reflex",
+  "naam": "Basketbal in één minuut",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Zoveel mogelijk manden in een minuut."
+ },
+ {
+  "nummer": 1531,
+  "id": "rekenen-inhoud-van-een-balk",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: inhoud van een balk",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met inhoud van een balk: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1532,
+  "id": "memory-met-woorden-watersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: watersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema watersport bij elkaar."
+ },
+ {
+  "nummer": 1533,
+  "id": "nonogram-in-kleur-een-sleutel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een sleutel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een sleutel verschijnt."
+ },
+ {
+  "nummer": 1534,
+  "id": "settlers-variant-met-dobbelstenen",
+  "groep": "Kaart en bord",
+  "naam": "Settlers-variant met dobbelstenen",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: settlers-variant met dobbelstenen -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1535,
+  "id": "rijmwoorden-sport",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema sport die op elkaar rijmen."
+ },
+ {
+  "nummer": 1536,
+  "id": "keepersreflexen",
+  "groep": "Arcade en reflex",
+  "naam": "Keepersreflexen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stop de bal uit alle hoeken."
+ },
+ {
+  "nummer": 1537,
+  "id": "sommenrace-inhoud-van-een-balk",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: inhoud van een balk",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over inhoud van een balk."
+ },
+ {
+  "nummer": 1538,
+  "id": "memory-in-het-donker-watersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: watersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over watersport waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1539,
+  "id": "nonogram-in-kleur-een-letter",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een letter",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een letter verschijnt."
+ },
+ {
+  "nummer": 1540,
+  "id": "catan-met-een-computer-tegenstander",
+  "groep": "Kaart en bord",
+  "naam": "Catan met een computer-tegenstander",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: catan met een computer-tegenstander -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1541,
+  "id": "spelling-sport",
+  "groep": "Woord en taal",
+  "naam": "Spelling: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema sport."
+ },
+ {
+  "nummer": 1542,
+  "id": "penalty-s-met-effect",
+  "groep": "Arcade en reflex",
+  "naam": "Penalty's met effect",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schiet langs de keeper met effect."
+ },
+ {
+  "nummer": 1543,
+  "id": "rekenen-cijferen-met-drie-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: cijferen met drie getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met cijferen met drie getallen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1544,
+  "id": "memory-groot-watersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: watersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over watersport met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1545,
+  "id": "tentje-boompje",
+  "groep": "Puzzel en logica",
+  "naam": "Tentje-boompje",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet tentjes naast de bomen, zonder dat ze elkaar raken."
+ },
+ {
+  "nummer": 1546,
+  "id": "risico-met-landenkaart",
+  "groep": "Kaart en bord",
+  "naam": "Risico met landenkaart",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: risico met landenkaart -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1547,
+  "id": "dictee-sport",
+  "groep": "Woord en taal",
+  "naam": "Dictee: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over sport goed over dat je hoort."
+ },
+ {
+  "nummer": 1548,
+  "id": "tennisrally",
+  "groep": "Arcade en reflex",
+  "naam": "Tennisrally",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de rally zo lang mogelijk vol."
+ },
+ {
+  "nummer": 1549,
+  "id": "sommenrace-cijferen-met-drie-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: cijferen met drie getallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over cijferen met drie getallen."
+ },
+ {
+  "nummer": 1550,
+  "id": "memory-met-woorden-autosport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: autosport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema autosport bij elkaar."
+ },
+ {
+  "nummer": 1551,
+  "id": "akari-lichten-aan",
+  "groep": "Puzzel en logica",
+  "naam": "Akari (lichten aan)",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet lampen zodat elk vakje verlicht is."
+ },
+ {
+  "nummer": 1552,
+  "id": "cluedo-logica",
+  "groep": "Kaart en bord",
+  "naam": "Cluedo-logica",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: cluedo-logica -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1553,
+  "id": "woorden-sorteren-sport",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit sport naar de juiste groep."
+ },
+ {
+  "nummer": 1554,
+  "id": "tafeltennisrally",
+  "groep": "Arcade en reflex",
+  "naam": "Tafeltennisrally",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sla de bal terug, steeds sneller."
+ },
+ {
+  "nummer": 1555,
+  "id": "getallenvriendjes-zoeken",
+  "groep": "Getal en rekenen",
+  "naam": "Getallenvriendjes zoeken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Klik twee getallen aan die samen tien zijn."
+ },
+ {
+  "nummer": 1556,
+  "id": "memory-in-het-donker-autosport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: autosport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over autosport waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1557,
+  "id": "hashi-bruggen-bouwen",
+  "groep": "Puzzel en logica",
+  "naam": "Hashi (bruggen bouwen)",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind de eilandjes met bruggen."
+ },
+ {
+  "nummer": 1558,
+  "id": "kolonialisme-wereldkaart-veroveren",
+  "groep": "Kaart en bord",
+  "naam": "Kolonialisme: wereldkaart veroveren",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: kolonialisme: wereldkaart veroveren -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1559,
+  "id": "zinnen-maken-sport",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema sport."
+ },
+ {
+  "nummer": 1560,
+  "id": "badminton-in-de-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Badminton in de wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd het pluimpje in de lucht."
+ },
+ {
+  "nummer": 1561,
+  "id": "sommemory",
+  "groep": "Getal en rekenen",
+  "naam": "Sommemory",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de som en de uitkomst bij elkaar."
+ },
+ {
+  "nummer": 1562,
+  "id": "memory-groot-autosport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: autosport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over autosport met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1563,
+  "id": "kakuro-met-drie-cijfers",
+  "groep": "Puzzel en logica",
+  "naam": "Kakuro met drie cijfers",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Kruiswoord met sommen, maar dan korter."
+ },
+ {
+  "nummer": 1564,
+  "id": "schaak-met-twee-tegenstanders",
+  "groep": "Kaart en bord",
+  "naam": "Schaak met twee tegenstanders",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: schaak met twee tegenstanders -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1565,
+  "id": "quiz-sport",
+  "groep": "Woord en taal",
+  "naam": "Quiz: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over sport."
+ },
+ {
+  "nummer": 1566,
+  "id": "volleybal-over-het-net",
+  "groep": "Arcade en reflex",
+  "naam": "Volleybal over het net",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Speel de bal over en houd hem omhoog."
+ },
+ {
+  "nummer": 1567,
+  "id": "geluksrad-met-sommen",
+  "groep": "Getal en rekenen",
+  "naam": "Geluksrad met sommen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Draai het rad en reken uit."
+ },
+ {
+  "nummer": 1568,
+  "id": "memory-met-woorden-balsporten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: balsporten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema balsporten bij elkaar."
+ },
+ {
+  "nummer": 1569,
+  "id": "kenken-4x4",
+  "groep": "Puzzel en logica",
+  "naam": "Kenken 4x4",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Rekenen en sudoku in één klein rooster."
+ },
+ {
+  "nummer": 1570,
+  "id": "generala",
+  "groep": "Kaart en bord",
+  "naam": "Generala",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: generala -- gooi en scoor."
+ },
+ {
+  "nummer": 1571,
+  "id": "bingo-sport",
+  "groep": "Woord en taal",
+  "naam": "Bingo: sport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema sport."
+ },
+ {
+  "nummer": 1572,
+  "id": "rugby-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Rugby ontwijken",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Doorbreek de verdediging."
+ },
+ {
+  "nummer": 1573,
+  "id": "bingo-met-sommen",
+  "groep": "Getal en rekenen",
+  "naam": "Bingo met sommen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Reken goed en maak een rij vol."
+ },
+ {
+  "nummer": 1574,
+  "id": "memory-in-het-donker-balsporten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: balsporten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over balsporten waarbij de kaartjes eerst heel even te zien zijn."
+ }
+]

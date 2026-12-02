@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2875,
+  "id": "bingo-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de herfst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de herfst."
+ },
+ {
+  "nummer": 2876,
+  "id": "letters-rapen-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de herfst."
+ },
+ {
+  "nummer": 2877,
+  "id": "woorden-van-vijf-letters-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de herfst."
+ },
+ {
+  "nummer": 2878,
+  "id": "woorden-aanvullen-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de herfst."
+ },
+ {
+  "nummer": 2879,
+  "id": "wat-hoort-er-niet-bij-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de herfst past."
+ },
+ {
+  "nummer": 2880,
+  "id": "woordentrap-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de herfst die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2881,
+  "id": "raad-het-woord-met-plaatjes-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de herfst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de herfst aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2882,
+  "id": "verbind-de-woorden-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de herfst met de juiste omschrijving."
+ },
+ {
+  "nummer": 2883,
+  "id": "woordzoeker-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de lente in een letterrooster."
+ },
+ {
+  "nummer": 2884,
+  "id": "woordzoeker-groot-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de lente."
+ },
+ {
+  "nummer": 2885,
+  "id": "woordzoeker-met-geheimen-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de lente waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2886,
+  "id": "galgje-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de lente",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de lente letter voor letter."
+ },
+ {
+  "nummer": 2887,
+  "id": "galgje-met-hints-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de lente",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de lente, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2888,
+  "id": "anagrammen-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de lente weer goed."
+ },
+ {
+  "nummer": 2889,
+  "id": "kruiswoordpuzzel-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de lente in het rooster."
+ },
+ {
+  "nummer": 2890,
+  "id": "woordladder-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de lente",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de lente bij het andere."
+ },
+ {
+  "nummer": 2891,
+  "id": "lettergrepen-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de lente in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2892,
+  "id": "rijmwoorden-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de lente die op elkaar rijmen."
+ },
+ {
+  "nummer": 2893,
+  "id": "spelling-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de lente."
+ },
+ {
+  "nummer": 2894,
+  "id": "dictee-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de lente goed over dat je hoort."
+ },
+ {
+  "nummer": 2895,
+  "id": "woorden-sorteren-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de lente naar de juiste groep."
+ },
+ {
+  "nummer": 2896,
+  "id": "zinnen-maken-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de lente."
+ },
+ {
+  "nummer": 2897,
+  "id": "quiz-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de lente."
+ },
+ {
+  "nummer": 2898,
+  "id": "bingo-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de lente",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de lente."
+ },
+ {
+  "nummer": 2899,
+  "id": "letters-rapen-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de lente."
+ },
+ {
+  "nummer": 2900,
+  "id": "woorden-van-vijf-letters-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de lente."
+ },
+ {
+  "nummer": 2901,
+  "id": "woorden-aanvullen-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de lente."
+ },
+ {
+  "nummer": 2902,
+  "id": "wat-hoort-er-niet-bij-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de lente past."
+ },
+ {
+  "nummer": 2903,
+  "id": "woordentrap-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de lente",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de lente die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2904,
+  "id": "raad-het-woord-met-plaatjes-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de lente",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de lente aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2905,
+  "id": "verbind-de-woorden-de-lente",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de lente",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de lente met de juiste omschrijving."
+ },
+ {
+  "nummer": 2906,
+  "id": "woordzoeker-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema huisdieren in een letterrooster."
+ },
+ {
+  "nummer": 2907,
+  "id": "woordzoeker-groot-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over huisdieren."
+ },
+ {
+  "nummer": 2908,
+  "id": "woordzoeker-met-geheimen-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over huisdieren waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2909,
+  "id": "galgje-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema huisdieren letter voor letter."
+ },
+ {
+  "nummer": 2910,
+  "id": "galgje-met-hints-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over huisdieren, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2911,
+  "id": "anagrammen-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema huisdieren weer goed."
+ },
+ {
+  "nummer": 2912,
+  "id": "kruiswoordpuzzel-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema huisdieren in het rooster."
+ },
+ {
+  "nummer": 2913,
+  "id": "woordladder-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit huisdieren bij het andere."
+ },
+ {
+  "nummer": 2914,
+  "id": "lettergrepen-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit huisdieren in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2915,
+  "id": "rijmwoorden-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema huisdieren die op elkaar rijmen."
+ },
+ {
+  "nummer": 2916,
+  "id": "spelling-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Spelling: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema huisdieren."
+ },
+ {
+  "nummer": 2917,
+  "id": "dictee-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Dictee: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over huisdieren goed over dat je hoort."
+ },
+ {
+  "nummer": 2918,
+  "id": "woorden-sorteren-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit huisdieren naar de juiste groep."
+ },
+ {
+  "nummer": 2919,
+  "id": "zinnen-maken-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema huisdieren."
+ },
+ {
+  "nummer": 2920,
+  "id": "quiz-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Quiz: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over huisdieren."
+ },
+ {
+  "nummer": 2921,
+  "id": "bingo-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Bingo: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema huisdieren."
+ },
+ {
+  "nummer": 2922,
+  "id": "letters-rapen-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit huisdieren."
+ },
+ {
+  "nummer": 2923,
+  "id": "woorden-van-vijf-letters-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema huisdieren."
+ },
+ {
+  "nummer": 2924,
+  "id": "woorden-aanvullen-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit huisdieren."
+ },
+ {
+  "nummer": 2925,
+  "id": "wat-hoort-er-niet-bij-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van huisdieren past."
+ },
+ {
+  "nummer": 2926,
+  "id": "woordentrap-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit huisdieren die steeds een letter langer worden."
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2251,
+  "id": "zinnen-maken-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema kleuren en vormen."
+ },
+ {
+  "nummer": 2252,
+  "id": "rekenen-met-negatieve-getallen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2253,
+  "id": "quiz-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over kleuren en vormen."
+ },
+ {
+  "nummer": 2254,
+  "id": "rekenen-met-negatieve-getallen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2255,
+  "id": "bingo-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema kleuren en vormen."
+ },
+ {
+  "nummer": 2256,
+  "id": "rekenen-met-negatieve-getallen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2257,
+  "id": "letters-rapen-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kleuren en vormen."
+ },
+ {
+  "nummer": 2258,
+  "id": "rekenen-met-negatieve-getallen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2259,
+  "id": "woorden-van-vijf-letters-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kleuren en vormen."
+ },
+ {
+  "nummer": 2260,
+  "id": "rekenen-met-negatieve-getallen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2261,
+  "id": "woorden-aanvullen-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit kleuren en vormen."
+ },
+ {
+  "nummer": 2262,
+  "id": "rekenen-met-negatieve-getallen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met negatieve getallen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen negatieve getallen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2263,
+  "id": "wat-hoort-er-niet-bij-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kleuren en vormen past."
+ },
+ {
+  "nummer": 2264,
+  "id": "sommenrace-met-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over negatieve getallen."
+ },
+ {
+  "nummer": 2265,
+  "id": "woordentrap-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit kleuren en vormen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2266,
+  "id": "sommentoets-negatieve-getallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets negatieve getallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over negatieve getallen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2267,
+  "id": "raad-het-woord-met-plaatjes-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit kleuren en vormen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2268,
+  "id": "rekenen-met-schatten-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2269,
+  "id": "verbind-de-woorden-kleuren-en-vormen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: kleuren en vormen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit kleuren en vormen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2270,
+  "id": "rekenen-met-schatten-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2271,
+  "id": "woordzoeker-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema feestdagen in een letterrooster."
+ },
+ {
+  "nummer": 2272,
+  "id": "rekenen-met-schatten-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2273,
+  "id": "woordzoeker-groot-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over feestdagen."
+ },
+ {
+  "nummer": 2274,
+  "id": "rekenen-met-schatten-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2275,
+  "id": "woordzoeker-met-geheimen-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over feestdagen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2276,
+  "id": "rekenen-met-schatten-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2277,
+  "id": "galgje-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema feestdagen letter voor letter."
+ },
+ {
+  "nummer": 2278,
+  "id": "rekenen-met-schatten-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met schatten (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen schatten op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2279,
+  "id": "galgje-met-hints-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over feestdagen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2280,
+  "id": "sommenrace-met-schatten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met schatten",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over schatten."
+ },
+ {
+  "nummer": 2281,
+  "id": "anagrammen-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema feestdagen weer goed."
+ },
+ {
+  "nummer": 2282,
+  "id": "sommentoets-schatten",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets schatten",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over schatten -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2283,
+  "id": "kruiswoordpuzzel-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema feestdagen in het rooster."
+ },
+ {
+  "nummer": 2284,
+  "id": "rekenen-met-cijferen-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2285,
+  "id": "woordladder-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit feestdagen bij het andere."
+ },
+ {
+  "nummer": 2286,
+  "id": "rekenen-met-cijferen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2287,
+  "id": "lettergrepen-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit feestdagen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2288,
+  "id": "rekenen-met-cijferen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2289,
+  "id": "rijmwoorden-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema feestdagen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2290,
+  "id": "rekenen-met-cijferen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2291,
+  "id": "spelling-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema feestdagen."
+ },
+ {
+  "nummer": 2292,
+  "id": "rekenen-met-cijferen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2293,
+  "id": "dictee-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over feestdagen goed over dat je hoort."
+ },
+ {
+  "nummer": 2294,
+  "id": "rekenen-met-cijferen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met cijferen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen cijferen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2295,
+  "id": "woorden-sorteren-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit feestdagen naar de juiste groep."
+ },
+ {
+  "nummer": 2296,
+  "id": "sommenrace-met-cijferen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met cijferen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over cijferen."
+ },
+ {
+  "nummer": 2297,
+  "id": "zinnen-maken-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema feestdagen."
+ },
+ {
+  "nummer": 2298,
+  "id": "sommentoets-cijferen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets cijferen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over cijferen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2299,
+  "id": "quiz-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over feestdagen."
+ },
+ {
+  "nummer": 2300,
+  "id": "bingo-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema feestdagen."
+ },
+ {
+  "nummer": 2301,
+  "id": "letters-rapen-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit feestdagen."
+ },
+ {
+  "nummer": 2302,
+  "id": "woorden-van-vijf-letters-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema feestdagen."
+ }
+]

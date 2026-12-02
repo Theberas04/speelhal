@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2719,
+  "id": "woordentrap-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit wintersport die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2720,
+  "id": "raad-het-woord-met-plaatjes-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: wintersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit wintersport aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2721,
+  "id": "verbind-de-woorden-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit wintersport met de juiste omschrijving."
+ },
+ {
+  "nummer": 2722,
+  "id": "woordzoeker-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema watersport in een letterrooster."
+ },
+ {
+  "nummer": 2723,
+  "id": "woordzoeker-groot-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over watersport."
+ },
+ {
+  "nummer": 2724,
+  "id": "woordzoeker-met-geheimen-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over watersport waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2725,
+  "id": "galgje-watersport",
+  "groep": "Woord en taal",
+  "naam": "Galgje: watersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema watersport letter voor letter."
+ },
+ {
+  "nummer": 2726,
+  "id": "galgje-met-hints-watersport",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: watersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over watersport, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2727,
+  "id": "anagrammen-watersport",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema watersport weer goed."
+ },
+ {
+  "nummer": 2728,
+  "id": "kruiswoordpuzzel-watersport",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema watersport in het rooster."
+ },
+ {
+  "nummer": 2729,
+  "id": "woordladder-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: watersport",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit watersport bij het andere."
+ },
+ {
+  "nummer": 2730,
+  "id": "lettergrepen-watersport",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit watersport in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2731,
+  "id": "rijmwoorden-watersport",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema watersport die op elkaar rijmen."
+ },
+ {
+  "nummer": 2732,
+  "id": "spelling-watersport",
+  "groep": "Woord en taal",
+  "naam": "Spelling: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema watersport."
+ },
+ {
+  "nummer": 2733,
+  "id": "dictee-watersport",
+  "groep": "Woord en taal",
+  "naam": "Dictee: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over watersport goed over dat je hoort."
+ },
+ {
+  "nummer": 2734,
+  "id": "woorden-sorteren-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit watersport naar de juiste groep."
+ },
+ {
+  "nummer": 2735,
+  "id": "zinnen-maken-watersport",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema watersport."
+ },
+ {
+  "nummer": 2736,
+  "id": "quiz-watersport",
+  "groep": "Woord en taal",
+  "naam": "Quiz: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over watersport."
+ },
+ {
+  "nummer": 2737,
+  "id": "bingo-watersport",
+  "groep": "Woord en taal",
+  "naam": "Bingo: watersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema watersport."
+ },
+ {
+  "nummer": 2738,
+  "id": "letters-rapen-watersport",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit watersport."
+ },
+ {
+  "nummer": 2739,
+  "id": "woorden-van-vijf-letters-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema watersport."
+ },
+ {
+  "nummer": 2740,
+  "id": "woorden-aanvullen-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit watersport."
+ },
+ {
+  "nummer": 2741,
+  "id": "wat-hoort-er-niet-bij-watersport",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van watersport past."
+ },
+ {
+  "nummer": 2742,
+  "id": "woordentrap-watersport",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: watersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit watersport die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2743,
+  "id": "raad-het-woord-met-plaatjes-watersport",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: watersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit watersport aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2744,
+  "id": "verbind-de-woorden-watersport",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: watersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit watersport met de juiste omschrijving."
+ },
+ {
+  "nummer": 2745,
+  "id": "woordzoeker-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema autosport in een letterrooster."
+ },
+ {
+  "nummer": 2746,
+  "id": "woordzoeker-groot-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over autosport."
+ },
+ {
+  "nummer": 2747,
+  "id": "woordzoeker-met-geheimen-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over autosport waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2748,
+  "id": "galgje-autosport",
+  "groep": "Woord en taal",
+  "naam": "Galgje: autosport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema autosport letter voor letter."
+ },
+ {
+  "nummer": 2749,
+  "id": "galgje-met-hints-autosport",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: autosport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over autosport, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2750,
+  "id": "anagrammen-autosport",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema autosport weer goed."
+ },
+ {
+  "nummer": 2751,
+  "id": "kruiswoordpuzzel-autosport",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema autosport in het rooster."
+ },
+ {
+  "nummer": 2752,
+  "id": "woordladder-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: autosport",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit autosport bij het andere."
+ },
+ {
+  "nummer": 2753,
+  "id": "lettergrepen-autosport",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit autosport in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2754,
+  "id": "rijmwoorden-autosport",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema autosport die op elkaar rijmen."
+ },
+ {
+  "nummer": 2755,
+  "id": "spelling-autosport",
+  "groep": "Woord en taal",
+  "naam": "Spelling: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema autosport."
+ },
+ {
+  "nummer": 2756,
+  "id": "dictee-autosport",
+  "groep": "Woord en taal",
+  "naam": "Dictee: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over autosport goed over dat je hoort."
+ },
+ {
+  "nummer": 2757,
+  "id": "woorden-sorteren-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit autosport naar de juiste groep."
+ },
+ {
+  "nummer": 2758,
+  "id": "zinnen-maken-autosport",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema autosport."
+ },
+ {
+  "nummer": 2759,
+  "id": "quiz-autosport",
+  "groep": "Woord en taal",
+  "naam": "Quiz: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over autosport."
+ },
+ {
+  "nummer": 2760,
+  "id": "bingo-autosport",
+  "groep": "Woord en taal",
+  "naam": "Bingo: autosport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema autosport."
+ },
+ {
+  "nummer": 2761,
+  "id": "letters-rapen-autosport",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit autosport."
+ },
+ {
+  "nummer": 2762,
+  "id": "woorden-van-vijf-letters-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema autosport."
+ },
+ {
+  "nummer": 2763,
+  "id": "woorden-aanvullen-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit autosport."
+ },
+ {
+  "nummer": 2764,
+  "id": "wat-hoort-er-niet-bij-autosport",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van autosport past."
+ },
+ {
+  "nummer": 2765,
+  "id": "woordentrap-autosport",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: autosport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit autosport die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2766,
+  "id": "raad-het-woord-met-plaatjes-autosport",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: autosport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit autosport aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2767,
+  "id": "verbind-de-woorden-autosport",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: autosport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit autosport met de juiste omschrijving."
+ },
+ {
+  "nummer": 2768,
+  "id": "woordzoeker-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema balsporten in een letterrooster."
+ },
+ {
+  "nummer": 2769,
+  "id": "woordzoeker-groot-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over balsporten."
+ },
+ {
+  "nummer": 2770,
+  "id": "woordzoeker-met-geheimen-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over balsporten waarbij je na elk gevonden woord een letter verdient."
+ }
+]

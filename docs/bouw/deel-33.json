@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 1575,
+  "id": "kenken-6x6",
+  "groep": "Puzzel en logica",
+  "naam": "Kenken 6x6",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "De sommenvariant op een groter rooster."
+ },
+ {
+  "nummer": 1576,
+  "id": "yacht",
+  "groep": "Kaart en bord",
+  "naam": "Yacht",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: yacht -- gooi en scoor."
+ },
+ {
+  "nummer": 1577,
+  "id": "letters-rapen-sport",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit sport."
+ },
+ {
+  "nummer": 1578,
+  "id": "kogelstoten",
+  "groep": "Arcade en reflex",
+  "naam": "Kogelstoten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Duw de kogel zo ver mogelijk."
+ },
+ {
+  "nummer": 1579,
+  "id": "ganzenbord-met-rekensommen",
+  "groep": "Getal en rekenen",
+  "naam": "Ganzenbord met rekensommen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi en reken voordat je verder mag."
+ },
+ {
+  "nummer": 1580,
+  "id": "memory-groot-balsporten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: balsporten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over balsporten met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1581,
+  "id": "calcudoku-makkelijk",
+  "groep": "Puzzel en logica",
+  "naam": "Calcudoku makkelijk",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Blokjes met een som en een teken."
+ },
+ {
+  "nummer": 1582,
+  "id": "duizend-worden",
+  "groep": "Kaart en bord",
+  "naam": "Duizend worden",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: duizend worden -- gooi en scoor."
+ },
+ {
+  "nummer": 1583,
+  "id": "woorden-van-vijf-letters-sport",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema sport."
+ },
+ {
+  "nummer": 1584,
+  "id": "estafette-lopen",
+  "groep": "Arcade en reflex",
+  "naam": "Estafette lopen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Geef het stokje op tijd door."
+ },
+ {
+  "nummer": 1585,
+  "id": "rekenpiramide",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenpiramide",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Elk getal is de som van de twee eronder."
+ },
+ {
+  "nummer": 1586,
+  "id": "memory-met-woorden-feest-en-taart",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: feest en taart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema feest en taart bij elkaar."
+ },
+ {
+  "nummer": 1587,
+  "id": "suguru",
+  "groep": "Puzzel en logica",
+  "naam": "Suguru",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul het rooster met buren die verschillen."
+ },
+ {
+  "nummer": 1588,
+  "id": "mexico",
+  "groep": "Kaart en bord",
+  "naam": "Mexico",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: mexico -- gooi en scoor."
+ },
+ {
+  "nummer": 1589,
+  "id": "woorden-aanvullen-sport",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit sport."
+ },
+ {
+  "nummer": 1590,
+  "id": "zwemrace",
+  "groep": "Arcade en reflex",
+  "naam": "Zwemrace",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het ritme en win."
+ },
+ {
+  "nummer": 1591,
+  "id": "cijferreeksen-afmaken",
+  "groep": "Getal en rekenen",
+  "naam": "Cijferreeksen afmaken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de reeks logisch voort."
+ },
+ {
+  "nummer": 1592,
+  "id": "memory-in-het-donker-feest-en-taart",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: feest en taart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feest en taart waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1593,
+  "id": "skyscrapers",
+  "groep": "Puzzel en logica",
+  "naam": "Skyscrapers",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Zet gebouwen neer die van buitenaf te tellen zijn."
+ },
+ {
+  "nummer": 1594,
+  "id": "chicane",
+  "groep": "Kaart en bord",
+  "naam": "Chicane",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: chicane -- gooi en scoor."
+ },
+ {
+  "nummer": 1595,
+  "id": "wat-hoort-er-niet-bij-sport",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van sport past."
+ },
+ {
+  "nummer": 1596,
+  "id": "zeilen-in-de-wind",
+  "groep": "Arcade en reflex",
+  "naam": "Zeilen in de wind",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stuur de boot door de boeien."
+ },
+ {
+  "nummer": 1597,
+  "id": "sudoku-met-sommen-sanmo",
+  "groep": "Getal en rekenen",
+  "naam": "Sudoku met sommen (Sanmo)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Vul sommen in het rooster in."
+ },
+ {
+  "nummer": 1598,
+  "id": "memory-groot-feest-en-taart",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: feest en taart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over feest en taart met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1599,
+  "id": "battleships-puzzel",
+  "groep": "Puzzel en logica",
+  "naam": "Battleships (puzzel)",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de vloot met alleen de randgetallen."
+ },
+ {
+  "nummer": 1600,
+  "id": "dobbelstenen-torens",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelstenen-torens",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelstenen-torens -- gooi en scoor."
+ },
+ {
+  "nummer": 1601,
+  "id": "woordentrap-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: sport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit sport die steeds een letter langer worden."
+ },
+ {
+  "nummer": 1602,
+  "id": "surfen-op-de-golf",
+  "groep": "Arcade en reflex",
+  "naam": "Surfen op de golf",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Blijf op het board."
+ },
+ {
+  "nummer": 1603,
+  "id": "geld-sorteren",
+  "groep": "Getal en rekenen",
+  "naam": "Geld sorteren",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Sleep munten en briefjes naar de juiste waarde."
+ },
+ {
+  "nummer": 1604,
+  "id": "memory-met-woorden-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de zomer bij elkaar."
+ },
+ {
+  "nummer": 1605,
+  "id": "doolhof-bos",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: bos",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema bos."
+ },
+ {
+  "nummer": 1606,
+  "id": "dobbelbingo",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelbingo",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelbingo -- gooi en scoor."
+ },
+ {
+  "nummer": 1607,
+  "id": "raad-het-woord-met-plaatjes-sport",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: sport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit sport aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1608,
+  "id": "vliegeren",
+  "groep": "Arcade en reflex",
+  "naam": "Vliegeren",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de vlieger in de lucht."
+ },
+ {
+  "nummer": 1609,
+  "id": "boodschappen-lijstje-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Boodschappen lijstje rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Wat kost dit mandje bij elkaar?"
+ },
+ {
+  "nummer": 1610,
+  "id": "memory-in-het-donker-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de zomer waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1611,
+  "id": "doolhof-met-sleutels-bos",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: bos",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema bos waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1612,
+  "id": "dobbelsom",
+  "groep": "Kaart en bord",
+  "naam": "Dobbelsom",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbelsom -- gooi en scoor."
+ },
+ {
+  "nummer": 1613,
+  "id": "verbind-de-woorden-sport",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit sport met de juiste omschrijving."
+ },
+ {
+  "nummer": 1614,
+  "id": "raket-bouwen",
+  "groep": "Arcade en reflex",
+  "naam": "Raket bouwen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel onderdelen voor de lancering."
+ },
+ {
+  "nummer": 1615,
+  "id": "klokkijken-met-wijzers",
+  "groep": "Getal en rekenen",
+  "naam": "Klokkijken met wijzers",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de wijzers op de juiste tijd."
+ },
+ {
+  "nummer": 1616,
+  "id": "memory-groot-de-zomer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de zomer",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de zomer met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1617,
+  "id": "doolhof-grot",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof: grot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Vind de uitweg uit een doolhof in het thema grot."
+ },
+ {
+  "nummer": 1618,
+  "id": "dobbel-meer-of-minder",
+  "groep": "Kaart en bord",
+  "naam": "Dobbel-meer-of-minder",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: dobbel-meer-of-minder -- gooi en scoor."
+ },
+ {
+  "nummer": 1619,
+  "id": "woordzoeker-groot-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over muziek."
+ },
+ {
+  "nummer": 1620,
+  "id": "astronaut-op-de-maan",
+  "groep": "Arcade en reflex",
+  "naam": "Astronaut op de maan",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring over kraters."
+ },
+ {
+  "nummer": 1621,
+  "id": "kalender-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Kalender-rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Hoeveel dagen tot die datum?"
+ },
+ {
+  "nummer": 1622,
+  "id": "memory-met-woorden-de-winter",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: de winter",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema de winter bij elkaar."
+ },
+ {
+  "nummer": 1623,
+  "id": "doolhof-met-sleutels-grot",
+  "groep": "Puzzel en logica",
+  "naam": "Doolhof met sleutels: grot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een doolhof in het thema grot waarin je eerst de sleutel moet vinden."
+ },
+ {
+  "nummer": 1624,
+  "id": "luizenleven-met-dobbelstenen",
+  "groep": "Kaart en bord",
+  "naam": "Luizenleven met dobbelstenen",
+  "soort": "kaart",
+  "scoreSoort": "punten",
+  "uitleg": "Dobbelspel: luizenleven met dobbelstenen -- gooi en scoor."
+ },
+ {
+  "nummer": 1625,
+  "id": "woordzoeker-met-geheimen-muziek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: muziek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over muziek waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1626,
+  "id": "zwaartekracht-torens",
+  "groep": "Arcade en reflex",
+  "naam": "Zwaartekracht-torens",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Stapel zo hoog als de zwaartekracht toelaat."
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 3031,
+  "id": "dictee-insecten",
+  "groep": "Woord en taal",
+  "naam": "Dictee: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over insecten goed over dat je hoort."
+ },
+ {
+  "nummer": 3032,
+  "id": "woorden-sorteren-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit insecten naar de juiste groep."
+ },
+ {
+  "nummer": 3033,
+  "id": "zinnen-maken-insecten",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema insecten."
+ },
+ {
+  "nummer": 3034,
+  "id": "quiz-insecten",
+  "groep": "Woord en taal",
+  "naam": "Quiz: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over insecten."
+ },
+ {
+  "nummer": 3035,
+  "id": "bingo-insecten",
+  "groep": "Woord en taal",
+  "naam": "Bingo: insecten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema insecten."
+ },
+ {
+  "nummer": 3036,
+  "id": "letters-rapen-insecten",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit insecten."
+ },
+ {
+  "nummer": 3037,
+  "id": "woorden-van-vijf-letters-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema insecten."
+ },
+ {
+  "nummer": 3038,
+  "id": "woorden-aanvullen-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit insecten."
+ },
+ {
+  "nummer": 3039,
+  "id": "wat-hoort-er-niet-bij-insecten",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van insecten past."
+ },
+ {
+  "nummer": 3040,
+  "id": "woordentrap-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit insecten die steeds een letter langer worden."
+ },
+ {
+  "nummer": 3041,
+  "id": "raad-het-woord-met-plaatjes-insecten",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: insecten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit insecten aan de hand van tekeningen."
+ },
+ {
+  "nummer": 3042,
+  "id": "verbind-de-woorden-insecten",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit insecten met de juiste omschrijving."
+ },
+ {
+  "nummer": 3043,
+  "id": "woordzoeker-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema reptielen in een letterrooster."
+ },
+ {
+  "nummer": 3044,
+  "id": "woordzoeker-groot-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over reptielen."
+ },
+ {
+  "nummer": 3045,
+  "id": "woordzoeker-met-geheimen-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over reptielen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 3046,
+  "id": "galgje-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: reptielen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema reptielen letter voor letter."
+ },
+ {
+  "nummer": 3047,
+  "id": "galgje-met-hints-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: reptielen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over reptielen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 3048,
+  "id": "anagrammen-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema reptielen weer goed."
+ },
+ {
+  "nummer": 3049,
+  "id": "kruiswoordpuzzel-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema reptielen in het rooster."
+ },
+ {
+  "nummer": 3050,
+  "id": "woordladder-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: reptielen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit reptielen bij het andere."
+ },
+ {
+  "nummer": 3051,
+  "id": "lettergrepen-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit reptielen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 3052,
+  "id": "rijmwoorden-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema reptielen die op elkaar rijmen."
+ },
+ {
+  "nummer": 3053,
+  "id": "spelling-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema reptielen."
+ },
+ {
+  "nummer": 3054,
+  "id": "dictee-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over reptielen goed over dat je hoort."
+ },
+ {
+  "nummer": 3055,
+  "id": "woorden-sorteren-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit reptielen naar de juiste groep."
+ },
+ {
+  "nummer": 3056,
+  "id": "zinnen-maken-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema reptielen."
+ },
+ {
+  "nummer": 3057,
+  "id": "quiz-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over reptielen."
+ },
+ {
+  "nummer": 3058,
+  "id": "bingo-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: reptielen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema reptielen."
+ },
+ {
+  "nummer": 3059,
+  "id": "letters-rapen-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reptielen."
+ },
+ {
+  "nummer": 3060,
+  "id": "woorden-van-vijf-letters-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema reptielen."
+ },
+ {
+  "nummer": 3061,
+  "id": "woorden-aanvullen-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit reptielen."
+ },
+ {
+  "nummer": 3062,
+  "id": "wat-hoort-er-niet-bij-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van reptielen past."
+ },
+ {
+  "nummer": 3063,
+  "id": "woordentrap-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: reptielen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit reptielen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 3064,
+  "id": "raad-het-woord-met-plaatjes-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: reptielen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit reptielen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 3065,
+  "id": "verbind-de-woorden-reptielen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: reptielen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit reptielen met de juiste omschrijving."
+ },
+ {
+  "nummer": 3066,
+  "id": "woordzoeker-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema zeedieren in een letterrooster."
+ },
+ {
+  "nummer": 3067,
+  "id": "woordzoeker-groot-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over zeedieren."
+ },
+ {
+  "nummer": 3068,
+  "id": "woordzoeker-met-geheimen-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over zeedieren waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 3069,
+  "id": "galgje-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema zeedieren letter voor letter."
+ },
+ {
+  "nummer": 3070,
+  "id": "galgje-met-hints-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over zeedieren, met een hint bij elke fout."
+ },
+ {
+  "nummer": 3071,
+  "id": "anagrammen-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema zeedieren weer goed."
+ },
+ {
+  "nummer": 3072,
+  "id": "kruiswoordpuzzel-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema zeedieren in het rooster."
+ },
+ {
+  "nummer": 3073,
+  "id": "woordladder-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit zeedieren bij het andere."
+ },
+ {
+  "nummer": 3074,
+  "id": "lettergrepen-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit zeedieren in de juiste lettergrepen."
+ },
+ {
+  "nummer": 3075,
+  "id": "rijmwoorden-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema zeedieren die op elkaar rijmen."
+ },
+ {
+  "nummer": 3076,
+  "id": "spelling-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Spelling: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema zeedieren."
+ },
+ {
+  "nummer": 3077,
+  "id": "dictee-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Dictee: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over zeedieren goed over dat je hoort."
+ },
+ {
+  "nummer": 3078,
+  "id": "woorden-sorteren-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit zeedieren naar de juiste groep."
+ },
+ {
+  "nummer": 3079,
+  "id": "zinnen-maken-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema zeedieren."
+ },
+ {
+  "nummer": 3080,
+  "id": "quiz-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Quiz: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over zeedieren."
+ },
+ {
+  "nummer": 3081,
+  "id": "bingo-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Bingo: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema zeedieren."
+ },
+ {
+  "nummer": 3082,
+  "id": "letters-rapen-zeedieren",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: zeedieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit zeedieren."
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2095,
+  "id": "woordgeheugen-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Woordgeheugen: dieren",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud de dieren uit een rij."
+ },
+ {
+  "nummer": 2096,
+  "id": "verbind-de-woorden-kleding",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit kleding met de juiste omschrijving."
+ },
+ {
+  "nummer": 2097,
+  "id": "rekenen-met-gewicht-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2098,
+  "id": "kaarten-tellen",
+  "groep": "Geheugen en denken",
+  "naam": "Kaarten tellen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud hoeveel kaarten er liggen."
+ },
+ {
+  "nummer": 2099,
+  "id": "woordzoeker-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema huis en tuin in een letterrooster."
+ },
+ {
+  "nummer": 2100,
+  "id": "rekenen-met-gewicht-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gewicht (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gewicht op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2101,
+  "id": "wie-was-er-ook-alweer",
+  "groep": "Geheugen en denken",
+  "naam": "Wie was er ook alweer?",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud gezichten en namen."
+ },
+ {
+  "nummer": 2102,
+  "id": "woordzoeker-groot-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over huis en tuin."
+ },
+ {
+  "nummer": 2103,
+  "id": "sommenrace-met-gewicht",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met gewicht",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over gewicht."
+ },
+ {
+  "nummer": 2104,
+  "id": "doolhof-in-je-hoofd",
+  "groep": "Geheugen en denken",
+  "naam": "Doolhof in je hoofd",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Teken de route uit je geheugen na."
+ },
+ {
+  "nummer": 2105,
+  "id": "woordzoeker-met-geheimen-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over huis en tuin waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2106,
+  "id": "sommentoets-gewicht",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets gewicht",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over gewicht -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2107,
+  "id": "sudoku-van-cijfers-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Sudoku van cijfers onthouden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud een rooster en vul het na."
+ },
+ {
+  "nummer": 2108,
+  "id": "galgje-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Galgje: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema huis en tuin letter voor letter."
+ },
+ {
+  "nummer": 2109,
+  "id": "rekenen-met-liters-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2110,
+  "id": "patroontegels-leggen",
+  "groep": "Geheugen en denken",
+  "naam": "Patroontegels leggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Leg het patroon precies na."
+ },
+ {
+  "nummer": 2111,
+  "id": "galgje-met-hints-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over huis en tuin, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2112,
+  "id": "rekenen-met-liters-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2113,
+  "id": "lange-woordreeksen-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Lange woordreeksen onthouden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud een reeks woorden en tik ze in de goede volgorde."
+ },
+ {
+  "nummer": 2114,
+  "id": "anagrammen-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema huis en tuin weer goed."
+ },
+ {
+  "nummer": 2115,
+  "id": "rekenen-met-liters-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2116,
+  "id": "cijferreeksen-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Cijferreeksen onthouden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoeveel cijfers kun jij onthouden?"
+ },
+ {
+  "nummer": 2117,
+  "id": "kruiswoordpuzzel-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema huis en tuin in het rooster."
+ },
+ {
+  "nummer": 2118,
+  "id": "rekenen-met-liters-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2119,
+  "id": "plaatsen-onthouden-op-een-kaart",
+  "groep": "Geheugen en denken",
+  "naam": "Plaatsen onthouden op een kaart",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud waar de steden liggen."
+ },
+ {
+  "nummer": 2120,
+  "id": "woordladder-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit huis en tuin bij het andere."
+ },
+ {
+  "nummer": 2121,
+  "id": "rekenen-met-liters-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2122,
+  "id": "kleurenreeksen-nadoen",
+  "groep": "Geheugen en denken",
+  "naam": "Kleurenreeksen nadoen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Doe de kleurreeks precies na."
+ },
+ {
+  "nummer": 2123,
+  "id": "lettergrepen-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit huis en tuin in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2124,
+  "id": "rekenen-met-liters-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met liters (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen liters op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2125,
+  "id": "geluiden-herkennen",
+  "groep": "Geheugen en denken",
+  "naam": "Geluiden herkennen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Welk geluid hoorde je?"
+ },
+ {
+  "nummer": 2126,
+  "id": "rijmwoorden-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema huis en tuin die op elkaar rijmen."
+ },
+ {
+  "nummer": 2127,
+  "id": "sommenrace-met-liters",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met liters",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over liters."
+ },
+ {
+  "nummer": 2128,
+  "id": "instrumenten-herkennen-aan-hun-klank",
+  "groep": "Geheugen en denken",
+  "naam": "Instrumenten herkennen aan hun klank",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Herkennen welk instrument klinkt."
+ },
+ {
+  "nummer": 2129,
+  "id": "spelling-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Spelling: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema huis en tuin."
+ },
+ {
+  "nummer": 2130,
+  "id": "sommentoets-liters",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets liters",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over liters -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2131,
+  "id": "dieren-herkennen-aan-hun-geluid",
+  "groep": "Geheugen en denken",
+  "naam": "Dieren herkennen aan hun geluid",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Welk dier maakte dit geluid?"
+ },
+ {
+  "nummer": 2132,
+  "id": "dictee-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Dictee: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over huis en tuin goed over dat je hoort."
+ },
+ {
+  "nummer": 2133,
+  "id": "rekenen-met-omtrek-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2134,
+  "id": "vlaggen-herkennen",
+  "groep": "Geheugen en denken",
+  "naam": "Vlaggen herkennen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Welke vlag hoort bij welk land?"
+ },
+ {
+  "nummer": 2135,
+  "id": "woorden-sorteren-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit huis en tuin naar de juiste groep."
+ },
+ {
+  "nummer": 2136,
+  "id": "rekenen-met-omtrek-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2137,
+  "id": "kaartlezen-uit-je-hoofd",
+  "groep": "Geheugen en denken",
+  "naam": "Kaartlezen uit je hoofd",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Waar ligt welke provincie?"
+ },
+ {
+  "nummer": 2138,
+  "id": "zinnen-maken-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema huis en tuin."
+ },
+ {
+  "nummer": 2139,
+  "id": "rekenen-met-omtrek-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2140,
+  "id": "volgorde-van-gebeurtenissen",
+  "groep": "Geheugen en denken",
+  "naam": "Volgorde van gebeurtenissen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wat gebeurde er eerst?"
+ },
+ {
+  "nummer": 2141,
+  "id": "quiz-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Quiz: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over huis en tuin."
+ },
+ {
+  "nummer": 2142,
+  "id": "rekenen-met-omtrek-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2143,
+  "id": "zoek-de-tweeling",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de tweeling",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Vind de twee precies gelijke plaatjes."
+ },
+ {
+  "nummer": 2144,
+  "id": "bingo-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Bingo: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema huis en tuin."
+ },
+ {
+  "nummer": 2145,
+  "id": "rekenen-met-omtrek-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2146,
+  "id": "zoek-het-verschil-in-gezichten",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek het verschil in gezichten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Twee gezichten, kleine verschillen."
+ }
+]

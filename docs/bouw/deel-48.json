@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2355,
+  "id": "woordzoeker-groot-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over reizen."
+ },
+ {
+  "nummer": 2356,
+  "id": "woordzoeker-met-geheimen-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over reizen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2357,
+  "id": "galgje-reizen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: reizen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema reizen letter voor letter."
+ },
+ {
+  "nummer": 2358,
+  "id": "galgje-met-hints-reizen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: reizen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over reizen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2359,
+  "id": "anagrammen-reizen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema reizen weer goed."
+ },
+ {
+  "nummer": 2360,
+  "id": "kruiswoordpuzzel-reizen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema reizen in het rooster."
+ },
+ {
+  "nummer": 2361,
+  "id": "woordladder-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: reizen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit reizen bij het andere."
+ },
+ {
+  "nummer": 2362,
+  "id": "lettergrepen-reizen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit reizen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2363,
+  "id": "rijmwoorden-reizen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema reizen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2364,
+  "id": "spelling-reizen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema reizen."
+ },
+ {
+  "nummer": 2365,
+  "id": "dictee-reizen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over reizen goed over dat je hoort."
+ },
+ {
+  "nummer": 2366,
+  "id": "woorden-sorteren-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit reizen naar de juiste groep."
+ },
+ {
+  "nummer": 2367,
+  "id": "zinnen-maken-reizen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema reizen."
+ },
+ {
+  "nummer": 2368,
+  "id": "quiz-reizen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over reizen."
+ },
+ {
+  "nummer": 2369,
+  "id": "bingo-reizen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: reizen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema reizen."
+ },
+ {
+  "nummer": 2370,
+  "id": "letters-rapen-reizen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reizen."
+ },
+ {
+  "nummer": 2371,
+  "id": "woorden-van-vijf-letters-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema reizen."
+ },
+ {
+  "nummer": 2372,
+  "id": "woorden-aanvullen-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit reizen."
+ },
+ {
+  "nummer": 2373,
+  "id": "wat-hoort-er-niet-bij-reizen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van reizen past."
+ },
+ {
+  "nummer": 2374,
+  "id": "woordentrap-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: reizen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit reizen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2375,
+  "id": "raad-het-woord-met-plaatjes-reizen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: reizen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit reizen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2376,
+  "id": "verbind-de-woorden-reizen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit reizen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2377,
+  "id": "woordzoeker-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema sprookjes in een letterrooster."
+ },
+ {
+  "nummer": 2378,
+  "id": "woordzoeker-groot-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over sprookjes."
+ },
+ {
+  "nummer": 2379,
+  "id": "woordzoeker-met-geheimen-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over sprookjes waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2380,
+  "id": "galgje-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Galgje: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema sprookjes letter voor letter."
+ },
+ {
+  "nummer": 2381,
+  "id": "galgje-met-hints-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over sprookjes, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2382,
+  "id": "anagrammen-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema sprookjes weer goed."
+ },
+ {
+  "nummer": 2383,
+  "id": "kruiswoordpuzzel-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema sprookjes in het rooster."
+ },
+ {
+  "nummer": 2384,
+  "id": "woordladder-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit sprookjes bij het andere."
+ },
+ {
+  "nummer": 2385,
+  "id": "lettergrepen-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit sprookjes in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2386,
+  "id": "rijmwoorden-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema sprookjes die op elkaar rijmen."
+ },
+ {
+  "nummer": 2387,
+  "id": "spelling-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Spelling: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema sprookjes."
+ },
+ {
+  "nummer": 2388,
+  "id": "dictee-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Dictee: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over sprookjes goed over dat je hoort."
+ },
+ {
+  "nummer": 2389,
+  "id": "woorden-sorteren-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit sprookjes naar de juiste groep."
+ },
+ {
+  "nummer": 2390,
+  "id": "zinnen-maken-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema sprookjes."
+ },
+ {
+  "nummer": 2391,
+  "id": "quiz-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Quiz: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over sprookjes."
+ },
+ {
+  "nummer": 2392,
+  "id": "bingo-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Bingo: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema sprookjes."
+ },
+ {
+  "nummer": 2393,
+  "id": "letters-rapen-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit sprookjes."
+ },
+ {
+  "nummer": 2394,
+  "id": "woorden-van-vijf-letters-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema sprookjes."
+ },
+ {
+  "nummer": 2395,
+  "id": "woorden-aanvullen-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit sprookjes."
+ },
+ {
+  "nummer": 2396,
+  "id": "wat-hoort-er-niet-bij-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van sprookjes past."
+ },
+ {
+  "nummer": 2397,
+  "id": "woordentrap-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit sprookjes die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2398,
+  "id": "raad-het-woord-met-plaatjes-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit sprookjes aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2399,
+  "id": "verbind-de-woorden-sprookjes",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: sprookjes",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit sprookjes met de juiste omschrijving."
+ },
+ {
+  "nummer": 2400,
+  "id": "woordzoeker-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema film en televisie in een letterrooster."
+ },
+ {
+  "nummer": 2401,
+  "id": "woordzoeker-groot-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over film en televisie."
+ },
+ {
+  "nummer": 2402,
+  "id": "woordzoeker-met-geheimen-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over film en televisie waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2403,
+  "id": "galgje-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Galgje: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema film en televisie letter voor letter."
+ },
+ {
+  "nummer": 2404,
+  "id": "galgje-met-hints-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over film en televisie, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2405,
+  "id": "anagrammen-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema film en televisie weer goed."
+ },
+ {
+  "nummer": 2406,
+  "id": "kruiswoordpuzzel-film-en-televisie",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: film en televisie",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema film en televisie in het rooster."
+ }
+]

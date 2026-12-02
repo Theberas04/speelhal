@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2615,
+  "id": "lettergrepen-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de keuken in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2616,
+  "id": "rijmwoorden-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de keuken die op elkaar rijmen."
+ },
+ {
+  "nummer": 2617,
+  "id": "spelling-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de keuken."
+ },
+ {
+  "nummer": 2618,
+  "id": "dictee-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de keuken goed over dat je hoort."
+ },
+ {
+  "nummer": 2619,
+  "id": "woorden-sorteren-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de keuken naar de juiste groep."
+ },
+ {
+  "nummer": 2620,
+  "id": "zinnen-maken-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de keuken."
+ },
+ {
+  "nummer": 2621,
+  "id": "quiz-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de keuken."
+ },
+ {
+  "nummer": 2622,
+  "id": "bingo-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de keuken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de keuken."
+ },
+ {
+  "nummer": 2623,
+  "id": "letters-rapen-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de keuken."
+ },
+ {
+  "nummer": 2624,
+  "id": "woorden-van-vijf-letters-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de keuken."
+ },
+ {
+  "nummer": 2625,
+  "id": "woorden-aanvullen-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de keuken."
+ },
+ {
+  "nummer": 2626,
+  "id": "wat-hoort-er-niet-bij-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de keuken past."
+ },
+ {
+  "nummer": 2627,
+  "id": "woordentrap-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de keuken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de keuken die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2628,
+  "id": "raad-het-woord-met-plaatjes-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de keuken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de keuken aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2629,
+  "id": "verbind-de-woorden-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de keuken met de juiste omschrijving."
+ },
+ {
+  "nummer": 2630,
+  "id": "woordzoeker-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de ruimte in een letterrooster."
+ },
+ {
+  "nummer": 2631,
+  "id": "woordzoeker-groot-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de ruimte."
+ },
+ {
+  "nummer": 2632,
+  "id": "woordzoeker-met-geheimen-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de ruimte waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2633,
+  "id": "galgje-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de ruimte letter voor letter."
+ },
+ {
+  "nummer": 2634,
+  "id": "galgje-met-hints-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de ruimte, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2635,
+  "id": "anagrammen-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de ruimte weer goed."
+ },
+ {
+  "nummer": 2636,
+  "id": "kruiswoordpuzzel-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de ruimte in het rooster."
+ },
+ {
+  "nummer": 2637,
+  "id": "woordladder-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de ruimte bij het andere."
+ },
+ {
+  "nummer": 2638,
+  "id": "lettergrepen-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de ruimte in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2639,
+  "id": "rijmwoorden-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de ruimte die op elkaar rijmen."
+ },
+ {
+  "nummer": 2640,
+  "id": "spelling-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de ruimte."
+ },
+ {
+  "nummer": 2641,
+  "id": "dictee-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de ruimte goed over dat je hoort."
+ },
+ {
+  "nummer": 2642,
+  "id": "woorden-sorteren-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de ruimte naar de juiste groep."
+ },
+ {
+  "nummer": 2643,
+  "id": "zinnen-maken-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de ruimte."
+ },
+ {
+  "nummer": 2644,
+  "id": "quiz-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de ruimte."
+ },
+ {
+  "nummer": 2645,
+  "id": "bingo-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de ruimte."
+ },
+ {
+  "nummer": 2646,
+  "id": "letters-rapen-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de ruimte."
+ },
+ {
+  "nummer": 2647,
+  "id": "woorden-van-vijf-letters-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de ruimte."
+ },
+ {
+  "nummer": 2648,
+  "id": "woorden-aanvullen-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de ruimte."
+ },
+ {
+  "nummer": 2649,
+  "id": "wat-hoort-er-niet-bij-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de ruimte past."
+ },
+ {
+  "nummer": 2650,
+  "id": "woordentrap-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de ruimte die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2651,
+  "id": "raad-het-woord-met-plaatjes-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de ruimte aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2652,
+  "id": "verbind-de-woorden-de-ruimte",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de ruimte",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de ruimte met de juiste omschrijving."
+ },
+ {
+  "nummer": 2653,
+  "id": "woordzoeker-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema buitenspelen in een letterrooster."
+ },
+ {
+  "nummer": 2654,
+  "id": "woordzoeker-groot-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over buitenspelen."
+ },
+ {
+  "nummer": 2655,
+  "id": "woordzoeker-met-geheimen-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over buitenspelen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2656,
+  "id": "galgje-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema buitenspelen letter voor letter."
+ },
+ {
+  "nummer": 2657,
+  "id": "galgje-met-hints-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over buitenspelen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2658,
+  "id": "anagrammen-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema buitenspelen weer goed."
+ },
+ {
+  "nummer": 2659,
+  "id": "kruiswoordpuzzel-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema buitenspelen in het rooster."
+ },
+ {
+  "nummer": 2660,
+  "id": "woordladder-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit buitenspelen bij het andere."
+ },
+ {
+  "nummer": 2661,
+  "id": "lettergrepen-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit buitenspelen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2662,
+  "id": "rijmwoorden-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema buitenspelen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2663,
+  "id": "spelling-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema buitenspelen."
+ },
+ {
+  "nummer": 2664,
+  "id": "dictee-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over buitenspelen goed over dat je hoort."
+ },
+ {
+  "nummer": 2665,
+  "id": "woorden-sorteren-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit buitenspelen naar de juiste groep."
+ },
+ {
+  "nummer": 2666,
+  "id": "zinnen-maken-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema buitenspelen."
+ }
+]

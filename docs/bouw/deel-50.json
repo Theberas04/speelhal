@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2459,
+  "id": "zinnen-maken-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de boerderij."
+ },
+ {
+  "nummer": 2460,
+  "id": "quiz-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de boerderij."
+ },
+ {
+  "nummer": 2461,
+  "id": "bingo-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de boerderij."
+ },
+ {
+  "nummer": 2462,
+  "id": "letters-rapen-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de boerderij."
+ },
+ {
+  "nummer": 2463,
+  "id": "woorden-van-vijf-letters-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de boerderij."
+ },
+ {
+  "nummer": 2464,
+  "id": "woorden-aanvullen-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de boerderij."
+ },
+ {
+  "nummer": 2465,
+  "id": "wat-hoort-er-niet-bij-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de boerderij past."
+ },
+ {
+  "nummer": 2466,
+  "id": "woordentrap-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de boerderij die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2467,
+  "id": "raad-het-woord-met-plaatjes-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de boerderij aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2468,
+  "id": "verbind-de-woorden-de-boerderij",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de boerderij",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de boerderij met de juiste omschrijving."
+ },
+ {
+  "nummer": 2469,
+  "id": "woordzoeker-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema kunst in een letterrooster."
+ },
+ {
+  "nummer": 2470,
+  "id": "woordzoeker-groot-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over kunst."
+ },
+ {
+  "nummer": 2471,
+  "id": "woordzoeker-met-geheimen-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over kunst waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2472,
+  "id": "galgje-kunst",
+  "groep": "Woord en taal",
+  "naam": "Galgje: kunst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema kunst letter voor letter."
+ },
+ {
+  "nummer": 2473,
+  "id": "galgje-met-hints-kunst",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: kunst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over kunst, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2474,
+  "id": "anagrammen-kunst",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema kunst weer goed."
+ },
+ {
+  "nummer": 2475,
+  "id": "kruiswoordpuzzel-kunst",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema kunst in het rooster."
+ },
+ {
+  "nummer": 2476,
+  "id": "woordladder-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: kunst",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit kunst bij het andere."
+ },
+ {
+  "nummer": 2477,
+  "id": "lettergrepen-kunst",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit kunst in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2478,
+  "id": "rijmwoorden-kunst",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema kunst die op elkaar rijmen."
+ },
+ {
+  "nummer": 2479,
+  "id": "spelling-kunst",
+  "groep": "Woord en taal",
+  "naam": "Spelling: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema kunst."
+ },
+ {
+  "nummer": 2480,
+  "id": "dictee-kunst",
+  "groep": "Woord en taal",
+  "naam": "Dictee: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over kunst goed over dat je hoort."
+ },
+ {
+  "nummer": 2481,
+  "id": "woorden-sorteren-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit kunst naar de juiste groep."
+ },
+ {
+  "nummer": 2482,
+  "id": "zinnen-maken-kunst",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema kunst."
+ },
+ {
+  "nummer": 2483,
+  "id": "quiz-kunst",
+  "groep": "Woord en taal",
+  "naam": "Quiz: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over kunst."
+ },
+ {
+  "nummer": 2484,
+  "id": "bingo-kunst",
+  "groep": "Woord en taal",
+  "naam": "Bingo: kunst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema kunst."
+ },
+ {
+  "nummer": 2485,
+  "id": "letters-rapen-kunst",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kunst."
+ },
+ {
+  "nummer": 2486,
+  "id": "woorden-van-vijf-letters-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kunst."
+ },
+ {
+  "nummer": 2487,
+  "id": "woorden-aanvullen-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit kunst."
+ },
+ {
+  "nummer": 2488,
+  "id": "wat-hoort-er-niet-bij-kunst",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van kunst past."
+ },
+ {
+  "nummer": 2489,
+  "id": "woordentrap-kunst",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: kunst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit kunst die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2490,
+  "id": "raad-het-woord-met-plaatjes-kunst",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: kunst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit kunst aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2491,
+  "id": "verbind-de-woorden-kunst",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: kunst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit kunst met de juiste omschrijving."
+ },
+ {
+  "nummer": 2492,
+  "id": "woordzoeker-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema gevoelens in een letterrooster."
+ },
+ {
+  "nummer": 2493,
+  "id": "woordzoeker-groot-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over gevoelens."
+ },
+ {
+  "nummer": 2494,
+  "id": "woordzoeker-met-geheimen-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over gevoelens waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2495,
+  "id": "galgje-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Galgje: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema gevoelens letter voor letter."
+ },
+ {
+  "nummer": 2496,
+  "id": "galgje-met-hints-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over gevoelens, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2497,
+  "id": "anagrammen-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema gevoelens weer goed."
+ },
+ {
+  "nummer": 2498,
+  "id": "kruiswoordpuzzel-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema gevoelens in het rooster."
+ },
+ {
+  "nummer": 2499,
+  "id": "woordladder-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit gevoelens bij het andere."
+ },
+ {
+  "nummer": 2500,
+  "id": "lettergrepen-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit gevoelens in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2501,
+  "id": "rijmwoorden-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema gevoelens die op elkaar rijmen."
+ },
+ {
+  "nummer": 2502,
+  "id": "spelling-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Spelling: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema gevoelens."
+ },
+ {
+  "nummer": 2503,
+  "id": "dictee-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Dictee: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over gevoelens goed over dat je hoort."
+ },
+ {
+  "nummer": 2504,
+  "id": "woorden-sorteren-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit gevoelens naar de juiste groep."
+ },
+ {
+  "nummer": 2505,
+  "id": "zinnen-maken-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema gevoelens."
+ },
+ {
+  "nummer": 2506,
+  "id": "quiz-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Quiz: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over gevoelens."
+ },
+ {
+  "nummer": 2507,
+  "id": "bingo-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Bingo: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema gevoelens."
+ },
+ {
+  "nummer": 2508,
+  "id": "letters-rapen-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit gevoelens."
+ },
+ {
+  "nummer": 2509,
+  "id": "woorden-van-vijf-letters-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema gevoelens."
+ },
+ {
+  "nummer": 2510,
+  "id": "woorden-aanvullen-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit gevoelens."
+ }
+]

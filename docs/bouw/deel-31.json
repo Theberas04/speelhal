@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 1471,
+  "id": "rekenen-machtsverheffen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: machtsverheffen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met machtsverheffen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1472,
+  "id": "memory-groot-de-ruimte",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: de ruimte",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over de ruimte met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1473,
+  "id": "nonogram-20x20-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een vogel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot nonogram waarin een vogel tevoorschijn komt."
+ },
+ {
+  "nummer": 1474,
+  "id": "koning-en-koningin",
+  "groep": "Kaart en bord",
+  "naam": "Koning en koningin",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: koning en koningin -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1475,
+  "id": "raad-het-woord-met-plaatjes-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: beroepen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit beroepen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 1476,
+  "id": "vlinders-in-het-net",
+  "groep": "Arcade en reflex",
+  "naam": "Vlinders in het net",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Vang de vlinders in het net."
+ },
+ {
+  "nummer": 1477,
+  "id": "sommenrace-machtsverheffen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: machtsverheffen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over machtsverheffen."
+ },
+ {
+  "nummer": 1478,
+  "id": "memory-met-woorden-buitenspelen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: buitenspelen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema buitenspelen bij elkaar."
+ },
+ {
+  "nummer": 1479,
+  "id": "nonogram-20x20-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 20x20: een appel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot nonogram waarin een appel tevoorschijn komt."
+ },
+ {
+  "nummer": 1480,
+  "id": "boter-kaas-en-eieren-4-op-een-rij",
+  "groep": "Kaart en bord",
+  "naam": "Boter-kaas-en-eieren 4 op een rij",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: boter-kaas-en-eieren 4 op een rij -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1481,
+  "id": "verbind-de-woorden-beroepen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: beroepen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit beroepen met de juiste omschrijving."
+ },
+ {
+  "nummer": 1482,
+  "id": "vissen-uit-de-kom",
+  "groep": "Arcade en reflex",
+  "naam": "Vissen uit de kom",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Schep de visjes eruit."
+ },
+ {
+  "nummer": 1483,
+  "id": "rekenen-wortels-trekken",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: wortels trekken",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met wortels trekken: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1484,
+  "id": "memory-in-het-donker-buitenspelen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: buitenspelen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over buitenspelen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1485,
+  "id": "nonogram-in-kleur-een-huis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een huis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een huis verschijnt."
+ },
+ {
+  "nummer": 1486,
+  "id": "othello-variant-6x6",
+  "groep": "Kaart en bord",
+  "naam": "Othello-variant 6x6",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: othello-variant 6x6 -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1487,
+  "id": "woordzoeker-groot-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over sport."
+ },
+ {
+  "nummer": 1488,
+  "id": "kikkersprong",
+  "groep": "Arcade en reflex",
+  "naam": "Kikkersprong",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Spring precies op de leliebladeren."
+ },
+ {
+  "nummer": 1489,
+  "id": "sommenrace-wortels-trekken",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: wortels trekken",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over wortels trekken."
+ },
+ {
+  "nummer": 1490,
+  "id": "memory-groot-buitenspelen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: buitenspelen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over buitenspelen met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1491,
+  "id": "nonogram-in-kleur-een-kat",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een kat",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een kat verschijnt."
+ },
+ {
+  "nummer": 1492,
+  "id": "hex-7x7",
+  "groep": "Kaart en bord",
+  "naam": "Hex 7x7",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: hex 7x7 -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1493,
+  "id": "woordzoeker-met-geheimen-sport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over sport waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 1494,
+  "id": "springtouw",
+  "groep": "Arcade en reflex",
+  "naam": "Springtouw",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Tik op het juiste moment."
+ },
+ {
+  "nummer": 1495,
+  "id": "rekenen-verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met verhoudingen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1496,
+  "id": "memory-met-woorden-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: muziekinstrumenten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema muziekinstrumenten bij elkaar."
+ },
+ {
+  "nummer": 1497,
+  "id": "nonogram-in-kleur-een-hart",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een hart",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een hart verschijnt."
+ },
+ {
+  "nummer": 1498,
+  "id": "hex-11x11-2",
+  "groep": "Kaart en bord",
+  "naam": "Hex 11x11",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: hex 11x11 -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1499,
+  "id": "galgje-sport",
+  "groep": "Woord en taal",
+  "naam": "Galgje: sport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema sport letter voor letter."
+ },
+ {
+  "nummer": 1500,
+  "id": "hoelahoep-volhouden",
+  "groep": "Arcade en reflex",
+  "naam": "Hoelahoep volhouden",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Houd de hoepel draaiend."
+ },
+ {
+  "nummer": 1501,
+  "id": "sommenrace-verhoudingen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: verhoudingen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over verhoudingen."
+ },
+ {
+  "nummer": 1502,
+  "id": "memory-in-het-donker-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: muziekinstrumenten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over muziekinstrumenten waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1503,
+  "id": "nonogram-in-kleur-een-raket",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een raket",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een raket verschijnt."
+ },
+ {
+  "nummer": 1504,
+  "id": "hive-bijenspel",
+  "groep": "Kaart en bord",
+  "naam": "Hive (bijenspel)",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: hive (bijenspel) -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1505,
+  "id": "galgje-met-hints-sport",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: sport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over sport, met een hint bij elke fout."
+ },
+ {
+  "nummer": 1506,
+  "id": "ringen-naar-de-paal",
+  "groep": "Arcade en reflex",
+  "naam": "Ringen naar de paal",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Gooi de ringen om de paal."
+ },
+ {
+  "nummer": 1507,
+  "id": "rekenen-schaal-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: schaal rekenen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met schaal rekenen: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1508,
+  "id": "memory-groot-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: muziekinstrumenten",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over muziekinstrumenten met meer kaartjes en een klok erbij."
+ },
+ {
+  "nummer": 1509,
+  "id": "nonogram-in-kleur-een-bloem",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een bloem",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een bloem verschijnt."
+ },
+ {
+  "nummer": 1510,
+  "id": "abalone",
+  "groep": "Kaart en bord",
+  "naam": "Abalone",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: abalone -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1511,
+  "id": "anagrammen-sport",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema sport weer goed."
+ },
+ {
+  "nummer": 1512,
+  "id": "blikgooien-met-punten",
+  "groep": "Arcade en reflex",
+  "naam": "Blikgooien met punten",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Sla zoveel mogelijk blikken om."
+ },
+ {
+  "nummer": 1513,
+  "id": "sommenrace-schaal-rekenen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: schaal rekenen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over schaal rekenen."
+ },
+ {
+  "nummer": 1514,
+  "id": "memory-met-woorden-wintersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: wintersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de woorden uit het thema wintersport bij elkaar."
+ },
+ {
+  "nummer": 1515,
+  "id": "nonogram-in-kleur-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een boot",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een boot verschijnt."
+ },
+ {
+  "nummer": 1516,
+  "id": "quarto",
+  "groep": "Kaart en bord",
+  "naam": "Quarto",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: quarto -- speel het uit tegen de computer."
+ },
+ {
+  "nummer": 1517,
+  "id": "kruiswoordpuzzel-sport",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: sport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema sport in het rooster."
+ },
+ {
+  "nummer": 1518,
+  "id": "kegels-omrollen",
+  "groep": "Arcade en reflex",
+  "naam": "Kegels omrollen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Rol de bal en raak alle kegels."
+ },
+ {
+  "nummer": 1519,
+  "id": "rekenen-omtrek-en-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: omtrek en oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Rekenspel met omtrek en oppervlakte: zoveel mogelijk sommen goed in de tijd."
+ },
+ {
+  "nummer": 1520,
+  "id": "memory-in-het-donker-wintersport",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: wintersport",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over wintersport waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 1521,
+  "id": "nonogram-in-kleur-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram in kleur: een vogel",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Nonogram met gekleurde getallen, waarin een vogel verschijnt."
+ },
+ {
+  "nummer": 1522,
+  "id": "tantrix",
+  "groep": "Kaart en bord",
+  "naam": "Tantrix",
+  "soort": "bord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Bordspel: tantrix -- speel het uit tegen de computer."
+ }
+]

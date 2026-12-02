@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2823,
+  "id": "rijmwoorden-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de zomer die op elkaar rijmen."
+ },
+ {
+  "nummer": 2824,
+  "id": "spelling-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de zomer."
+ },
+ {
+  "nummer": 2825,
+  "id": "dictee-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de zomer goed over dat je hoort."
+ },
+ {
+  "nummer": 2826,
+  "id": "woorden-sorteren-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de zomer naar de juiste groep."
+ },
+ {
+  "nummer": 2827,
+  "id": "zinnen-maken-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de zomer."
+ },
+ {
+  "nummer": 2828,
+  "id": "quiz-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de zomer."
+ },
+ {
+  "nummer": 2829,
+  "id": "bingo-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de zomer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de zomer."
+ },
+ {
+  "nummer": 2830,
+  "id": "letters-rapen-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de zomer."
+ },
+ {
+  "nummer": 2831,
+  "id": "woorden-van-vijf-letters-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de zomer."
+ },
+ {
+  "nummer": 2832,
+  "id": "woorden-aanvullen-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de zomer."
+ },
+ {
+  "nummer": 2833,
+  "id": "wat-hoort-er-niet-bij-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de zomer past."
+ },
+ {
+  "nummer": 2834,
+  "id": "woordentrap-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de zomer",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de zomer die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2835,
+  "id": "raad-het-woord-met-plaatjes-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de zomer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de zomer aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2836,
+  "id": "verbind-de-woorden-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de zomer met de juiste omschrijving."
+ },
+ {
+  "nummer": 2837,
+  "id": "woordzoeker-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de winter in een letterrooster."
+ },
+ {
+  "nummer": 2838,
+  "id": "woordzoeker-groot-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de winter."
+ },
+ {
+  "nummer": 2839,
+  "id": "woordzoeker-met-geheimen-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de winter waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2840,
+  "id": "galgje-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de winter",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de winter letter voor letter."
+ },
+ {
+  "nummer": 2841,
+  "id": "galgje-met-hints-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de winter",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de winter, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2842,
+  "id": "anagrammen-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de winter weer goed."
+ },
+ {
+  "nummer": 2843,
+  "id": "kruiswoordpuzzel-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de winter in het rooster."
+ },
+ {
+  "nummer": 2844,
+  "id": "woordladder-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de winter",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de winter bij het andere."
+ },
+ {
+  "nummer": 2845,
+  "id": "lettergrepen-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de winter in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2846,
+  "id": "rijmwoorden-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de winter die op elkaar rijmen."
+ },
+ {
+  "nummer": 2847,
+  "id": "spelling-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de winter."
+ },
+ {
+  "nummer": 2848,
+  "id": "dictee-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de winter goed over dat je hoort."
+ },
+ {
+  "nummer": 2849,
+  "id": "woorden-sorteren-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de winter naar de juiste groep."
+ },
+ {
+  "nummer": 2850,
+  "id": "zinnen-maken-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de winter."
+ },
+ {
+  "nummer": 2851,
+  "id": "quiz-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de winter."
+ },
+ {
+  "nummer": 2852,
+  "id": "bingo-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Bingo: de winter",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema de winter."
+ },
+ {
+  "nummer": 2853,
+  "id": "letters-rapen-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit de winter."
+ },
+ {
+  "nummer": 2854,
+  "id": "woorden-van-vijf-letters-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema de winter."
+ },
+ {
+  "nummer": 2855,
+  "id": "woorden-aanvullen-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit de winter."
+ },
+ {
+  "nummer": 2856,
+  "id": "wat-hoort-er-niet-bij-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van de winter past."
+ },
+ {
+  "nummer": 2857,
+  "id": "woordentrap-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: de winter",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit de winter die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2858,
+  "id": "raad-het-woord-met-plaatjes-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: de winter",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit de winter aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2859,
+  "id": "verbind-de-woorden-de-winter",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: de winter",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit de winter met de juiste omschrijving."
+ },
+ {
+  "nummer": 2860,
+  "id": "woordzoeker-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de herfst in een letterrooster."
+ },
+ {
+  "nummer": 2861,
+  "id": "woordzoeker-groot-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de herfst."
+ },
+ {
+  "nummer": 2862,
+  "id": "woordzoeker-met-geheimen-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de herfst waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2863,
+  "id": "galgje-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de herfst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de herfst letter voor letter."
+ },
+ {
+  "nummer": 2864,
+  "id": "galgje-met-hints-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de herfst",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de herfst, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2865,
+  "id": "anagrammen-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de herfst weer goed."
+ },
+ {
+  "nummer": 2866,
+  "id": "kruiswoordpuzzel-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de herfst in het rooster."
+ },
+ {
+  "nummer": 2867,
+  "id": "woordladder-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de herfst",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de herfst bij het andere."
+ },
+ {
+  "nummer": 2868,
+  "id": "lettergrepen-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de herfst in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2869,
+  "id": "rijmwoorden-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema de herfst die op elkaar rijmen."
+ },
+ {
+  "nummer": 2870,
+  "id": "spelling-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Spelling: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema de herfst."
+ },
+ {
+  "nummer": 2871,
+  "id": "dictee-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Dictee: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over de herfst goed over dat je hoort."
+ },
+ {
+  "nummer": 2872,
+  "id": "woorden-sorteren-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: de herfst",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit de herfst naar de juiste groep."
+ },
+ {
+  "nummer": 2873,
+  "id": "zinnen-maken-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema de herfst."
+ },
+ {
+  "nummer": 2874,
+  "id": "quiz-de-herfst",
+  "groep": "Woord en taal",
+  "naam": "Quiz: de herfst",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over de herfst."
+ }
+]

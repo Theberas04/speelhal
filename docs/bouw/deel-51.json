@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2511,
+  "id": "wat-hoort-er-niet-bij-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van gevoelens past."
+ },
+ {
+  "nummer": 2512,
+  "id": "woordentrap-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit gevoelens die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2513,
+  "id": "raad-het-woord-met-plaatjes-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit gevoelens aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2514,
+  "id": "verbind-de-woorden-gevoelens",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: gevoelens",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit gevoelens met de juiste omschrijving."
+ },
+ {
+  "nummer": 2515,
+  "id": "woordzoeker-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema bij ons in Nederland in een letterrooster."
+ },
+ {
+  "nummer": 2516,
+  "id": "woordzoeker-groot-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over bij ons in Nederland."
+ },
+ {
+  "nummer": 2517,
+  "id": "woordzoeker-met-geheimen-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over bij ons in Nederland waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2518,
+  "id": "galgje-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Galgje: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema bij ons in Nederland letter voor letter."
+ },
+ {
+  "nummer": 2519,
+  "id": "galgje-met-hints-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over bij ons in Nederland, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2520,
+  "id": "anagrammen-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema bij ons in Nederland weer goed."
+ },
+ {
+  "nummer": 2521,
+  "id": "kruiswoordpuzzel-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema bij ons in Nederland in het rooster."
+ },
+ {
+  "nummer": 2522,
+  "id": "woordladder-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit bij ons in Nederland bij het andere."
+ },
+ {
+  "nummer": 2523,
+  "id": "lettergrepen-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit bij ons in Nederland in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2524,
+  "id": "rijmwoorden-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema bij ons in Nederland die op elkaar rijmen."
+ },
+ {
+  "nummer": 2525,
+  "id": "spelling-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Spelling: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema bij ons in Nederland."
+ },
+ {
+  "nummer": 2526,
+  "id": "dictee-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Dictee: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over bij ons in Nederland goed over dat je hoort."
+ },
+ {
+  "nummer": 2527,
+  "id": "woorden-sorteren-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit bij ons in Nederland naar de juiste groep."
+ },
+ {
+  "nummer": 2528,
+  "id": "zinnen-maken-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema bij ons in Nederland."
+ },
+ {
+  "nummer": 2529,
+  "id": "quiz-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Quiz: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over bij ons in Nederland."
+ },
+ {
+  "nummer": 2530,
+  "id": "bingo-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Bingo: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema bij ons in Nederland."
+ },
+ {
+  "nummer": 2531,
+  "id": "letters-rapen-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit bij ons in Nederland."
+ },
+ {
+  "nummer": 2532,
+  "id": "woorden-van-vijf-letters-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema bij ons in Nederland."
+ },
+ {
+  "nummer": 2533,
+  "id": "woorden-aanvullen-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit bij ons in Nederland."
+ },
+ {
+  "nummer": 2534,
+  "id": "wat-hoort-er-niet-bij-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van bij ons in Nederland past."
+ },
+ {
+  "nummer": 2535,
+  "id": "woordentrap-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit bij ons in Nederland die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2536,
+  "id": "raad-het-woord-met-plaatjes-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit bij ons in Nederland aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2537,
+  "id": "verbind-de-woorden-bij-ons-in-nederland",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: bij ons in Nederland",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit bij ons in Nederland met de juiste omschrijving."
+ },
+ {
+  "nummer": 2538,
+  "id": "woordzoeker-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema provincies en steden in een letterrooster."
+ },
+ {
+  "nummer": 2539,
+  "id": "woordzoeker-groot-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over provincies en steden."
+ },
+ {
+  "nummer": 2540,
+  "id": "woordzoeker-met-geheimen-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over provincies en steden waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2541,
+  "id": "galgje-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Galgje: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema provincies en steden letter voor letter."
+ },
+ {
+  "nummer": 2542,
+  "id": "galgje-met-hints-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over provincies en steden, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2543,
+  "id": "anagrammen-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema provincies en steden weer goed."
+ },
+ {
+  "nummer": 2544,
+  "id": "kruiswoordpuzzel-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema provincies en steden in het rooster."
+ },
+ {
+  "nummer": 2545,
+  "id": "woordladder-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit provincies en steden bij het andere."
+ },
+ {
+  "nummer": 2546,
+  "id": "lettergrepen-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit provincies en steden in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2547,
+  "id": "rijmwoorden-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema provincies en steden die op elkaar rijmen."
+ },
+ {
+  "nummer": 2548,
+  "id": "spelling-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Spelling: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema provincies en steden."
+ },
+ {
+  "nummer": 2549,
+  "id": "dictee-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Dictee: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over provincies en steden goed over dat je hoort."
+ },
+ {
+  "nummer": 2550,
+  "id": "woorden-sorteren-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit provincies en steden naar de juiste groep."
+ },
+ {
+  "nummer": 2551,
+  "id": "zinnen-maken-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema provincies en steden."
+ },
+ {
+  "nummer": 2552,
+  "id": "quiz-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Quiz: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over provincies en steden."
+ },
+ {
+  "nummer": 2553,
+  "id": "bingo-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Bingo: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema provincies en steden."
+ },
+ {
+  "nummer": 2554,
+  "id": "letters-rapen-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit provincies en steden."
+ },
+ {
+  "nummer": 2555,
+  "id": "woorden-van-vijf-letters-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema provincies en steden."
+ },
+ {
+  "nummer": 2556,
+  "id": "woorden-aanvullen-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit provincies en steden."
+ },
+ {
+  "nummer": 2557,
+  "id": "wat-hoort-er-niet-bij-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van provincies en steden past."
+ },
+ {
+  "nummer": 2558,
+  "id": "woordentrap-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit provincies en steden die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2559,
+  "id": "raad-het-woord-met-plaatjes-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit provincies en steden aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2560,
+  "id": "verbind-de-woorden-provincies-en-steden",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: provincies en steden",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit provincies en steden met de juiste omschrijving."
+ },
+ {
+  "nummer": 2561,
+  "id": "woordzoeker-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema schoolvakken in een letterrooster."
+ },
+ {
+  "nummer": 2562,
+  "id": "woordzoeker-groot-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over schoolvakken."
+ }
+]

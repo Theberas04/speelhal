@@ -1,1919 +1,470 @@
 [
  {
-  "nummer": 2229,
-  "id": "woordzoeker-met-geheimen-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: kleuren en vormen",
-  "soort": "woord",
+  "nummer": 1263,
+  "id": "nonogram-5x5-een-ster",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 5x5: een ster",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over kleuren en vormen waarbij je na elk gevonden woord een letter verdient."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een ster verschijnen."
  },
  {
-  "nummer": 2230,
-  "id": "rekenen-met-schaal-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schaal (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schaal op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2231,
-  "id": "galgje-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: kleuren en vormen",
-  "soort": "woord",
+  "nummer": 1264,
+  "id": "poker-texas-hold-em",
+  "groep": "Kaart en bord",
+  "naam": "Poker (Texas hold'em)",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema kleuren en vormen letter voor letter."
+  "uitleg": "Kaartspel: poker (texas hold'em) -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2232,
-  "id": "sommenrace-met-schaal",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met schaal",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over schaal."
- },
- {
-  "nummer": 2233,
-  "id": "galgje-met-hints-kleuren-en-vormen",
+  "nummer": 1265,
+  "id": "lettergrepen-landen",
   "groep": "Woord en taal",
-  "naam": "Galgje met hints: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over kleuren en vormen, met een hint bij elke fout."
- },
- {
-  "nummer": 2234,
-  "id": "sommentoets-schaal",
-  "groep": "Getal en rekenen",
-  "naam": "Sommentoets schaal",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Tien sommen over schaal -- hoe hoog scoor jij?"
- },
- {
-  "nummer": 2235,
-  "id": "anagrammen-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: kleuren en vormen",
+  "naam": "Lettergrepen: landen",
   "soort": "woord",
   "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema kleuren en vormen weer goed."
+  "uitleg": "Tik woorden uit landen in de juiste lettergrepen."
  },
  {
-  "nummer": 2236,
-  "id": "rekenen-met-grote-getallen-groep-3",
+  "nummer": 1266,
+  "id": "zwaartekracht-wisselen",
+  "groep": "Arcade en reflex",
+  "naam": "Zwaartekracht wisselen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Draai de zwaartekracht om en loop op het plafond."
+ },
+ {
+  "nummer": 1267,
+  "id": "rekenen-procenten-van-een-getal",
   "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 3)",
+  "naam": "Rekenen: procenten van een getal",
   "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 3: zoveel mogelijk sommen goed."
+  "uitleg": "Rekenspel met procenten van een getal: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2237,
-  "id": "kruiswoordpuzzel-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema kleuren en vormen in het rooster."
- },
- {
-  "nummer": 2238,
-  "id": "rekenen-met-grote-getallen-groep-4",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 4)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 4: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2239,
-  "id": "woordladder-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: kleuren en vormen",
-  "soort": "woord",
+  "nummer": 1268,
+  "id": "memory-in-het-donker-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: sprookjes",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit kleuren en vormen bij het andere."
+  "uitleg": "Memory over sprookjes waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2240,
-  "id": "rekenen-met-grote-getallen-groep-5",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 5)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 5: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2241,
-  "id": "lettergrepen-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: kleuren en vormen",
-  "soort": "woord",
+  "nummer": 1269,
+  "id": "nonogram-10x10-een-huis",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een huis",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit kleuren en vormen in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een huis verschijnen."
  },
  {
-  "nummer": 2242,
-  "id": "rekenen-met-grote-getallen-groep-6",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 6)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 6: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2243,
-  "id": "rijmwoorden-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema kleuren en vormen die op elkaar rijmen."
- },
- {
-  "nummer": 2244,
-  "id": "rekenen-met-grote-getallen-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2245,
-  "id": "spelling-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema kleuren en vormen."
- },
- {
-  "nummer": 2246,
-  "id": "rekenen-met-grote-getallen-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met grote getallen (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen grote getallen op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2247,
-  "id": "dictee-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over kleuren en vormen goed over dat je hoort."
- },
- {
-  "nummer": 2248,
-  "id": "sommenrace-met-grote-getallen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met grote getallen",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over grote getallen."
- },
- {
-  "nummer": 2249,
-  "id": "woorden-sorteren-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit kleuren en vormen naar de juiste groep."
- },
- {
-  "nummer": 2250,
-  "id": "sommentoets-grote-getallen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommentoets grote getallen",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Tien sommen over grote getallen -- hoe hoog scoor jij?"
- },
- {
-  "nummer": 2251,
-  "id": "zinnen-maken-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema kleuren en vormen."
- },
- {
-  "nummer": 2252,
-  "id": "rekenen-met-negatieve-getallen-groep-3",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 3)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 3: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2253,
-  "id": "quiz-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over kleuren en vormen."
- },
- {
-  "nummer": 2254,
-  "id": "rekenen-met-negatieve-getallen-groep-4",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 4)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 4: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2255,
-  "id": "bingo-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: kleuren en vormen",
-  "soort": "woord",
+  "nummer": 1270,
+  "id": "poker-five-card-draw",
+  "groep": "Kaart en bord",
+  "naam": "Poker (five card draw)",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema kleuren en vormen."
+  "uitleg": "Kaartspel: poker (five card draw) -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2256,
-  "id": "rekenen-met-negatieve-getallen-groep-5",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 5)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 5: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2257,
-  "id": "letters-rapen-kleuren-en-vormen",
+  "nummer": 1271,
+  "id": "rijmwoorden-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: kleuren en vormen",
+  "naam": "Rijmwoorden: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit kleuren en vormen."
+  "uitleg": "Koppel woorden uit het thema landen die op elkaar rijmen."
  },
  {
-  "nummer": 2258,
-  "id": "rekenen-met-negatieve-getallen-groep-6",
+  "nummer": 1272,
+  "id": "muurklimmen",
+  "groep": "Arcade en reflex",
+  "naam": "Muurklimmen",
+  "soort": "arcade",
+  "scoreSoort": "punten",
+  "uitleg": "Klim omhoog zonder te vallen."
+ },
+ {
+  "nummer": 1273,
+  "id": "sommenrace-procenten-van-een-getal",
   "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 6)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 6: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2259,
-  "id": "woorden-van-vijf-letters-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema kleuren en vormen."
- },
- {
-  "nummer": 2260,
-  "id": "rekenen-met-negatieve-getallen-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2261,
-  "id": "woorden-aanvullen-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit kleuren en vormen."
- },
- {
-  "nummer": 2262,
-  "id": "rekenen-met-negatieve-getallen-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met negatieve getallen (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen negatieve getallen op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2263,
-  "id": "wat-hoort-er-niet-bij-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van kleuren en vormen past."
- },
- {
-  "nummer": 2264,
-  "id": "sommenrace-met-negatieve-getallen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met negatieve getallen",
+  "naam": "Sommenrace: procenten van een getal",
   "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over negatieve getallen."
+  "uitleg": "Race tegen de klok met sommen over procenten van een getal."
  },
  {
-  "nummer": 2265,
-  "id": "woordentrap-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit kleuren en vormen die steeds een letter langer worden."
- },
- {
-  "nummer": 2266,
-  "id": "sommentoets-negatieve-getallen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommentoets negatieve getallen",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Tien sommen over negatieve getallen -- hoe hoog scoor jij?"
- },
- {
-  "nummer": 2267,
-  "id": "raad-het-woord-met-plaatjes-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit kleuren en vormen aan de hand van tekeningen."
- },
- {
-  "nummer": 2268,
-  "id": "rekenen-met-schatten-groep-3",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 3)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 3: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2269,
-  "id": "verbind-de-woorden-kleuren-en-vormen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: kleuren en vormen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit kleuren en vormen met de juiste omschrijving."
- },
- {
-  "nummer": 2270,
-  "id": "rekenen-met-schatten-groep-4",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 4)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 4: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2271,
-  "id": "woordzoeker-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema feestdagen in een letterrooster."
- },
- {
-  "nummer": 2272,
-  "id": "rekenen-met-schatten-groep-5",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 5)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 5: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2273,
-  "id": "woordzoeker-groot-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over feestdagen."
- },
- {
-  "nummer": 2274,
-  "id": "rekenen-met-schatten-groep-6",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 6)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 6: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2275,
-  "id": "woordzoeker-met-geheimen-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over feestdagen waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2276,
-  "id": "rekenen-met-schatten-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2277,
-  "id": "galgje-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema feestdagen letter voor letter."
- },
- {
-  "nummer": 2278,
-  "id": "rekenen-met-schatten-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met schatten (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen schatten op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2279,
-  "id": "galgje-met-hints-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over feestdagen, met een hint bij elke fout."
- },
- {
-  "nummer": 2280,
-  "id": "sommenrace-met-schatten",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met schatten",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over schatten."
- },
- {
-  "nummer": 2281,
-  "id": "anagrammen-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema feestdagen weer goed."
- },
- {
-  "nummer": 2282,
-  "id": "sommentoets-schatten",
-  "groep": "Getal en rekenen",
-  "naam": "Sommentoets schatten",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Tien sommen over schatten -- hoe hoog scoor jij?"
- },
- {
-  "nummer": 2283,
-  "id": "kruiswoordpuzzel-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema feestdagen in het rooster."
- },
- {
-  "nummer": 2284,
-  "id": "rekenen-met-cijferen-groep-3",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 3)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 3: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2285,
-  "id": "woordladder-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: feestdagen",
-  "soort": "woord",
+  "nummer": 1274,
+  "id": "memory-groot-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: sprookjes",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit feestdagen bij het andere."
+  "uitleg": "Memory over sprookjes met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2286,
-  "id": "rekenen-met-cijferen-groep-4",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 4)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 4: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2287,
-  "id": "lettergrepen-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: feestdagen",
-  "soort": "woord",
+  "nummer": 1275,
+  "id": "nonogram-10x10-een-kat",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een kat",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit feestdagen in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een kat verschijnen."
  },
  {
-  "nummer": 2288,
-  "id": "rekenen-met-cijferen-groep-5",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 5)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 5: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2289,
-  "id": "rijmwoorden-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema feestdagen die op elkaar rijmen."
- },
- {
-  "nummer": 2290,
-  "id": "rekenen-met-cijferen-groep-6",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 6)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 6: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2291,
-  "id": "spelling-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema feestdagen."
- },
- {
-  "nummer": 2292,
-  "id": "rekenen-met-cijferen-groep-7",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 7)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 7: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2293,
-  "id": "dictee-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over feestdagen goed over dat je hoort."
- },
- {
-  "nummer": 2294,
-  "id": "rekenen-met-cijferen-groep-8",
-  "groep": "Getal en rekenen",
-  "naam": "Rekenen met cijferen (groep 8)",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Oefen cijferen op het niveau van groep 8: zoveel mogelijk sommen goed."
- },
- {
-  "nummer": 2295,
-  "id": "woorden-sorteren-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit feestdagen naar de juiste groep."
- },
- {
-  "nummer": 2296,
-  "id": "sommenrace-met-cijferen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommenrace met cijferen",
-  "soort": "getal",
-  "scoreSoort": "tijd",
-  "uitleg": "Race tegen de klok met sommen over cijferen."
- },
- {
-  "nummer": 2297,
-  "id": "zinnen-maken-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema feestdagen."
- },
- {
-  "nummer": 2298,
-  "id": "sommentoets-cijferen",
-  "groep": "Getal en rekenen",
-  "naam": "Sommentoets cijferen",
-  "soort": "getal",
-  "scoreSoort": "punten",
-  "uitleg": "Tien sommen over cijferen -- hoe hoog scoor jij?"
- },
- {
-  "nummer": 2299,
-  "id": "quiz-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over feestdagen."
- },
- {
-  "nummer": 2300,
-  "id": "bingo-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: feestdagen",
-  "soort": "woord",
+  "nummer": 1276,
+  "id": "baccarat",
+  "groep": "Kaart en bord",
+  "naam": "Baccarat",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema feestdagen."
+  "uitleg": "Kaartspel: baccarat -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2301,
-  "id": "letters-rapen-feestdagen",
+  "nummer": 1277,
+  "id": "spelling-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: feestdagen",
+  "naam": "Spelling: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit feestdagen."
+  "uitleg": "Kies de juiste spelling van woorden uit het thema landen."
  },
  {
-  "nummer": 2302,
-  "id": "woorden-van-vijf-letters-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: feestdagen",
-  "soort": "woord",
+  "nummer": 1278,
+  "id": "slingeren-aan-touwen",
+  "groep": "Arcade en reflex",
+  "naam": "Slingeren aan touwen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema feestdagen."
+  "uitleg": "Zwaai van touw naar touw."
  },
  {
-  "nummer": 2303,
-  "id": "woorden-aanvullen-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit feestdagen."
- },
- {
-  "nummer": 2304,
-  "id": "wat-hoort-er-niet-bij-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? feestdagen",
-  "soort": "woord",
+  "nummer": 1279,
+  "id": "rekenen-procenten-erbij-en-eraf",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: procenten erbij en eraf",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van feestdagen past."
+  "uitleg": "Rekenspel met procenten erbij en eraf: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2305,
-  "id": "woordentrap-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit feestdagen die steeds een letter langer worden."
- },
- {
-  "nummer": 2306,
-  "id": "raad-het-woord-met-plaatjes-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit feestdagen aan de hand van tekeningen."
- },
- {
-  "nummer": 2307,
-  "id": "verbind-de-woorden-feestdagen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: feestdagen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit feestdagen met de juiste omschrijving."
- },
- {
-  "nummer": 2308,
-  "id": "woordzoeker-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema techniek in een letterrooster."
- },
- {
-  "nummer": 2309,
-  "id": "woordzoeker-groot-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over techniek."
- },
- {
-  "nummer": 2310,
-  "id": "woordzoeker-met-geheimen-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over techniek waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2311,
-  "id": "galgje-techniek",
-  "groep": "Woord en taal",
-  "naam": "Galgje: techniek",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema techniek letter voor letter."
- },
- {
-  "nummer": 2312,
-  "id": "galgje-met-hints-techniek",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: techniek",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over techniek, met een hint bij elke fout."
- },
- {
-  "nummer": 2313,
-  "id": "anagrammen-techniek",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema techniek weer goed."
- },
- {
-  "nummer": 2314,
-  "id": "kruiswoordpuzzel-techniek",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema techniek in het rooster."
- },
- {
-  "nummer": 2315,
-  "id": "woordladder-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: techniek",
-  "soort": "woord",
+  "nummer": 1280,
+  "id": "memory-met-woorden-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: film en televisie",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit techniek bij het andere."
+  "uitleg": "Zoek de woorden uit het thema film en televisie bij elkaar."
  },
  {
-  "nummer": 2316,
-  "id": "lettergrepen-techniek",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: techniek",
-  "soort": "woord",
+  "nummer": 1281,
+  "id": "nonogram-10x10-een-hart",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een hart",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit techniek in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een hart verschijnen."
  },
  {
-  "nummer": 2317,
-  "id": "rijmwoorden-techniek",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema techniek die op elkaar rijmen."
- },
- {
-  "nummer": 2318,
-  "id": "spelling-techniek",
-  "groep": "Woord en taal",
-  "naam": "Spelling: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema techniek."
- },
- {
-  "nummer": 2319,
-  "id": "dictee-techniek",
-  "groep": "Woord en taal",
-  "naam": "Dictee: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over techniek goed over dat je hoort."
- },
- {
-  "nummer": 2320,
-  "id": "woorden-sorteren-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit techniek naar de juiste groep."
- },
- {
-  "nummer": 2321,
-  "id": "zinnen-maken-techniek",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema techniek."
- },
- {
-  "nummer": 2322,
-  "id": "quiz-techniek",
-  "groep": "Woord en taal",
-  "naam": "Quiz: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over techniek."
- },
- {
-  "nummer": 2323,
-  "id": "bingo-techniek",
-  "groep": "Woord en taal",
-  "naam": "Bingo: techniek",
-  "soort": "woord",
+  "nummer": 1282,
+  "id": "roulette-met-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Roulette met kaarten",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema techniek."
+  "uitleg": "Kaartspel: roulette met kaarten -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2324,
-  "id": "letters-rapen-techniek",
+  "nummer": 1283,
+  "id": "dictee-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: techniek",
+  "naam": "Dictee: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit techniek."
+  "uitleg": "Schrijf het woord over landen goed over dat je hoort."
  },
  {
-  "nummer": 2325,
-  "id": "woorden-van-vijf-letters-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: techniek",
-  "soort": "woord",
+  "nummer": 1284,
+  "id": "raket-landen",
+  "groep": "Arcade en reflex",
+  "naam": "Raket landen",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema techniek."
+  "uitleg": "Land zachtjes op een klein platform."
  },
  {
-  "nummer": 2326,
-  "id": "woorden-aanvullen-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: techniek",
-  "soort": "woord",
+  "nummer": 1285,
+  "id": "sommenrace-procenten-erbij-en-eraf",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: procenten erbij en eraf",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit techniek."
+  "uitleg": "Race tegen de klok met sommen over procenten erbij en eraf."
  },
  {
-  "nummer": 2327,
-  "id": "wat-hoort-er-niet-bij-techniek",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van techniek past."
- },
- {
-  "nummer": 2328,
-  "id": "woordentrap-techniek",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: techniek",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit techniek die steeds een letter langer worden."
- },
- {
-  "nummer": 2329,
-  "id": "raad-het-woord-met-plaatjes-techniek",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: techniek",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit techniek aan de hand van tekeningen."
- },
- {
-  "nummer": 2330,
-  "id": "verbind-de-woorden-techniek",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: techniek",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit techniek met de juiste omschrijving."
- },
- {
-  "nummer": 2331,
-  "id": "woordzoeker-geld",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema geld in een letterrooster."
- },
- {
-  "nummer": 2332,
-  "id": "woordzoeker-groot-geld",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over geld."
- },
- {
-  "nummer": 2333,
-  "id": "woordzoeker-met-geheimen-geld",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over geld waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2334,
-  "id": "galgje-geld",
-  "groep": "Woord en taal",
-  "naam": "Galgje: geld",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema geld letter voor letter."
- },
- {
-  "nummer": 2335,
-  "id": "galgje-met-hints-geld",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: geld",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over geld, met een hint bij elke fout."
- },
- {
-  "nummer": 2336,
-  "id": "anagrammen-geld",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema geld weer goed."
- },
- {
-  "nummer": 2337,
-  "id": "kruiswoordpuzzel-geld",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema geld in het rooster."
- },
- {
-  "nummer": 2338,
-  "id": "woordladder-geld",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: geld",
-  "soort": "woord",
+  "nummer": 1286,
+  "id": "memory-in-het-donker-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: film en televisie",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit geld bij het andere."
+  "uitleg": "Memory over film en televisie waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2339,
-  "id": "lettergrepen-geld",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: geld",
-  "soort": "woord",
+  "nummer": 1287,
+  "id": "nonogram-10x10-een-raket",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een raket",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit geld in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een raket verschijnen."
  },
  {
-  "nummer": 2340,
-  "id": "rijmwoorden-geld",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema geld die op elkaar rijmen."
- },
- {
-  "nummer": 2341,
-  "id": "spelling-geld",
-  "groep": "Woord en taal",
-  "naam": "Spelling: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema geld."
- },
- {
-  "nummer": 2342,
-  "id": "dictee-geld",
-  "groep": "Woord en taal",
-  "naam": "Dictee: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over geld goed over dat je hoort."
- },
- {
-  "nummer": 2343,
-  "id": "woorden-sorteren-geld",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit geld naar de juiste groep."
- },
- {
-  "nummer": 2344,
-  "id": "zinnen-maken-geld",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema geld."
- },
- {
-  "nummer": 2345,
-  "id": "quiz-geld",
-  "groep": "Woord en taal",
-  "naam": "Quiz: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over geld."
- },
- {
-  "nummer": 2346,
-  "id": "bingo-geld",
-  "groep": "Woord en taal",
-  "naam": "Bingo: geld",
-  "soort": "woord",
+  "nummer": 1288,
+  "id": "kaartenpaar-zoeken",
+  "groep": "Kaart en bord",
+  "naam": "Kaartenpaar zoeken",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema geld."
+  "uitleg": "Kaartspel: kaartenpaar zoeken -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2347,
-  "id": "letters-rapen-geld",
+  "nummer": 1289,
+  "id": "woorden-sorteren-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: geld",
+  "naam": "Woorden sorteren: landen",
   "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit landen naar de juiste groep."
+ },
+ {
+  "nummer": 1290,
+  "id": "maanlandschap-rijden",
+  "groep": "Arcade en reflex",
+  "naam": "Maanlandschap rijden",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit geld."
+  "uitleg": "Een maanwagen over heuvels."
  },
  {
-  "nummer": 2348,
-  "id": "woorden-van-vijf-letters-geld",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: geld",
-  "soort": "woord",
+  "nummer": 1291,
+  "id": "rekenen-geld-rekenen-tot-10-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: geld rekenen tot 10 euro",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema geld."
+  "uitleg": "Rekenspel met geld rekenen tot 10 euro: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2349,
-  "id": "woorden-aanvullen-geld",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit geld."
- },
- {
-  "nummer": 2350,
-  "id": "wat-hoort-er-niet-bij-geld",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van geld past."
- },
- {
-  "nummer": 2351,
-  "id": "woordentrap-geld",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: geld",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit geld die steeds een letter langer worden."
- },
- {
-  "nummer": 2352,
-  "id": "raad-het-woord-met-plaatjes-geld",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: geld",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit geld aan de hand van tekeningen."
- },
- {
-  "nummer": 2353,
-  "id": "verbind-de-woorden-geld",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: geld",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit geld met de juiste omschrijving."
- },
- {
-  "nummer": 2354,
-  "id": "woordzoeker-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema reizen in een letterrooster."
- },
- {
-  "nummer": 2355,
-  "id": "woordzoeker-groot-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over reizen."
- },
- {
-  "nummer": 2356,
-  "id": "woordzoeker-met-geheimen-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over reizen waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2357,
-  "id": "galgje-reizen",
-  "groep": "Woord en taal",
-  "naam": "Galgje: reizen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema reizen letter voor letter."
- },
- {
-  "nummer": 2358,
-  "id": "galgje-met-hints-reizen",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: reizen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over reizen, met een hint bij elke fout."
- },
- {
-  "nummer": 2359,
-  "id": "anagrammen-reizen",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema reizen weer goed."
- },
- {
-  "nummer": 2360,
-  "id": "kruiswoordpuzzel-reizen",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema reizen in het rooster."
- },
- {
-  "nummer": 2361,
-  "id": "woordladder-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: reizen",
-  "soort": "woord",
+  "nummer": 1292,
+  "id": "memory-groot-film-en-televisie",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: film en televisie",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit reizen bij het andere."
+  "uitleg": "Memory over film en televisie met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2362,
-  "id": "lettergrepen-reizen",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: reizen",
-  "soort": "woord",
+  "nummer": 1293,
+  "id": "nonogram-10x10-een-bloem",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een bloem",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit reizen in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een bloem verschijnen."
  },
  {
-  "nummer": 2363,
-  "id": "rijmwoorden-reizen",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema reizen die op elkaar rijmen."
- },
- {
-  "nummer": 2364,
-  "id": "spelling-reizen",
-  "groep": "Woord en taal",
-  "naam": "Spelling: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema reizen."
- },
- {
-  "nummer": 2365,
-  "id": "dictee-reizen",
-  "groep": "Woord en taal",
-  "naam": "Dictee: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over reizen goed over dat je hoort."
- },
- {
-  "nummer": 2366,
-  "id": "woorden-sorteren-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit reizen naar de juiste groep."
- },
- {
-  "nummer": 2367,
-  "id": "zinnen-maken-reizen",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema reizen."
- },
- {
-  "nummer": 2368,
-  "id": "quiz-reizen",
-  "groep": "Woord en taal",
-  "naam": "Quiz: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over reizen."
- },
- {
-  "nummer": 2369,
-  "id": "bingo-reizen",
-  "groep": "Woord en taal",
-  "naam": "Bingo: reizen",
-  "soort": "woord",
+  "nummer": 1294,
+  "id": "hogere-kaart-trekken",
+  "groep": "Kaart en bord",
+  "naam": "Hogere kaart trekken",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema reizen."
+  "uitleg": "Kaartspel: hogere kaart trekken -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2370,
-  "id": "letters-rapen-reizen",
+  "nummer": 1295,
+  "id": "zinnen-maken-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: reizen",
+  "naam": "Zinnen maken: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit reizen."
+  "uitleg": "Maak zinnen met de woorden uit het thema landen."
  },
  {
-  "nummer": 2371,
-  "id": "woorden-van-vijf-letters-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: reizen",
-  "soort": "woord",
+  "nummer": 1296,
+  "id": "zandstorm-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "Zandstorm ontwijken",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema reizen."
+  "uitleg": "Blijf in beweging in een storm."
  },
  {
-  "nummer": 2372,
-  "id": "woorden-aanvullen-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: reizen",
-  "soort": "woord",
+  "nummer": 1297,
+  "id": "sommenrace-geld-rekenen-tot-10-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: geld rekenen tot 10 euro",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit reizen."
+  "uitleg": "Race tegen de klok met sommen over geld rekenen tot 10 euro."
  },
  {
-  "nummer": 2373,
-  "id": "wat-hoort-er-niet-bij-reizen",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van reizen past."
- },
- {
-  "nummer": 2374,
-  "id": "woordentrap-reizen",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: reizen",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit reizen die steeds een letter langer worden."
- },
- {
-  "nummer": 2375,
-  "id": "raad-het-woord-met-plaatjes-reizen",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: reizen",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit reizen aan de hand van tekeningen."
- },
- {
-  "nummer": 2376,
-  "id": "verbind-de-woorden-reizen",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: reizen",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit reizen met de juiste omschrijving."
- },
- {
-  "nummer": 2377,
-  "id": "woordzoeker-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema sprookjes in een letterrooster."
- },
- {
-  "nummer": 2378,
-  "id": "woordzoeker-groot-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over sprookjes."
- },
- {
-  "nummer": 2379,
-  "id": "woordzoeker-met-geheimen-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over sprookjes waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2380,
-  "id": "galgje-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Galgje: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema sprookjes letter voor letter."
- },
- {
-  "nummer": 2381,
-  "id": "galgje-met-hints-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over sprookjes, met een hint bij elke fout."
- },
- {
-  "nummer": 2382,
-  "id": "anagrammen-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema sprookjes weer goed."
- },
- {
-  "nummer": 2383,
-  "id": "kruiswoordpuzzel-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema sprookjes in het rooster."
- },
- {
-  "nummer": 2384,
-  "id": "woordladder-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: sprookjes",
-  "soort": "woord",
+  "nummer": 1298,
+  "id": "memory-met-woorden-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met woorden: geschiedenis",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit sprookjes bij het andere."
+  "uitleg": "Zoek de woorden uit het thema geschiedenis bij elkaar."
  },
  {
-  "nummer": 2385,
-  "id": "lettergrepen-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: sprookjes",
-  "soort": "woord",
+  "nummer": 1299,
+  "id": "nonogram-10x10-een-boot",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een boot",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit sprookjes in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een boot verschijnen."
  },
  {
-  "nummer": 2386,
-  "id": "rijmwoorden-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema sprookjes die op elkaar rijmen."
- },
- {
-  "nummer": 2387,
-  "id": "spelling-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Spelling: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema sprookjes."
- },
- {
-  "nummer": 2388,
-  "id": "dictee-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Dictee: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over sprookjes goed over dat je hoort."
- },
- {
-  "nummer": 2389,
-  "id": "woorden-sorteren-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit sprookjes naar de juiste groep."
- },
- {
-  "nummer": 2390,
-  "id": "zinnen-maken-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema sprookjes."
- },
- {
-  "nummer": 2391,
-  "id": "quiz-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Quiz: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over sprookjes."
- },
- {
-  "nummer": 2392,
-  "id": "bingo-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Bingo: sprookjes",
-  "soort": "woord",
+  "nummer": 1300,
+  "id": "oorlogje",
+  "groep": "Kaart en bord",
+  "naam": "Oorlogje",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema sprookjes."
+  "uitleg": "Kaartspel: oorlogje -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2393,
-  "id": "letters-rapen-sprookjes",
+  "nummer": 1301,
+  "id": "quiz-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: sprookjes",
+  "naam": "Quiz: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit sprookjes."
+  "uitleg": "Tien meerkeuzevragen over landen."
  },
  {
-  "nummer": 2394,
-  "id": "woorden-van-vijf-letters-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: sprookjes",
-  "soort": "woord",
+  "nummer": 1302,
+  "id": "sneeuwballen-gooien",
+  "groep": "Arcade en reflex",
+  "naam": "Sneeuwballen gooien",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema sprookjes."
+  "uitleg": "Raak de tegenstander."
  },
  {
-  "nummer": 2395,
-  "id": "woorden-aanvullen-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit sprookjes."
- },
- {
-  "nummer": 2396,
-  "id": "wat-hoort-er-niet-bij-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? sprookjes",
-  "soort": "woord",
+  "nummer": 1303,
+  "id": "rekenen-geld-rekenen-tot-100-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen: geld rekenen tot 100 euro",
+  "soort": "getal",
   "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van sprookjes past."
+  "uitleg": "Rekenspel met geld rekenen tot 100 euro: zoveel mogelijk sommen goed in de tijd."
  },
  {
-  "nummer": 2397,
-  "id": "woordentrap-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit sprookjes die steeds een letter langer worden."
- },
- {
-  "nummer": 2398,
-  "id": "raad-het-woord-met-plaatjes-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit sprookjes aan de hand van tekeningen."
- },
- {
-  "nummer": 2399,
-  "id": "verbind-de-woorden-sprookjes",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: sprookjes",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit sprookjes met de juiste omschrijving."
- },
- {
-  "nummer": 2400,
-  "id": "woordzoeker-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema film en televisie in een letterrooster."
- },
- {
-  "nummer": 2401,
-  "id": "woordzoeker-groot-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over film en televisie."
- },
- {
-  "nummer": 2402,
-  "id": "woordzoeker-met-geheimen-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over film en televisie waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2403,
-  "id": "galgje-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Galgje: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema film en televisie letter voor letter."
- },
- {
-  "nummer": 2404,
-  "id": "galgje-met-hints-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over film en televisie, met een hint bij elke fout."
- },
- {
-  "nummer": 2405,
-  "id": "anagrammen-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema film en televisie weer goed."
- },
- {
-  "nummer": 2406,
-  "id": "kruiswoordpuzzel-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema film en televisie in het rooster."
- },
- {
-  "nummer": 2407,
-  "id": "woordladder-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: film en televisie",
-  "soort": "woord",
+  "nummer": 1304,
+  "id": "memory-in-het-donker-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: geschiedenis",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit film en televisie bij het andere."
+  "uitleg": "Memory over geschiedenis waarbij de kaartjes eerst heel even te zien zijn."
  },
  {
-  "nummer": 2408,
-  "id": "lettergrepen-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: film en televisie",
-  "soort": "woord",
+  "nummer": 1305,
+  "id": "nonogram-10x10-een-vogel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een vogel",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit film en televisie in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een vogel verschijnen."
  },
  {
-  "nummer": 2409,
-  "id": "rijmwoorden-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema film en televisie die op elkaar rijmen."
+  "nummer": 1306,
+  "id": "sjoelen-met-kaarten",
+  "groep": "Kaart en bord",
+  "naam": "Sjoelen met kaarten",
+  "soort": "kaart",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Kaartspel: sjoelen met kaarten -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2410,
-  "id": "spelling-film-en-televisie",
+  "nummer": 1307,
+  "id": "bingo-landen",
   "groep": "Woord en taal",
-  "naam": "Spelling: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema film en televisie."
- },
- {
-  "nummer": 2411,
-  "id": "dictee-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Dictee: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over film en televisie goed over dat je hoort."
- },
- {
-  "nummer": 2412,
-  "id": "woorden-sorteren-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit film en televisie naar de juiste groep."
- },
- {
-  "nummer": 2413,
-  "id": "zinnen-maken-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema film en televisie."
- },
- {
-  "nummer": 2414,
-  "id": "quiz-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Quiz: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over film en televisie."
- },
- {
-  "nummer": 2415,
-  "id": "bingo-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Bingo: film en televisie",
+  "naam": "Bingo: landen",
   "soort": "woord",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema film en televisie."
+  "uitleg": "Speel bingo met woorden uit het thema landen."
  },
  {
-  "nummer": 2416,
-  "id": "letters-rapen-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Letters rapen: film en televisie",
-  "soort": "woord",
+  "nummer": 1308,
+  "id": "ijsberen-ontwijken",
+  "groep": "Arcade en reflex",
+  "naam": "IJsberen ontwijken",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit film en televisie."
+  "uitleg": "Glijd over het ijs."
  },
  {
-  "nummer": 2417,
-  "id": "woorden-van-vijf-letters-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema film en televisie."
- },
- {
-  "nummer": 2418,
-  "id": "woorden-aanvullen-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: film en televisie",
-  "soort": "woord",
+  "nummer": 1309,
+  "id": "sommenrace-geld-rekenen-tot-100-euro",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace: geld rekenen tot 100 euro",
+  "soort": "getal",
   "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit film en televisie."
+  "uitleg": "Race tegen de klok met sommen over geld rekenen tot 100 euro."
  },
  {
-  "nummer": 2419,
-  "id": "wat-hoort-er-niet-bij-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Wat hoort er niet bij? film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Wijs het woord aan dat niet in het rijtje van film en televisie past."
- },
- {
-  "nummer": 2420,
-  "id": "woordentrap-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Woordentrap: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak woorden uit film en televisie die steeds een letter langer worden."
- },
- {
-  "nummer": 2421,
-  "id": "raad-het-woord-met-plaatjes-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Raad het woord met plaatjes: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit film en televisie aan de hand van tekeningen."
- },
- {
-  "nummer": 2422,
-  "id": "verbind-de-woorden-film-en-televisie",
-  "groep": "Woord en taal",
-  "naam": "Verbind de woorden: film en televisie",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Verbind elk woord uit film en televisie met de juiste omschrijving."
- },
- {
-  "nummer": 2423,
-  "id": "woordzoeker-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Zoek de woorden uit het thema geschiedenis in een letterrooster."
- },
- {
-  "nummer": 2424,
-  "id": "woordzoeker-groot-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker groot: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Een groot letterrooster met woorden over geschiedenis."
- },
- {
-  "nummer": 2425,
-  "id": "woordzoeker-met-geheimen-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woordzoeker met geheimen: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Woordzoeker over geschiedenis waarbij je na elk gevonden woord een letter verdient."
- },
- {
-  "nummer": 2426,
-  "id": "galgje-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Galgje: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Raad het woord uit het thema geschiedenis letter voor letter."
- },
- {
-  "nummer": 2427,
-  "id": "galgje-met-hints-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Galgje met hints: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "gewonnen",
-  "uitleg": "Galgje over geschiedenis, met een hint bij elke fout."
- },
- {
-  "nummer": 2428,
-  "id": "anagrammen-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Anagrammen: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Hussel de letters van woorden uit het thema geschiedenis weer goed."
- },
- {
-  "nummer": 2429,
-  "id": "kruiswoordpuzzel-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Kruiswoordpuzzel: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de woorden uit het thema geschiedenis in het rooster."
- },
- {
-  "nummer": 2430,
-  "id": "woordladder-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woordladder: geschiedenis",
-  "soort": "woord",
+  "nummer": 1310,
+  "id": "memory-groot-geschiedenis",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: geschiedenis",
+  "soort": "denken",
   "scoreSoort": "zetten",
-  "uitleg": "Verander steeds een letter en kom van het ene woord uit geschiedenis bij het andere."
+  "uitleg": "Memory over geschiedenis met meer kaartjes en een klok erbij."
  },
  {
-  "nummer": 2431,
-  "id": "lettergrepen-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Lettergrepen: geschiedenis",
-  "soort": "woord",
+  "nummer": 1311,
+  "id": "nonogram-10x10-een-appel",
+  "groep": "Puzzel en logica",
+  "naam": "Nonogram 10x10: een appel",
+  "soort": "puzzel",
   "scoreSoort": "tijd",
-  "uitleg": "Tik woorden uit geschiedenis in de juiste lettergrepen."
+  "uitleg": "Kleur de vakjes volgens de getallen en zie een appel verschijnen."
  },
  {
-  "nummer": 2432,
-  "id": "rijmwoorden-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Rijmwoorden: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Koppel woorden uit het thema geschiedenis die op elkaar rijmen."
- },
- {
-  "nummer": 2433,
-  "id": "spelling-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Spelling: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Kies de juiste spelling van woorden uit het thema geschiedenis."
- },
- {
-  "nummer": 2434,
-  "id": "dictee-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Dictee: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Schrijf het woord over geschiedenis goed over dat je hoort."
- },
- {
-  "nummer": 2435,
-  "id": "woorden-sorteren-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woorden sorteren: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Sleep de woorden uit geschiedenis naar de juiste groep."
- },
- {
-  "nummer": 2436,
-  "id": "zinnen-maken-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Zinnen maken: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Maak zinnen met de woorden uit het thema geschiedenis."
- },
- {
-  "nummer": 2437,
-  "id": "quiz-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Quiz: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "punten",
-  "uitleg": "Tien meerkeuzevragen over geschiedenis."
- },
- {
-  "nummer": 2438,
-  "id": "bingo-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Bingo: geschiedenis",
-  "soort": "woord",
+  "nummer": 1312,
+  "id": "kaartdomino",
+  "groep": "Kaart en bord",
+  "naam": "Kaartdomino",
+  "soort": "kaart",
   "scoreSoort": "gewonnen",
-  "uitleg": "Speel bingo met woorden uit het thema geschiedenis."
+  "uitleg": "Kaartspel: kaartdomino -- speel het uit tegen de computer."
  },
  {
-  "nummer": 2439,
-  "id": "letters-rapen-geschiedenis",
+  "nummer": 1313,
+  "id": "letters-rapen-landen",
   "groep": "Woord en taal",
-  "naam": "Letters rapen: geschiedenis",
+  "naam": "Letters rapen: landen",
   "soort": "woord",
   "scoreSoort": "punten",
-  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit geschiedenis."
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit landen."
  },
  {
-  "nummer": 2440,
-  "id": "woorden-van-vijf-letters-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woorden van vijf letters: geschiedenis",
-  "soort": "woord",
+  "nummer": 1314,
+  "id": "vos-en-konijn",
+  "groep": "Arcade en reflex",
+  "naam": "Vos en konijn",
+  "soort": "arcade",
   "scoreSoort": "punten",
-  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema geschiedenis."
- },
- {
-  "nummer": 2441,
-  "id": "woorden-aanvullen-geschiedenis",
-  "groep": "Woord en taal",
-  "naam": "Woorden aanvullen: geschiedenis",
-  "soort": "woord",
-  "scoreSoort": "tijd",
-  "uitleg": "Vul de ontbrekende letters aan in woorden uit geschiedenis."
+  "uitleg": "Vang het konijn in een veld."
  }
 ]

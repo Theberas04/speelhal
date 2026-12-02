@@ -1,0 +1,452 @@
+[
+ {
+  "nummer": 851,
+  "id": "memory-met-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met weer",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Zon, wolk, regen."
+ },
+ {
+  "nummer": 852,
+  "id": "memory-met-gevoelens",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met gevoelens",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Blije en boze gezichtjes."
+ },
+ {
+  "nummer": 853,
+  "id": "memory-met-muziekinstrumenten",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met muziekinstrumenten",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van harp tot trommel."
+ },
+ {
+  "nummer": 854,
+  "id": "memory-met-vervoer",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vervoer",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van fiets tot raket."
+ },
+ {
+  "nummer": 855,
+  "id": "memory-met-beroepen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met beroepen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Van bakker tot piloot."
+ },
+ {
+  "nummer": 856,
+  "id": "memory-met-sprookjes",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met sprookjes",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie hoort bij welk verhaal?"
+ },
+ {
+  "nummer": 857,
+  "id": "memory-met-voetbalclubs",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met voetbalclubs",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Paren van clubs."
+ },
+ {
+  "nummer": 858,
+  "id": "memory-met-verkeersborden",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met verkeersborden",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Weet je wat ze betekenen?"
+ },
+ {
+  "nummer": 859,
+  "id": "memory-met-cijfers-en-stippen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met cijfers en stippen",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Tellen en matchen."
+ },
+ {
+  "nummer": 860,
+  "id": "memory-met-sommen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met sommen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de som bij het antwoord."
+ },
+ {
+  "nummer": 861,
+  "id": "memory-met-tegenstellingen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met tegenstellingen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Groot bij klein."
+ },
+ {
+  "nummer": 862,
+  "id": "memory-met-vertalingen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met vertalingen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Nederlands bij Engels."
+ },
+ {
+  "nummer": 863,
+  "id": "geheugen-reeks-van-vijf",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van vijf",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud vijf dingen."
+ },
+ {
+  "nummer": 864,
+  "id": "geheugen-reeks-van-tien",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van tien",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Nu tien."
+ },
+ {
+  "nummer": 865,
+  "id": "geheugen-reeks-van-twintig",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: reeks van twintig",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Voor de durvers."
+ },
+ {
+  "nummer": 866,
+  "id": "geheugen-kaartspel-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kaartspel onthouden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud waar de kaarten liggen."
+ },
+ {
+  "nummer": 867,
+  "id": "geheugen-kleurenreeks",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kleurenreeks",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke kleur kwam eerst?"
+ },
+ {
+  "nummer": 868,
+  "id": "geheugen-getallenreeks",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: getallenreeks",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zeg de getallen na."
+ },
+ {
+  "nummer": 869,
+  "id": "geheugen-woorden-in-thema",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: woorden in thema",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de dieren."
+ },
+ {
+  "nummer": 870,
+  "id": "geheugen-kleur-en-vorm-tegelijk",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: kleur en vorm tegelijk",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Twee dingen onthouden."
+ },
+ {
+  "nummer": 871,
+  "id": "geheugen-wat-is-erbij-gekomen",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: wat is erbij gekomen?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek het nieuwe voorwerp."
+ },
+ {
+  "nummer": 872,
+  "id": "geheugen-wat-is-er-weg",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: wat is er weg?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat ontbreekt er?"
+ },
+ {
+  "nummer": 873,
+  "id": "geheugen-voorwerpen-in-een-kamer",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: voorwerpen in een kamer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat lag waar?"
+ },
+ {
+  "nummer": 874,
+  "id": "geheugen-boodschappenlijstje",
+  "groep": "Geheugen en denken",
+  "naam": "Geheugen: boodschappenlijstje",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat moest er gekocht worden?"
+ },
+ {
+  "nummer": 875,
+  "id": "simon-met-vier-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met vier kleuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "De klassieker."
+ },
+ {
+  "nummer": 876,
+  "id": "simon-met-zes-kleuren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met zes kleuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Lastiger te onderscheiden."
+ },
+ {
+  "nummer": 877,
+  "id": "simon-met-geluid",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met geluid",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Alleen horen, niet zien."
+ },
+ {
+  "nummer": 878,
+  "id": "simon-met-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met cijfers",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de getallenreeks."
+ },
+ {
+  "nummer": 879,
+  "id": "simon-met-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met vormen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Vierkant, driehoek, cirkel."
+ },
+ {
+  "nummer": 880,
+  "id": "simon-achterstevoren",
+  "groep": "Geheugen en denken",
+  "naam": "Simon achterstevoren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Doe de reeks omgekeerd na."
+ },
+ {
+  "nummer": 881,
+  "id": "simon-met-twee-reeksen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met twee reeksen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Twee door elkaar."
+ },
+ {
+  "nummer": 882,
+  "id": "simon-met-tonen-2",
+  "groep": "Geheugen en denken",
+  "naam": "Simon met tonen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de melodie."
+ },
+ {
+  "nummer": 883,
+  "id": "patronen-wat-komt-erna",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: wat komt erna?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zet de reeks voort."
+ },
+ {
+  "nummer": 884,
+  "id": "patronen-verspringend",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: verspringend",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Elke stap anders."
+ },
+ {
+  "nummer": 885,
+  "id": "patronen-in-een-matrix",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: in een matrix",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Rijen en kolommen samen."
+ },
+ {
+  "nummer": 886,
+  "id": "patronen-grafisch",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: grafisch",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke vorm past erin?"
+ },
+ {
+  "nummer": 887,
+  "id": "patronen-getallen-met-sprongen",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen: getallen met sprongen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Ontdek de regel."
+ },
+ {
+  "nummer": 888,
+  "id": "spiegelbeelden-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Spiegelbeelden: letters",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke letter is gespiegeld?"
+ },
+ {
+  "nummer": 889,
+  "id": "spiegelbeelden-figuren",
+  "groep": "Geheugen en denken",
+  "naam": "Spiegelbeelden: figuren",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Zoek de echte spiegelversie."
+ },
+ {
+  "nummer": 890,
+  "id": "draaisels-90-graden",
+  "groep": "Geheugen en denken",
+  "naam": "Draaisels: 90 graden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Hoe ziet het er gedraaid uit?"
+ },
+ {
+  "nummer": 891,
+  "id": "draaisels-180-graden",
+  "groep": "Geheugen en denken",
+  "naam": "Draaisels: 180 graden",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Half rond."
+ },
+ {
+  "nummer": 892,
+  "id": "vouwen-een-keer",
+  "groep": "Geheugen en denken",
+  "naam": "Vouwen: één keer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat zie je door het gat?"
+ },
+ {
+  "nummer": 893,
+  "id": "vouwen-twee-keer",
+  "groep": "Geheugen en denken",
+  "naam": "Vouwen: twee keer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Dubbele vouw."
+ },
+ {
+  "nummer": 894,
+  "id": "kubus-welke-uitslag",
+  "groep": "Geheugen en denken",
+  "naam": "Kubus: welke uitslag?",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Welke past bij de kubus?"
+ },
+ {
+  "nummer": 895,
+  "id": "kubus-tegenoverliggende-vlakken",
+  "groep": "Geheugen en denken",
+  "naam": "Kubus: tegenoverliggende vlakken",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Wat ligt tegenover elkaar?"
+ },
+ {
+  "nummer": 896,
+  "id": "zoek-de-verschillen-huis",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: huis",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen in een huis."
+ },
+ {
+  "nummer": 897,
+  "id": "zoek-de-verschillen-dieren",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: dieren",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen in de wei."
+ },
+ {
+  "nummer": 898,
+  "id": "zoek-de-verschillen-stad",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: stad",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen op straat."
+ },
+ {
+  "nummer": 899,
+  "id": "zoek-de-verschillen-strand",
+  "groep": "Geheugen en denken",
+  "naam": "Zoek de verschillen: strand",
+  "soort": "puzzel",
+  "scoreSoort": "tijd",
+  "uitleg": "Tien verschillen op het zand."
+ },
+ {
+  "nummer": 900,
+  "id": "puzzel-met-een-geheim",
+  "groep": "Puzzel en logica",
+  "naam": "Puzzel met een geheim",
+  "soort": "puzzel",
+  "scoreSoort": "zetten",
+  "uitleg": "Onderweg kom je letters tegen die samen een woord vormen."
+ }
+]

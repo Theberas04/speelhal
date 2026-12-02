@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2147,
+  "id": "letters-rapen-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit huis en tuin."
+ },
+ {
+  "nummer": 2148,
+  "id": "rekenen-met-omtrek-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met omtrek (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen omtrek op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2149,
+  "id": "onthoud-de-boodschappenlijst",
+  "groep": "Geheugen en denken",
+  "naam": "Onthoud de boodschappenlijst",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud de lijst en tik hem na."
+ },
+ {
+  "nummer": 2150,
+  "id": "woorden-van-vijf-letters-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema huis en tuin."
+ },
+ {
+  "nummer": 2151,
+  "id": "sommenrace-met-omtrek",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met omtrek",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over omtrek."
+ },
+ {
+  "nummer": 2152,
+  "id": "onthoud-de-route",
+  "groep": "Geheugen en denken",
+  "naam": "Onthoud de route",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Volg de weg uit je geheugen."
+ },
+ {
+  "nummer": 2153,
+  "id": "woorden-aanvullen-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit huis en tuin."
+ },
+ {
+  "nummer": 2154,
+  "id": "sommentoets-omtrek",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets omtrek",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over omtrek -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2155,
+  "id": "klok-onthouden",
+  "groep": "Geheugen en denken",
+  "naam": "Klok onthouden",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Onthoud hoe laat de klok stond."
+ },
+ {
+  "nummer": 2156,
+  "id": "wat-hoort-er-niet-bij-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van huis en tuin past."
+ },
+ {
+  "nummer": 2157,
+  "id": "rekenen-met-oppervlakte-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2158,
+  "id": "onthoud-de-tekening",
+  "groep": "Geheugen en denken",
+  "naam": "Onthoud de tekening",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Maak de tekening precies na."
+ },
+ {
+  "nummer": 2159,
+  "id": "woordentrap-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit huis en tuin die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2160,
+  "id": "rekenen-met-oppervlakte-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2161,
+  "id": "stippen-tellen",
+  "groep": "Geheugen en denken",
+  "naam": "Stippen tellen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Hoeveel stippen waren het?"
+ },
+ {
+  "nummer": 2162,
+  "id": "raad-het-woord-met-plaatjes-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit huis en tuin aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2163,
+  "id": "rekenen-met-oppervlakte-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2164,
+  "id": "rekenen-onder-tijdsdruk",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenen onder tijdsdruk",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Reken de sommen uit voordat de tijd om is."
+ },
+ {
+  "nummer": 2165,
+  "id": "verbind-de-woorden-huis-en-tuin",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: huis en tuin",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit huis en tuin met de juiste omschrijving."
+ },
+ {
+  "nummer": 2166,
+  "id": "rekenen-met-oppervlakte-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2167,
+  "id": "logica-wie-is-de-dader",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: wie is de dader?",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Lees de aanwijzingen en wijs de dader aan."
+ },
+ {
+  "nummer": 2168,
+  "id": "woordzoeker-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema weer en seizoenen in een letterrooster."
+ },
+ {
+  "nummer": 2169,
+  "id": "rekenen-met-oppervlakte-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2170,
+  "id": "logica-de-verdwenen-sleutel",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: de verdwenen sleutel",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek uit wie de sleutel heeft."
+ },
+ {
+  "nummer": 2171,
+  "id": "woordzoeker-groot-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over weer en seizoenen."
+ },
+ {
+  "nummer": 2172,
+  "id": "rekenen-met-oppervlakte-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met oppervlakte (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen oppervlakte op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2173,
+  "id": "logica-de-stoelen-in-de-klas",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: de stoelen in de klas",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie zit waar?"
+ },
+ {
+  "nummer": 2174,
+  "id": "woordzoeker-met-geheimen-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over weer en seizoenen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2175,
+  "id": "sommenrace-met-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over oppervlakte."
+ },
+ {
+  "nummer": 2176,
+  "id": "logica-de-dief-in-het-museum",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: de dief in het museum",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Los de zaak op met aanwijzingen."
+ },
+ {
+  "nummer": 2177,
+  "id": "galgje-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema weer en seizoenen letter voor letter."
+ },
+ {
+  "nummer": 2178,
+  "id": "sommentoets-oppervlakte",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets oppervlakte",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over oppervlakte -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2179,
+  "id": "logica-de-taart-voor-de-verjaardag",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: de taart voor de verjaardag",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie heeft de taart gemaakt?"
+ },
+ {
+  "nummer": 2180,
+  "id": "galgje-met-hints-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over weer en seizoenen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2181,
+  "id": "rekenen-met-gemiddelden-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2182,
+  "id": "logica-de-trein-gemist",
+  "groep": "Geheugen en denken",
+  "naam": "Logica: de trein gemist",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Wie kwam te laat en waarom?"
+ },
+ {
+  "nummer": 2183,
+  "id": "anagrammen-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema weer en seizoenen weer goed."
+ },
+ {
+  "nummer": 2184,
+  "id": "rekenen-met-gemiddelden-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2185,
+  "id": "rekenslang-met-breuken",
+  "groep": "Geheugen en denken",
+  "naam": "Rekenslang met breuken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Volg de reeks breuken."
+ },
+ {
+  "nummer": 2186,
+  "id": "kruiswoordpuzzel-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema weer en seizoenen in het rooster."
+ },
+ {
+  "nummer": 2187,
+  "id": "rekenen-met-gemiddelden-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2188,
+  "id": "patronen-in-een-rooster",
+  "groep": "Geheugen en denken",
+  "naam": "Patronen in een rooster",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Welk vakje hoort er te staan?"
+ },
+ {
+  "nummer": 2189,
+  "id": "woordladder-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit weer en seizoenen bij het andere."
+ },
+ {
+  "nummer": 2190,
+  "id": "rekenen-met-gemiddelden-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2191,
+  "id": "codes-kraken",
+  "groep": "Geheugen en denken",
+  "naam": "Codes kraken",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Kraak de code met hints."
+ },
+ {
+  "nummer": 2192,
+  "id": "lettergrepen-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit weer en seizoenen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2193,
+  "id": "rekenen-met-gemiddelden-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2194,
+  "id": "geheimschrift-ontcijferen",
+  "groep": "Geheugen en denken",
+  "naam": "Geheimschrift ontcijferen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Los de boodschap op."
+ },
+ {
+  "nummer": 2195,
+  "id": "rijmwoorden-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema weer en seizoenen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2196,
+  "id": "rekenen-met-gemiddelden-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met gemiddelden (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen gemiddelden op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2197,
+  "id": "werken-met-een-sleutel",
+  "groep": "Geheugen en denken",
+  "naam": "Werken met een sleutel",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Lees de boodschap met het juiste alfabet."
+ },
+ {
+  "nummer": 2198,
+  "id": "spelling-weer-en-seizoenen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: weer en seizoenen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema weer en seizoenen."
+ }
+]

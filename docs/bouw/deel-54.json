@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2667,
+  "id": "quiz-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over buitenspelen."
+ },
+ {
+  "nummer": 2668,
+  "id": "bingo-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema buitenspelen."
+ },
+ {
+  "nummer": 2669,
+  "id": "letters-rapen-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit buitenspelen."
+ },
+ {
+  "nummer": 2670,
+  "id": "woorden-van-vijf-letters-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema buitenspelen."
+ },
+ {
+  "nummer": 2671,
+  "id": "woorden-aanvullen-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit buitenspelen."
+ },
+ {
+  "nummer": 2672,
+  "id": "wat-hoort-er-niet-bij-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van buitenspelen past."
+ },
+ {
+  "nummer": 2673,
+  "id": "woordentrap-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit buitenspelen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2674,
+  "id": "raad-het-woord-met-plaatjes-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit buitenspelen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2675,
+  "id": "verbind-de-woorden-buitenspelen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: buitenspelen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit buitenspelen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2676,
+  "id": "woordzoeker-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema muziekinstrumenten in een letterrooster."
+ },
+ {
+  "nummer": 2677,
+  "id": "woordzoeker-groot-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over muziekinstrumenten."
+ },
+ {
+  "nummer": 2678,
+  "id": "woordzoeker-met-geheimen-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over muziekinstrumenten waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2679,
+  "id": "galgje-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Galgje: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema muziekinstrumenten letter voor letter."
+ },
+ {
+  "nummer": 2680,
+  "id": "galgje-met-hints-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over muziekinstrumenten, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2681,
+  "id": "anagrammen-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema muziekinstrumenten weer goed."
+ },
+ {
+  "nummer": 2682,
+  "id": "kruiswoordpuzzel-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema muziekinstrumenten in het rooster."
+ },
+ {
+  "nummer": 2683,
+  "id": "woordladder-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit muziekinstrumenten bij het andere."
+ },
+ {
+  "nummer": 2684,
+  "id": "lettergrepen-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit muziekinstrumenten in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2685,
+  "id": "rijmwoorden-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema muziekinstrumenten die op elkaar rijmen."
+ },
+ {
+  "nummer": 2686,
+  "id": "spelling-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Spelling: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema muziekinstrumenten."
+ },
+ {
+  "nummer": 2687,
+  "id": "dictee-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Dictee: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over muziekinstrumenten goed over dat je hoort."
+ },
+ {
+  "nummer": 2688,
+  "id": "woorden-sorteren-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit muziekinstrumenten naar de juiste groep."
+ },
+ {
+  "nummer": 2689,
+  "id": "zinnen-maken-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema muziekinstrumenten."
+ },
+ {
+  "nummer": 2690,
+  "id": "quiz-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Quiz: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over muziekinstrumenten."
+ },
+ {
+  "nummer": 2691,
+  "id": "bingo-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Bingo: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema muziekinstrumenten."
+ },
+ {
+  "nummer": 2692,
+  "id": "letters-rapen-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit muziekinstrumenten."
+ },
+ {
+  "nummer": 2693,
+  "id": "woorden-van-vijf-letters-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema muziekinstrumenten."
+ },
+ {
+  "nummer": 2694,
+  "id": "woorden-aanvullen-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit muziekinstrumenten."
+ },
+ {
+  "nummer": 2695,
+  "id": "wat-hoort-er-niet-bij-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van muziekinstrumenten past."
+ },
+ {
+  "nummer": 2696,
+  "id": "woordentrap-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit muziekinstrumenten die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2697,
+  "id": "raad-het-woord-met-plaatjes-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit muziekinstrumenten aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2698,
+  "id": "verbind-de-woorden-muziekinstrumenten",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: muziekinstrumenten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit muziekinstrumenten met de juiste omschrijving."
+ },
+ {
+  "nummer": 2699,
+  "id": "woordzoeker-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema wintersport in een letterrooster."
+ },
+ {
+  "nummer": 2700,
+  "id": "woordzoeker-groot-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over wintersport."
+ },
+ {
+  "nummer": 2701,
+  "id": "woordzoeker-met-geheimen-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over wintersport waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2702,
+  "id": "galgje-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Galgje: wintersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema wintersport letter voor letter."
+ },
+ {
+  "nummer": 2703,
+  "id": "galgje-met-hints-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: wintersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over wintersport, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2704,
+  "id": "anagrammen-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema wintersport weer goed."
+ },
+ {
+  "nummer": 2705,
+  "id": "kruiswoordpuzzel-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema wintersport in het rooster."
+ },
+ {
+  "nummer": 2706,
+  "id": "woordladder-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: wintersport",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit wintersport bij het andere."
+ },
+ {
+  "nummer": 2707,
+  "id": "lettergrepen-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit wintersport in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2708,
+  "id": "rijmwoorden-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema wintersport die op elkaar rijmen."
+ },
+ {
+  "nummer": 2709,
+  "id": "spelling-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Spelling: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema wintersport."
+ },
+ {
+  "nummer": 2710,
+  "id": "dictee-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Dictee: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over wintersport goed over dat je hoort."
+ },
+ {
+  "nummer": 2711,
+  "id": "woorden-sorteren-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit wintersport naar de juiste groep."
+ },
+ {
+  "nummer": 2712,
+  "id": "zinnen-maken-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema wintersport."
+ },
+ {
+  "nummer": 2713,
+  "id": "quiz-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Quiz: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over wintersport."
+ },
+ {
+  "nummer": 2714,
+  "id": "bingo-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Bingo: wintersport",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema wintersport."
+ },
+ {
+  "nummer": 2715,
+  "id": "letters-rapen-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit wintersport."
+ },
+ {
+  "nummer": 2716,
+  "id": "woorden-van-vijf-letters-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema wintersport."
+ },
+ {
+  "nummer": 2717,
+  "id": "woorden-aanvullen-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: wintersport",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit wintersport."
+ },
+ {
+  "nummer": 2718,
+  "id": "wat-hoort-er-niet-bij-wintersport",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? wintersport",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van wintersport past."
+ }
+]

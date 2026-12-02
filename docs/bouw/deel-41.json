@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 1991,
+  "id": "rijmwoorden-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema het lichaam die op elkaar rijmen."
+ },
+ {
+  "nummer": 1992,
+  "id": "rekenen-met-kommagetallen-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1993,
+  "id": "simon-zegt-weer",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: weer",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van weer en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 1994,
+  "id": "spelling-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Spelling: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 1995,
+  "id": "rekenen-met-kommagetallen-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1996,
+  "id": "memory-groot-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vlaggen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 1997,
+  "id": "dictee-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Dictee: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over het lichaam goed over dat je hoort."
+ },
+ {
+  "nummer": 1998,
+  "id": "rekenen-met-kommagetallen-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 1999,
+  "id": "memory-in-het-donker-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vlaggen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2000,
+  "id": "woorden-sorteren-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit het lichaam naar de juiste groep."
+ },
+ {
+  "nummer": 2001,
+  "id": "rekenen-met-kommagetallen-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2002,
+  "id": "simon-zegt-vlaggen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: vlaggen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van vlaggen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2003,
+  "id": "zinnen-maken-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 2004,
+  "id": "rekenen-met-kommagetallen-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met kommagetallen (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen kommagetallen op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2005,
+  "id": "memory-groot-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: letters",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over letters met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2006,
+  "id": "quiz-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Quiz: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over het lichaam."
+ },
+ {
+  "nummer": 2007,
+  "id": "sommenrace-met-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over kommagetallen."
+ },
+ {
+  "nummer": 2008,
+  "id": "memory-in-het-donker-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: letters",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over letters waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2009,
+  "id": "bingo-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Bingo: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema het lichaam."
+ },
+ {
+  "nummer": 2010,
+  "id": "sommentoets-kommagetallen",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets kommagetallen",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over kommagetallen -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2011,
+  "id": "simon-zegt-letters",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: letters",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van letters en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2012,
+  "id": "letters-rapen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit het lichaam."
+ },
+ {
+  "nummer": 2013,
+  "id": "rekenen-met-geld-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2014,
+  "id": "memory-met-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met cijfers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over cijfers (bijvoorbeeld 1-2-3-4)."
+ },
+ {
+  "nummer": 2015,
+  "id": "woorden-van-vijf-letters-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema het lichaam."
+ },
+ {
+  "nummer": 2016,
+  "id": "rekenen-met-geld-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2017,
+  "id": "memory-groot-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: cijfers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over cijfers met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2018,
+  "id": "woorden-aanvullen-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit het lichaam."
+ },
+ {
+  "nummer": 2019,
+  "id": "rekenen-met-geld-groep-5",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 5)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 5: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2020,
+  "id": "memory-in-het-donker-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: cijfers",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over cijfers waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2021,
+  "id": "wat-hoort-er-niet-bij-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van het lichaam past."
+ },
+ {
+  "nummer": 2022,
+  "id": "rekenen-met-geld-groep-6",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 6)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 6: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2023,
+  "id": "simon-zegt-cijfers",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: cijfers",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van cijfers en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2024,
+  "id": "woordentrap-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit het lichaam die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2025,
+  "id": "rekenen-met-geld-groep-7",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 7)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 7: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2026,
+  "id": "memory-groot-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: vormen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vormen met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2027,
+  "id": "raad-het-woord-met-plaatjes-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het lichaam aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2028,
+  "id": "rekenen-met-geld-groep-8",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met geld (groep 8)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen geld op het niveau van groep 8: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2029,
+  "id": "memory-in-het-donker-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: vormen",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over vormen waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2030,
+  "id": "verbind-de-woorden-het-lichaam",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: het lichaam",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit het lichaam met de juiste omschrijving."
+ },
+ {
+  "nummer": 2031,
+  "id": "sommenrace-met-geld",
+  "groep": "Getal en rekenen",
+  "naam": "Sommenrace met geld",
+  "soort": "getal",
+  "scoreSoort": "tijd",
+  "uitleg": "Race tegen de klok met sommen over geld."
+ },
+ {
+  "nummer": 2032,
+  "id": "simon-zegt-vormen",
+  "groep": "Geheugen en denken",
+  "naam": "Simon zegt: vormen",
+  "soort": "denken",
+  "scoreSoort": "punten",
+  "uitleg": "Onthoud de reeks van vormen en herhaal hem steeds langer."
+ },
+ {
+  "nummer": 2033,
+  "id": "woordzoeker-groot-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over kleding."
+ },
+ {
+  "nummer": 2034,
+  "id": "sommentoets-geld",
+  "groep": "Getal en rekenen",
+  "naam": "Sommentoets geld",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Tien sommen over geld -- hoe hoog scoor jij?"
+ },
+ {
+  "nummer": 2035,
+  "id": "memory-met-emoticons",
+  "groep": "Geheugen en denken",
+  "naam": "Memory met emoticons",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Zoek de kaartjes bij elkaar in een memoryspel over emoticons (bijvoorbeeld blij-verdrietig-boos-verrast)."
+ },
+ {
+  "nummer": 2036,
+  "id": "woordzoeker-met-geheimen-kleding",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: kleding",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over kleding waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2037,
+  "id": "rekenen-met-tijd-groep-3",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 3)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 3: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2038,
+  "id": "memory-groot-emoticons",
+  "groep": "Geheugen en denken",
+  "naam": "Memory groot: emoticons",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over emoticons met meer kaartjes en een klok."
+ },
+ {
+  "nummer": 2039,
+  "id": "galgje-kleding",
+  "groep": "Woord en taal",
+  "naam": "Galgje: kleding",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema kleding letter voor letter."
+ },
+ {
+  "nummer": 2040,
+  "id": "rekenen-met-tijd-groep-4",
+  "groep": "Getal en rekenen",
+  "naam": "Rekenen met tijd (groep 4)",
+  "soort": "getal",
+  "scoreSoort": "punten",
+  "uitleg": "Oefen tijd op het niveau van groep 4: zoveel mogelijk sommen goed."
+ },
+ {
+  "nummer": 2041,
+  "id": "memory-in-het-donker-emoticons",
+  "groep": "Geheugen en denken",
+  "naam": "Memory in het donker: emoticons",
+  "soort": "denken",
+  "scoreSoort": "zetten",
+  "uitleg": "Memory over emoticons waarbij de kaartjes eerst heel even te zien zijn."
+ },
+ {
+  "nummer": 2042,
+  "id": "galgje-met-hints-kleding",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: kleding",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over kleding, met een hint bij elke fout."
+ }
+]

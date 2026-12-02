@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2927,
+  "id": "raad-het-woord-met-plaatjes-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit huisdieren aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2928,
+  "id": "verbind-de-woorden-huisdieren",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: huisdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit huisdieren met de juiste omschrijving."
+ },
+ {
+  "nummer": 2929,
+  "id": "woordzoeker-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema boerderijdieren in een letterrooster."
+ },
+ {
+  "nummer": 2930,
+  "id": "woordzoeker-groot-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over boerderijdieren."
+ },
+ {
+  "nummer": 2931,
+  "id": "woordzoeker-met-geheimen-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over boerderijdieren waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2932,
+  "id": "galgje-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema boerderijdieren letter voor letter."
+ },
+ {
+  "nummer": 2933,
+  "id": "galgje-met-hints-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over boerderijdieren, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2934,
+  "id": "anagrammen-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema boerderijdieren weer goed."
+ },
+ {
+  "nummer": 2935,
+  "id": "kruiswoordpuzzel-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema boerderijdieren in het rooster."
+ },
+ {
+  "nummer": 2936,
+  "id": "woordladder-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit boerderijdieren bij het andere."
+ },
+ {
+  "nummer": 2937,
+  "id": "lettergrepen-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit boerderijdieren in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2938,
+  "id": "rijmwoorden-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema boerderijdieren die op elkaar rijmen."
+ },
+ {
+  "nummer": 2939,
+  "id": "spelling-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Spelling: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema boerderijdieren."
+ },
+ {
+  "nummer": 2940,
+  "id": "dictee-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Dictee: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over boerderijdieren goed over dat je hoort."
+ },
+ {
+  "nummer": 2941,
+  "id": "woorden-sorteren-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit boerderijdieren naar de juiste groep."
+ },
+ {
+  "nummer": 2942,
+  "id": "zinnen-maken-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema boerderijdieren."
+ },
+ {
+  "nummer": 2943,
+  "id": "quiz-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Quiz: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over boerderijdieren."
+ },
+ {
+  "nummer": 2944,
+  "id": "bingo-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Bingo: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema boerderijdieren."
+ },
+ {
+  "nummer": 2945,
+  "id": "letters-rapen-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit boerderijdieren."
+ },
+ {
+  "nummer": 2946,
+  "id": "woorden-van-vijf-letters-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema boerderijdieren."
+ },
+ {
+  "nummer": 2947,
+  "id": "woorden-aanvullen-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit boerderijdieren."
+ },
+ {
+  "nummer": 2948,
+  "id": "wat-hoort-er-niet-bij-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van boerderijdieren past."
+ },
+ {
+  "nummer": 2949,
+  "id": "woordentrap-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit boerderijdieren die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2950,
+  "id": "raad-het-woord-met-plaatjes-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit boerderijdieren aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2951,
+  "id": "verbind-de-woorden-boerderijdieren",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: boerderijdieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit boerderijdieren met de juiste omschrijving."
+ },
+ {
+  "nummer": 2952,
+  "id": "woordzoeker-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema wilde dieren in een letterrooster."
+ },
+ {
+  "nummer": 2953,
+  "id": "woordzoeker-groot-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over wilde dieren."
+ },
+ {
+  "nummer": 2954,
+  "id": "woordzoeker-met-geheimen-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over wilde dieren waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2955,
+  "id": "galgje-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema wilde dieren letter voor letter."
+ },
+ {
+  "nummer": 2956,
+  "id": "galgje-met-hints-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over wilde dieren, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2957,
+  "id": "anagrammen-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema wilde dieren weer goed."
+ },
+ {
+  "nummer": 2958,
+  "id": "kruiswoordpuzzel-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema wilde dieren in het rooster."
+ },
+ {
+  "nummer": 2959,
+  "id": "woordladder-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit wilde dieren bij het andere."
+ },
+ {
+  "nummer": 2960,
+  "id": "lettergrepen-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit wilde dieren in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2961,
+  "id": "rijmwoorden-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema wilde dieren die op elkaar rijmen."
+ },
+ {
+  "nummer": 2962,
+  "id": "spelling-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Spelling: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema wilde dieren."
+ },
+ {
+  "nummer": 2963,
+  "id": "dictee-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Dictee: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over wilde dieren goed over dat je hoort."
+ },
+ {
+  "nummer": 2964,
+  "id": "woorden-sorteren-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit wilde dieren naar de juiste groep."
+ },
+ {
+  "nummer": 2965,
+  "id": "zinnen-maken-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema wilde dieren."
+ },
+ {
+  "nummer": 2966,
+  "id": "quiz-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Quiz: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over wilde dieren."
+ },
+ {
+  "nummer": 2967,
+  "id": "bingo-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Bingo: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema wilde dieren."
+ },
+ {
+  "nummer": 2968,
+  "id": "letters-rapen-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit wilde dieren."
+ },
+ {
+  "nummer": 2969,
+  "id": "woorden-van-vijf-letters-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema wilde dieren."
+ },
+ {
+  "nummer": 2970,
+  "id": "woorden-aanvullen-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit wilde dieren."
+ },
+ {
+  "nummer": 2971,
+  "id": "wat-hoort-er-niet-bij-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van wilde dieren past."
+ },
+ {
+  "nummer": 2972,
+  "id": "woordentrap-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit wilde dieren die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2973,
+  "id": "raad-het-woord-met-plaatjes-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit wilde dieren aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2974,
+  "id": "verbind-de-woorden-wilde-dieren",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: wilde dieren",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit wilde dieren met de juiste omschrijving."
+ },
+ {
+  "nummer": 2975,
+  "id": "woordzoeker-groot-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over vogels."
+ },
+ {
+  "nummer": 2976,
+  "id": "woordzoeker-met-geheimen-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over vogels waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2977,
+  "id": "galgje-vogels",
+  "groep": "Woord en taal",
+  "naam": "Galgje: vogels",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema vogels letter voor letter."
+ },
+ {
+  "nummer": 2978,
+  "id": "galgje-met-hints-vogels",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: vogels",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over vogels, met een hint bij elke fout."
+ }
+]

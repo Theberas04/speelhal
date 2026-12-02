@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2771,
+  "id": "galgje-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Galgje: balsporten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema balsporten letter voor letter."
+ },
+ {
+  "nummer": 2772,
+  "id": "galgje-met-hints-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: balsporten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over balsporten, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2773,
+  "id": "anagrammen-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema balsporten weer goed."
+ },
+ {
+  "nummer": 2774,
+  "id": "kruiswoordpuzzel-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema balsporten in het rooster."
+ },
+ {
+  "nummer": 2775,
+  "id": "woordladder-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: balsporten",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit balsporten bij het andere."
+ },
+ {
+  "nummer": 2776,
+  "id": "lettergrepen-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit balsporten in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2777,
+  "id": "rijmwoorden-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema balsporten die op elkaar rijmen."
+ },
+ {
+  "nummer": 2778,
+  "id": "spelling-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Spelling: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema balsporten."
+ },
+ {
+  "nummer": 2779,
+  "id": "dictee-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Dictee: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over balsporten goed over dat je hoort."
+ },
+ {
+  "nummer": 2780,
+  "id": "woorden-sorteren-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit balsporten naar de juiste groep."
+ },
+ {
+  "nummer": 2781,
+  "id": "zinnen-maken-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema balsporten."
+ },
+ {
+  "nummer": 2782,
+  "id": "quiz-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Quiz: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over balsporten."
+ },
+ {
+  "nummer": 2783,
+  "id": "bingo-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Bingo: balsporten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema balsporten."
+ },
+ {
+  "nummer": 2784,
+  "id": "letters-rapen-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit balsporten."
+ },
+ {
+  "nummer": 2785,
+  "id": "woorden-van-vijf-letters-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema balsporten."
+ },
+ {
+  "nummer": 2786,
+  "id": "woorden-aanvullen-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit balsporten."
+ },
+ {
+  "nummer": 2787,
+  "id": "wat-hoort-er-niet-bij-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van balsporten past."
+ },
+ {
+  "nummer": 2788,
+  "id": "woordentrap-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: balsporten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit balsporten die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2789,
+  "id": "raad-het-woord-met-plaatjes-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: balsporten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit balsporten aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2790,
+  "id": "verbind-de-woorden-balsporten",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: balsporten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit balsporten met de juiste omschrijving."
+ },
+ {
+  "nummer": 2791,
+  "id": "woordzoeker-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema feest en taart in een letterrooster."
+ },
+ {
+  "nummer": 2792,
+  "id": "woordzoeker-groot-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over feest en taart."
+ },
+ {
+  "nummer": 2793,
+  "id": "woordzoeker-met-geheimen-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over feest en taart waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2794,
+  "id": "galgje-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Galgje: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema feest en taart letter voor letter."
+ },
+ {
+  "nummer": 2795,
+  "id": "galgje-met-hints-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over feest en taart, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2796,
+  "id": "anagrammen-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema feest en taart weer goed."
+ },
+ {
+  "nummer": 2797,
+  "id": "kruiswoordpuzzel-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema feest en taart in het rooster."
+ },
+ {
+  "nummer": 2798,
+  "id": "woordladder-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit feest en taart bij het andere."
+ },
+ {
+  "nummer": 2799,
+  "id": "lettergrepen-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit feest en taart in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2800,
+  "id": "rijmwoorden-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema feest en taart die op elkaar rijmen."
+ },
+ {
+  "nummer": 2801,
+  "id": "spelling-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Spelling: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema feest en taart."
+ },
+ {
+  "nummer": 2802,
+  "id": "dictee-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Dictee: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over feest en taart goed over dat je hoort."
+ },
+ {
+  "nummer": 2803,
+  "id": "woorden-sorteren-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit feest en taart naar de juiste groep."
+ },
+ {
+  "nummer": 2804,
+  "id": "zinnen-maken-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema feest en taart."
+ },
+ {
+  "nummer": 2805,
+  "id": "quiz-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Quiz: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over feest en taart."
+ },
+ {
+  "nummer": 2806,
+  "id": "bingo-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Bingo: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema feest en taart."
+ },
+ {
+  "nummer": 2807,
+  "id": "letters-rapen-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit feest en taart."
+ },
+ {
+  "nummer": 2808,
+  "id": "woorden-van-vijf-letters-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema feest en taart."
+ },
+ {
+  "nummer": 2809,
+  "id": "woorden-aanvullen-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit feest en taart."
+ },
+ {
+  "nummer": 2810,
+  "id": "wat-hoort-er-niet-bij-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van feest en taart past."
+ },
+ {
+  "nummer": 2811,
+  "id": "woordentrap-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit feest en taart die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2812,
+  "id": "raad-het-woord-met-plaatjes-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit feest en taart aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2813,
+  "id": "verbind-de-woorden-feest-en-taart",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: feest en taart",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit feest en taart met de juiste omschrijving."
+ },
+ {
+  "nummer": 2814,
+  "id": "woordzoeker-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de zomer in een letterrooster."
+ },
+ {
+  "nummer": 2815,
+  "id": "woordzoeker-groot-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de zomer."
+ },
+ {
+  "nummer": 2816,
+  "id": "woordzoeker-met-geheimen-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de zomer waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2817,
+  "id": "galgje-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de zomer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de zomer letter voor letter."
+ },
+ {
+  "nummer": 2818,
+  "id": "galgje-met-hints-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de zomer",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de zomer, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2819,
+  "id": "anagrammen-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de zomer weer goed."
+ },
+ {
+  "nummer": 2820,
+  "id": "kruiswoordpuzzel-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de zomer in het rooster."
+ },
+ {
+  "nummer": 2821,
+  "id": "woordladder-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de zomer",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de zomer bij het andere."
+ },
+ {
+  "nummer": 2822,
+  "id": "lettergrepen-de-zomer",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: de zomer",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit de zomer in de juiste lettergrepen."
+ }
+]

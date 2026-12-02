@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2303,
+  "id": "woorden-aanvullen-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit feestdagen."
+ },
+ {
+  "nummer": 2304,
+  "id": "wat-hoort-er-niet-bij-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van feestdagen past."
+ },
+ {
+  "nummer": 2305,
+  "id": "woordentrap-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit feestdagen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2306,
+  "id": "raad-het-woord-met-plaatjes-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit feestdagen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2307,
+  "id": "verbind-de-woorden-feestdagen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: feestdagen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit feestdagen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2308,
+  "id": "woordzoeker-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema techniek in een letterrooster."
+ },
+ {
+  "nummer": 2309,
+  "id": "woordzoeker-groot-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over techniek."
+ },
+ {
+  "nummer": 2310,
+  "id": "woordzoeker-met-geheimen-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over techniek waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2311,
+  "id": "galgje-techniek",
+  "groep": "Woord en taal",
+  "naam": "Galgje: techniek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema techniek letter voor letter."
+ },
+ {
+  "nummer": 2312,
+  "id": "galgje-met-hints-techniek",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: techniek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over techniek, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2313,
+  "id": "anagrammen-techniek",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema techniek weer goed."
+ },
+ {
+  "nummer": 2314,
+  "id": "kruiswoordpuzzel-techniek",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema techniek in het rooster."
+ },
+ {
+  "nummer": 2315,
+  "id": "woordladder-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: techniek",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit techniek bij het andere."
+ },
+ {
+  "nummer": 2316,
+  "id": "lettergrepen-techniek",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit techniek in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2317,
+  "id": "rijmwoorden-techniek",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema techniek die op elkaar rijmen."
+ },
+ {
+  "nummer": 2318,
+  "id": "spelling-techniek",
+  "groep": "Woord en taal",
+  "naam": "Spelling: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema techniek."
+ },
+ {
+  "nummer": 2319,
+  "id": "dictee-techniek",
+  "groep": "Woord en taal",
+  "naam": "Dictee: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over techniek goed over dat je hoort."
+ },
+ {
+  "nummer": 2320,
+  "id": "woorden-sorteren-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit techniek naar de juiste groep."
+ },
+ {
+  "nummer": 2321,
+  "id": "zinnen-maken-techniek",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema techniek."
+ },
+ {
+  "nummer": 2322,
+  "id": "quiz-techniek",
+  "groep": "Woord en taal",
+  "naam": "Quiz: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over techniek."
+ },
+ {
+  "nummer": 2323,
+  "id": "bingo-techniek",
+  "groep": "Woord en taal",
+  "naam": "Bingo: techniek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema techniek."
+ },
+ {
+  "nummer": 2324,
+  "id": "letters-rapen-techniek",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit techniek."
+ },
+ {
+  "nummer": 2325,
+  "id": "woorden-van-vijf-letters-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema techniek."
+ },
+ {
+  "nummer": 2326,
+  "id": "woorden-aanvullen-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit techniek."
+ },
+ {
+  "nummer": 2327,
+  "id": "wat-hoort-er-niet-bij-techniek",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van techniek past."
+ },
+ {
+  "nummer": 2328,
+  "id": "woordentrap-techniek",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: techniek",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit techniek die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2329,
+  "id": "raad-het-woord-met-plaatjes-techniek",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: techniek",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit techniek aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2330,
+  "id": "verbind-de-woorden-techniek",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: techniek",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit techniek met de juiste omschrijving."
+ },
+ {
+  "nummer": 2331,
+  "id": "woordzoeker-geld",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema geld in een letterrooster."
+ },
+ {
+  "nummer": 2332,
+  "id": "woordzoeker-groot-geld",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over geld."
+ },
+ {
+  "nummer": 2333,
+  "id": "woordzoeker-met-geheimen-geld",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over geld waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2334,
+  "id": "galgje-geld",
+  "groep": "Woord en taal",
+  "naam": "Galgje: geld",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema geld letter voor letter."
+ },
+ {
+  "nummer": 2335,
+  "id": "galgje-met-hints-geld",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: geld",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over geld, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2336,
+  "id": "anagrammen-geld",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema geld weer goed."
+ },
+ {
+  "nummer": 2337,
+  "id": "kruiswoordpuzzel-geld",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema geld in het rooster."
+ },
+ {
+  "nummer": 2338,
+  "id": "woordladder-geld",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: geld",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit geld bij het andere."
+ },
+ {
+  "nummer": 2339,
+  "id": "lettergrepen-geld",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit geld in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2340,
+  "id": "rijmwoorden-geld",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema geld die op elkaar rijmen."
+ },
+ {
+  "nummer": 2341,
+  "id": "spelling-geld",
+  "groep": "Woord en taal",
+  "naam": "Spelling: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema geld."
+ },
+ {
+  "nummer": 2342,
+  "id": "dictee-geld",
+  "groep": "Woord en taal",
+  "naam": "Dictee: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over geld goed over dat je hoort."
+ },
+ {
+  "nummer": 2343,
+  "id": "woorden-sorteren-geld",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit geld naar de juiste groep."
+ },
+ {
+  "nummer": 2344,
+  "id": "zinnen-maken-geld",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema geld."
+ },
+ {
+  "nummer": 2345,
+  "id": "quiz-geld",
+  "groep": "Woord en taal",
+  "naam": "Quiz: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over geld."
+ },
+ {
+  "nummer": 2346,
+  "id": "bingo-geld",
+  "groep": "Woord en taal",
+  "naam": "Bingo: geld",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema geld."
+ },
+ {
+  "nummer": 2347,
+  "id": "letters-rapen-geld",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit geld."
+ },
+ {
+  "nummer": 2348,
+  "id": "woorden-van-vijf-letters-geld",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema geld."
+ },
+ {
+  "nummer": 2349,
+  "id": "woorden-aanvullen-geld",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit geld."
+ },
+ {
+  "nummer": 2350,
+  "id": "wat-hoort-er-niet-bij-geld",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van geld past."
+ },
+ {
+  "nummer": 2351,
+  "id": "woordentrap-geld",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: geld",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit geld die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2352,
+  "id": "raad-het-woord-met-plaatjes-geld",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: geld",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit geld aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2353,
+  "id": "verbind-de-woorden-geld",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: geld",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit geld met de juiste omschrijving."
+ },
+ {
+  "nummer": 2354,
+  "id": "woordzoeker-reizen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: reizen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema reizen in een letterrooster."
+ }
+]

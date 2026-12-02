@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2563,
+  "id": "woordzoeker-met-geheimen-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over schoolvakken waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2564,
+  "id": "galgje-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Galgje: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema schoolvakken letter voor letter."
+ },
+ {
+  "nummer": 2565,
+  "id": "galgje-met-hints-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over schoolvakken, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2566,
+  "id": "anagrammen-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema schoolvakken weer goed."
+ },
+ {
+  "nummer": 2567,
+  "id": "kruiswoordpuzzel-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema schoolvakken in het rooster."
+ },
+ {
+  "nummer": 2568,
+  "id": "woordladder-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolvakken bij het andere."
+ },
+ {
+  "nummer": 2569,
+  "id": "lettergrepen-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit schoolvakken in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2570,
+  "id": "rijmwoorden-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema schoolvakken die op elkaar rijmen."
+ },
+ {
+  "nummer": 2571,
+  "id": "spelling-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Spelling: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolvakken."
+ },
+ {
+  "nummer": 2572,
+  "id": "dictee-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Dictee: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over schoolvakken goed over dat je hoort."
+ },
+ {
+  "nummer": 2573,
+  "id": "woorden-sorteren-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit schoolvakken naar de juiste groep."
+ },
+ {
+  "nummer": 2574,
+  "id": "zinnen-maken-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema schoolvakken."
+ },
+ {
+  "nummer": 2575,
+  "id": "quiz-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Quiz: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over schoolvakken."
+ },
+ {
+  "nummer": 2576,
+  "id": "bingo-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Bingo: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema schoolvakken."
+ },
+ {
+  "nummer": 2577,
+  "id": "letters-rapen-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolvakken."
+ },
+ {
+  "nummer": 2578,
+  "id": "woorden-van-vijf-letters-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolvakken."
+ },
+ {
+  "nummer": 2579,
+  "id": "woorden-aanvullen-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolvakken."
+ },
+ {
+  "nummer": 2580,
+  "id": "wat-hoort-er-niet-bij-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolvakken past."
+ },
+ {
+  "nummer": 2581,
+  "id": "woordentrap-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit schoolvakken die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2582,
+  "id": "raad-het-woord-met-plaatjes-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit schoolvakken aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2583,
+  "id": "verbind-de-woorden-schoolvakken",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: schoolvakken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit schoolvakken met de juiste omschrijving."
+ },
+ {
+  "nummer": 2584,
+  "id": "woordzoeker-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema schoolspullen in een letterrooster."
+ },
+ {
+  "nummer": 2585,
+  "id": "woordzoeker-groot-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over schoolspullen."
+ },
+ {
+  "nummer": 2586,
+  "id": "woordzoeker-met-geheimen-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over schoolspullen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2587,
+  "id": "galgje-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema schoolspullen letter voor letter."
+ },
+ {
+  "nummer": 2588,
+  "id": "galgje-met-hints-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over schoolspullen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2589,
+  "id": "anagrammen-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema schoolspullen weer goed."
+ },
+ {
+  "nummer": 2590,
+  "id": "kruiswoordpuzzel-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema schoolspullen in het rooster."
+ },
+ {
+  "nummer": 2591,
+  "id": "woordladder-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit schoolspullen bij het andere."
+ },
+ {
+  "nummer": 2592,
+  "id": "lettergrepen-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit schoolspullen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2593,
+  "id": "rijmwoorden-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema schoolspullen die op elkaar rijmen."
+ },
+ {
+  "nummer": 2594,
+  "id": "spelling-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema schoolspullen."
+ },
+ {
+  "nummer": 2595,
+  "id": "dictee-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over schoolspullen goed over dat je hoort."
+ },
+ {
+  "nummer": 2596,
+  "id": "woorden-sorteren-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit schoolspullen naar de juiste groep."
+ },
+ {
+  "nummer": 2597,
+  "id": "zinnen-maken-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema schoolspullen."
+ },
+ {
+  "nummer": 2598,
+  "id": "quiz-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over schoolspullen."
+ },
+ {
+  "nummer": 2599,
+  "id": "bingo-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema schoolspullen."
+ },
+ {
+  "nummer": 2600,
+  "id": "letters-rapen-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit schoolspullen."
+ },
+ {
+  "nummer": 2601,
+  "id": "woorden-van-vijf-letters-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema schoolspullen."
+ },
+ {
+  "nummer": 2602,
+  "id": "woorden-aanvullen-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit schoolspullen."
+ },
+ {
+  "nummer": 2603,
+  "id": "wat-hoort-er-niet-bij-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van schoolspullen past."
+ },
+ {
+  "nummer": 2604,
+  "id": "woordentrap-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit schoolspullen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2605,
+  "id": "raad-het-woord-met-plaatjes-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit schoolspullen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2606,
+  "id": "verbind-de-woorden-schoolspullen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: schoolspullen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit schoolspullen met de juiste omschrijving."
+ },
+ {
+  "nummer": 2607,
+  "id": "woordzoeker-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema de keuken in een letterrooster."
+ },
+ {
+  "nummer": 2608,
+  "id": "woordzoeker-groot-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over de keuken."
+ },
+ {
+  "nummer": 2609,
+  "id": "woordzoeker-met-geheimen-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over de keuken waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 2610,
+  "id": "galgje-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Galgje: de keuken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema de keuken letter voor letter."
+ },
+ {
+  "nummer": 2611,
+  "id": "galgje-met-hints-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: de keuken",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over de keuken, met een hint bij elke fout."
+ },
+ {
+  "nummer": 2612,
+  "id": "anagrammen-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema de keuken weer goed."
+ },
+ {
+  "nummer": 2613,
+  "id": "kruiswoordpuzzel-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: de keuken",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema de keuken in het rooster."
+ },
+ {
+  "nummer": 2614,
+  "id": "woordladder-de-keuken",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: de keuken",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit de keuken bij het andere."
+ }
+]

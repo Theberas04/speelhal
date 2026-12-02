@@ -1,0 +1,470 @@
+[
+ {
+  "nummer": 2979,
+  "id": "anagrammen-vogels",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema vogels weer goed."
+ },
+ {
+  "nummer": 2980,
+  "id": "kruiswoordpuzzel-vogels",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema vogels in het rooster."
+ },
+ {
+  "nummer": 2981,
+  "id": "woordladder-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: vogels",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vogels bij het andere."
+ },
+ {
+  "nummer": 2982,
+  "id": "lettergrepen-vogels",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit vogels in de juiste lettergrepen."
+ },
+ {
+  "nummer": 2983,
+  "id": "rijmwoorden-vogels",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema vogels die op elkaar rijmen."
+ },
+ {
+  "nummer": 2984,
+  "id": "spelling-vogels",
+  "groep": "Woord en taal",
+  "naam": "Spelling: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema vogels."
+ },
+ {
+  "nummer": 2985,
+  "id": "dictee-vogels",
+  "groep": "Woord en taal",
+  "naam": "Dictee: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over vogels goed over dat je hoort."
+ },
+ {
+  "nummer": 2986,
+  "id": "woorden-sorteren-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit vogels naar de juiste groep."
+ },
+ {
+  "nummer": 2987,
+  "id": "zinnen-maken-vogels",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema vogels."
+ },
+ {
+  "nummer": 2988,
+  "id": "quiz-vogels",
+  "groep": "Woord en taal",
+  "naam": "Quiz: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over vogels."
+ },
+ {
+  "nummer": 2989,
+  "id": "bingo-vogels",
+  "groep": "Woord en taal",
+  "naam": "Bingo: vogels",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema vogels."
+ },
+ {
+  "nummer": 2990,
+  "id": "letters-rapen-vogels",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vogels."
+ },
+ {
+  "nummer": 2991,
+  "id": "woorden-van-vijf-letters-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vogels."
+ },
+ {
+  "nummer": 2992,
+  "id": "woorden-aanvullen-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vogels."
+ },
+ {
+  "nummer": 2993,
+  "id": "wat-hoort-er-niet-bij-vogels",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vogels past."
+ },
+ {
+  "nummer": 2994,
+  "id": "woordentrap-vogels",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: vogels",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit vogels die steeds een letter langer worden."
+ },
+ {
+  "nummer": 2995,
+  "id": "raad-het-woord-met-plaatjes-vogels",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: vogels",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit vogels aan de hand van tekeningen."
+ },
+ {
+  "nummer": 2996,
+  "id": "verbind-de-woorden-vogels",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: vogels",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit vogels met de juiste omschrijving."
+ },
+ {
+  "nummer": 2997,
+  "id": "woordzoeker-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema vissen in een letterrooster."
+ },
+ {
+  "nummer": 2998,
+  "id": "woordzoeker-groot-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over vissen."
+ },
+ {
+  "nummer": 2999,
+  "id": "woordzoeker-met-geheimen-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over vissen waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 3000,
+  "id": "galgje-vissen",
+  "groep": "Woord en taal",
+  "naam": "Galgje: vissen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema vissen letter voor letter."
+ },
+ {
+  "nummer": 3001,
+  "id": "galgje-met-hints-vissen",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: vissen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over vissen, met een hint bij elke fout."
+ },
+ {
+  "nummer": 3002,
+  "id": "anagrammen-vissen",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema vissen weer goed."
+ },
+ {
+  "nummer": 3003,
+  "id": "kruiswoordpuzzel-vissen",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema vissen in het rooster."
+ },
+ {
+  "nummer": 3004,
+  "id": "woordladder-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: vissen",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit vissen bij het andere."
+ },
+ {
+  "nummer": 3005,
+  "id": "lettergrepen-vissen",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit vissen in de juiste lettergrepen."
+ },
+ {
+  "nummer": 3006,
+  "id": "rijmwoorden-vissen",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema vissen die op elkaar rijmen."
+ },
+ {
+  "nummer": 3007,
+  "id": "spelling-vissen",
+  "groep": "Woord en taal",
+  "naam": "Spelling: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema vissen."
+ },
+ {
+  "nummer": 3008,
+  "id": "dictee-vissen",
+  "groep": "Woord en taal",
+  "naam": "Dictee: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Schrijf het woord over vissen goed over dat je hoort."
+ },
+ {
+  "nummer": 3009,
+  "id": "woorden-sorteren-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woorden sorteren: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Sleep de woorden uit vissen naar de juiste groep."
+ },
+ {
+  "nummer": 3010,
+  "id": "zinnen-maken-vissen",
+  "groep": "Woord en taal",
+  "naam": "Zinnen maken: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zinnen met de woorden uit het thema vissen."
+ },
+ {
+  "nummer": 3011,
+  "id": "quiz-vissen",
+  "groep": "Woord en taal",
+  "naam": "Quiz: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Tien meerkeuzevragen over vissen."
+ },
+ {
+  "nummer": 3012,
+  "id": "bingo-vissen",
+  "groep": "Woord en taal",
+  "naam": "Bingo: vissen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Speel bingo met woorden uit het thema vissen."
+ },
+ {
+  "nummer": 3013,
+  "id": "letters-rapen-vissen",
+  "groep": "Woord en taal",
+  "naam": "Letters rapen: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Verzamel letters en maak zoveel mogelijk woorden uit vissen."
+ },
+ {
+  "nummer": 3014,
+  "id": "woorden-van-vijf-letters-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woorden van vijf letters: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak zoveel mogelijk woorden van vijf letters uit het thema vissen."
+ },
+ {
+  "nummer": 3015,
+  "id": "woorden-aanvullen-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woorden aanvullen: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de ontbrekende letters aan in woorden uit vissen."
+ },
+ {
+  "nummer": 3016,
+  "id": "wat-hoort-er-niet-bij-vissen",
+  "groep": "Woord en taal",
+  "naam": "Wat hoort er niet bij? vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Wijs het woord aan dat niet in het rijtje van vissen past."
+ },
+ {
+  "nummer": 3017,
+  "id": "woordentrap-vissen",
+  "groep": "Woord en taal",
+  "naam": "Woordentrap: vissen",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Maak woorden uit vissen die steeds een letter langer worden."
+ },
+ {
+  "nummer": 3018,
+  "id": "raad-het-woord-met-plaatjes-vissen",
+  "groep": "Woord en taal",
+  "naam": "Raad het woord met plaatjes: vissen",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit vissen aan de hand van tekeningen."
+ },
+ {
+  "nummer": 3019,
+  "id": "verbind-de-woorden-vissen",
+  "groep": "Woord en taal",
+  "naam": "Verbind de woorden: vissen",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Verbind elk woord uit vissen met de juiste omschrijving."
+ },
+ {
+  "nummer": 3020,
+  "id": "woordzoeker-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Zoek de woorden uit het thema insecten in een letterrooster."
+ },
+ {
+  "nummer": 3021,
+  "id": "woordzoeker-groot-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker groot: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Een groot letterrooster met woorden over insecten."
+ },
+ {
+  "nummer": 3022,
+  "id": "woordzoeker-met-geheimen-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woordzoeker met geheimen: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Woordzoeker over insecten waarbij je na elk gevonden woord een letter verdient."
+ },
+ {
+  "nummer": 3023,
+  "id": "galgje-insecten",
+  "groep": "Woord en taal",
+  "naam": "Galgje: insecten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Raad het woord uit het thema insecten letter voor letter."
+ },
+ {
+  "nummer": 3024,
+  "id": "galgje-met-hints-insecten",
+  "groep": "Woord en taal",
+  "naam": "Galgje met hints: insecten",
+  "soort": "woord",
+  "scoreSoort": "gewonnen",
+  "uitleg": "Galgje over insecten, met een hint bij elke fout."
+ },
+ {
+  "nummer": 3025,
+  "id": "anagrammen-insecten",
+  "groep": "Woord en taal",
+  "naam": "Anagrammen: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Hussel de letters van woorden uit het thema insecten weer goed."
+ },
+ {
+  "nummer": 3026,
+  "id": "kruiswoordpuzzel-insecten",
+  "groep": "Woord en taal",
+  "naam": "Kruiswoordpuzzel: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Vul de woorden uit het thema insecten in het rooster."
+ },
+ {
+  "nummer": 3027,
+  "id": "woordladder-insecten",
+  "groep": "Woord en taal",
+  "naam": "Woordladder: insecten",
+  "soort": "woord",
+  "scoreSoort": "zetten",
+  "uitleg": "Verander steeds een letter en kom van het ene woord uit insecten bij het andere."
+ },
+ {
+  "nummer": 3028,
+  "id": "lettergrepen-insecten",
+  "groep": "Woord en taal",
+  "naam": "Lettergrepen: insecten",
+  "soort": "woord",
+  "scoreSoort": "tijd",
+  "uitleg": "Tik woorden uit insecten in de juiste lettergrepen."
+ },
+ {
+  "nummer": 3029,
+  "id": "rijmwoorden-insecten",
+  "groep": "Woord en taal",
+  "naam": "Rijmwoorden: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Koppel woorden uit het thema insecten die op elkaar rijmen."
+ },
+ {
+  "nummer": 3030,
+  "id": "spelling-insecten",
+  "groep": "Woord en taal",
+  "naam": "Spelling: insecten",
+  "soort": "woord",
+  "scoreSoort": "punten",
+  "uitleg": "Kies de juiste spelling van woorden uit het thema insecten."
+ }
+]
