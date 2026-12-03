@@ -121,7 +121,11 @@
     HTMLCanvasElement.prototype.getContext = function (soort) {
       var ctx = ECHT.apply(this, arguments);
       if (ctx && soort === "2d" && !ctx.__speelhalStijl) {
-        try { stijlDoek(ctx); ctx.__speelhalStijl = true; } catch (e) { /* spel mag nooit stukgaan */ }
+        try {
+          var eigen = this.closest && this.closest("[data-eigen-stijl]");
+          if (!eigen) stijlDoek(ctx);
+          ctx.__speelhalStijl = true;
+        } catch (e) { /* spel mag nooit stukgaan */ }
       }
       return ctx;
     };
@@ -156,6 +160,9 @@
                "fill", "stroke", "boxShadow"];
   function stijlBlokje(el) {
     if (!el || el.nodeType !== 1 || !el.style) return;
+    // Een spel dat zijn eigen huisstijl meebrengt (de spellenmaker) laten we met
+    // rust: daar staat de warme kleur al in.
+    if (el.closest && el.closest("[data-eigen-stijl]")) return;
     var s = el.style, i, naam, oud, nieuw;
     for (i = 0; i < EIGEN.length; i++) {
       naam = EIGEN[i];

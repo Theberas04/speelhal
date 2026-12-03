@@ -25,12 +25,18 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import spellenmaker  # noqa: E402 - moet na sys.path, staat naast dit bestand
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 WORTEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(WORTEL, "web")
 SPELLEN = os.path.join(WORTEL, "games")
+# Spellen die de eigenaar zelf maakt met de spellenmaker staan apart: die horen
+# niet in de repo, want bij het bijwerken van GitHub wordt games/ overschreven.
+EIGEN = os.environ.get("SPEELHAL_EIGEN") or os.path.join(WORTEL, "games-eigen")
 DATA = os.environ.get("SPEELHAL_DATA") or os.path.join(WORTEL, "data")
 DB_PAD = os.path.join(DATA, "speelhal.db")
 REPO = os.environ.get("SPEELHAL_REPO", "Theberas04/speelhal")
@@ -185,9 +191,11 @@ def lees_spellen():
         return _spellen_slot["lijst"]
     verborgen = lees_bundels()
     lijst = []
-    if os.path.isdir(SPELLEN):
-        for naam in sorted(os.listdir(SPELLEN)):
-            map_ = os.path.join(SPELLEN, naam)
+    for wortel, eigen in ((SPELLEN, False), (EIGEN, True)):
+        if not os.path.isdir(wortel):
+            continue
+        for naam in sorted(os.listdir(wortel)):
+            map_ = os.path.join(wortel, naam)
             bestand = os.path.join(map_, "spel.json")
             # index.html is optioneel: de server tekent de schil zelf.
             if not (os.path.isdir(map_) and os.path.isfile(bestand) and os.path.isfile(os.path.join(map_, "spel.js"))):
@@ -201,6 +209,9 @@ def lees_spellen():
             if spel.get("id") != naam or not spel.get("naam") or spel.get("soort") not in SOORTEN:
                 print("spel overgeslagen ({}): id/naam/soort kloppen niet".format(naam), file=sys.stderr)
                 continue
+            # een eigen spel met dezelfde naam als een spel van de site: de site wint
+            if any(s["id"] == naam for s in lijst):
+                continue
             spel.setdefault("uitleg", "")
             spel.setdefault("besturing", [])
             if isinstance(spel["besturing"], str):
@@ -208,6 +219,7 @@ def lees_spellen():
             if spel.get("scoreSoort") not in SCORESOORTEN:
                 spel["scoreSoort"] = "punten"
             spel["url"] = "/spel/{}/".format(naam)
+            spel["eigen"] = eigen
             # Een spel dat bij een verzameling hoort (sudoku 10x10 bij sudoku)
             # staat niet los in het rooster; het zit in het menu van die
             # verzameling. De pagina zelf blijft gewoon bereikbaar.
@@ -216,6 +228,15 @@ def lees_spellen():
     _spellen_slot["lijst"] = lijst
     _spellen_slot["wanneer"] = nu_tijd
     return lijst
+
+
+def spel_map(spel_id):
+    """De map van een spel: eerst die van de site, dan een eigen spel."""
+    for wortel in (SPELLEN, EIGEN):
+        map_ = os.path.join(wortel, spel_id)
+        if os.path.isdir(map_):
+            return map_
+    return os.path.join(SPELLEN, spel_id)
 
 
 def spel_bestaat(spel_id):
@@ -520,6 +541,17 @@ class Handler(BaseHTTPRequestHandler):
             self.eis_beheerder()
             return self.stuur_json({"spellen": lees_spellen()})
 
+        if pad == "/api/maken/sjablonen":
+            self.eis_beheerder()
+            return self.stuur_json({
+                "sjablonen": [
+                    {"id": sleutel, "titel": waarde["titel"], "uitleg": waarde["uitleg"], "velden": waarde["velden"]}
+                    for sleutel, waarde in spellenmaker.SJABLONEN.items()
+                ],
+                "eigen_spellen": [s["id"] for s in lees_spellen() if s.get("eigen")],
+                "eigen": spellenmaker.lees_maker_invoer(EIGEN),
+            })
+
         # ---- korte vaste links naar een spel (bijv. /tammi)
         schoon = pad.strip("/").lower()
         if schoon and "/" not in schoon and schoon in KORTE_LINKS:
@@ -532,6 +564,8 @@ class Handler(BaseHTTPRequestHandler):
         # ---- statische bestanden
         if pad in ("/", "/index.html"):
             return self.stuur_bestand(os.path.join(WEB, "index.html"))
+        if pad in ("/maken", "/maken/"):
+            return self.stuur_bestand(os.path.join(WEB, "maken.html"))
         if pad == "/speelhal-spel.js":
             return self.stuur_bestand(os.path.join(WEB, "spel.js"))
         if pad.startswith("/spel/"):
@@ -541,7 +575,7 @@ class Handler(BaseHTTPRequestHandler):
                 raise Fout(404, "Dat spel bestaat niet.")
             if not binnen:
                 binnen = "index.html"
-            map_ = os.path.join(SPELLEN, spel_id)
+            map_ = spel_map(spel_id)
             if binnen == "index.html" and not os.path.isfile(os.path.join(map_, "index.html")):
                 return self.stuur_spelpagina(spel_id)
             return self.stuur_bestand(self.veilig_pad(map_, binnen))
@@ -601,6 +635,22 @@ class Handler(BaseHTTPRequestHandler):
                 detail = str(gegevens.get("detail") or "")[:300]
                 vordering = self.boek_uitslag(ik["id"], spel, score, tijd, zetten, gewonnen, detail)
                 return self.stuur_json({"ok": True, "vordering": vordering})
+
+            if pad == "/api/maak-spel":
+                self.eis_beheerder()
+                soort = str(gegevens.get("soort", "")).strip()
+                if soort not in spellenmaker.SJABLONEN:
+                    raise Fout(400, "Kies eerst wat voor spel je wilt maken.")
+                try:
+                    spel, js = spellenmaker.maak(soort, gegevens)
+                except ValueError as fout:
+                    raise Fout(400, str(fout))
+                # Een spel van de site met dezelfde naam mag niet overschreven worden.
+                if any(s["id"] == spel["id"] and not s.get("eigen") for s in lees_spellen()):
+                    raise Fout(409, "Er is al een spel met die naam. Kies een andere naam.")
+                spellenmaker.schrijf(spel, js, EIGEN, dict(gegevens, soort=soort, id=spel["id"]))
+                _spellen_slot["lijst"] = []  # de spellijst opnieuw laten opbouwen
+                return self.stuur_json({"spel": spel, "url": "/spel/{}/".format(spel["id"])})
 
             if pad == "/api/beheer/wachtwoord":
                 self.eis_beheerder()

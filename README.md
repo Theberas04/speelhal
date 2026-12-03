@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.8.0-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.9.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
@@ -36,6 +36,11 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
   via hun eigen adres.
 - **Een account**: naam en wachtwoord, meer niet. Het eerste account dat je maakt is meteen
   **beheerder** van de site.
+- **Zelf spellen maken**: in het beheerpaneel staat de **spellenmaker** (`/maken`). Je kiest een
+  soort spel, vult de gegevens in en drukt op *Maak het spel* — er komt geen AI en geen internet aan
+  te pas, het is gewoon een programma. Je kunt er ook je eigen spellen mee openen en aanpassen. Ze
+  komen in `games-eigen/` te staan, buiten de repo, zodat ze blijven staan als de site van GitHub
+  wordt bijgewerkt.
 - **Bijhouden**: per spel bewaart de Speelhal hoe vaak je speelde, je beste score, je snelste tijd,
   je minste zetten, wanneer je het laatst speelde, en je plek in de ranglijst (top 10 per spel).
   Daar bovenop zijn er zeven prestaties, van je eerste potje tot alle spellen gespeeld.
@@ -66,6 +71,26 @@ als de schil eromheen, zonder dat er ook maar één spel apart aangepast hoefde 
 Een verzameling: eerst kiezen, dan spelen.
 
 ![Verzameling](docs/speelhal-verzameling.png)
+
+## Zelf spellen maken
+
+De spellenmaker zit in het beheerpaneel (**Beheer → Naar de spellenmaker**, of `/maken`). Je kiest
+een soort, vult het formulier in en drukt op *Maak het spel*. Het spel komt meteen in het rooster.
+De invoer wordt erbij bewaard, dus je kunt een spel later openen en aanpassen.
+
+Wat de maker zelf uitrekent (geen model, geen internet):
+
+| Sjabloon | Wat je invult |
+| --- | --- |
+| Vragenlijst | per regel: `vraag \| goed antwoord \| fout \| fout` |
+| Memory | per regel: `teken \| naam` |
+| Woorden raden | per regel: `woord \| hint` |
+| Rekensommen | soort (plus/min/keer/delen), hoogste getal, aantal |
+
+Je eigen spellen staan in **`games-eigen/`** en niet in `games/`. Dat is met opzet: `games/` hoort
+bij de site en wordt bij een update overschreven, `games-eigen/` niet.
+
+![Spellenmaker](docs/speelhal-spellenmaker.png)
 
 Zes spellen in dezelfde stijl:
 

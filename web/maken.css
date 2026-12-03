@@ -1,0 +1,65 @@
+/* De spellenmaker: dezelfde warme stijl als de speelhal, iets rustiger van opzet. */
+.maakblad { background: linear-gradient(180deg, var(--nacht-1), #10251d); min-height: 100vh; }
+.maakblad .kop { padding: 1.2rem clamp(.9rem, 3vw, 2rem) 1rem; }
+.maakblad .kop h1 { margin: .3rem 0 .2rem; font-size: clamp(1.4rem, 3.4vw, 2rem); color: #fdf6e6; }
+.maakblad .kop .uitleg { margin: 0; color: #c9dccf; max-width: 52rem; }
+.maakblad .terug {
+  display: inline-block; margin-bottom: .4rem; padding: .3rem .8rem; border-radius: 999px;
+  font-size: .85rem; font-weight: 700; text-decoration: none; color: #3a2405;
+  border: 1px solid #b07a1c; background: linear-gradient(180deg, var(--goud-2), var(--goud) 60%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .75), 0 2px 6px rgba(0, 0, 0, .3);
+}
+#maken {
+  display: grid; gap: 1rem; justify-items: center;
+  padding: 0 clamp(.9rem, 3vw, 2rem) 2rem; max-width: 60rem; margin: 0 auto;
+}
+.kaart-maak {
+  width: 100%; padding: clamp(.9rem, 2.4vw, 1.4rem); border-radius: var(--rond);
+  color: var(--tekst); background: linear-gradient(180deg, var(--room), var(--room-2));
+  border: 1px solid var(--lijn); box-shadow: var(--schaduw);
+}
+.kaart-maak h2 { margin: 0 0 .7rem; font-size: 1.15rem; color: var(--tekst); text-shadow: none; }
+.soortkeuze { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.soortknop {
+  display: grid; gap: .2rem; padding: .8rem; text-align: left; font: inherit; cursor: pointer;
+  border-radius: 14px; border: 1px solid var(--lijn); color: var(--tekst);
+  background: linear-gradient(180deg, #fffdf7, var(--room-2));
+  box-shadow: inset 0 1px 0 #fff, 0 3px 8px rgba(0, 0, 0, .18);
+}
+.soortknop strong { font-size: 1rem; }
+.soortknop small { color: var(--muted); line-height: 1.35; }
+.soortknop:hover { filter: brightness(1.03); }
+.soortknop.aan {
+  border-color: #b07a1c;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 60%, #d29327);
+  color: #3a2405;
+}
+.soortknop.aan small { color: #5a3d09; }
+.velden { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.maakveld { display: grid; gap: .3rem; font-size: .9rem; font-weight: 700; color: #6f5c40; }
+.maakveld.breed { grid-column: 1 / -1; }
+.maakveld input, .maakveld select, .maakveld textarea {
+  font: inherit; font-weight: 400; color: var(--tekst); padding: .55rem .7rem; border-radius: 10px;
+  border: 1px solid var(--lijn); background: #fffdf7;
+}
+.maakveld textarea { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .86rem; line-height: 1.5; resize: vertical; }
+.maakveld input:focus, .maakveld select:focus, .maakveld textarea:focus { outline: 2px solid var(--goud); outline-offset: 1px; }
+.knoppenrij { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+.eigenlijst { display: grid; gap: .5rem; }
+.eigenrij {
+  display: flex; gap: .6rem; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  padding: .6rem .7rem; border-radius: 12px; border: 1px solid var(--lijn);
+  background: linear-gradient(180deg, #fffdf7, var(--room-2));
+  box-shadow: inset 0 1px 0 #fff, 0 2px 6px rgba(0, 0, 0, .16);
+}
+.eigenrij > span:first-child { display: grid; }
+.eigenrij small { color: var(--muted); font-weight: 400; }
+.eigenrij .knoppenrij { margin: 0; }
+.knop.zacht { color: #3a2405; background: linear-gradient(180deg, #fffdf7, var(--room-2)); border: 1px solid var(--lijn); }
+.knoppenrij .knop { border: 1px solid #b07a1c; color: #3a2405; background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327); }
+.melding { margin: .9rem 0 0; font-weight: 700; color: var(--muted); }
+.melding.goed { color: var(--goed); }
+.melding.fout { color: #a33a30; }
+.voet { padding: 0 clamp(.9rem, 3vw, 2rem) 2rem; max-width: 60rem; margin: 0 auto; color: #9db3a6; font-size: .85rem; }
+.voet code { color: #ffd27a; }
+.verborgen { display: none !important; }

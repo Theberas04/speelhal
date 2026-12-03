@@ -116,6 +116,65 @@ canvas {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 3px 8px rgba(0, 0, 0, .3);
 }
 body.volledig .kopspel .uitleg { display: none; }
+
+/* ---------- spellen die de eigenaar zelf maakt met de spellenmaker ---------- */
+#vlak .eigen-vlak { display: grid; gap: .8rem; justify-items: center; width: 100%; max-width: 46rem; }
+#vlak .eigen-paneel {
+  width: 100%; padding: 1rem; border-radius: 18px;
+  border: 1px solid rgba(217, 182, 106, .9); color: var(--tekst);
+  background: linear-gradient(180deg, #fffdf6, var(--room-2));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), 0 14px 28px rgba(0, 0, 0, .42);
+}
+#vlak .eigen-vraag { margin: 0 0 .9rem; font-size: 1.25rem; font-weight: 700; }
+#vlak .eigen-antwoord {
+  display: block; width: 100%; margin: .35rem 0; padding: .7rem .9rem; text-align: left;
+  font: inherit; font-weight: 700; cursor: pointer; border-radius: 12px; border: 1px solid #b07a1c; color: #3a2405;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 3px 0 #96660f;
+}
+#vlak .eigen-antwoord:hover { filter: brightness(1.05); }
+#vlak .eigen-antwoord.eigen-goed { background: linear-gradient(180deg, #8fdc9b, #4aa862 55%, #3a8a4c); border-color: #2f6b3c; }
+#vlak .eigen-antwoord.eigen-fout { background: linear-gradient(180deg, #f0a09a, #d9645a 55%, #b4453c); border-color: #8d332c; }
+#vlak .eigen-goed { color: #2f6b3c; font-weight: 700; }
+#vlak .eigen-fout { color: #a33a30; font-weight: 700; }
+#vlak .eigen-kaarten { display: grid; gap: .6rem; width: 100%; }
+#vlak .eigen-kaart {
+  aspect-ratio: 1 / 1; display: grid; place-items: center; font-size: 1.6rem; cursor: pointer; user-select: none;
+  border-radius: 14px; border: 1px solid #b07a1c; color: #3a2405;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7), 0 4px 10px rgba(0, 0, 0, .3);
+}
+#vlak .eigen-kaart.open { background: linear-gradient(180deg, #fffdf6, var(--room-2)); }
+#vlak .eigen-kaart.weg { visibility: hidden; }
+#vlak .eigen-letters { display: flex; flex-wrap: wrap; gap: .35rem; justify-content: center; margin-top: .8rem; }
+#vlak .eigen-letter {
+  width: 2.4rem; height: 2.6rem; font: inherit; font-weight: 700; cursor: pointer; border-radius: 10px;
+  border: 1px solid #b07a1c; color: #3a2405;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7), 0 3px 0 #96660f;
+}
+#vlak .eigen-letter.geweest { opacity: .35; }
+#vlak .eigen-woord { display: flex; gap: .4rem; justify-content: center; flex-wrap: wrap; margin: .6rem 0; }
+#vlak .eigen-woord span {
+  display: grid; place-items: center; width: 2.2rem; height: 2.6rem;
+  font-size: 1.3rem; font-weight: 700; border-bottom: 3px solid #b07a1c;
+}
+#vlak .eigen-rooster { display: grid; gap: 2px; width: 100%; max-width: 32rem; margin: 0 auto; }
+#vlak .eigen-cel {
+  aspect-ratio: 1 / 1; display: grid; place-items: center; cursor: pointer; user-select: none;
+  font-weight: 700; font-size: clamp(.7rem, 2.4vw, 1.1rem); border-radius: 6px;
+  border: 1px solid rgba(176, 122, 28, .45); color: var(--tekst);
+  background: linear-gradient(180deg, #fffdf6, var(--room-2));
+}
+#vlak .eigen-cel.vast { background: linear-gradient(180deg, #f0e2c2, #dfcda6); }
+#vlak .eigen-cel.gevonden { background: linear-gradient(180deg, #8fdc9b, #4aa862); }
+#vlak .eigen-cel.rond { background: #e9dcc0; }
+#vlak .eigen-cijfers { display: grid; gap: .35rem; margin-top: .8rem; }
+#vlak .eigen-cijfers button {
+  font: inherit; font-weight: 700; padding: .5rem; cursor: pointer; border-radius: 10px;
+  border: 1px solid #b07a1c; color: #3a2405;
+  background: linear-gradient(180deg, var(--goud-2), var(--goud) 55%, #d29327);
+}
 body.volledig .vlak { padding: .3rem; }
 
 /* ---------- een verzameling: eerst kiezen, dan spelen ---------- */
