@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smakenland</title>
+<link rel="stylesheet" href="/spel/smakenland/styles.css">
+<style>
+  /* In de Speelhal-schil zit de topbalk al; maak het spel compact */
+  body { margin: 0; }
+  .topbalk { position: sticky; top: 0; z-index: 100; }
+</style>
+</head>
+<body>
+
+<header class="topbalk">
+  <div class="merk">
+    <span class="teken" aria-hidden="true">🍲</span>
+    <span class="merk-tekst">
+      <strong>Smakenland</strong>
+      <small id="merk-klein">versmelt je eigen wereld</small>
+    </span>
+  </div>
+  <div class="statistieken" id="statistieken"></div>
+  <div class="balk-knoppen">
+    <button id="knop-thema" class="rond" type="button" aria-pressed="false" title="Lichte of donkere weergave">🌙</button>
+    <button id="knop-geluid" class="rond" type="button" aria-pressed="true" title="Geluid aan of uit">🔊</button>
+    <button id="knop-tril" class="rond" type="button" aria-pressed="true" title="Trillen aan of uit">📳</button>
+    <button id="knop-uitleg" class="rond" type="button" title="Uitleg en instellingen">?</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Spelkeuze">
+  <button class="tab" type="button" data-tab="levels">Levels</button>
+  <button class="tab" type="button" data-tab="sudoku">Sudoku</button>
+  <button class="tab" type="button" data-tab="vrij">Vrij</button>
+  <button class="tab" type="button" data-tab="prestaties">Prestaties</button>
+</nav>
+
+<main>
+  <!-- ------------------------------------------------------- levelkaart -->
+  <section class="scherm breed paneel" id="scherm-kaart" aria-label="Levelkaart">
+    <div class="kaart-kop">
+      <span class="kaart-e" id="kaart-e">🗺️</span>
+      <div class="kaart-titel">
+        <small>Reis door Smakenland</small>
+        <h1 id="kaart-titel">1200 levels</h1>
+      </div>
+      <div class="kaart-teller">
+        <b id="kaart-sterren">0 ⭐</b>
+        <small id="kaart-gehaald">0 van 800 gehaald</small>
+      </div>
+    </div>
+    <div class="dag" id="dag"></div>
+    <div id="hoofdstukken"></div>
+  </section>
+
+  <!-- --------------------------------------------------- bord + panelen -->
+  <section class="scherm bord-paneel" id="bord-paneel" aria-label="Speelveld">
+    <div class="bord-kop">
+      <span id="bord-hint">Tik op een kist om te oogsten</span>
+      <button id="knop-kiezen" class="rond klein" type="button" hidden>Wis keuze</button>
+    </div>
+    <div class="boosters" id="boosters" hidden></div>
+    <div class="bord" id="bord" role="grid" aria-label="Speelveld van 7 bij 8"></div>
+    <p class="bord-voet">
+      <span>3 gelijk = 1 hoger</span><span>4 = 1 hoger + 1 over</span><span>5 = 2 hoger</span>
+    </p>
+  </section>
+
+  <section class="scherm kolom" id="links-paneel" aria-label="Linkerpaneel"></section>
+  <aside class="scherm kolom" id="rechts-paneel" aria-label="Rechterpaneel"></aside>
+
+  <!-- ------------------------------------------------------------ sudoku -->
+  <section class="scherm breed paneel" id="scherm-sudoku" aria-label="Sudoku">
+    <div class="sudoku-kop">
+      <div class="niveaus" id="sudoku-niveaus">
+        <button type="button" data-niveau="makkelijk">Makkelijk</button>
+        <button type="button" data-niveau="midden">Midden</button>
+        <button type="button" data-niveau="moeilijk">Moeilijk</button>
+      </div>
+      <div class="niveaus maten" id="sudoku-maten">
+        <button type="button" data-maat="4" aria-pressed="false">4×4</button>
+        <button type="button" data-maat="6" aria-pressed="false">6×6</button>
+        <button type="button" data-maat="9" aria-pressed="true">9×9</button>
+        <button type="button" data-maat="12" aria-pressed="false">12×12</button>
+        <button type="button" data-maat="16" aria-pressed="false">16×16</button>
+      </div>
+      <div class="niveaus varianten" id="sudoku-varianten">
+        <button type="button" data-variant="gewoon" aria-pressed="true">Gewoon</button>
+        <button type="button" data-variant="diagonaal" aria-pressed="false">Diagonaal</button>
+        <button type="button" data-variant="ongelijk" aria-pressed="false">Ongelijk</button>
+      </div>
+      <div class="sudoku-tijd">
+        <b id="sudoku-klok">00:00</b>
+        <small id="sudoku-beste">nog geen tijd</small>
+      </div>
+    </div>
+    <div class="sudoku-houder">
+      <div class="sudoku-bord" id="sudoku-bord" role="grid" aria-label="Sudoku van 9 bij 9"></div>
+      <div class="sudoku-zij">
+        <div class="cijfers" id="sudoku-cijfers"></div>
+        <div class="sudoku-knoppen">
+          <button type="button" id="sudoku-notitie" aria-pressed="false">✏️ Notities</button>
+          <button type="button" id="sudoku-wis">🧽 Wissen</button>
+          <button type="button" id="sudoku-hint">💡 Hint</button>
+          <button type="button" id="sudoku-nieuw">🔄 Nieuw spel</button>
+        </div>
+        <p class="sudoku-status" id="sudoku-status">Kies een vak en tik daarna een cijfer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------- prestaties -->
+  <section class="scherm breed paneel" id="scherm-prestaties" aria-label="Prestaties">
+    <div class="kaart-kop">
+      <span class="kaart-e">🏆</span>
+      <div class="kaart-titel">
+        <small>Wat je al hebt bereikt</small>
+        <h1 id="prestaties-titel">Prestaties</h1>
+      </div>
+      <div class="kaart-teller">
+        <b id="prestaties-teller">0 van 0</b>
+        <small id="prestaties-klein">Speel verder om ze te halen</small>
+      </div>
+    </div>
+    <div class="prestaties-rooster" id="prestaties-rooster"></div>
+  </section>
+</main>
+
+<div class="zwevend" id="zwevend" aria-hidden="true"></div>
+
+<div class="modal" id="modal-verhaal" hidden>
+  <div class="kaart verhaal-kaart" role="dialog" aria-modal="true" aria-labelledby="verhaal-titel">
+    <span class="kaart-e" id="verhaal-e">🏘️</span>
+    <small id="verhaal-klein">Nieuw gebied</small>
+    <h2 id="verhaal-titel">Smakendorp</h2>
+    <p id="verhaal-tekst"></p>
+    <p class="cadeau" id="verhaal-cadeau"></p>
+    <button class="primair" id="verhaal-verder" type="button">Verder</button>
+  </div>
+</div>
+
+<div class="modal" id="modal-level" hidden>
+  <div class="kaart verhaal-kaart" role="dialog" aria-modal="true" aria-labelledby="level-titel">
+    <span class="kaart-e" id="level-e">⭐</span>
+    <small id="level-klein">Level gehaald</small>
+    <h2 id="level-titel">Level 1</h2>
+    <div class="sterren-groot" id="level-sterren"></div>
+    <p id="level-tekst"></p>
+    <p class="level-record" id="level-record" hidden></p>
+    <div class="modal-knoppen">
+      <button class="primair" id="level-volgende" type="button">Volgende level</button>
+      <button id="level-opnieuw" type="button">Nog een keer</button>
+      <button id="level-terug" type="button">Naar de kaart</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-uitleg" hidden>
+  <div class="kaart" role="dialog" aria-modal="true" aria-labelledby="uitleg-titel">
+    <small>Zo speel je</small>
+    <h2 id="uitleg-titel">Smakenland</h2>
+    <ul class="uitleg-lijst">
+      <li><b>Levels</b> — 1200 levels over 48 hoofdstukken. Elk level heeft vaste doelen en een eigen energietegoed.</li>
+      <li><b>Tik op een kist</b> 🧺 💰 — die oogst een item. Sleep twee gelijke items op elkaar — ze stapelen; de derde versmelt tot één item een tree hoger.</li>
+      <li><b>4 gelijk</b> geeft 1 hoger + 1 over, <b>5 gelijk</b> geeft er 2.</li>
+      <li><b>Sudoku</b> — vijf maten (4×4 tot 16×16) en drie moeilijkheden.</li>
+      <li><b>Vrij</b> — onbeperkt spelen met klanten, munten en de winkel.</li>
+      <li><b>Prestaties</b> — twintig dingen om te halen.</li>
+    </ul>
+    <div class="code-blok">
+      <h3>Voortgangscode</h3>
+      <p class="code-uitleg">Je voortgang staat op dit toestel. Met deze code bewaar je hem of zet je hem
+        over naar een ander toestel.</p>
+      <textarea id="code-uit" readonly rows="3" aria-label="Jouw voortgangscode"></textarea>
+      <div class="code-knoppen">
+        <button type="button" id="code-kopieer">📋 Kopieer mijn code</button>
+        <button type="button" id="code-laden">🔄 Maak een nieuwe code</button>
+      </div>
+      <textarea id="code-in" rows="3" placeholder="Plak hier een code om je voortgang terug te zetten"
+        aria-label="Een code om te laden"></textarea>
+      <div class="code-knoppen">
+        <button type="button" class="gevaar" id="code-terug">⬇️ Deze code laden</button>
+      </div>
+      <p class="code-melding" id="code-melding" role="status"></p>
+    </div>
+    <p class="bewaard" id="bewaard"></p>
+    <div class="modal-knoppen">
+      <button class="primair" id="uitleg-sluiten" type="button">Spelen</button>
+      <button class="gevaar" id="opnieuw" type="button">Alles opnieuw beginnen</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-tuin" hidden>
+  <div class="kaart tuin-kaart" role="dialog" aria-modal="true" aria-labelledby="tuin-titel">
+    <small id="tuin-klein">Jouw tuin</small>
+    <h2 id="tuin-titel">De tuin van Smakenland</h2>
+    <div class="tuin-beeld" id="tuin-beeld"></div>
+    <p class="tuin-teller" id="tuin-teller">Nog niets geplant.</p>
+    <div class="tuin-lijst" id="tuin-lijst"></div>
+    <div class="modal-knoppen">
+      <button class="primair" id="tuin-sluiten" type="button">Terug</button>
+    </div>
+  </div>
+</div>
+
+<script src="/spel/smakenland/content.js"></script>
+<script src="/spel/smakenland/art.js"></script>
+<script src="/spel/smakenland/levels.js"></script>
+<script src="/spel/smakenland/engine.js"></script>
+<script src="/spel/smakenland/prestaties.js"></script>
+<script src="/spel/smakenland/voortgangscode.js"></script>
+<script src="/spel/smakenland/sudoku.js"></script>
+<script src="/spel/smakenland/sudokus.js"></script>
+<script src="/spel/smakenland/app.js"></script>
+<script src="/spel/smakenland/sudoku-view.js"></script>
+<script>
+/* Speelhal-brug: score en levelkompletie doorgeven aan de ouder-pagina. */
+(function () {
+  if (window.parent === window) return; // niet in iframe
+
+  /* Stuur het aantal sterren naar de ouder zodra het bijwerkt. */
+  function sterrenTeller() {
+    var el = document.getElementById('kaart-sterren');
+    return el ? parseInt(el.textContent, 10) || 0 : 0;
+  }
+
+  /* Na een level gehaald: het modal wordt zichtbaar. */
+  var gezien = false;
+  var obs = new MutationObserver(function () {
+    var modal = document.getElementById('modal-level');
+    if (!modal || modal.hidden) { gezien = false; return; }
+    if (gezien) return;
+    gezien = true;
+    var titel = (document.getElementById('level-titel') || {}).textContent || '';
+    var sterren = document.querySelectorAll('#level-sterren span').length;
+    window.parent.postMessage({
+      type: 'smakenland-level-klaar',
+      level: titel,
+      sterren: sterren,
+      totaal: sterrenTeller()
+    }, '*');
+  });
+  obs.observe(document.body, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
+
+  /* Elke 10 seconden de huidige sterrenscore doorgeven. */
+  setInterval(function () {
+    window.parent.postMessage({ type: 'smakenland-score', totaal: sterrenTeller() }, '*');
+  }, 10000);
+
+  /* Eerste melding na laden. */
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      window.parent.postMessage({ type: 'smakenland-start', totaal: sterrenTeller() }, '*');
+    }, 800);
+  });
+})();
+</script>
+</body>
+</html>

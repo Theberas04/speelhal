@@ -1,0 +1,9 @@
+{
+  "id": "smakenland",
+  "naam": "Smakenland",
+  "soort": "puzzel",
+  "icoon": "🍲",
+  "uitleg": "Versmelt items op een bord van 7×8, los sudoku's op en reis door 1200 levels.",
+  "besturing": ["muis", "vinger", "sleep"],
+  "scoreSoort": "punten"
+}
