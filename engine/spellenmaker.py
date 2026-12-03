@@ -15,6 +15,8 @@ import json
 import os
 import random
 import re
+import shutil
+import subprocess
 import sys
 
 WORTEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -409,6 +411,7 @@ def sjabloon_sommen(gegevens, spel_id):
 SJABLONEN = {
     "vragen": {
         "titel": "Vragenlijst (quiz)",
+        "vakveld": "vragen",
         "uitleg": "Elke regel is een vraag, met daarachter het goede antwoord (eerst) en de foute antwoorden. "
                   "Zet streepjes tussen de stukken: vraag | goed | fout | fout | fout",
         "velden": [
@@ -424,6 +427,7 @@ SJABLONEN = {
     },
     "memory": {
         "titel": "Memory (paren zoeken)",
+        "vakveld": "paren",
         "uitleg": "Elke regel is een paar: het teken en (los, optioneel) de naam. "
                   "Je mag overal eigen tekens of plaatjes gebruiken.",
         "velden": [
@@ -439,6 +443,7 @@ SJABLONEN = {
     },
     "raden": {
         "titel": "Woorden raden (galgje)",
+        "vakveld": "woorden",
         "uitleg": "Elke regel is een woord en (los, optioneel) een hint. Alleen letters tellen mee.",
         "velden": [
             {"naam": "naam", "label": "Naam van het spel", "soort": "tekst", "standaard": "Mijn woorden raden"},
@@ -479,7 +484,7 @@ def maak(soort, gegevens):
 
 
 def schrijf(spel, js, map_eigen, gegevens=None):
-    """Het spel op schijf zetten. Eerst spel.js, dan spel.json."""
+    """Het spel op schijf zetten. Eerst spel.js, dan spel.json (nooit half werk)."""
     doel = os.path.join(map_eigen, spel["id"])
     os.makedirs(doel, exist_ok=True)
     with open(os.path.join(doel, "spel.js"), "w", encoding="utf-8") as f:
@@ -487,41 +492,173 @@ def schrijf(spel, js, map_eigen, gegevens=None):
     with open(os.path.join(doel, "spel.json"), "w", encoding="utf-8") as f:
         json.dump(spel, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    # De invoer van de maker bewaren we erbij: daarmee kun je het spel later
-    # opnieuw openen en aanpassen zonder alles opnieuw te typen.
     if gegevens is not None:
+        # De invoer bewaren we erbij, zodat het spel later aan te passen is
+        # zonder alles opnieuw te typen.
         with open(os.path.join(doel, "maak.json"), "w", encoding="utf-8") as f:
             json.dump({"soort": gegevens.get("soort"), "gegevens": gegevens}, f, ensure_ascii=False, indent=2)
             f.write("\n")
     return doel
 
 
-def lees_maker_invoer(map_eigen):
-    """De bewaarde maker-invoer van alle eigen spellen."""
-    uit = []
-    if not os.path.isdir(map_eigen):
-        return uit
-    for naam in sorted(os.listdir(map_eigen)):
-        bestand = os.path.join(map_eigen, naam, "maak.json")
-        if not os.path.isfile(bestand):
-            continue
+def controleer(map_van_spel, spel, js):
+    """Kijken of een gemaakt spel echt klopt. Geeft een lijst met fouten terug."""
+    fouten = []
+    for sleutel in ("id", "naam", "soort", "icoon", "uitleg", "besturing", "scoreSoort"):
+        if not spel.get(sleutel):
+            fouten.append("spel.json mist '{}'".format(sleutel))
+    if spel.get("soort") not in ("arcade", "puzzel", "woord", "bord", "kaart", "denken", "getal"):
+        fouten.append("soort '{}' bestaat niet".format(spel.get("soort")))
+    for verboden in ("localStorage", "sessionStorage", "fetch(", "XMLHttpRequest", "alert(", "confirm(", "prompt("):
+        if verboden in js:
+            fouten.append("spel.js gebruikt {}, dat mag niet".format(verboden))
+    if "Speelhal.klaar(" not in js:
+        fouten.append("spel.js meldt de score niet aan de speelhal")
+    js_pad = os.path.join(map_van_spel, "spel.js") if map_van_spel else ""
+    if js_pad and os.path.isfile(js_pad) and shutil.which("node"):
+        uit = subprocess.run(["node", "--check", js_pad], capture_output=True, text=True)
+        if uit.returncode != 0:
+            regel = (uit.stderr.strip().splitlines() or [""])
+            fouten.append("spel.js is geen geldige JavaScript: {}".format(regel[0]))
+    return fouten
+
+
+def lees_plan(pad):
+    """Een planbestand lezen: een lijst spellen, met de gegevens erin of in losse bestanden."""
+    with open(pad, encoding="utf-8") as f:
+        plan = json.load(f)
+    if isinstance(plan, dict):
+        plan = plan.get("spellen") or plan.get("games") or []
+    basis = os.path.dirname(os.path.abspath(pad))
+    spellen = []
+    for stuk in plan:
+        spec = dict(stuk)
+        vakveld = SJABLONEN.get(spec.get("soort"), {}).get("vakveld")
+        bron = spec.pop("bestand", None)
+        if bron and vakveld:
+            with open(os.path.join(basis, bron), encoding="utf-8") as f:
+                spec[vakveld] = f.read()
+        spellen.append(spec)
+    return spellen
+
+
+def maak_en_schrijf(spec, uit, droog=False, kracht=False, controleer_ook=True):
+    """Eén spel maken en wegschrijven: (spel, doel, fouten)."""
+    soort = spec.get("soort")
+    if soort not in SJABLONEN:
+        raise ValueError("onbekend sjabloon '{}' (kies uit: {})".format(soort, ", ".join(sorted(SJABLONEN))))
+    spel, js = maak(soort, spec)
+    doel = os.path.join(uit, spel["id"])
+    if os.path.isdir(doel) and not kracht:
+        raise ValueError("{} bestaat al (gebruik --kracht om te overschrijven)".format(spel["id"]))
+    if not droog:
+        schrijf(spel, js, uit, dict(spec, soort=soort, id=spel["id"]))
+    # Narekenen kan pas als het spel op schijf staat (node leest het bestand).
+    fouten = controleer(doel, spel, js) if controleer_ook else []
+    return spel, doel, fouten
+
+
+OPDRACHTVELDEN = {
+    "naam": {"help": "naam van het spel"},
+    "id": {"help": "mapnaam (standaard: van de naam gemaakt)"},
+    "icoon": {"help": "een tekentje als plaatje"},
+    "uitleg": {"help": "de regel onder de titel"},
+    "bestand": {"help": "bestand met de regels (vraag | goed | fout | fout)"},
+    "vak": {"help": "de regels meteen meegeven, met \\n ertussen"},
+    "kolommen": {"help": "memory: kaartjes naast elkaar", "type": int},
+    "levens": {"help": "woorden raden: hoeveel fouten mag je maken", "type": int},
+    "bewerking": {"help": "sommen: plus, min, keer of deel"},
+    "tot": {"help": "sommen: getallen tot (plus en min)", "type": int},
+    "hoogste": {"help": "sommen: hoogste getal (keer en delen)", "type": int},
+    "aantal": {"help": "sommen: hoeveel sommen", "type": int},
+}
+
+
+def _voeg_algemene_opties(parser):
+    parser.add_argument("--uit", default=os.path.join(WORTEL, "games"),
+                        help="map waar de spellen komen (standaard: games/)")
+    parser.add_argument("--droog", action="store_true", help="alleen laten zien wat er zou gebeuren")
+    parser.add_argument("--kracht", action="store_true", help="een bestaand spel overschrijven")
+    parser.add_argument("--geen-controle", action="store_true", help="het resultaat niet narekenen")
+
+
+def main(argv=None):
+    import argparse
+    parser = argparse.ArgumentParser(
+        prog="spellenmaker.py",
+        description="Spellen maken zonder AI: sjablonen en generatoren, geen model en geen internet.",
+        epilog="Voorbeeld: python3 engine/spellenmaker.py maak --soort vragen --naam Dierenquiz --bestand dieren.txt",
+    )
+    sub = parser.add_subparsers(dest="opdracht")
+    sub.add_parser("lijst", help="laten zien wat je kunt maken")
+    een = sub.add_parser("maak", help="een spel maken")
+    een.add_argument("--soort", required=True, choices=sorted(SJABLONEN), help="wat voor spel")
+    for naam, extra in OPDRACHTVELDEN.items():
+        een.add_argument("--" + naam, **extra)
+    _voeg_algemene_opties(een)
+    plan = sub.add_parser("plan", help="een planbestand vol spellen in een keer maken")
+    plan.add_argument("planbestand", help="JSON met een lijst spellen")
+    _voeg_algemene_opties(plan)
+    args = parser.parse_args(argv)
+
+    if args.opdracht in (None, "lijst"):
+        print("Soorten spellen die de maker kan maken:\n")
+        for sleutel, sjabloon in SJABLONEN.items():
+            print("  {:<9} {}".format(sleutel, sjabloon["titel"]))
+            print("            {}".format(sjabloon["uitleg"]))
+            velden = ", ".join(v["naam"] for v in sjabloon["velden"] if v["naam"] != "naam")
+            print("            velden: naam, {}\n".format(velden))
+        if args.opdracht is None:
+            print(__doc__)
+        return 0
+
+    try:
+        if args.opdracht == "plan":
+            specs = lees_plan(args.planbestand)
+        else:
+            spec = {"soort": args.soort}
+            for naam in OPDRACHTVELDEN:
+                waarde = getattr(args, naam, None)
+                if waarde not in (None, ""):
+                    spec[naam] = waarde
+            if args.soort in ("vragen", "memory", "raden") and not (spec.get("bestand") or spec.get("vak")):
+                raise ValueError("{} heeft gegevens nodig: gebruik --bestand of --vak".format(args.soort))
+            bron = spec.pop("bestand", None)
+            if bron:
+                with open(bron, encoding="utf-8") as f:
+                    spec[SJABLONEN[args.soort]["vakveld"]] = f.read()
+            specs = [spec]
+    except (OSError, ValueError) as fout:
+        print("Fout: {}".format(fout), file=sys.stderr)
+        return 2
+
+    goed, mis = [], []
+    for spec in specs:
+        naam = spec.get("naam") or spec.get("id") or "?"
         try:
-            with open(bestand, encoding="utf-8") as f:
-                gegevens = json.load(f)
-        except (OSError, ValueError):
+            spel, _, fouten = maak_en_schrijf(spec, args.uit, args.droog, args.kracht, not args.geen_controle)
+        except (ValueError, OSError) as fout:
+            mis.append((naam, str(fout)))
+            print("  mis  {}: {}".format(naam, fout), file=sys.stderr)
             continue
-        gegevens["id"] = naam
-        uit.append(gegevens)
-    return uit
+        if fouten:
+            mis.append((naam, "; ".join(fouten)))
+            print("  mis  {}: {}".format(naam, "; ".join(fouten)), file=sys.stderr)
+            continue
+        goed.append(spel["id"])
+        print("  {}  {} ({}) -> {}/".format("zou" if args.droog else "ok ", spel["naam"], spel["soort"], spel["id"]))
 
-
-def main():
-    if "--lijst" in sys.argv:
-        for naam, s in SJABLONEN.items():
-            print("{}: {}".format(naam, s["titel"]))
-        return
-    print(__doc__)
+    print("\n{} van de {} spellen {}{}.".format(
+        len(goed), len(specs),
+        "zouden gemaakt worden" if args.droog else "gemaakt",
+        "" if args.droog else " in {}".format(args.uit)))
+    if mis:
+        print("{} mislukt:".format(len(mis)))
+        for naam, fout in mis:
+            print("  - {}: {}".format(naam, fout))
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

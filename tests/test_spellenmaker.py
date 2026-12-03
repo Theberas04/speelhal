@@ -91,7 +91,7 @@ class SpellenmakerToets(unittest.TestCase):
         self.assertEqual(spellenmaker.veilige_id("  ...  "), "spel")
         self.assertTrue(spellenmaker.veilige_id("../../etc/passwd").startswith("etc"))
 
-    def test_de_invoer_wordt_bewaard_en_teruggelezen(self):
+    def test_de_invoer_wordt_bewaard(self):
         import tempfile
         map_ = tempfile.mkdtemp(prefix="spellenmaker-toets-")
         gegevens = {"soort": "vragen", "naam": "Bewaard", "vragen": "Vraag? | ja | nee"}
@@ -99,10 +99,75 @@ class SpellenmakerToets(unittest.TestCase):
         spellenmaker.schrijf(spel, js, map_, dict(gegevens, soort="vragen", id=spel["id"]))
         self.assertTrue(os.path.isfile(os.path.join(map_, spel["id"], "spel.js")))
         self.assertTrue(os.path.isfile(os.path.join(map_, spel["id"], "spel.json")))
-        invoer = spellenmaker.lees_maker_invoer(map_)
-        self.assertEqual(len(invoer), 1)
-        self.assertEqual(invoer[0]["id"], spel["id"])
-        self.assertEqual(invoer[0]["gegevens"]["naam"], "Bewaard")
+        # de ingevulde gegevens blijven erbij, zodat het spel later aan te passen is
+        bewaard = json.load(open(os.path.join(map_, spel["id"], "maak.json"), encoding="utf-8"))
+        self.assertEqual(bewaard["soort"], "vragen")
+        self.assertEqual(bewaard["gegevens"]["vragen"], "Vraag? | ja | nee")
+
+    def test_de_controle_keurt_een_goed_spel_goed(self):
+        import tempfile
+        map_ = tempfile.mkdtemp(prefix="spellenmaker-toets-")
+        spel, js = spellenmaker.maak("vragen", VOORBEELDEN["vragen"])
+        spellenmaker.schrijf(spel, js, map_, dict(VOORBEELDEN["vragen"], soort="vragen", id=spel["id"]))
+        self.assertEqual(spellenmaker.controleer(os.path.join(map_, spel["id"]), spel, js), [])
+
+    def test_de_controle_ziet_een_spel_zonder_score(self):
+        spel, _ = spellenmaker.maak("vragen", VOORBEELDEN["vragen"])
+        fouten = spellenmaker.controleer("", spel, "var x = 1;")
+        self.assertTrue(any("score" in fout for fout in fouten))
+
+    # ---- de opdrachtregel: dit is hoe de maker (en Hermes) de tool gebruikt
+
+    def test_de_opdrachtregel_maakt_een_spel(self):
+        import tempfile
+        uit = tempfile.mkdtemp(prefix="spellenmaker-uit-")
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as f:
+            f.write(VOORBEELDEN["vragen"]["vragen"])
+            bron = f.name
+        try:
+            code = spellenmaker.main(["maak", "--soort", "vragen", "--naam", "Toetsquiz",
+                                      "--bestand", bron, "--uit", uit])
+            self.assertEqual(code, 0)
+            self.assertTrue(os.path.isfile(os.path.join(uit, "toetsquiz", "spel.json")))
+            self.assertTrue(os.path.isfile(os.path.join(uit, "toetsquiz", "spel.js")))
+        finally:
+            os.unlink(bron)
+
+    def test_de_opdrachtregel_maakt_een_plan_in_een_keer(self):
+        import tempfile
+        uit = tempfile.mkdtemp(prefix="spellenmaker-uit-")
+        with tempfile.TemporaryDirectory() as vak:
+            with open(os.path.join(vak, "dieren.txt"), "w", encoding="utf-8") as f:
+                f.write("Welk dier blaft? | de hond | de kat | de koe\n")
+            plan = [
+                {"soort": "vragen", "naam": "Dierenquiz", "bestand": "dieren.txt"},
+                {"soort": "sommen", "naam": "Tafels van 7", "bewerking": "keer", "hoogste": 10, "aantal": 6},
+            ]
+            pad = os.path.join(vak, "plan.json")
+            with open(pad, "w", encoding="utf-8") as f:
+                json.dump(plan, f)
+            self.assertEqual(spellenmaker.main(["plan", pad, "--uit", uit]), 0)
+            self.assertEqual(sorted(os.listdir(uit)), ["dierenquiz", "tafels-van-7"])
+
+    def test_de_opdrachtregel_weigert_overschrijven_zonder_kracht(self):
+        import tempfile
+        uit = tempfile.mkdtemp(prefix="spellenmaker-uit-")
+        twee = ["maak", "--soort", "sommen", "--naam", "Tafels", "--aantal", "5", "--uit", uit]
+        self.assertEqual(spellenmaker.main(twee), 0)
+        self.assertEqual(spellenmaker.main(twee), 1, "zonder --kracht mag een spel niet overschreven worden")
+        self.assertEqual(spellenmaker.main(twee + ["--kracht"]), 0)
+
+    def test_de_opdrachtregel_is_droog_te_gebruiken(self):
+        import tempfile
+        uit = tempfile.mkdtemp(prefix="spellenmaker-uit-")
+        code = spellenmaker.main(["maak", "--soort", "sommen", "--naam", "Droog", "--aantal", "4",
+                                  "--uit", uit, "--droog"])
+        self.assertEqual(code, 0)
+        self.assertEqual(os.listdir(uit), [], "met --droog mag er niets geschreven worden")
+
+    def test_een_onbekende_soort_op_de_opdrachtregel_geeft_een_fout(self):
+        with self.assertRaises(SystemExit):
+            spellenmaker.main(["maak", "--soort", "bestaat-niet", "--naam", "Niets"])
 
     def test_alle_sjablonen_hebben_een_formulier(self):
         for soort, sjabloon in spellenmaker.SJABLONEN.items():
