@@ -49,6 +49,7 @@
   })();
   var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
   var beeldLaadStart = performance.now();
+  var beeldenOk = 0, beeldenFout = 0;
   function zetKlaar() { klaarMetLaden = true; }
   // Vangnet: na 20 seconden gaan we door, ook als een beeld blijft hangen.
   setTimeout(zetKlaar, 20000);
@@ -56,24 +57,26 @@
     // Als beelden.js al geladen is (window.TAMMI_BEELDEN), gebruik die direct.
     // Anders laden via netwerk (URL-fallback).
     var vooraf = window.TAMMI_BEELDEN || {};
+    var aantalVooraf = Object.keys(vooraf).length;
     for (var i = 0; i < BEELDNAMEN.length; i++) {
       (function (naam) {
         var ext = naam === "bodem" ? "jpg" : "png";
         var dataUri = vooraf[naam];
         if (dataUri) {
-          // Ingebakken data-URI: maak Image en laad direct
           var beeld = new Image();
-          beeld.onload = function () { BEELDEN[naam] = beeld; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld.onerror = function () { teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld.onload = function () { BEELDEN[naam] = beeld; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
           beeld.src = dataUri;
         } else {
           var beeld2 = new Image();
-          beeld2.onload = function () { BEELDEN[naam] = beeld2; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld2.onerror = function () { teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld2.onload = function () { BEELDEN[naam] = beeld2; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld2.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
           beeld2.src = beeldMap + "beelden/" + naam + "." + ext;
         }
       })(BEELDNAMEN[i]);
     }
+    // Bewaar voor debug-weergave
+    window._tammiDebug = { vooraf: aantalVooraf };
   })();
 
   // ---------------------------------------------------------------- hulpjes
@@ -888,11 +891,12 @@
       lb.addColorStop(0, "#eaf6e2"); lb.addColorStop(1, "#cfe6c3");
       s.fillStyle = lb; s.fillRect(0, 0, DB, DH);
       var geladen = BEELDNAMEN.length - teLaden;
-      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2 - 28, 20, "#20401f", 700, "center");
-      tekst(geladen + " van " + BEELDNAMEN.length + " beelden geladen", DB / 2, DH / 2, 14, "#3c6038", 400, "center");
-      // Toon beeldMap zodat we kunnen controleren of het adres klopt
+      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2 - 36, 20, "#20401f", 700, "center");
+      tekst(geladen + " van " + BEELDNAMEN.length + " beelden geladen", DB / 2, DH / 2 - 10, 14, "#3c6038", 400, "center");
       var kortMap = beeldMap.length > 50 ? "..." + beeldMap.slice(-47) : beeldMap;
-      tekst(kortMap, DB / 2, DH / 2 + 18, 10, "#5a7a50", 400, "center");
+      tekst(kortMap, DB / 2, DH / 2 + 8, 10, "#5a7a50", 400, "center");
+      var dbg = window._tammiDebug || {};
+      tekst("ingebakken:" + (dbg.vooraf || 0) + " ok:" + beeldenOk + " fout:" + beeldenFout, DB / 2, DH / 2 + 22, 10, "#aa4444", 400, "center");
       var bw = DB * 0.55, bh = 8, bx2 = DB / 2 - bw / 2, by2 = DH / 2 + 32;
       s.fillStyle = "rgba(80,120,70,0.25)"; s.fillRect(bx2, by2, bw, bh);
       s.fillStyle = "#4a9040"; s.fillRect(bx2, by2, bw * (geladen / BEELDNAMEN.length), bh);
