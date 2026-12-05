@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.10.6-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.10.7-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is

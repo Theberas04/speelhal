@@ -50,32 +50,25 @@
   var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
   var beeldLaadStart = performance.now();
   var beeldenOk = 0, beeldenFout = 0;
+  // Bewaar alle Image-objecten zodat Chrome ze niet voortijdig opruimt.
+  var beeldObjecten = [];
   function zetKlaar() { klaarMetLaden = true; }
   // Vangnet: na 20 seconden gaan we door, ook als een beeld blijft hangen.
   setTimeout(zetKlaar, 20000);
   (function laad() {
-    // Als beelden.js al geladen is (window.TAMMI_BEELDEN), gebruik die direct.
-    // Anders laden via netwerk (URL-fallback).
     var vooraf = window.TAMMI_BEELDEN || {};
     var aantalVooraf = Object.keys(vooraf).length;
     for (var i = 0; i < BEELDNAMEN.length; i++) {
       (function (naam) {
         var ext = naam === "bodem" ? "jpg" : "png";
         var dataUri = vooraf[naam];
-        if (dataUri) {
-          var beeld = new Image();
-          beeld.onload = function () { BEELDEN[naam] = beeld; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld.src = dataUri;
-        } else {
-          var beeld2 = new Image();
-          beeld2.onload = function () { BEELDEN[naam] = beeld2; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld2.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
-          beeld2.src = beeldMap + "beelden/" + naam + "." + ext;
-        }
+        var beeld = new Image();
+        beeldObjecten.push(beeld); // voorkom garbage collection
+        beeld.onload = function () { BEELDEN[naam] = beeld; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
+        beeld.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
+        beeld.src = dataUri || (beeldMap + "beelden/" + naam + "." + ext);
       })(BEELDNAMEN[i]);
     }
-    // Bewaar voor debug-weergave
     window._tammiDebug = { vooraf: aantalVooraf };
   })();
 
