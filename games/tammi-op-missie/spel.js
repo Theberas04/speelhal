@@ -53,20 +53,25 @@
   // Vangnet: na 20 seconden gaan we door, ook als een beeld blijft hangen.
   setTimeout(zetKlaar, 20000);
   (function laad() {
+    // Als beelden.js al geladen is (window.TAMMI_BEELDEN), gebruik die direct.
+    // Anders laden via netwerk (URL-fallback).
+    var vooraf = window.TAMMI_BEELDEN || {};
     for (var i = 0; i < BEELDNAMEN.length; i++) {
       (function (naam) {
-        var beeld = new Image();
-        beeld.onload = function () {
-          BEELDEN[naam] = beeld;
-          teLaden--;
-          if (teLaden <= 0) zetKlaar();
-        };
-        beeld.onerror = function () {
-          // Beeld ontbreekt: sla het over en ga wel verder.
-          teLaden--;
-          if (teLaden <= 0) zetKlaar();
-        };
-        beeld.src = beeldMap + "beelden/" + naam + "." + (naam === "bodem" ? "jpg" : "png");
+        var ext = naam === "bodem" ? "jpg" : "png";
+        var dataUri = vooraf[naam];
+        if (dataUri) {
+          // Ingebakken data-URI: maak Image en laad direct
+          var beeld = new Image();
+          beeld.onload = function () { BEELDEN[naam] = beeld; teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld.onerror = function () { teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld.src = dataUri;
+        } else {
+          var beeld2 = new Image();
+          beeld2.onload = function () { BEELDEN[naam] = beeld2; teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld2.onerror = function () { teLaden--; if (teLaden <= 0) zetKlaar(); };
+          beeld2.src = beeldMap + "beelden/" + naam + "." + ext;
+        }
       })(BEELDNAMEN[i]);
     }
   })();

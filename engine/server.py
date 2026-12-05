@@ -76,7 +76,7 @@ SPELPAGINA = """<!DOCTYPE html>
 <script src="/speelhal-spel.js"></script>
 <script src="/schil.js"></script>
 <script src="/stijl.js"></script>
-<script src="/spel/{id}/spel.js?v={versie}"></script>
+{beelden_script}<script src="/spel/{id}/spel.js?v={versie}"></script>
 </body>
 </html>
 """
@@ -375,6 +375,12 @@ class Handler(BaseHTTPRequestHandler):
         if spel is None:
             raise Fout(404, "Dat spel bestaat niet.")
         besturing = ", ".join(spel["besturing"]) or "muis"
+        # Als er een beelden.js bestaat voor dit spel, neem die op vóór spel.js.
+        beelden_pad = os.path.join(SPELLEN, spel_id, "beelden.js")
+        if os.path.isfile(beelden_pad):
+            beelden_script = f'<script src="/spel/{html.escape(spel_id)}/beelden.js?v={html.escape(versie())}"></script>\n'
+        else:
+            beelden_script = ""
         romp = SPELPAGINA.format(
             naam=html.escape(spel["naam"]),
             icoon=html.escape(spel.get("icoon", "")),
@@ -382,6 +388,7 @@ class Handler(BaseHTTPRequestHandler):
             besturing=html.escape(besturing),
             id=html.escape(spel_id),
             versie=html.escape(versie()),
+            beelden_script=beelden_script,
         ).encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
