@@ -43,6 +43,9 @@
     return hier.replace(/spel\.js.*$/, "");
   })();
   var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
+  function zetKlaar() { klaarMetLaden = true; }
+  // Vangnet: na 8 seconden gaan we door, ook als een beeld blijft hangen.
+  setTimeout(zetKlaar, 8000);
   (function laad() {
     for (var i = 0; i < BEELDNAMEN.length; i++) {
       (function (naam) {
@@ -50,11 +53,12 @@
         beeld.onload = function () {
           BEELDEN[naam] = beeld;
           teLaden--;
-          if (teLaden <= 0) klaarMetLaden = true;
+          if (teLaden <= 0) zetKlaar();
         };
         beeld.onerror = function () {
+          // Beeld ontbreekt: sla het over en ga wel verder.
           teLaden--;
-          if (teLaden <= 0) klaarMetLaden = true;
+          if (teLaden <= 0) zetKlaar();
         };
         beeld.src = beeldMap + "beelden/" + naam + "." + (naam === "bodem" ? "jpg" : "png");
       })(BEELDNAMEN[i]);
@@ -214,6 +218,7 @@
     T.decor = [];
     var dicht = Math.round(m.b * m.h / 26000);      // hoeveel klein grut er staat
     function maat(naam, speling) {
+      if (!BEELDEN[naam]) return 1;
       return (HOOGTE[naam] / BEELDEN[naam].height) * tussen(r, 1 - speling, 1 + speling);
     }
     for (var b = 0; b < m.bomen; b++) {
@@ -364,11 +369,13 @@
     s.beginPath(); s.ellipse(x, y, b, h, 0, 0, 7); s.fill();
   }
   function tekenBoom(d) {
+    if (!d.spr) return;
     var b = d.spr.width * d.g, h = d.spr.height * d.g;
     schaduw(d.x + b * 0.06, d.y + 2, b * 0.34, b * 0.1, 0.2);
     s.drawImage(d.spr, d.x - b / 2, d.y - h + 5 * d.g, b, h);
   }
   function tekenStrunk(d) {
+    if (!d.spr) return;
     var bb = d.spr.width * d.g, hh = d.spr.height * d.g;
     schaduw(d.x, d.y + 1, bb * 0.42, bb * 0.08, 0.2);
     s.save();
@@ -379,11 +386,13 @@
     s.restore();
   }
   function tekenRots(d) {
+    if (!d.spr) return;
     var b = d.spr.width * d.g, h = d.spr.height * d.g;
     schaduw(d.x, d.y + 1, b * 0.46, b * 0.15, 0.2);
     s.drawImage(d.spr, d.x - b / 2, d.y - h + 3, b, h);
   }
   function tekenKlein(d) {
+    if (!d.spr) return;
     var b = d.spr.width * d.g, h = d.spr.height * d.g;
     if (h > 30) schaduw(d.x, d.y + 1, b * 0.42, b * 0.13, 0.18);
     s.drawImage(d.spr, d.x - b / 2, d.y - h + 2, b, h);
@@ -840,7 +849,12 @@
       var lb = s.createLinearGradient(0, 0, 0, DH);
       lb.addColorStop(0, "#eaf6e2"); lb.addColorStop(1, "#cfe6c3");
       s.fillStyle = lb; s.fillRect(0, 0, DB, DH);
-      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2, 20, "#20401f", 700, "center");
+      var geladen = BEELDNAMEN.length - teLaden;
+      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2 - 14, 20, "#20401f", 700, "center");
+      tekst(geladen + " van " + BEELDNAMEN.length + " beelden geladen", DB / 2, DH / 2 + 14, 14, "#3c6038", 400, "center");
+      var bw = DB * 0.55, bh = 8, bx2 = DB / 2 - bw / 2, by2 = DH / 2 + 32;
+      s.fillStyle = "rgba(80,120,70,0.25)"; s.fillRect(bx2, by2, bw, bh);
+      s.fillStyle = "#4a9040"; s.fillRect(bx2, by2, bw * (geladen / BEELDNAMEN.length), bh);
       requestAnimationFrame(stap);
       return;
     }
