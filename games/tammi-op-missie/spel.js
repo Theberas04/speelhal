@@ -63,10 +63,24 @@
         var ext = naam === "bodem" ? "jpg" : "png";
         var dataUri = vooraf[naam];
         var beeld = new Image();
-        beeldObjecten.push(beeld); // voorkom garbage collection
-        beeld.onload = function () { BEELDEN[naam] = beeld; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar(); };
-        beeld.onerror = function () { beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar(); };
+        beeldObjecten.push(beeld);
+        // Data-URI's worden soms synchroon gedecodeerd: check .complete na .src
+        var eenmalig = false;
+        function beeldKlaar() {
+          if (eenmalig) return; eenmalig = true;
+          BEELDEN[naam] = beeld; beeldenOk++; teLaden--; if (teLaden <= 0) zetKlaar();
+        }
+        function beeldFout() {
+          if (eenmalig) return; eenmalig = true;
+          beeldenFout++; teLaden--; if (teLaden <= 0) zetKlaar();
+        }
+        beeld.onload = beeldKlaar;
+        beeld.onerror = beeldFout;
         beeld.src = dataUri || (beeldMap + "beelden/" + naam + "." + ext);
+        // Als de browser het beeld al synchroon decodeerde, vurt onload niet meer.
+        if (beeld.complete) {
+          if (beeld.naturalWidth > 0) beeldKlaar(); else beeldFout();
+        }
       })(BEELDNAMEN[i]);
     }
     window._tammiDebug = { vooraf: aantalVooraf };
