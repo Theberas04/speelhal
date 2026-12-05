@@ -883,8 +883,11 @@
       lb.addColorStop(0, "#eaf6e2"); lb.addColorStop(1, "#cfe6c3");
       s.fillStyle = lb; s.fillRect(0, 0, DB, DH);
       var geladen = BEELDNAMEN.length - teLaden;
-      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2 - 14, 20, "#20401f", 700, "center");
-      tekst(geladen + " van " + BEELDNAMEN.length + " beelden geladen", DB / 2, DH / 2 + 14, 14, "#3c6038", 400, "center");
+      tekst("Het bos wordt klaargezet ...", DB / 2, DH / 2 - 28, 20, "#20401f", 700, "center");
+      tekst(geladen + " van " + BEELDNAMEN.length + " beelden geladen", DB / 2, DH / 2, 14, "#3c6038", 400, "center");
+      // Toon beeldMap zodat we kunnen controleren of het adres klopt
+      var kortMap = beeldMap.length > 50 ? "..." + beeldMap.slice(-47) : beeldMap;
+      tekst(kortMap, DB / 2, DH / 2 + 18, 10, "#5a7a50", 400, "center");
       var bw = DB * 0.55, bh = 8, bx2 = DB / 2 - bw / 2, by2 = DH / 2 + 32;
       s.fillStyle = "rgba(80,120,70,0.25)"; s.fillRect(bx2, by2, bw, bh);
       s.fillStyle = "#4a9040"; s.fillRect(bx2, by2, bw * (geladen / BEELDNAMEN.length), bh);
