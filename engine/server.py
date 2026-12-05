@@ -352,10 +352,17 @@ class Handler(BaseHTTPRequestHandler):
             return self.stuur_json({"fout": "niet gevonden"}, 404)
         soort = mimetypes.guess_type(pad)[0] or "application/octet-stream"
         grootte = os.path.getsize(pad)
+        # Statische beelden en lettertypes: lang cachen (browser + CDN).
+        # JS/CSS/JSON: no-cache zodat updates meteen doorkomen.
+        _, ext = os.path.splitext(pad)
+        if ext.lower() in (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".ico", ".woff", ".woff2"):
+            cache = "public, max-age=86400, immutable"
+        else:
+            cache = "no-cache"
         self.send_response(200)
         self.send_header("Content-Type", soort if not soort.startswith("text/") else soort + "; charset=utf-8")
         self.send_header("Content-Length", str(grootte))
-        self.send_header("Cache-Control", "no-cache")
+        self.send_header("Cache-Control", cache)
         self.end_headers()
         if not hoofd:
             with open(pad, "rb") as f:

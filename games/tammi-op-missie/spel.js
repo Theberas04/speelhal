@@ -42,8 +42,10 @@
     "varen": 46, "paddestoel": 30, "bosje": 40, "bloem": 26,
   };
   var beeldMap = (function () {
-    var hier = (document.currentScript && document.currentScript.src) || "";
-    return hier.replace(/spel\.js.*$/, "");
+    // Gebruik window.location zodat dit altijd klopt, ook via Cloudflare of
+    // andere CDN-wrappers die document.currentScript.src kunnen veranderen.
+    var pad = window.location.pathname.replace(/\/?$/, "/");
+    return window.location.origin + pad;
   })();
   var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
   var beeldLaadStart = performance.now();
@@ -416,25 +418,50 @@
   function tekenTammi() {
     var t = T.tammi;
     var beeld = tammiBeeld();
-    if (!beeld) return;
     var hoog = TAMMI_HOOG;
-    var b = beeld.width * (hoog / beeld.height), h = hoog;
-    var loop = t.loop, kijk = t.kijk || 1;
-    // het snuffelbeeld kijkt naar links, het loopbeeld naar rechts
-    var keer = (t.snuffel ? -1 : 1) * kijk;
+    var kijk = t.kijk || 1;
+    var loop = t.loop;
     var wip = (t.vaart > 6 ? Math.sin(loop * 1.5) * 1.8 : 0);
 
     s.save();
     s.translate(t.x, t.y + wip);
+    // Schaduw
     s.fillStyle = "rgba(25,45,15,0.26)";
-    s.beginPath(); s.ellipse(0, 1, b * 0.34, b * 0.1, 0, 0, 7); s.fill();
-    if (keer < 0) s.scale(-1, 1);
-    s.drawImage(beeld, -b / 2, -h + 2, b, h);
+    s.beginPath(); s.ellipse(0, 1, 28, 8, 0, 0, 7); s.fill();
+
+    if (!beeld) {
+      // Noodtekening: eenvoudig hondje als de beelden er niet zijn
+      var keer2 = kijk;
+      if (keer2 < 0) s.scale(-1, 1);
+      // lichaam
+      s.fillStyle = "#d4a86e"; s.beginPath(); s.ellipse(0, -20, 22, 13, 0, 0, Math.PI * 2); s.fill();
+      // hoofd
+      s.beginPath(); s.arc(20, -34, 11, 0, Math.PI * 2); s.fill();
+      // oor
+      s.fillStyle = "#b8864e"; s.beginPath(); s.ellipse(26, -27, 5, 9, 0.5, 0, Math.PI * 2); s.fill();
+      // oog
+      s.fillStyle = "#2a1a08"; s.beginPath(); s.arc(24, -36, 2, 0, Math.PI * 2); s.fill();
+      // neus
+      s.fillStyle = "#6b3a1f"; s.beginPath(); s.arc(31, -33, 2.5, 0, Math.PI * 2); s.fill();
+      // staart
+      s.strokeStyle = "#d4a86e"; s.lineWidth = 4; s.lineCap = "round";
+      s.beginPath(); s.moveTo(-18, -26); s.quadraticCurveTo(-32, -44, -26, -50); s.stroke();
+      // poten
+      s.fillStyle = "#d4a86e";
+      [-14, -4, 6, 14].forEach(function(px) {
+        s.beginPath(); s.rect(px, -8, 7, 11); s.fill();
+      });
+    } else {
+      var b = beeld.width * (hoog / beeld.height), h = hoog;
+      var keer = (t.snuffel ? -1 : 1) * kijk;
+      if (keer < 0) s.scale(-1, 1);
+      s.drawImage(beeld, -b / 2, -h + 2, b, h);
+    }
     s.restore();
 
     // snuffelwolkjes bij de snuit
     if (t.snuffel) {
-      var nx = t.x + kijk * b * 0.34, ny = t.y - 8;
+      var nx = t.x + kijk * 28, ny = t.y - 8;
       for (var w = 0; w < 3; w++) {
         var f = (loop * 0.6 + w * 0.33) % 1;
         s.globalAlpha = (1 - f) * 0.6;
