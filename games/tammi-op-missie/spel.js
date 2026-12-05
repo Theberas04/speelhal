@@ -5,6 +5,9 @@
   "use strict";
 
   var vlak = document.getElementById("vlak");
+  // De kleurlaag (stijl.js) past niet bij de natuur van dit bos.
+  // Door data-eigen-stijl te zetten op #vlak slaat stijl.js dit spel over.
+  if (vlak) vlak.setAttribute("data-eigen-stijl", "");
 
   // Het spel past zich aan het scherm aan: op een telefoon tekenen we op een
   // kleiner doek, zodat de teksten en knoppen groot genoeg blijven om te lezen.
@@ -43,9 +46,10 @@
     return hier.replace(/spel\.js.*$/, "");
   })();
   var teLaden = BEELDNAMEN.length, klaarMetLaden = false;
+  var beeldLaadStart = performance.now();
   function zetKlaar() { klaarMetLaden = true; }
-  // Vangnet: na 8 seconden gaan we door, ook als een beeld blijft hangen.
-  setTimeout(zetKlaar, 8000);
+  // Vangnet: na 20 seconden gaan we door, ook als een beeld blijft hangen.
+  setTimeout(zetKlaar, 20000);
   (function laad() {
     for (var i = 0; i < BEELDNAMEN.length; i++) {
       (function (naam) {
@@ -291,6 +295,8 @@
   // voorgerekende bosbodem: gras, mos, bladeren, zandpaadjes en zonnevlekken
   function maakBodem(i, r) {
     var c = document.createElement("canvas");
+    // Zet data-eigen-stijl zodat ook dit offline canvas door stijl.js wordt overgeslagen.
+    c.setAttribute("data-eigen-stijl", "");
     c.width = T.wereld.b; c.height = T.wereld.h;
     var g = c.getContext("2d");
     var bodembeeld = BEELDEN["bodem"];
@@ -855,6 +861,13 @@
       var bw = DB * 0.55, bh = 8, bx2 = DB / 2 - bw / 2, by2 = DH / 2 + 32;
       s.fillStyle = "rgba(80,120,70,0.25)"; s.fillRect(bx2, by2, bw, bh);
       s.fillStyle = "#4a9040"; s.fillRect(bx2, by2, bw * (geladen / BEELDNAMEN.length), bh);
+      // Na 5 seconden een noodknop tonen zodat je altijd door kunt
+      if (performance.now() - beeldLaadStart > 5000) {
+        s.fillStyle = "#2e6b2a"; s.beginPath();
+        s.roundRect ? s.roundRect(DB / 2 - 72, DH / 2 + 48, 144, 32, 10) : s.rect(DB / 2 - 72, DH / 2 + 48, 144, 32);
+        s.fill();
+        tekst("Speel toch", DB / 2, DH / 2 + 70, 15, "#fff", 700, "center");
+      }
       requestAnimationFrame(stap);
       return;
     }
@@ -1042,6 +1055,11 @@
   doek.addEventListener("pointerdown", function (e) {
     doek.setPointerCapture && doek.setPointerCapture(e.pointerId);
     var p = doekPunt(e);
+    // Laadscherm: "Speel toch"-knop
+    if (!klaarMetLaden) {
+      if (performance.now() - beeldLaadStart > 5000) { zetKlaar(); }
+      return;
+    }
     if (T.stand === "start") {
       if (Math.abs(p.y - kiesHoogte()) < 34) { kiesStap(p.x < DB / 2 ? -1 : 1); return; }
       begin(); return;
