@@ -347,20 +347,21 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(romp)
 
-    def stuur_bestand(self, pad):
+    def stuur_bestand(self, pad, hoofd=False):
         if not os.path.isfile(pad):
             return self.stuur_json({"fout": "niet gevonden"}, 404)
         soort = mimetypes.guess_type(pad)[0] or "application/octet-stream"
-        with open(pad, "rb") as f:
-            romp = f.read()
+        grootte = os.path.getsize(pad)
         self.send_response(200)
         self.send_header("Content-Type", soort if not soort.startswith("text/") else soort + "; charset=utf-8")
-        self.send_header("Content-Length", str(len(romp)))
+        self.send_header("Content-Length", str(grootte))
         self.send_header("Cache-Control", "no-cache")
         self.end_headers()
-        self.wfile.write(romp)
+        if not hoofd:
+            with open(pad, "rb") as f:
+                self.wfile.write(f.read())
 
-    def stuur_spelpagina(self, spel_id):
+    def stuur_spelpagina(self, spel_id, hoofd=False):
         # Elk spel hoeft alleen spel.json en spel.js te leveren; de schil eromheen
         # (titel, uitleg, score, klok, opnieuw) ziet er voor alle spellen gelijk uit.
         spel = next((s for s in lees_spellen() if s["id"] == spel_id), None)
@@ -380,7 +381,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(romp)))
         self.send_header("Cache-Control", "no-store")
         self.end_headers()
-        self.wfile.write(romp)
+        if not hoofd:
+            self.wfile.write(romp)
 
     def veilig_pad(self, wortel, rest):
         pad = os.path.normpath(os.path.join(wortel, rest.lstrip("/")))
@@ -428,6 +430,14 @@ class Handler(BaseHTTPRequestHandler):
             raise Fout(403, "Alleen de beheerder mag dit.")
         return rij
 
+    # ---- HEAD (Cloudflare health-check en browsers sturen dit vóór een upload)
+    def do_HEAD(self):
+        try:
+            self.verwerk_get(hoofd=True)
+        except Fout as fout:
+            self.send_response(fout.status)
+            self.end_headers()
+
     # ---- GET
     def do_GET(self):
         try:
@@ -435,7 +445,7 @@ class Handler(BaseHTTPRequestHandler):
         except Fout as fout:
             self.stuur_json({"fout": fout.uitleg}, fout.status)
 
-    def verwerk_get(self):
+    def verwerk_get(self, hoofd=False):
         pad = self.path.split("?")[0]
         query = {}
         if "?" in self.path:
@@ -531,9 +541,9 @@ class Handler(BaseHTTPRequestHandler):
 
         # ---- statische bestanden
         if pad in ("/", "/index.html"):
-            return self.stuur_bestand(os.path.join(WEB, "index.html"))
+            return self.stuur_bestand(os.path.join(WEB, "index.html"), hoofd)
         if pad == "/speelhal-spel.js":
-            return self.stuur_bestand(os.path.join(WEB, "spel.js"))
+            return self.stuur_bestand(os.path.join(WEB, "spel.js"), hoofd)
         if pad.startswith("/spel/"):
             rest = pad[len("/spel/"):]
             spel_id, _, binnen = rest.partition("/")
@@ -543,11 +553,11 @@ class Handler(BaseHTTPRequestHandler):
                 binnen = "index.html"
             map_ = os.path.join(SPELLEN, spel_id)
             if binnen == "index.html" and not os.path.isfile(os.path.join(map_, "index.html")):
-                return self.stuur_spelpagina(spel_id)
-            return self.stuur_bestand(self.veilig_pad(map_, binnen))
+                return self.stuur_spelpagina(spel_id, hoofd)
+            return self.stuur_bestand(self.veilig_pad(map_, binnen), hoofd)
         if pad.startswith("/docs/"):
-            return self.stuur_bestand(self.veilig_pad(os.path.join(WORTEL, "docs"), pad[len("/docs/"):]))
-        return self.stuur_bestand(self.veilig_pad(WEB, pad[1:]))
+            return self.stuur_bestand(self.veilig_pad(os.path.join(WORTEL, "docs"), pad[len("/docs/"):]), hoofd)
+        return self.stuur_bestand(self.veilig_pad(WEB, pad[1:]), hoofd)
 
     # ---- POST
     def do_POST(self):
