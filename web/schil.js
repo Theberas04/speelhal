@@ -61,11 +61,32 @@
   function inVolledigScherm() {
     return !!(document.fullscreenElement || document.webkitFullscreenElement);
   }
+
+  // Schaal het canvas via CSS transform zodat het het volledige scherm vult.
+  function schaalCanvas() {
+    var canvas = document.querySelector("#vlak canvas");
+    if (!canvas) return;
+    if (!inVolledigScherm()) {
+      canvas.style.transform = "";
+      canvas.style.marginTop = "";
+      return;
+    }
+    var kopHoogte = document.querySelector(".kopspel") ? document.querySelector(".kopspel").offsetHeight : 0;
+    var beschikbaarW = window.innerWidth;
+    var beschikbaarH = window.innerHeight - kopHoogte;
+    var schaal = Math.min(beschikbaarW / canvas.width, beschikbaarH / canvas.height);
+    canvas.style.transformOrigin = "top left";
+    canvas.style.transform = "scale(" + schaal + ")";
+    canvas.style.marginTop = Math.round((beschikbaarH - canvas.height * schaal) / 2) + "px";
+    canvas.style.marginLeft = Math.round((beschikbaarW - canvas.width * schaal) / 2) + "px";
+  }
+
   function volledigStand() {
     if (!volledigVak) return;
     var aan = inVolledigScherm();
     volledigVak.textContent = aan ? "Klein scherm" : "Volledig scherm";
     document.body.classList.toggle("volledig", aan);
+    setTimeout(schaalCanvas, 60); // even wachten tot de browser het scherm heeft aangepast
   }
   if (volledigVak) {
     if (!document.documentElement.requestFullscreen) {
@@ -82,6 +103,7 @@
     }
     document.addEventListener("fullscreenchange", function () { volledigStand(); window.dispatchEvent(new Event("resize")); });
     document.addEventListener("webkitfullscreenchange", function () { volledigStand(); window.dispatchEvent(new Event("resize")); });
+    window.addEventListener("resize", schaalCanvas);
   }
 
   window.addEventListener("keydown", function (e) {
