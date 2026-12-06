@@ -68,17 +68,14 @@
     if (!canvas) return;
     if (!inVolledigScherm()) {
       canvas.style.transform = "";
-      canvas.style.marginTop = "";
       return;
     }
     var kopHoogte = document.querySelector(".kopspel") ? document.querySelector(".kopspel").offsetHeight : 0;
     var beschikbaarW = window.innerWidth;
     var beschikbaarH = window.innerHeight - kopHoogte;
     var schaal = Math.min(beschikbaarW / canvas.width, beschikbaarH / canvas.height);
-    canvas.style.transformOrigin = "top left";
     canvas.style.transform = "scale(" + schaal + ")";
-    canvas.style.marginTop = Math.round((beschikbaarH - canvas.height * schaal) / 2) + "px";
-    canvas.style.marginLeft = Math.round((beschikbaarW - canvas.width * schaal) / 2) + "px";
+    // transform-origin is standaard "center center"; geen margins nodig
   }
 
   function volledigStand() {
