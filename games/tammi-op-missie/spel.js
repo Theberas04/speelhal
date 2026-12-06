@@ -164,7 +164,7 @@
         stronken: Math.round(3 + t * 7),
         schatten: Math.round(5 + t * 10),                // 5 tot 15 schatten
         tijd: Math.round(85 + t * 150),                  // 85 tot 235 seconden
-        mayra: true                                         // Mayra loopt altijd mee als vaste metgezel
+        mayra: (i + 1 >= 150)                               // Mayra loopt mee vanaf missie 150
       });
     }
     return uit;
