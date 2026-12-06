@@ -299,13 +299,9 @@
     T.meisje = null;
     T.hint = 0;
     if (m.mayra) {
-      for (var poging = 0; poging < 40; poging++) {
-        var mx = tussen(r, 160, m.b - 160), my = tussen(r, 160, m.h - 160);
-        if (afstand(mx, my, T.tammi.x, T.tammi.y) < 300) continue;
-        if (afstand(mx, my, m.b / 2, m.h / 2) < 120) continue;
-        T.meisje = { x: mx, y: my, gehad: false, praat: 0 };
-        break;
-      }
+      // Mayra begint pal naast Tammi en loopt de hele missie mee.
+      T.meisje = { x: T.tammi.x + 62, y: T.tammi.y + 10, gehad: true, praat: 0 };
+      T.hint = 9999; // ze wijst altijd de weg
     }
 
     // Alle sieraden en schatten staan al op volgorde van diepte. Die lijst maken we
@@ -1050,34 +1046,19 @@
           kleur: wijd < 0.35 ? "#ffd166" : wijd < 0.7 ? "#cfe0bd" : "#cfe0ff" });
       }
     }
-    // Mayra loopt achter Tammi aan als ze nog niet gevonden is
-    if (T.meisje && !T.meisje.gehad) {
-      var doel_x = t.x - (t.kijk || 1) * 55;  // 55 px achter Tammi
-      var doel_y = t.y + 10;                   // iets lager (zij is groter)
+    // Mayra loopt altijd achter Tammi aan
+    if (T.meisje) {
+      var doel_x = t.x - (t.kijk || 1) * 58;
+      var doel_y = t.y + 10;
       var dx_m = doel_x - T.meisje.x, dy_m = doel_y - T.meisje.y;
-      var tempo = 1 - Math.pow(0.03, dt);      // vloeiende achtervolging
+      var tempo = 1 - Math.pow(0.04, dt);
       T.meisje.x += dx_m * tempo;
       T.meisje.y += dy_m * tempo;
-      // Leg ze ook in de dieptelijst op de goede y
       for (var li = 0; li < T.lagen.length; li++) {
         if (T.lagen[li].meisje) { T.lagen[li].y = T.meisje.y; break; }
       }
     }
-    // Mayra tegenkomen: ze wijst tien seconden lang de schatten aan
-    if (T.meisje && !T.meisje.gehad && afstand(t.x, t.y, T.meisje.x, T.meisje.y) < 64) {
-      T.meisje.gehad = true;
-      T.meisje.praat = 6;
-      T.hint = 10;
-      T.score += 50;
-      T.tijd += 12;
-      T.tint = 1;
-      for (var vg = 0; vg < 26; vg++) {
-        var va = Math.random() * Math.PI * 2, vs = 40 + Math.random() * 150;
-        T.vonken.push({ x: T.meisje.x, y: T.meisje.y - 60, vx: Math.cos(va) * vs, vy: Math.sin(va) * vs - 60,
-          r: 1.4 + Math.random() * 1.8, leven: 1, kleur: vg % 3 ? "#ffd166" : "#fff4c2" });
-      }
-      Speelhal.bezig(T.totaal + T.score);
-    }
+    // Mayra tegenkomen: weggelaten (ze loopt al mee van het begin)
     if (T.meisje && T.meisje.praat > 0) T.meisje.praat = Math.max(0, T.meisje.praat - dt);
   }
 
