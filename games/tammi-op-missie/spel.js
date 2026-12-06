@@ -605,15 +605,17 @@
     // decor, schatten en Tammi op volgorde van diepte. De lijst ligt al klaar; alleen
     // Tammi schuift, dus zij wordt op de juiste plek tussen de rest geschoven. Wat
     // buiten beeld staat slaan we over, zodat ook de grootste missie soepel blijft.
+    // Mayra wordt apart getekend, vlak na Tammi, zodat haar diepte altijd klopt.
     var tammiGehad = false;
     for (var t2 = 0; t2 < T.lagen.length; t2++) {
       var it = T.lagen[t2];
-      if (!tammiGehad && T.tammi.y <= it.y) { tekenTammi(); tammiGehad = true; }
-      if (it.meisje) {
-        if (it.meisje.x > cx - 160 && it.meisje.x < cx + DB + 160 &&
-            it.meisje.y > cy - 200 && it.meisje.y < cy + DH + 120) tekenMeisje(it.meisje);
-        continue;
+      if (!tammiGehad && T.tammi.y <= it.y) {
+        tekenTammi();
+        // Mayra vlak na Tammi: zij loopt naast haar, dus zelfde dieptelaag
+        if (T.meisje) tekenMeisje(T.meisje);
+        tammiGehad = true;
       }
+      if (it.meisje) continue; // Mayra staat niet meer in de lagen-lijst
       if (it.d) {
         var D = it.d;
         var gr = Math.max(260, D.spr.height * D.g);
@@ -635,7 +637,7 @@
         }
       }
     }
-    if (!tammiGehad) tekenTammi();
+    if (!tammiGehad) { tekenTammi(); if (T.meisje) tekenMeisje(T.meisje); }
 
     // vonken bij een vondst
     for (var vk = 0; vk < T.vonken.length; vk++) {
