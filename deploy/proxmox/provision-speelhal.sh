@@ -6,7 +6,7 @@ REPO="${REPO:-Theberas04/speelhal}"
 TAK="${TAK:-main}"
 APP="/opt/speelhal"
 DATA_DIR="/var/lib/speelhal"
-POORT="${SPEELHAL_POORT:-8080}"
+POORT="${SPEELHAL_POORT:-8232}"
 
 log()  { printf '\033[1;36m==>\033[0m %s\n' "$*"; }
 die()  { printf '\033[1;31m[fout]\033[0m %s\n' "$*" >&2; exit 1; }

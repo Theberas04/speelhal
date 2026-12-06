@@ -49,23 +49,53 @@ done
 [ -n "$OPSLAG" ] || die "Geen beschikbare opslag gevonden. Controleer 'pvesm status --content rootdir' en de rechten op de opslagmap."
 log "Schijf op '$OPSLAG'"
 
+# ---- sjabloon-opslag: apart van de schijf-opslag (rootdir ≠ vztmpl)
+sjabloon_opslag_kandidaten() {
+  pvesm status --content vztmpl 2>/dev/null | awk 'NR>1 && $3=="active"{print $1}'
+}
+
+SJABLOON_OPSLAG="${SJABLOON_OPSLAG:-}"
+if [ -z "$SJABLOON_OPSLAG" ]; then
+  # Zoek eerst een opslag die al sjablonen bevat (snelste pad)
+  for kandidaat in $(sjabloon_opslag_kandidaten); do
+    if pvesm list "$kandidaat" --content vztmpl 2>/dev/null | grep -q '\.tar\.\(zst\|gz\|xz\)'; then
+      SJABLOON_OPSLAG="$kandidaat"; break
+    fi
+  done
+fi
+if [ -z "$SJABLOON_OPSLAG" ]; then
+  # Geen bestaand sjabloon: neem de eerste actieve opslag die vztmpl ondersteunt
+  SJABLOON_OPSLAG="$(sjabloon_opslag_kandidaten | head -1)"
+fi
+[ -n "$SJABLOON_OPSLAG" ] || die "Geen opslag gevonden die sjablonen ondersteunt (vztmpl). Controleer 'pvesm status --content vztmpl'."
+log "Sjablonen op '$SJABLOON_OPSLAG'"
+
 # ---- template: per architectuur, en de volledige naam moet er echt staan
 beschikbaar() {
   pveam available --section system 2>/dev/null \
     | grep -oE "[A-Za-z0-9._+-]+\.tar\.(zst|gz|xz)" \
     | grep -E "^debian-${1}-standard_.*_${ARCH}\." | sort -V | tail -1 || true
 }
-template_aanwezig() { pvesm list "$OPSLAG" --content vztmpl 2>/dev/null | grep -qF "$OPSLAG:vztmpl/$1"; }
+template_aanwezig() { pvesm list "$SJABLOON_OPSLAG" --content vztmpl 2>/dev/null | grep -qF "$SJABLOON_OPSLAG:vztmpl/$1"; }
 
 TEMPLATE="${TEMPLATE:-$(beschikbaar "$DEBIAN_MAJOR")}"
 [ -n "$TEMPLATE" ] || die "Geen Debian-$DEBIAN_MAJOR-sjabloon voor $ARCH gevonden. Draai 'pveam update' en kijk met 'pveam available --section system | grep debian'."
 case "$TEMPLATE" in *_${ARCH}.tar*) : ;; *) die "Sjabloon $TEMPLATE hoort niet bij $ARCH." ;; esac
 
 if template_aanwezig "$TEMPLATE"; then
-  log "Sjabloon $TEMPLATE staat al op $OPSLAG"
+  log "Sjabloon $TEMPLATE staat al op $SJABLOON_OPSLAG"
 else
-  log "Sjabloon $TEMPLATE ophalen"
-  [ "$DROOG" = "1" ] || pveam download "$OPSLAG" "$TEMPLATE" >/dev/null 2>&1 || true
+  log "Sjabloon $TEMPLATE ophalen naar $SJABLOON_OPSLAG"
+  [ "$DROOG" = "1" ] || pveam download "$SJABLOON_OPSLAG" "$TEMPLATE" >/dev/null 2>&1 || true
+  if ! template_aanwezig "$TEMPLATE"; then
+    # Probeer elke sjabloon-opslag langs als de hoofdkeuze niet werkt
+    for alt_opslag in $(sjabloon_opslag_kandidaten); do
+      if pvesm list "$alt_opslag" --content vztmpl 2>/dev/null | grep -qF "$alt_opslag:vztmpl/$TEMPLATE"; then
+        warn "Sjabloon gevonden op alternatieve opslag '$alt_opslag'; ik gebruik die."
+        SJABLOON_OPSLAG="$alt_opslag"; break
+      fi
+    done
+  fi
   if ! template_aanwezig "$TEMPLATE"; then
     ALTERNATIEF="$(beschikbaar "$DEBIAN_MAJOR")"
     if [ -n "$ALTERNATIEF" ] && template_aanwezig "$ALTERNATIEF"; then
@@ -76,7 +106,7 @@ else
     fi
   fi
 fi
-TEMPLATE_PAD="$OPSLAG:vztmpl/$TEMPLATE"
+TEMPLATE_PAD="$SJABLOON_OPSLAG:vztmpl/$TEMPLATE"
 
 # ---- container-ID: clusterbreed, en een lus als Proxmox iets ziet wat wij niet zien
 if [ -z "$CTID" ]; then
@@ -158,7 +188,7 @@ log "De container inrichten"
 pct exec "$CTID" -- bash /opt/speelhal-inrichting/deploy/proxmox/provision-speelhal.sh || die "Het inrichten mislukte; kijk met: pct exec $CTID -- journalctl -u speelhal -n 40"
 
 printf '\n\033[1;32mKlaar.\033[0m De Speelhal draait.\n'
-printf '  Adres   : http://%s:8080\n' "${IP:-<ip-van-de-container>}"
+printf '  Adres   : http://%s:8232\n' "${IP:-<ip-van-de-container>}"
 printf '  Beheer  : de eerste die een account maakt op de site is beheerder.\n'
 printf '  Controle: pct exec %s -- bash /opt/speelhal/deploy/proxmox/check-speelhal.sh\n' "$CTID"
 printf '  Logboek : pct exec %s -- journalctl -u speelhal -f\n' "$CTID"

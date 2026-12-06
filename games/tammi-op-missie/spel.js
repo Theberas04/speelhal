@@ -64,7 +64,6 @@
         var dataUri = vooraf[naam];
         var beeld = new Image();
         beeldObjecten.push(beeld);
-        // Data-URI's worden soms synchroon gedecodeerd: check .complete na .src
         var eenmalig = false;
         function beeldKlaar() {
           if (eenmalig) return; eenmalig = true;
@@ -76,8 +75,22 @@
         }
         beeld.onload = beeldKlaar;
         beeld.onerror = beeldFout;
-        beeld.src = dataUri || (beeldMap + "beelden/" + naam + "." + ext);
-        // Als de browser het beeld al synchroon decodeerde, vurt onload niet meer.
+        if (dataUri) {
+          // Zet data-URI om naar Blob-URL — betrouwbaarder in alle browsers
+          try {
+            var deel = dataUri.split(",");
+            var mime = deel[0].split(":")[1].split(";")[0];
+            var binStr = atob(deel[1]);
+            var arr = new Uint8Array(binStr.length);
+            for (var j = 0; j < binStr.length; j++) arr[j] = binStr.charCodeAt(j);
+            var blob = new Blob([arr], { type: mime });
+            beeld.src = URL.createObjectURL(blob);
+          } catch (e) {
+            beeld.src = dataUri; // terugval op data-URI als Blob mislukt
+          }
+        } else {
+          beeld.src = beeldMap + "beelden/" + naam + "." + ext;
+        }
         if (beeld.complete) {
           if (beeld.naturalWidth > 0) beeldKlaar(); else beeldFout();
         }
@@ -1035,6 +1048,19 @@
           vx: Math.cos(hoek) * (40 + (1 - wijd) * 90), vy: Math.sin(hoek) * (40 + (1 - wijd) * 90),
           r: 2 + (1 - wijd) * 2.4, leven: 1,
           kleur: wijd < 0.35 ? "#ffd166" : wijd < 0.7 ? "#cfe0bd" : "#cfe0ff" });
+      }
+    }
+    // Mayra loopt achter Tammi aan als ze nog niet gevonden is
+    if (T.meisje && !T.meisje.gehad) {
+      var doel_x = t.x - (t.kijk || 1) * 55;  // 55 px achter Tammi
+      var doel_y = t.y + 10;                   // iets lager (zij is groter)
+      var dx_m = doel_x - T.meisje.x, dy_m = doel_y - T.meisje.y;
+      var tempo = 1 - Math.pow(0.03, dt);      // vloeiende achtervolging
+      T.meisje.x += dx_m * tempo;
+      T.meisje.y += dy_m * tempo;
+      // Leg ze ook in de dieptelijst op de goede y
+      for (var li = 0; li < T.lagen.length; li++) {
+        if (T.lagen[li].meisje) { T.lagen[li].y = T.meisje.y; break; }
       }
     }
     // Mayra tegenkomen: ze wijst tien seconden lang de schatten aan
