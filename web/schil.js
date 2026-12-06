@@ -80,8 +80,8 @@
         }
       });
     }
-    document.addEventListener("fullscreenchange", volledigStand);
-    document.addEventListener("webkitfullscreenchange", volledigStand);
+    document.addEventListener("fullscreenchange", function () { volledigStand(); window.dispatchEvent(new Event("resize")); });
+    document.addEventListener("webkitfullscreenchange", function () { volledigStand(); window.dispatchEvent(new Event("resize")); });
   }
 
   window.addEventListener("keydown", function (e) {
