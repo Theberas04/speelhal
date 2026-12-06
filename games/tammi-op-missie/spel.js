@@ -511,14 +511,32 @@
 
   function tekenMeisje(m) {
     var beeld = BEELDEN["mayra"];
-    if (!beeld) return;
-    var h = MAYRA_HOOG, b = h * (beeld.width / beeld.height);
+    var h = MAYRA_HOOG;
+    var b = beeld ? h * (beeld.width / beeld.height) : 60;
 
     s.save();
     s.translate(m.x, m.y);
+    // schaduw
     s.fillStyle = "rgba(25,45,20,0.22)";
     s.beginPath(); s.ellipse(0, 0, b * 0.5, b * 0.16, 0, 0, 7); s.fill();
-    s.drawImage(beeld, -b / 2, -h + 2, b, h);
+
+    if (!beeld) {
+      // Noodtekening Mayra: eenvoudig meisjesfiguur
+      // lichaam (blauwe broek + groene trui)
+      s.fillStyle = "#4a7a3a"; s.beginPath(); s.ellipse(0, -h * 0.45, 16, 24, 0, 0, Math.PI * 2); s.fill();
+      s.fillStyle = "#2a5080"; s.beginPath(); s.rect(-13, -h * 0.35, 26, 38); s.fill();
+      // hoofd
+      s.fillStyle = "#f5c89a"; s.beginPath(); s.arc(0, -h * 0.72, 14, 0, Math.PI * 2); s.fill();
+      // haar (blond)
+      s.fillStyle = "#d4aa2a"; s.beginPath(); s.arc(0, -h * 0.72, 15, Math.PI, 0); s.fill();
+      s.beginPath(); s.arc(-12, -h * 0.63, 7, 0, Math.PI * 2); s.fill();
+      s.beginPath(); s.arc(12, -h * 0.63, 7, 0, Math.PI * 2); s.fill();
+      // ogen
+      s.fillStyle = "#2255aa"; s.beginPath(); s.arc(-5, -h * 0.73, 2, 0, Math.PI * 2); s.fill();
+      s.beginPath(); s.arc(5, -h * 0.73, 2, 0, Math.PI * 2); s.fill();
+    } else {
+      s.drawImage(beeld, -b / 2, -h + 2, b, h);
+    }
 
     // naamkaartje
     s.fillStyle = "rgba(18,24,16,0.5)";
