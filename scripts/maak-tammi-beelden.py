@@ -9,8 +9,8 @@
 #     door het onderwerp omsloten wordt blijft staan.
 # Gebruik:  python3 scripts/maak-tammi-beelden.py
 import os
-import shutil
 import subprocess
+import sys
 
 BRON = os.path.expanduser("~/.hermes/cache/generated/images")
 WORTEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -136,10 +136,79 @@ def maak_vrij(breed, hoog, ruw):
     return zacht, (b2, h2, x, y)
 
 
+def ontroze(ruw, alpha, breed, hoog):
+    """Haal de roze gloed uit het onderwerp zelf.
+
+    De generator laat roze achter langs de randen en in de schaduw onder een steen:
+    onder de stenen liep bijvoorbeeld een paarse strook mee. Roze is meer blauw dan
+    groen (bij de oranje vacht van Tammi is groen juist groter), dus het overschot
+    van rood en blauw boven groen hoort niet bij het onderwerp en gaat eraf.
+    """
+    for plek in range(breed * hoog):
+        if not alpha[plek]:
+            continue
+        i = plek * 3
+        r, g, b = ruw[i], ruw[i + 1], ruw[i + 2]
+        overschot = min(r, b) - g
+        if overschot > 2:
+            ruw[i] = r - overschot
+            ruw[i + 2] = b - overschot
+
+
+def vul_rand(ruw, alpha, breed, hoog):
+    """Zet de kleur van elke doorzichtige plek op die van de dichtstbijzijnde
+    zichtbare plek, eerst in dezelfde rij en daarna in dezelfde kolom.
+
+    Het verkleinen mengt de kleuren van doorzichtige en zichtbare plekken door
+    elkaar. Zonder deze vulling komt de roze achtergrond zo weer als een roze
+    randje om de sprite terug, ook al is de alpha helemaal schoon.
+    """
+    gevuld = bytearray(alpha)
+    for y in range(hoog):
+        rij = y * breed
+        kleur = -1
+        for x in range(breed):
+            plek = rij + x
+            if alpha[plek]:
+                kleur = plek
+            elif kleur >= 0:
+                ruw[plek * 3:plek * 3 + 3] = ruw[kleur * 3:kleur * 3 + 3]
+                gevuld[plek] = 1
+        kleur = -1
+        for x in range(breed - 1, -1, -1):
+            plek = rij + x
+            if alpha[plek]:
+                kleur = plek
+            elif kleur >= 0 and not gevuld[plek]:
+                ruw[plek * 3:plek * 3 + 3] = ruw[kleur * 3:kleur * 3 + 3]
+                gevuld[plek] = 1
+
+    for x in range(breed):
+        kleur = -1
+        for y in range(hoog):
+            plek = y * breed + x
+            if alpha[plek]:
+                kleur = plek
+            elif kleur >= 0 and not gevuld[plek]:
+                ruw[plek * 3:plek * 3 + 3] = ruw[kleur * 3:kleur * 3 + 3]
+                gevuld[plek] = 1
+        kleur = -1
+        for y in range(hoog - 1, -1, -1):
+            plek = y * breed + x
+            if alpha[plek]:
+                kleur = plek
+            elif kleur >= 0 and not gevuld[plek]:
+                ruw[plek * 3:plek * 3 + 3] = ruw[kleur * 3:kleur * 3 + 3]
+                gevuld[plek] = 1
+
+
 def doe(naam, bron_naam, breedte):
     bron = vind(bron_naam)
     bw, bh, ruw = ontleed(bron)
+    ruw = bytearray(ruw)
     alpha, kader = maak_vrij(bw, bh, ruw)
+    ontroze(ruw, alpha, bw, bh)
+    vul_rand(ruw, alpha, bw, bh)
     rgba = bytearray(bw * bh * 4)
     for i in range(bw * bh):
         rgba[i * 4] = ruw[i * 3]
@@ -168,13 +237,83 @@ def doe_bodem(bron_naam, breedte):
     print("%-16s %d x %d" % ("bodem", breedte, breedte))
 
 
+def bundel():
+    """Schrijf alle beelden uit beelden/ als één beelden.js met data-URI's.
+
+    De pagina laadt zo één bestand in plaats van zestien losse beelden; dat scheelt
+    bij het opstarten en werkt ook als de server even traag is. We gebruiken ffmpeg
+    (dat dit script toch al nodig heeft) in plaats van een extra pakket.
+    """
+    import base64
+    import tempfile
+
+    regels = ["// Automatisch gegenereerd — niet handmatig bewerken.",
+              "// Alle beelden voor Tammi op missie, ingebed als data-URI (WebP/JPEG).",
+              "window.TAMMI_BEELDEN = {"]
+    namen = sorted(b for b in os.listdir(DOEL) if b.lower().endswith((".png", ".jpg", ".jpeg")))
+    with tempfile.TemporaryDirectory() as tijdelijk:
+        for bestand in namen:
+            naam = os.path.splitext(bestand)[0]
+            bron = os.path.join(DOEL, bestand)
+            if bestand.lower().endswith((".jpg", ".jpeg")):
+                uit = os.path.join(tijdelijk, naam + ".jpg")
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", bron, "-q:v", "4", uit], check=True)
+                soort = "image/jpeg"
+            else:
+                uit = os.path.join(tijdelijk, naam + ".webp")
+                # yuva444p laat de kleur op volle scherpte staan. Met de gebruikelijke
+                # 4:2:0 halveert de kleurinformatie en dan komt er langs een scherpe
+                # rand toch weer een roze waas terug -- precies wat we net uit de
+                # beelden gehaald hebben. Kwaliteit 95 is nodig om die rand helemaal
+                # schoon te houden; daaronder blijven er tientallen roze randpixels
+                # staan (zie tools/check_beelden.py in de app, dat dit narekent).
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", bron, "-c:v", "libwebp",
+                                "-pix_fmt", "yuva444p", "-quality", "95", "-compression_level", "6", uit],
+                               check=True)
+                soort = "image/webp"
+            with open(uit, "rb") as f:
+                b64 = base64.b64encode(f.read()).decode()
+            regels.append('  "%s": "data:%s;base64,%s",' % (naam, soort, b64))
+    regels.append("};")
+    uit = os.path.join(WORTEL, "games", "tammi-op-missie", "beelden.js")
+    with open(uit, "w", encoding="utf-8") as f:
+        f.write("\n".join(regels) + "\n")
+    print("beelden.js geschreven: %d beelden, %.0f KB" % (len(namen), os.path.getsize(uit) / 1000))
+
+
+def tel_paars():
+    """Hoeveel paarse randpixels staan er nog in de beelden? Hoort nul te zijn."""
+    last = 0
+    for bestand in sorted(os.listdir(DOEL)):
+        if not bestand.lower().endswith(".png"):
+            continue
+        pad = os.path.join(DOEL, bestand)
+        maat = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                               "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", pad],
+                              capture_output=True, text=True).stdout.strip().split("x")
+        bw, bh = int(maat[0]), int(maat[1])
+        ruw = subprocess.run(["ffmpeg", "-v", "error", "-i", pad, "-f", "rawvideo",
+                              "-pix_fmt", "rgba", "-"], capture_output=True, check=True).stdout
+        for i in range(0, len(ruw), 4):
+            r, g, b, a = ruw[i], ruw[i + 1], ruw[i + 2], ruw[i + 3]
+            if a and (min(r, b) - g) > 12 and min(r, b) > 40:
+                last += 1
+    print("paarse randpixels over: %d" % last)
+    return last
+
+
 def main():
     os.makedirs(DOEL, exist_ok=True)
+    if "--alleen-bundel" in sys.argv:
+        bundel()
+        return
     for naam, (bron, breedte) in BEELDEN.items():
         doe(naam, bron, breedte)
     doe_bodem("133554_20ee2e89", 512)
     totaal = sum(os.path.getsize(os.path.join(DOEL, b)) for b in os.listdir(DOEL))
     print("samen: %.2f MB" % (totaal / 1e6))
+    bundel()
+    tel_paars()
 
 
 if __name__ == "__main__":
