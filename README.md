@@ -8,7 +8,7 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 ![Pakketten](https://img.shields.io/badge/pakketten-geen%20nodig-0f9d58)
 ![Proxmox](https://img.shields.io/badge/proxmox-one--liner-e57000)
-![Versie](https://img.shields.io/badge/versie-2.10.17-1b1f2a)
+![Versie](https://img.shields.io/badge/versie-2.11.0-1b1f2a)
 ![Licentie](https://img.shields.io/badge/licentie-alle%20rechten%20voorbehouden-c0272d)
 
 ## Wat er is
@@ -21,7 +21,8 @@ naar de server, en de volgende keer ga je verder waar je gebleven was.
   zetten, precies één sudoku-oplossing. Alles is in het Nederlands.
 - **Tammi op missie**: het eigen zoekspel met de hond van Tom. Je loopt door een bos dat groter is dan
   het scherm, snuffelt naar geursporen (met de shift-toets) en graaft schatten op voordat de tijd om is.
-  **250 missies in tien hoofdstukken**, die je op het startscherm zelf kiest. **Mayra loopt de hele
+  **500 missies in twintig hoofdstukken**, die je in het menu zelf kiest: per hoofdstuk zie je welke
+  missies je al gehaald hebt. **Mayra loopt de hele
   weg met je mee** — ze volgt het spoor dat Tammi loopt — en in de missies waarin ze meedoet wijst ze
   je de schatten aan en krijg je 50 punten en 12 seconden extra tijd.
   Alles is in de 3D-filmpjesstijl van Toms voorbeeldfoto's: de twee personages, het hele bos, de
