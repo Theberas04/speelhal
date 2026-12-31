@@ -3,13 +3,14 @@
  "naam": "Tammi op missie",
  "soort": "arcade",
  "icoon": "🦴",
- "uitleg": "Tammi gaat het bos in: snuffel naar geursporen en graaf alle schatten op voordat de tijd om is. 500 missies in twintig hoofdstukken.",
+ "uitleg": "Tammi gaat het bos in: snuffel naar geursporen en graaf alle schatten op voordat de tijd om is. 750 missies in dertig hoofdstukken, met een baas per hoofdstuk.",
  "besturing": [
   "pijltjes of WASD",
   "shift om te snuffelen",
   "E om te graven",
   "vegen",
-  "pijltjes om een missie te kiezen"
+  "pijltjes om een missie te kiezen",
+  "1, 2 en 3 voor spullen (in de app)"
  ],
  "scoreSoort": "punten"
 }

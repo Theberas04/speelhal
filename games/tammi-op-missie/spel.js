@@ -164,32 +164,35 @@
   function afstand(ax, ay, bx, by) { var dx = ax - bx, dy = ay - by; return Math.sqrt(dx * dx + dy * dy); }
 
   // ---------------------------------------------------------------- missies
-  // 500 missies in 20 hoofdstukken van 25. Elk hoofdstuk begint rustig en wordt
+  // 750 missies in 30 hoofdstukken van 25. Elk hoofdstuk begint rustig en wordt
   // naar het einde toe zwaarder: meer bos, meer schatten, meer bomen en meer
-  // zoektijd, maar de tijd per schat wordt krapper. De eerste tien hoofdstukken
-  // zijn precies zoals ze altijd waren; daarna loopt de moeilijkheid door tot
-  // missie 500, het hart van het woud voorbij.
+  // zoektijd, maar de tijd per schat wordt krapper. De wereld houdt vanaf missie
+  // 550 zijn grootte; daarna lopen alleen de schatten en de tijd nog door, anders
+  // wordt het bos ondoenlijk groot.
   var HOOFDSTUKKEN = [
     "Het mosbos", "De varenvallei", "De rotsenpas", "Het dennenscherm", "De beekzoom",
     "Het nachtegalenbos", "De paddestoelenkring", "De oude eik", "De nevelvlakte", "Het hart van het woud",
     "De moerasweide", "Het berkenbos", "De steile kloof", "Het schemerwoud", "De eikenlaan",
-    "Het kraaienwoud", "De zandduinen", "Het mistdal", "De stormvlakte", "De wolvenheuvel"
+    "Het kraaienwoud", "De zandduinen", "Het mistdal", "De stormvlakte", "De wolvenheuvel",
+    "De wilgenweide", "Het eikendal", "De koude bron", "Het vossenbos", "De hoge heide",
+    "Het regenwoud", "De stenenkring", "Het uilenbos", "De grijze duinen", "De einder"
   ];
-  var AANTAL_MISSIES = 500, PER_HOOFDSTUK = 25;
+  var AANTAL_MISSIES = 750, PER_HOOFDSTUK = 25;
   var MISSIES = (function () {
     var uit = [];
     for (var i = 0; i < AANTAL_MISSIES; i++) {
       var hs = Math.floor(i / PER_HOOFDSTUK), nr = i % PER_HOOFDSTUK;
-      var t = hs / 10 + (nr / (PER_HOOFDSTUK - 1)) * 0.1; // 0 helemaal makkelijk, 2 het lastigst
+      var t = hs / 10 + (nr / (PER_HOOFDSTUK - 1)) * 0.1; // 0 helemaal makkelijk, 3 het lastigst
+      var w = Math.min(t, 2.2);                          // de wereld groeit tot missie 550
       uit.push({
         naam: HOOFDSTUKKEN[hs] + " " + (nr + 1),
         hoofdstuk: hs,
-        b: Math.round(1200 + t * 1100),                  // wereldbreedte
-        h: Math.round(880 + t * 820),                    // wereldhoogte
-        bomen: Math.round(13 + t * 20),
-        stronken: Math.round(3 + t * 7),
-        schatten: Math.round(5 + t * 10),                // 5 tot 25 schatten
-        tijd: Math.round(85 + t * 150),                  // 85 tot 385 seconden
+        b: Math.round(1200 + w * 1100),                  // wereldbreedte
+        h: Math.round(880 + w * 820),                    // wereldhoogte
+        bomen: Math.round(13 + w * 20),
+        stronken: Math.round(3 + w * 7),
+        schatten: Math.round(5 + t * 10),                // 5 tot 35 schatten
+        tijd: Math.round(85 + t * 150),                  // 85 tot 535 seconden
         mayra: (i + 1 >= 150),                              // Mayra loopt mee vanaf missie 150
         // Elke vijfentwintigste missie is de baas van het hoofdstuk: dezelfde
         // aantallen, maar alle schatten zijn grote schatten die langer graven en
@@ -205,6 +208,7 @@
   // Zonder schil — zoals op de spelpagina van de speelhal — staat alles open en is
   // er nog niets gehaald.
   var VOORTGANG = window.TammiVoortgang || null;
+  var REGELS = window.TammiVoortgangRegels || null;
   // Geluid en trillen komen van de schil; zonder schil is het stil.
   var GELUID = window.TammiGeluid || null;
   function klinkt(soort) { if (GELUID) GELUID.speel(soort); }
@@ -246,7 +250,17 @@
     { tint: "246,224,178", dekking: 0.20, wijze: "screen", weer: "geen", kleur: "#f8eddc", kleur2: "#e6d0ac" },
     { tint: "200,206,200", dekking: 0.30, wijze: "multiply", weer: "regen", kleur: "#e2e6e2", kleur2: "#c0c6c0" },
     { tint: "178,186,206", dekking: 0.32, wijze: "multiply", weer: "regen", kleur: "#dfe4ee", kleur2: "#bcc4d6" },
-    { tint: "236,206,196", dekking: 0.22, wijze: "screen", weer: "gloed", kleur: "#f6e6df", kleur2: "#e0c4b8" }
+    { tint: "236,206,196", dekking: 0.22, wijze: "screen", weer: "gloed", kleur: "#f6e6df", kleur2: "#e0c4b8" },
+    { tint: "222,238,214", dekking: 0.12, wijze: "multiply", weer: "geen", kleur: "#ecf6e6", kleur2: "#cfe4c4" },
+    { tint: "238,232,206", dekking: 0.14, wijze: "screen", weer: "geen", kleur: "#f3efe0", kleur2: "#ddd6b8" },
+    { tint: "196,222,232", dekking: 0.16, wijze: "screen", weer: "mist", kleur: "#e2f0f6", kleur2: "#bedce4" },
+    { tint: "244,222,196", dekking: 0.16, wijze: "screen", weer: "geen", kleur: "#f6eade", kleur2: "#e0c8ac" },
+    { tint: "246,238,190", dekking: 0.14, wijze: "screen", weer: "geen", kleur: "#f7f2dc", kleur2: "#e2d9ac" },
+    { tint: "150,210,180", dekking: 0.22, wijze: "multiply", weer: "regen", kleur: "#dcefe6", kleur2: "#b0d4c2" },
+    { tint: "206,204,214", dekking: 0.20, wijze: "multiply", weer: "mist", kleur: "#e6e4ec", kleur2: "#c8c6d2" },
+    { tint: "170,180,206", dekking: 0.30, wijze: "multiply", weer: "geen", kleur: "#dfe4ee", kleur2: "#bcc4d6" },
+    { tint: "232,232,224", dekking: 0.18, wijze: "multiply", weer: "gloed", kleur: "#f0f0e8", kleur2: "#d8d8cc" },
+    { tint: "246,214,180", dekking: 0.24, wijze: "screen", weer: "gloed", kleur: "#f8e8d8", kleur2: "#e4c8a4" }
   ];
 
   function themaVan(hs) {
@@ -304,10 +318,15 @@
     schop: 0,              // seconden dat graven dubbel zo snel gaat
     melding: "",           // kort berichtje onderin beeld
     meldingTijd: 0,
-    verdient: 0            // munten die deze missie opleverde
+    verdient: 0,           // munten die deze missie opleverde
+    dag: false,            // is dit de dagelijkse missie?
+    gepauzeerd: false,
+    bewaard: null          // een missie die nog bezig was
   };
 
   var toetsen = {};
+  // Een missie die nog bezig was (door de schil bewaard), zodat je verder kunt.
+  if (VOORTGANG && VOORTGANG.bezig) T.bewaard = VOORTGANG.bezig();
   // Met de pijltjes schuif je in het menu van tegel naar tegel.
   function menuStap(n) {
     var a = T.stand === "missies" ? PER_HOOFDSTUK : HOOFDSTUKKEN.length;
@@ -396,6 +415,7 @@
     T.schud = 0; T.tint = 0;
     T.voorraad = voorraadVan();
     T.kaars = 0; T.schop = 0; T.melding = ""; T.meldingTijd = 0;
+    T.dag = false; T.gepauzeerd = false;
 
     var r = rnd(1000 + i * 977);
 
@@ -956,6 +976,7 @@
     tekenHud();
     if (T.stand === "gehaald") tekenGehaald();
     if (T.stand === "afgelopen") tekenAfgelopen();
+    if (T.gepauzeerd && T.stand === "spelen") tekenPauze();
   }
 
   function tekenHud() {
@@ -1169,17 +1190,28 @@
   function inTegel(t, p) {
     return p.x >= t.x && p.x <= t.x + t.b && p.y >= t.y && p.y <= t.y + t.h;
   }
-  function verderKnop() {
+  // De knoppenrij bovenaan het startscherm: verder spelen (of doorgaan met een
+  // bewaarde missie), de dagelijkse missie en de kast.
+  function startKnoppen() {
     var marge = Math.max(10, Math.round(DB * 0.035));
-    var binnen = DB - 2 * marge - (VOORTGANG ? 8 : 0);
-    return { x: marge, y: rasterBoven() - 51, b: Math.round(binnen * (VOORTGANG ? 0.63 : 1)), h: 34 };
+    var y = rasterBoven() - 51;
+    var binnen = DB - 2 * marge;
+    if (!VOORTGANG) {
+      return { verder: { x: marge, y: y, b: binnen, h: 34 }, dag: null, kast: null };
+    }
+    var tussen = 7;
+    var breed = binnen - 2 * tussen;
+    var b1 = Math.round(breed * 0.47), b2 = Math.round(breed * 0.20);
+    var b3 = breed - b1 - b2;
+    return {
+      verder: { x: marge, y: y, b: b1, h: 34 },
+      dag: { x: marge + b1 + tussen, y: y, b: b2, h: 34 },
+      kast: { x: marge + b1 + tussen + b2 + tussen, y: y, b: b3, h: 34 }
+    };
   }
-  function kastKnop() {
-    var marge = Math.max(10, Math.round(DB * 0.035));
-    var v = verderKnop();
-    var x = v.x + v.b + 8;
-    return { x: x, y: v.y, b: DB - marge - x, h: v.h };
-  }
+  function verderKnop() { return startKnoppen().verder; }
+  function dagKnop() { return startKnoppen().dag; }
+  function kastKnop() { return startKnoppen().kast; }
   function terugKnop() { return { x: 14, y: rasterBoven() - 38, b: 92, h: 32 }; }
   function menuAchtergrond(hs) {
     var thema = themaVan(hs || 0);
@@ -1283,8 +1315,48 @@
     begin();
   }
   function startVolgende() {
+    if (T.bewaard && hervat(T.bewaard)) { klinkt("tik"); return; }
     T.gekozen = volgendeMissie();
     begin();
+  }
+  // De dagelijkse missie: eentje die je al gehaald hebt, voor dubbele munten.
+  function startDag() {
+    if (!VOORTGANG || !REGELS || !REGELS.dagMissie || !REGELS.dagNummer) { klinkt("tik"); return; }
+    var i = REGELS.dagMissie(REGELS.dagNummer(Date.now()), hoogsteGehaald(), MISSIES.length);
+    if (i < 0) { klinkt("tik"); return; }
+    T.gekozen = i;
+    begin();
+    T.dag = true;
+    klinkt("tik");
+  }
+  function kanDag() {
+    return !!(VOORTGANG && VOORTGANG.dagVandaag && VOORTGANG.dagVandaag() && hoogsteGehaald() >= 0);
+  }
+
+  // ---------------------------------------------------------------- bewaren
+  // Een missie die nog bezig is, zodat je verder kunt waar je gebleven was.
+  function snapschot() {
+    if (T.stand !== "spelen") return null;
+    var op = "";
+    for (var i = 0; i < T.schatten.length; i++) op += T.schatten[i].op ? "1" : "0";
+    return { i: T.mi, t: Math.round(T.tijd * 10) / 10, s: T.score, o: op };
+  }
+  function hervat(snap) {
+    if (!snap || typeof snap.i !== "number") return false;
+    if (snap.i < 0 || snap.i >= MISSIES.length || !missieOpen(snap.i)) return false;
+    T.gekozen = snap.i;
+    maakMissie(snap.i);
+    T.tijd = Math.max(1, Number(snap.t) || 1);
+    T.score = Math.max(0, snap.s | 0);
+    var op = String(snap.o || ""), aantal = 0;
+    for (var i = 0; i < T.schatten.length; i++) {
+      if (op.charAt(i) === "1") { T.schatten[i].op = true; T.schatten[i].gat = 1; aantal++; }
+    }
+    T.gedaan = aantal;
+    T.stand = "spelen";
+    laatste = 0;
+    T.bewaard = null;
+    return true;
   }
 
   function tekenStart() {
@@ -1292,12 +1364,17 @@
     menuKop("Tammi op missie", VOORTGANG
       ? gehaald + " van " + MISSIES.length + " missies  .  " + sterrenTotaal() + " sterren"
       : "Kies een hoofdstuk om te spelen", T.cursor);
-    knopVlak(verderKnop(), "#2e6b2a", "#fff", VOORTGANG
-      ? "Verder spelen: missie " + (volgendeMissie() + 1)
+    var knoppen = startKnoppen();
+    knopVlak(knoppen.verder, "#2e6b2a", "#fff", VOORTGANG
+      ? (T.bewaard ? "Doorgaan: missie " + (T.bewaard.i + 1) : "Verder: missie " + (volgendeMissie() + 1))
       : "Begin bij missie 1");
-    if (VOORTGANG) {
-      knopVlak(kastKnop(), "rgba(255,255,255,0.9)", "#2e6b2a",
-        VOORTGANG ? "Kast \u00b7 " + muntenVan() : "Kast");
+    if (VOORTGANG && knoppen.dag) {
+      var dagKlaar = !kanDag();
+      knopVlak(knoppen.dag, dagKlaar ? "rgba(255,255,255,0.75)" : "#e9a93c",
+        dagKlaar ? "#7a8a76" : "#2a2119", dagKlaar ? "Dag \u2713" : "Dag");
+    }
+    if (VOORTGANG && knoppen.kast) {
+      knopVlak(knoppen.kast, "rgba(255,255,255,0.9)", "#2e6b2a", "Kast \u00b7 " + muntenVan());
     }
 
     var tegels = hoofdstukTegels();
@@ -1319,8 +1396,8 @@
       tekstPassend("Hoofdstuk " + (hs + 1), mx, t.y + t.h - 10, 11, "rgba(50,64,48,0.85)", 600, t.b - 8);
       return;
     }
-    tekst(String(hs + 1), mx, t.y + t.h * 0.36, Math.min(24, t.h * 0.30), "#20401f", 800, "center");
-    tekstPassend(HOOFDSTUKKEN[hs], mx, t.y + t.h * 0.60, 11, "#3c5a37", 600, t.b - 8);
+    tekst(String(hs + 1), mx, t.y + t.h * 0.34, Math.min(24, t.h * 0.30), "#20401f", 800, "center");
+    tekstPassend(HOOFDSTUKKEN[hs], mx, t.y + Math.min(t.h * 0.60, t.h - 23), 11, "#3c5a37", 600, t.b - 8);
     if (!VOORTGANG) return;                      // zonder voortgang geen balkje
     var bw = t.b - 18, bx = t.x + 9, by = t.y + t.h - 14;
     s.fillStyle = "rgba(46,107,42,0.16)";
@@ -1330,7 +1407,9 @@
       s.fillStyle = gedaan >= PER_HOOFDSTUK ? "#2e6b2a" : "#7fd14f";
       rond(bx + deel / 2, by, deel / 2, 3.5, 3.5); s.fill();
     }
-    tekst(gedaan + "/" + PER_HOOFDSTUK, mx, by - 7, 10, "#5a7755", 600, "center");
+    // Op een kort tegel past het getal niet meer boven het balkje; dan zegt het
+    // balkje zelf genoeg.
+    if (t.h >= 58) tekst(gedaan + "/" + PER_HOOFDSTUK, mx, by - 7, 10, "#5a7755", 600, "center");
   }
 
   function tekenMissies() {
@@ -1484,11 +1563,42 @@
     tekst("Opnieuw", DB / 2, DH / 2 + 54, 18, "#fff", 700, "center");
   }
 
+  // ---------------------------------------------------------------- pauze
+  function pauzeDoorgaanKnop() {
+    return { x: DB / 2, y: DH / 2 + 20, b: Math.min(200, DB - 60), h: 34 };
+  }
+  function pauzeMenuKnop() {
+    return { x: DB / 2, y: DH / 2 + 66, b: Math.min(200, DB - 60), h: 28 };
+  }
+  function tekenPauze() {
+    s.fillStyle = "rgba(10,16,10,0.58)";
+    s.fillRect(0, 0, DB, DH);
+    s.fillStyle = "#f2f6ea";
+    rond(DB / 2, DH / 2, Math.min(280, DB - 24), 150, 18); s.fill();
+    tekst("Gepauzeerd", DB / 2, DH / 2 - 44, 28, "#20401f", 800, "center");
+    tekst("De klok staat stil", DB / 2, DH / 2 - 18, 14, "#3c5a37", 500, "center");
+    var d = pauzeDoorgaanKnop();
+    s.fillStyle = "#2e6b2a";
+    rond(d.x, d.y, d.b / 2, d.h / 2, 14); s.fill();
+    tekst("Doorgaan", d.x, d.y + 6, 18, "#fff", 700, "center");
+    var m2 = pauzeMenuKnop();
+    s.fillStyle = "rgba(52,90,44,0.12)";
+    rond(m2.x, m2.y, m2.b / 2, m2.h / 2, 12); s.fill();
+    tekst("Naar het menu", m2.x, m2.y + 5, 14, "#2e6b2a", 600, "center");
+    tekst("Je missie wordt bewaard", DB / 2, DH / 2 + 100, 12, "#5a7755", 500, "center");
+  }
+  function inKnop(knop, p) {
+    return p.x >= knop.x - knop.b / 2 && p.x <= knop.x + knop.b / 2 &&
+           p.y >= knop.y - knop.h / 2 && p.y <= knop.y + knop.h / 2;
+  }
+
   // ---------------------------------------------------------------- spelbesturing
   var laatste = 0;
   function stap(nu) {
     var dt = Math.min(0.05, (nu - laatste) / 1000 || 0);
     laatste = nu;
+    // Gepauzeerd: de klok staat stil, maar het beeld blijft staan.
+    if (T.gepauzeerd && klaarMetLaden) { teken(); requestAnimationFrame(stap); return; }
     if (!klaarMetLaden) {
       s.setTransform(DPR, 0, 0, DPR, 0, 0);
       s.clearRect(0, 0, DB, DH);
@@ -1616,11 +1726,11 @@
             T.verdient = 0;
             if (VOORTGANG) {
               VOORTGANG.gehaald(T.mi, gehaaldSterren, T.score);
-              if (WINKEL && VOORTGANG.beloon) {
+              if (VOORTGANG.beloon) {
                 var groteSchatten = MISSIES[T.mi].baas ? T.gedaan : 0;
-                T.verdient = WINKEL.beloning(T.gedaan, groteSchatten, gehaaldSterren);
-                VOORTGANG.beloon(T.verdient);
+                T.verdient = VOORTGANG.beloon(T.gedaan, groteSchatten, gehaaldSterren, !!T.dag);
               }
+              if (T.dag && VOORTGANG.dagGehaald) VOORTGANG.dagGehaald();
             }
             if (T.mi >= MISSIES.length - 1) {
               T.totaal += T.score;
@@ -1714,6 +1824,23 @@
     return { x: (e.clientX - r.left) * (DB / r.width), y: (e.clientY - r.top) * (DH / r.height) };
   }
   function knopGeraakt(k, p) { return afstand(k.x, k.y, p.x, p.y) < k.r + 12; }
+  // Gepauzeerd: alleen de twee knoppen van het pauzescherm doen iets.
+  function pauzeAanraak(p) {
+    if (inKnop(pauzeMenuKnop(), p)) {
+      bewaarBezig();
+      T.gepauzeerd = false;
+      T.stand = "start";
+      klinkt("tik");
+      return true;
+    }
+    // Overal elders tikken gaat verder waar je was.
+    T.gepauzeerd = false;
+    klinkt("tik");
+    return true;
+  }
+  function bewaarBezig() {
+    if (VOORTGANG && VOORTGANG.bewaarBezig) VOORTGANG.bewaarBezig(snapschot());
+  }
 
   doek.addEventListener("pointerdown", function (e) {
     doek.setPointerCapture && doek.setPointerCapture(e.pointerId);
@@ -1724,8 +1851,10 @@
       return;
     }
     if (T.stand === "start") {
-      if (inTegel(verderKnop(), p)) { startVolgende(); return; }
-      if (VOORTGANG && inTegel(kastKnop(), p)) { klinkt("tik"); T.stand = "kast"; return; }
+      var knoppen = startKnoppen();
+      if (inTegel(knoppen.verder, p)) { startVolgende(); return; }
+      if (knoppen.dag && inTegel(knoppen.dag, p)) { startDag(); return; }
+      if (VOORTGANG && knoppen.kast && inTegel(knoppen.kast, p)) { klinkt("tik"); T.stand = "kast"; return; }
       var ht = hoofdstukTegels();
       for (var i = 0; i < ht.length; i++) {
         if (inTegel(ht[i], p)) { openHoofdstuk(ht[i].i); return; }
@@ -1752,6 +1881,7 @@
       }
       return;
     }
+    if (T.gepauzeerd && T.stand === "spelen") { pauzeAanraak(p); return; }
     if (T.stand === "gehaald") { volgende(); return; }
     if (T.stand === "afgelopen") { window.spelOpnieuw(); return; }
     var spulK = spulKnoppen();
@@ -1780,11 +1910,15 @@
   function begin() {
     if (!klaarMetLaden) return;
     T.score = 0; T.totaal = 0;
+    // Een nieuwe missie begint schoon: een oude bewaarde missie vervalt.
+    if (VOORTGANG && VOORTGANG.wisBezig) VOORTGANG.wisBezig();
+    T.bewaard = null;
     maakMissie(T.gekozen);
   }
   function volgende() {
     if (T.mi >= MISSIES.length - 1) { window.spelOpnieuw(); return; }
     var bewaard = T.totaal + T.score;
+    if (VOORTGANG && VOORTGANG.wisBezig) VOORTGANG.wisBezig();
     maakMissie(T.mi + 1);
     T.totaal = bewaard;
     T.score = 0;
@@ -1808,6 +1942,15 @@
     klaar: function () { return klaarMetLaden; },
     open: function (i) { return missieOpen(i); },
     kast: function () { return { munten: muntenVan(), vacht: vachtNaam(), voorraad: voorraadVan(), knoppen: spulKnoppen() }; },
+    bewaar: function () { return snapschot(); },
+    hervat: function (snap) { return hervat(snap); },
+    pauze: function (aan) { T.gepauzeerd = !!aan; return T.gepauzeerd; },
+    gepauzeerd: function () { return T.gepauzeerd; },
+    dag: function () {
+      if (!REGELS || !REGELS.dagMissie) return { vandaag: false, missie: -1 };
+      return { vandaag: kanDag(),
+        missie: REGELS.dagMissie(REGELS.dagNummer(Date.now()), hoogsteGehaald(), MISSIES.length) };
+    },
     menu: function () { return { stand: T.stand, cursor: T.cursor, hoofdstuk: T.kiesHoofdstuk }; },
     zet: function (n) { T.gekozen = Math.max(0, Math.min(MISSIES.length - 1, n | 0)); },
     start: function (n) {
