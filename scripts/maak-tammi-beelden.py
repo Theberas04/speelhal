@@ -43,8 +43,14 @@ def vind(naam):
 
 
 def is_roze(r, g, b):
-    """Roze/magenta: meer blauw dan groen. Oranje vacht heeft juist meer groen."""
-    return (b - g) >= 9 and r >= g and r >= 70
+    """Roze/magenta: meer blauw dan groen. Oranje vacht heeft juist meer groen.
+
+    Let op de ondergrens: eerst stond hier r >= 70, en daardoor viel de doorschijnende
+    roze rand in de schaduw (bijvoorbeeld 60,20,50) buiten de toets. Het gevolg was een
+    rafelige donkere strook langs de onderkant van de stenen en de struiken, want die
+    plekken werden niet weggehaald en bleven als vuile rand staan.
+    """
+    return (b - g) >= 9 and r >= g and r >= 25
 
 
 def ontleed(pad):
@@ -86,8 +92,11 @@ def maak_vrij(breed, hoog, ruw):
         if plek < breed * (hoog - 1):
             stapel.append(plek + breed)
 
-    # randpixels met een roze zweem horen niet bij het onderwerp: die gaan er ook uit,
-    # anders blijven er roze spikkels langs de bladeren staan
+    # Randpixels met een roze zweem horen niet bij het onderwerp: die gaan er ook uit,
+    # anders blijven er roze spikkels langs de bladeren staan. De toets is hier streng
+    # (duidelijk roze, niet "iets meer blauw dan groen"): met een losse toets werden er
+    # happen uit het mos en uit de rand van de steen genomen, en dat zag je als witte
+    # spikkels en een rafelige rand.
     zacht = bytearray(alpha)
     for y in range(1, hoog - 1):
         for x in range(1, breed - 1):
@@ -98,7 +107,7 @@ def maak_vrij(breed, hoog, ruw):
                 continue
             i = plek * 3
             r, g, b = ruw[i], ruw[i + 1], ruw[i + 2]
-            if b >= g:
+            if (b - g) >= 18 and r >= g:
                 zacht[plek] = 0
 
     # gaten tussen de bladeren: daar zit de achtergrond nog, maar die is van de rand
@@ -143,6 +152,12 @@ def ontroze(ruw, alpha, breed, hoog):
     onder de stenen liep bijvoorbeeld een paarse strook mee. Roze is meer blauw dan
     groen (bij de oranje vacht van Tammi is groen juist groter), dus het overschot
     van rood en blauw boven groen hoort niet bij het onderwerp en gaat eraf.
+
+    Maar niet alles eraf: als je rood en blauw helemaal naar het groen toe trekt, wordt
+    een steen dof grijs en verliest het mos zijn kleur. Daarom gaat driekwart van het
+    overschot van rood en blauw af en komt een kwart bij het groen terug -- de steen
+    houdt zo zijn helderheid en krijgt het groen van het bos terug in plaats van een
+    grijze waas.
     """
     for plek in range(breed * hoog):
         if not alpha[plek]:
@@ -151,8 +166,11 @@ def ontroze(ruw, alpha, breed, hoog):
         r, g, b = ruw[i], ruw[i + 1], ruw[i + 2]
         overschot = min(r, b) - g
         if overschot > 2:
-            ruw[i] = r - overschot
-            ruw[i + 2] = b - overschot
+            af = (overschot * 3) // 4
+            bij = overschot - af
+            ruw[i] = max(0, r - af)
+            ruw[i + 2] = max(0, b - af)
+            ruw[i + 1] = min(255, g + bij)
 
 
 def vul_rand(ruw, alpha, breed, hoog):
