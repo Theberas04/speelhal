@@ -24,7 +24,7 @@ BEELDEN = {
     "boom-loof": ("133450_c2e0fc7d", 460),
     "boom-den": ("133459_dc72a774", 460),
     "strunk": ("133522_f1ea9a40", 340),
-    "rots": ("133517_9cc5ee48", 300),
+    "rots": ("023410_fe4fe4fd", 300),  # nieuw beeld: solide grijs-bruine kei op groene achtergrond
     "varen": ("133517_a55d86e6", 260),
     "paddestoel": ("133518_05a1977a", 240),
     "bosje": ("133527_31c9eb37", 280),
@@ -53,6 +53,22 @@ def is_roze(r, g, b):
     return (b - g) >= 9 and r >= g and r >= 25
 
 
+def is_groen(r, g, b):
+    """Groen chroma-key: meer groen dan rood én blauw (1.5× marge).
+
+    Gebruikt voor de rots (bronbestand op groene achtergrond zodat de grijze
+    steen niet als roze wordt herkend).
+    """
+    return g > 200 and g > r * 1.5 and g > b * 1.5
+
+
+def achtergrond_toets(naam, r, g, b):
+    """Geef terug of de pixel achtergrond is voor het opgegeven beeld."""
+    if naam == "rots":
+        return is_groen(r, g, b)
+    return is_roze(r, g, b)
+
+
 def ontleed(pad):
     """Lees het beeld als kale pixels."""
     maat = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
@@ -64,8 +80,8 @@ def ontleed(pad):
     return breed, hoog, ruw
 
 
-def maak_vrij(breed, hoog, ruw):
-    """Loop het roze vanaf de rand af; geef de alpha en het kader terug."""
+def maak_vrij(breed, hoog, ruw, naam=""):
+    """Loop de achtergrond vanaf de rand af; geef de alpha en het kader terug."""
     alpha = bytearray(b"\xff" * (breed * hoog))
     stapel = []
     for x in range(breed):
@@ -79,7 +95,7 @@ def maak_vrij(breed, hoog, ruw):
         if alpha[plek] == 0:
             continue
         i = plek * 3
-        if not is_roze(ruw[i], ruw[i + 1], ruw[i + 2]):
+        if not achtergrond_toets(naam, ruw[i], ruw[i + 1], ruw[i + 2]):
             continue
         alpha[plek] = 0
         x = plek % breed
@@ -92,11 +108,10 @@ def maak_vrij(breed, hoog, ruw):
         if plek < breed * (hoog - 1):
             stapel.append(plek + breed)
 
-    # Randpixels met een roze zweem horen niet bij het onderwerp: die gaan er ook uit,
-    # anders blijven er roze spikkels langs de bladeren staan. De toets is hier streng
-    # (duidelijk roze, niet "iets meer blauw dan groen"): met een losse toets werden er
-    # happen uit het mos en uit de rand van de steen genomen, en dat zag je als witte
-    # spikkels en een rafelige rand.
+    # Randpixels met een achtergrondkleur horen niet bij het onderwerp: die gaan er ook
+    # uit, anders blijven er gekleurde spikkels langs de randen staan. De toets is streng
+    # (duidelijk achtergrond, niet "iets meer"): met een losse toets werden er happen uit
+    # het mos en de rand van de steen genomen, zichtbaar als witte spikkels.
     zacht = bytearray(alpha)
     for y in range(1, hoog - 1):
         for x in range(1, breed - 1):
@@ -107,8 +122,14 @@ def maak_vrij(breed, hoog, ruw):
                 continue
             i = plek * 3
             r, g, b = ruw[i], ruw[i + 1], ruw[i + 2]
-            if (b - g) >= 18 and r >= g:
-                zacht[plek] = 0
+            # Bij roze achtergrond: strenge toets op blauw > groen
+            # Bij groene achtergrond (rots): verwijder groene restpixels langs de rand
+            if naam == "rots":
+                if g > r * 1.3 and g > b * 1.3 and g > 80:
+                    zacht[plek] = 0
+            else:
+                if (b - g) >= 18 and r >= g:
+                    zacht[plek] = 0
 
     # gaten tussen de bladeren: daar zit de achtergrond nog, maar die is van de rand
     # af niet te bereiken. Zulke plekken herkennen we aan hun eigen kleur (fel roze).
@@ -224,7 +245,7 @@ def doe(naam, bron_naam, breedte):
     bron = vind(bron_naam)
     bw, bh, ruw = ontleed(bron)
     ruw = bytearray(ruw)
-    alpha, kader = maak_vrij(bw, bh, ruw)
+    alpha, kader = maak_vrij(bw, bh, ruw, naam)
     ontroze(ruw, alpha, bw, bh)
     vul_rand(ruw, alpha, bw, bh)
     rgba = bytearray(bw * bh * 4)
